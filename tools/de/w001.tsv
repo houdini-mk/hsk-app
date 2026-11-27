@@ -1,0 +1,500 @@
+1	lieben, mögen
+2	acht
+3	Papa, Vater
+4	(Vorschlag/Vermutung: …, oder?; lass uns …)
+5	tagsüber, Tag
+6	hundert
+7	halb, Hälfte
+8	gefülltes Dampfbrötchen
+9	Tasse, Glas, Becher
+10	(ZW für Bücher, Hefte)
+11	Seite, Rand
+12	Krankheit; krank sein
+13	nicht, nein
+14	keine Ursache, gern geschehen
+15	nicht!, lass das
+16	Gemüse; Gericht, Speise
+17	Tee
+18	singen
+19	Supermarkt
+20	Auto, Fahrzeug
+21	essen
+22	Taxi
+23	(Kleidung) anziehen, tragen
+24	telefonieren, anrufen
+25	groß; älter
+26	alle, jeder
+27	Universität, Hochschule
+28	Student(in)
+29	ankommen, erreichen; bis, nach
+30	(Attribut-Partikel: …s, von)
+31	(Ordinalpräfix: der …te)
+32	jüngerer Bruder
+33	Uhr (Zeitangabe); ein bisschen
+34	Laden, Geschäft
+35	Telefon; Anruf
+36	Computer
+37	Fernsehen, Fernseher
+38	Film
+39	Kino
+40	Ding, Sache
+41	alle, sämtlich
+42	lesen; vorlesen
+43	lesen, lernen, zur Schule gehen
+44	richtig; gegenüber, zu
+45	Entschuldigung, es tut mir leid
+46	viel(e)
+47	wie viel, wie viele
+48	Sohn
+49	zwei
+50	Essen, Mahlzeit; gekochter Reis
+51	Restaurant; Hotel
+52	Zimmer
+53	sehr, äußerst
+54	Flugzeug
+55	Minute; teilen; Fen (Cent)
+56	Minute
+57	froh, fröhlich
+58	Lied
+59	älterer Bruder
+60	(allgemeines ZW: Stück)
+61	geben; für
+62	Firma, Unternehmen
+63	Arbeit; arbeiten
+64	Hund
+65	teuer
+66	Land, Staat
+67	noch; auch noch
+68	Kind
+69	Chinesisch (Sprache)
+70	chinesisches Schriftzeichen
+71	gut
+72	lecker
+73	hübsch, schön anzusehen
+74	schön klingend
+75	lustig, spaßig
+76	Nummer; Tag (des Monats)
+77	trinken
+78	und, mit
+79	sehr
+80	nach, hinter
+81	zurückkehren
+82	können (erlernt); werden
+83	Zug, Eisenbahn
+84	(Hühner-)Ei
+85	einige; wie viele
+86	Zuhause, Familie
+87	Familienangehörige(r)
+88	sehen, treffen
+89	(ZW für Kleidung, Angelegenheiten)
+90	Jiaozi, Teigtasche
+91	heißen; rufen
+92	ältere Schwester
+93	dieses Jahr
+94	heute
+95	neun
+96	finden, meinen, fühlen
+97	öffnen; (Auto) fahren
+98	Auto fahren
+99	sehen, schauen; lesen
+100	zum Arzt gehen; (Patienten) behandeln
+101	sehen, erblicken
+102	können, dürfen
+103	Unterricht, Lektion
+104	Mund; (ZW für Familienmitglieder)
+105	Stück; Kuai (Yuan, umgangsspr.)
+106	kommen
+107	Lehrer(in)
+108	(Partikel: abgeschlossene Handlung, Veränderung)
+109	kalt
+110	in, innen
+111	zwei (vor ZW)
+112	null
+113	sechs
+114	Mama, Mutter
+115	(Fragepartikel: Ja/Nein-Frage)
+116	kaufen
+117	verkaufen
+118	beschäftigt
+119	Katze
+120	macht nichts, kein Problem
+121	nichts los; alles in Ordnung
+122	nicht haben; es gibt nicht
+123	jüngere Schwester
+124	(Pluralsuffix bei Personen)
+125	(gekochter) Reis
+126	Brot
+127	Nudeln
+128	nächstes Jahr
+129	morgen
+130	Name
+131	welche(r/s)
+132	welche(r/s)
+133	wo
+134	wo
+135	welche (Plural)
+136	das, jenes
+137	dort drüben
+138	das (da), jenes
+139	dort
+140	dort
+141	jene, die da
+142	männlich, Mann
+143	fester Freund
+144	(Partikel: und …?; Andauern)
+145	können, fähig sein
+146	du
+147	hallo
+148	ihr
+149	Jahr
+150	Sie (höflich)
+151	Milch
+152	weiblich, Frau
+153	Tochter
+154	feste Freundin
+155	Frau (Anrede), Dame
+156	Freund(in)
+157	billig, günstig
+158	hübsch, schön
+159	Apfel
+160	sieben
+161	aufstehen
+162	tausend
+163	vor, vorne; vorher
+164	Geld
+165	bitten; einladen; bitte
+166	Entschuldigung, darf ich fragen …
+167	gehen, hinfahren
+168	letztes Jahr
+169	heiß
+170	Mensch, Person
+171	kennen, kennenlernen
+172	Tag; Sonne
+173	drei
+174	Geschäft, Laden
+175	oben, auf; hinauf
+176	zur Arbeit gehen
+177	Unterricht haben
+178	Vormittag
+179	zur Schule gehen
+180	wenig
+181	wer
+182	was
+183	krank werden
+184	zehn
+185	Zeit, Zeitpunkt
+186	Zeit
+187	Sache, Angelegenheit
+188	sein (ist, bin …)
+189	Handy
+190	Buch
+191	Buchhandlung
+192	Wasser
+193	Obst
+194	schlafen
+195	schlafen (gehen)
+196	sagen, sprechen
+197	sprechen, reden
+198	vier
+199	Jahr(e) alt
+200	er
+201	es
+202	sie (Singular, weiblich)
+203	sie (Plural)
+204	sie (Plural, Dinge/Tiere)
+205	sie (Plural, weiblich)
+206	zu (sehr); äußerst
+207	Tag; Himmel
+208	Wetter
+209	hören, zuhören
+210	hören
+211	Mitschüler(in), Kommilitone
+212	außen, draußen
+213	draußen, außen
+214	spielen, sich amüsieren
+215	spät; Abend
+216	Abendessen
+217	Abend; abends
+218	hallo (am Telefon)
+219	fragen
+220	Frage, Problem
+221	ich
+222	wir
+223	fünf
+224	Mittagessen
+225	mögen, gern haben
+226	unten; nächste(r)
+227	regnen
+228	Feierabend machen
+229	Unterrichtsschluss
+230	Nachmittag
+231	Herr
+232	jetzt
+233	wollen; denken; vermissen
+234	klein
+235	Kind (Anrede)
+236	Stunde
+237	Grundschule
+238	Grundschüler(in)
+239	einige, etwas
+240	schreiben
+241	danke
+242	neu
+243	Woche
+244	Sonntag
+245	Sonntag
+246	sich ausruhen; Pause
+247	lernen
+248	Schüler(in), Student(in)
+249	lernen, studieren
+250	Schule
+251	Schnee
+252	wollen; brauchen; werden
+253	auch
+254	eins
+255	Kleidung
+256	Arzt, Ärztin
+257	Krankenhaus
+258	Hälfte
+259	(nach Verb: kurz, mal)
+260	Stuhl
+261	ein bisschen
+262	einige, etwas
+263	haben; es gibt
+264	manche
+265	etwas, ein bisschen (negativ)
+266	einige; etwas
+267	Regen
+268	Yuan (Währung)
+269	Monat; Mond
+270	wieder, noch einmal
+271	sich befinden; in, an; gerade (tun)
+272	auf Wiedersehen
+273	früh; guten Morgen
+274	Frühstück
+275	früher Morgen
+276	wie; warum
+277	wie (ist es)?, wie wäre es?
+278	suchen
+279	dies, dieser
+280	diese Seite, hier
+281	dies(er), das hier
+282	hier
+283	hier
+284	diese
+285	wirklich, echt
+286	gerade (dabei sein)
+287	(ZW für Tiere, einzelne Dinge)
+288	wissen
+289	China
+290	Chinesisch
+291	Mittag
+292	Mittelschule
+293	Mittelschüler(in)
+294	wohnen
+295	Tisch
+296	Schriftzeichen
+297	gestern
+298	sitzen; (Bus, Zug) nehmen
+299	machen, tun
+300	kochen, Essen zubereiten
+301	(Satzendpartikel: Ausruf, Betonung)
+302	Hobby; gern mögen
+303	weiß (Farbe)
+304	Klasse, Gruppe; Schicht
+305	helfen
+306	helfen, einen Gefallen tun
+307	Tasche; einpacken
+308	Heft, Notizbuch
+309	verglichen mit, als
+310	Stift, Pinsel
+311	nicht (Verbot), tu nicht
+312	nicht schlecht, ganz gut
+313	verlegen sein; Entschuldigung
+314	lang
+315	Haltestelle, Bahnhof
+316	hinausgehen, herauskommen
+317	ins Ausland gehen
+318	herauskommen
+319	aus dem Haus gehen
+320	hinausgehen
+321	Bett
+322	Wort
+323	Mal (ZW)
+324	von, ab, seit
+325	von klein auf
+326	falsch; Fehler
+327	schlagen; spielen (Ballsport)
+328	ein Taxi nehmen
+329	öffnen, aufmachen
+330	aber
+331	aber, jedoch
+332	(Partikel: Grad/Art einer Handlung)
+333	(Partikel: Adverbialbildung, -lich)
+334	warten
+335	U-Bahn
+336	bestellen; (an)tippen
+337	verstehen
+338	sich bewegen
+339	Restaurant
+340	fliegen
+341	hoch, groß
+342	Oberschule
+343	erzählen, mitteilen
+344	Körpergröße, Statur
+345	mit; folgen
+346	Bus
+347	überqueren; (Zeit) verbringen
+348	herüberkommen
+349	Neujahr feiern
+350	vorbeigehen, hinübergehen
+351	(Partikel: Erfahrung, schon mal)
+352	oder (Frage); immer noch
+353	schwarz
+354	schwarzer Tee
+355	rot
+356	hinten, Rückseite
+357	(Geld, Zeit) ausgeben
+358	Blume
+359	malen, zeichnen; Bild
+360	kaputt; schlecht
+361	zurückkommen
+362	zurückgehen
+363	Flughafen
+364	Flugticket
+365	sich erinnern
+366	(ZW für Räume); zwischen
+367	unterrichten, lehren
+368	Klassenzimmer
+369	vorstellen; Vorstellung
+370	hineingehen, eintreten
+371	nah
+372	hereinkommen
+373	hineingehen
+374	oft, häufig
+375	Hotel
+376	gleich, dann; genau
+377	Kaffee
+378	anfangen; Anfang
+379	Schuljahresbeginn
+380	prüfen, eine Prüfung ablegen
+381	Prüfung; Prüfung ablegen
+382	möglich; vielleicht
+383	Hose
+384	schnell
+385	glücklich, fröhlich
+386	bald, gleich
+387	Basketball
+388	müde
+389	von … entfernt
+390	innen, drinnen
+391	Gebäude; Stockwerk
+392	Straße, Weg
+393	unterwegs
+394	reisen; Tourismus
+395	grüner Tee
+396	grün
+397	langsam
+398	langweilig
+399	jede(r/s)
+400	Tür, Tor
+401	Eingang, an der Tür
+402	Eintrittskarte
+403	Nudeln
+404	Name; (ZW für Personen)
+405	nehmen, halten
+406	so, derart; dann
+407	so, auf diese Art
+408	Milchtee
+409	Oma (väterlicherseits)
+410	Junge
+411	Vogel
+412	Mädchen
+413	neben, Seite
+414	laufen, rennen
+415	joggen, laufen
+416	Fahrkarte, Ticket
+417	Ehefrau
+418	aufstehen; (nach Verb: Beginn)
+419	vorne, davor
+420	sonnig, heiter
+421	Ball
+422	lassen, veranlassen
+423	Fleisch
+424	Einkaufszentrum
+425	heraufkommen
+426	oben; obig
+427	hinaufgehen
+428	ins Internet gehen
+429	Körper; Gesundheit
+430	Geburtstag
+431	Zeit; wenn, als
+432	Sache, Angelegenheit
+433	Hand
+434	Armbanduhr
+435	Schultasche
+436	bequem; sich wohlfühlen
+437	schenken; bringen
+438	obwohl
+439	deshalb, also
+440	schmerzen, wehtun
+441	treten, kicken
+442	Aufgabe, Frage
+443	(ZW für lange, schmale Dinge)
+444	tanzen
+445	Kopf
+446	Ausland
+447	draußen, außen
+448	beenden, fertig
+449	zehntausend
+450	in Richtung, nach
+451	online, im Internet
+452	vergessen
+453	(höfliches ZW für Personen)
+454	warum
+455	hoffen; Hoffnung
+456	waschen
+457	Toilette, WC
+458	herunterkommen
+459	unten; als Nächstes
+460	hinuntergehen; weitermachen
+461	Kind
+462	in der Kindheit
+463	lachen, lächeln
+464	Familienname; heißen (Nachname)
+465	vollständiger Name
+466	Farbe
+467	Auge
+468	Medikament, Arznei
+469	Apotheke
+470	Opa (väterlicherseits)
+471	einen Moment, eine Weile
+472	schon, bereits
+473	zusammen
+474	Bedeutung
+475	bewölkt
+476	weil
+477	schwimmen; reisen
+478	schwimmen
+479	interessant
+480	manchmal
+481	rechts
+482	rechte Seite, rechts
+483	Fisch
+484	weit, fern
+485	Sport; sich bewegen
+486	Station, Haltestelle
+487	Ehemann
+488	so (sehr)
+489	so, auf diese Weise
+490	(Partikel: andauernder Zustand)
+491	gerade; richtig
+492	Woche
+493	vorbereiten
+494	selbst
+495	gehen
+496	zu Fuß gehen
+497	Fußball
+498	am meisten, -ste
+499	links
+500	linke Seite, links
