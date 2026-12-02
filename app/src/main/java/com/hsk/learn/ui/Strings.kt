@@ -290,6 +290,17 @@ class S(val lang: Lang) {
     val coursePinyinNote = t("Pinyin richtet sich nach deiner Einstellung.", "Pinyin follows your setting.")
     val trainers = t("Trainer", "Trainers")
 
+    // Konto und Abgleich mit der Web-App
+    val account = t("Konto & Sync", "Account & sync")
+    val signIn = t("Mit Google anmelden", "Sign in with Google")
+    val signOut = t("Abmelden", "Sign out")
+    val syncDesc = t("Melde dich an, damit dein Fortschritt zwischen Handy und PC abgeglichen wird.", "Sign in to sync your progress between phone and PC.")
+    val syncNotSetUp = t("Der Abgleich ist in dieser Version nicht eingerichtet.", "Sync is not set up in this build.")
+    fun syncSignedInAs(n: String) = t("Angemeldet als $n", "Signed in as $n")
+    val syncBusy = t("Synchronisiere …", "Syncing …")
+    val syncDone = t("Synchronisiert", "Synced")
+    val syncError = t("Sync-Fehler", "Sync error")
+
     val aboutText = t(
         "Wortliste: neuer HSK-Prüfungslehrplan (CLEC, November 2025; Prüfungen ab Dezember 2026), Stufen 1–6, nach der Abschrift von hsk-tutor.com. Langzeichen und englische Bedeutungen: bezlant/hsk-3-vocabulary (CC BY-SA 4.0, auf Basis von CC-CEDICT).\n\n" +
             "Deutsche Übersetzungen: für diese App erstellt – Kurzbedeutungen zum Lernen, kein Wörterbuchersatz.\n\n" +

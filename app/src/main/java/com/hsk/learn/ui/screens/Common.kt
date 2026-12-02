@@ -38,6 +38,9 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.Button
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.runtime.collectAsState
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
@@ -243,12 +246,47 @@ fun SettingsDialog(vm: AppViewModel, onDismiss: () -> Unit) {
                 SettingSwitch(s.showPinyin, s.showPinyinDesc, vm.showPinyin) { vm.setShowPinyin(it) }
                 SettingSwitch(s.showTrad, s.showTradDesc, vm.showTrad) { vm.setShowTrad(it) }
                 HorizontalDivider(Modifier.padding(vertical = 6.dp))
+                SyncSection(vm)
+                HorizontalDivider(Modifier.padding(vertical = 6.dp))
                 TextButton(onClick = { showAbout = true }) { Text(s.about) }
             }
         },
         confirmButton = { TextButton(onClick = onDismiss) { Text(s.ok) } },
     )
     if (showAbout) InfoDialog(s.about, s.aboutText, s.ok, { showAbout = false })
+}
+
+/** Konto und Abgleich mit der Web-App. */
+@Composable
+private fun SyncSection(vm: AppViewModel) {
+    val s = vm.s
+    val state by vm.sync.state.collectAsState()
+    val user by vm.sync.user.collectAsState()
+    val error by vm.sync.error.collectAsState()
+    val activity = androidx.compose.ui.platform.LocalContext.current.let { c ->
+        var x = c
+        while (x is android.content.ContextWrapper && x !is android.app.Activity) x = x.baseContext
+        x as? android.app.Activity
+    }
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text(s.account, fontWeight = FontWeight.SemiBold)
+        if (state == com.hsk.learn.sync.SyncState.UNAVAILABLE) {
+            Text(s.syncNotSetUp, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        } else if (user != null) {
+            Text(s.syncSignedInAs(user.orEmpty()), fontSize = 14.sp)
+            val label = when (state) {
+                com.hsk.learn.sync.SyncState.BUSY -> s.syncBusy
+                com.hsk.learn.sync.SyncState.ERROR -> s.syncError + if (error.isNotBlank()) " ($error)" else ""
+                else -> s.syncDone
+            }
+            Text(label, fontSize = 13.sp, color = if (state == com.hsk.learn.sync.SyncState.ERROR) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant)
+            OutlinedButton(onClick = { vm.sync.signOut() }) { Text(s.signOut) }
+        } else {
+            Text(s.syncDesc, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Button(onClick = { activity?.let { vm.sync.signIn(it) } }) { Text(s.signIn) }
+            if (state == com.hsk.learn.sync.SyncState.ERROR) Text(error, fontSize = 13.sp, color = MaterialTheme.colorScheme.error)
+        }
+    }
 }
 
 @Composable

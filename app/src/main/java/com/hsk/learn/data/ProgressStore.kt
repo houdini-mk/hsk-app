@@ -4,12 +4,17 @@ import android.content.Context
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.hsk.learn.logic.MarathonState
+import com.hsk.learn.logic.Stamped
 import com.hsk.learn.logic.SrsItem
+import com.hsk.learn.logic.SyncDoc
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.serialization.json.Json
 
@@ -89,11 +94,63 @@ class ProgressStore(private val context: Context) {
     /** Wiederholungseinträge setzen oder ersetzen. */
     suspend fun putSrs(items: Collection<SrsItem>) {
         if (items.isEmpty()) return
+        val now = System.currentTimeMillis()
         context.dataStore.edit { prefs ->
             val map = (prefs[SRS] ?: emptySet()).mapNotNull { SrsItem.decode(it) }.associateBy { it.key }.toMutableMap()
-            items.forEach { map[it.key] = it }
+            items.forEach { map[it.key] = it.copy(t = now) }
             prefs[SRS] = map.values.map { it.encode() }.toSet()
         }
+    }
+
+    // ---------------- Abgleich mit der Cloud (Web-App) ----------------
+
+    private fun errorsTimeKey(s: String) = longPreferencesKey("errors_t_$s")
+    private fun marathonTimeKey(s: String) = longPreferencesKey("marathon_t_$s")
+
+    private fun Preferences.toDoc(): SyncDoc = SyncDoc(
+        passed = ALL_SLOTS.associateWith { this[passedKey(it)].orEmpty() }.filterValues { it.isNotEmpty() },
+        lessons = this[LESSONS].orEmpty(),
+        grammar = this[GRAMMAR].orEmpty(),
+        errors = ALL_SLOTS.mapNotNull { s ->
+            val t = this[errorsTimeKey(s)]
+            val ids = this[errorsKey(s)]
+            if (t == null && ids.isNullOrEmpty()) null else s to Stamped(t ?: 0L, ids.orEmpty().mapNotNull { it.toIntOrNull() }.toSet())
+        }.toMap(),
+        marathon = ALL_SLOTS.mapNotNull { s ->
+            val t = this[marathonTimeKey(s)]
+            val v = this[marathonKey(s)]
+            if (t == null && v == null) null else s to Stamped(t ?: 0L, v)
+        }.toMap(),
+        srs = this[SRS].orEmpty().mapNotNull { SrsItem.decode(it) }.associateBy { it.key },
+    )
+
+    /** Fortschritt als Dokument; meldet sich bei jeder Änderung (Einstellungen zählen nicht). */
+    val doc: Flow<SyncDoc> = context.dataStore.data.map { it.toDoc() }.distinctUntilChanged()
+
+    suspend fun exportDoc(): SyncDoc = context.dataStore.data.first().toDoc()
+
+    /**
+     * Entfernten Stand einmischen. Gibt true zurück, wenn der lokale Stand mehr enthält als der
+     * entfernte (dann sollte hochgeladen werden).
+     */
+    suspend fun importDoc(remote: SyncDoc): Boolean {
+        var needUpload = false
+        context.dataStore.edit { prefs ->
+            val local = prefs.toDoc()
+            val merged = SyncDoc.merge(local, remote)
+            needUpload = SyncDoc.normalized(merged) != SyncDoc.normalized(remote)
+            if (merged == local) return@edit
+            merged.passed.forEach { (slot, keys) -> prefs[passedKey(slot)] = keys }
+            prefs[LESSONS] = merged.lessons
+            prefs[GRAMMAR] = merged.grammar
+            merged.errors.forEach { (slot, e) -> prefs[errorsKey(slot)] = e.v.map { it.toString() }.toSet(); prefs[errorsTimeKey(slot)] = e.t }
+            merged.marathon.forEach { (slot, m) ->
+                if (m.v == null) prefs.remove(marathonKey(slot)) else prefs[marathonKey(slot)] = m.v
+                prefs[marathonTimeKey(slot)] = m.t
+            }
+            prefs[SRS] = merged.srs.values.map { it.encode() }.toSet()
+        }
+        return needUpload
     }
 
     suspend fun setDarkMode(dark: Boolean) { context.dataStore.edit { it[DARK] = dark } }
@@ -112,16 +169,23 @@ class ProgressStore(private val context: Context) {
         val k = marathonKey(slot)
         context.dataStore.edit {
             if (state == null || state.finished) it.remove(k) else it[k] = json.encodeToString(MarathonState.serializer(), state)
+            it[marathonTimeKey(slot)] = System.currentTimeMillis()
         }
     }
 
     suspend fun addError(slot: String, id: Int) {
         val k = errorsKey(slot)
-        context.dataStore.edit { it[k] = (it[k] ?: emptySet()) + id.toString() }
+        context.dataStore.edit {
+            it[k] = (it[k] ?: emptySet()) + id.toString()
+            it[errorsTimeKey(slot)] = System.currentTimeMillis()
+        }
     }
 
     suspend fun removeError(slot: String, id: Int) {
         val k = errorsKey(slot)
-        context.dataStore.edit { it[k] = (it[k] ?: emptySet()) - id.toString() }
+        context.dataStore.edit {
+            it[k] = (it[k] ?: emptySet()) - id.toString()
+            it[errorsTimeKey(slot)] = System.currentTimeMillis()
+        }
     }
 }

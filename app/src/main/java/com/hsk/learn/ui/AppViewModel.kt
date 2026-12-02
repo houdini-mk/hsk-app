@@ -85,6 +85,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val store = ProgressStore(app)
     private val rnd = Random.Default
 
+    /** Abgleich mit der Web-App (nur aktiv, wenn assets/firebase.json vorhanden ist). */
+    val sync = com.hsk.learn.sync.SyncManager(app, store, viewModelScope)
+
     var repo by mutableStateOf<Repository?>(null); private set
     private var factory: QuestionFactory? = null
 

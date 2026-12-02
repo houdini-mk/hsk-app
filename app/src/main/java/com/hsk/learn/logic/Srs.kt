@@ -4,14 +4,15 @@ package com.hsk.learn.logic
  * Wiederholung mit wachsenden Abständen (Leitner-System).
  * Schlüssel: "w:<Wort-ID>" für Vokabeln, "g:<Grammatik-ID>" für Grammatik.
  */
-data class SrsItem(val key: String, val box: Int, val due: Long) {
-    fun encode() = "$key|$box|$due"
+data class SrsItem(val key: String, val box: Int, val due: Long, val t: Long = 0) {
+    /** t = Zeitpunkt der letzten Änderung (Millisekunden) für den Abgleich zwischen Geräten. */
+    fun encode() = "$key|$box|$due|$t"
 
     companion object {
         fun decode(s: String): SrsItem? {
             val p = s.split("|")
-            if (p.size != 3) return null
-            return SrsItem(p[0], p[1].toIntOrNull() ?: return null, p[2].toLongOrNull() ?: return null)
+            if (p.size !in 3..4) return null
+            return SrsItem(p[0], p[1].toIntOrNull() ?: return null, p[2].toLongOrNull() ?: return null, p.getOrNull(3)?.toLongOrNull() ?: 0L)
         }
     }
 }

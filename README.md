@@ -40,3 +40,17 @@ Lokal: `gradle testDebugUnitTest assembleDebug`.
 - Wortliste: Abschrift des HSK-Lehrplans von hsk-tutor.com; Langzeichen und englische Bedeutungen: bezlant/hsk-3-vocabulary (CC BY-SA 4.0, basiert auf CC-CEDICT).
 - Zeichendaten und Strichfolge: Make Me a Hanzi / hanzi-writer-data (Arphic Public License, LGPL).
 - Deutsche Kurzbedeutungen: für diese App erstellt.
+
+## Web-Version
+
+Dieselben Inhalte laufen im Browser (PC, Handy): Ordner `web/` (reines JavaScript, kein Build-Schritt).
+`python tools/build_web.py` setzt `web/` und die Daten aus `app/src/main/assets` zu `site/` zusammen;
+lokal ansehen mit `python -m http.server 8080 --directory site`. GitHub Actions (`pages.yml`) veröffentlicht die Seite per GitHub Pages.
+
+## Abgleich zwischen App und Web
+
+Google-Anmeldung (Firebase Auth) und Firestore, ein Dokument je Person: `users/{uid}/data/progress`
+(Regeln: `firestore.rules`). Abgeglichen wird der Lernfortschritt (bestandene Level, Lektionen, Grammatik,
+Fehlerlisten, Marathon, Wiederholungsplan); Einstellungen bleiben je Gerät. Zusammenführung: Mengen werden
+vereinigt, Fehlerlisten/Marathon/Wiederholung nach neuestem Zeitstempel. Ohne `web/firebase-config.js` bzw.
+`app/src/main/assets/firebase.json` bleibt alles rein lokal.
