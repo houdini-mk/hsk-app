@@ -1,0 +1,13 @@
+{
+  "name": "HSK Mandarin",
+  "short_name": "HSK",
+  "description": "Mandarin lernen nach dem neuen HSK-Lehrplan: Kurs, Grammatik, Wortschatz, Töne und Schreiben.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#15100f",
+  "theme_color": "#15100f",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
