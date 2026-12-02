@@ -54,6 +54,19 @@ class Speaker(context: Context) {
         return t.speak(text, TextToSpeech.QUEUE_FLUSH, null, text) == TextToSpeech.SUCCESS
     }
 
+    /** Mehrere Sätze nacheinander vorlesen (z. B. ganzer Dialog). */
+    fun speakAll(texts: List<String>): Boolean {
+        val t = tts
+        if (!isReady || t == null || texts.isEmpty()) return false
+        texts.forEachIndexed { i, s ->
+            t.speak(s, if (i == 0) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD, null, "$i:$s")
+            t.playSilentUtterance(450, TextToSpeech.QUEUE_ADD, "pause$i")
+        }
+        return true
+    }
+
+    fun stop() { tts?.stop() }
+
     fun shutdown() {
         tts?.stop()
         tts?.shutdown()

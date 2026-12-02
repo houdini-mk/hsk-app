@@ -1,0 +1,341 @@
+# Grammatik-Einheiten HSK 2 (nach dem HSK-Lehrplan 2025) – Format siehe grammar_hsk1.txt
+
+@G2-01 | 2 | Vergleichen mit 比
+pattern: A + 比 + B + Adjektiv (+ Unterschied)
+text: 比 (bǐ) vergleicht: 他比我高。„Er ist größer als ich.“ Vor dem Adjektiv steht dabei KEIN 很.
+text: Den Unterschied hängt man hinten an: 他比我高一点儿 / 高三厘米. Verstärkt wird mit 更 oder 还: 他比我更高。
+ex: 他 [比] 我 高 。 | Er ist größer als ich.
+ex: 今天 [比] 昨天 冷 。 | Heute ist es kälter als gestern.
+ex: 哥哥 比 我 大 三 [岁] 。 | Mein älterer Bruder ist drei Jahre älter als ich.
+ex: 这 个 [比] 那 个 便宜 一点儿 。 | Dieses ist etwas billiger als das da.
+ex: 坐 地铁 比 坐 出租车 [更] 快 。 | Mit der U-Bahn ist man noch schneller als mit dem Taxi.
+dist: 很 的 在 吗
+
+@G2-02 | 2 | Nicht so … wie: 没有
+pattern: A + 没有 + B + (这么/那么) + Adjektiv
+text: Die Verneinung des Vergleichs ist 没有: 我没有他高。„Ich bin nicht so groß wie er.“
+text: Oft mit 这么/那么: 今天没有昨天那么冷。„Heute ist es nicht so kalt wie gestern.“
+ex: 我 [没有] 他 高 。 | Ich bin nicht so groß wie er.
+ex: 今天 [没有] 昨天 那么 冷 。 | Heute ist es nicht so kalt wie gestern.
+ex: 坐 公交车 [没有] 坐 地铁 快 。 | Der Bus ist nicht so schnell wie die U-Bahn.
+ex: 我 的 汉语 没有 你 [那么] 好 。 | Mein Chinesisch ist nicht so gut wie deins.
+ex: 这 个 菜 [没有] 那 个 好吃 。 | Dieses Gericht schmeckt nicht so gut wie jenes.
+dist: 不 很 的 吗
+
+@G2-03 | 2 | Schon einmal: 过
+pattern: Verb + 过{guo} (+ Objekt) · 没 + Verb + 过{guo}
+text: 过 (guo) nach dem Verb bedeutet „schon einmal (erlebt)“: 我去过中国。„Ich war schon einmal in China.“
+text: Verneinung: 没 + Verb + 过 – „noch nie“: 我没吃过北京烤鸭。
+ex: 我 去 [过{guo}] 中国 。 | Ich war schon einmal in China.
+ex: 你 吃 [过{guo}] 饺子 吗 ？ | Hast du schon einmal Jiaozi gegessen?
+ex: 我 没 看 [过{guo}] 这 个 电影 。 | Diesen Film habe ich noch nie gesehen.
+ex: 他 学 [过{guo}] 两 年 汉语 。 | Er hat schon zwei Jahre Chinesisch gelernt.
+ex: 你 [没] 去 过{guo} 那儿 吗 ？ | Warst du noch nie dort?
+dist: 的 很 吗 在
+
+@G2-04 | 2 | Zustand: 着
+pattern: Verb + 着 (andauernder Zustand) · Ort + Verb + 着 + Sache
+text: 着 (zhe) beschreibt einen andauernden Zustand: 门开着。„Die Tür steht offen.“ 他穿着一件红衣服。„Er trägt ein rotes Hemd.“
+text: Ort + Verb + 着 + Sache: 桌子上放着一本书。„Auf dem Tisch liegt ein Buch.“
+ex: 门 开 [着] 。 | Die Tür steht offen.
+ex: 她 穿 [着] 一 件 白 衣服 。 | Sie trägt ein weißes Kleidungsstück.
+ex: 桌子 上 放 [着] 一 本 书 。 | Auf dem Tisch liegt ein Buch.
+ex: 他 笑 [着] 说 ： “ 你 好 ！ ” | Er sagt lächelnd: „Hallo!“
+ex: 墙 上 [挂] 着 一 张 地图 。 | An der Wand hängt eine Landkarte.
+dist: 的 很 吗 和
+
+@G2-05 | 2 | Wie gut: Verb + 得 + Bewertung
+pattern: Verb + 得 + (很) + Adjektiv · Verb + Objekt + Verb + 得 …
+text: 得 (de) nach dem Verb leitet eine Bewertung ein: 他跑得很快。„Er läuft schnell.“
+text: Mit Objekt wird das Verb wiederholt (oder das Objekt vorgezogen): 他说汉语说得很好 / 他汉语说得很好。
+ex: 他 跑 [得] 很 快 。 | Er läuft schnell.
+ex: 你 说 [得] 很 好 。 | Du sprichst sehr gut.
+ex: 她 汉语 说 [得] 非常 好 。 | Sie spricht sehr gut Chinesisch.
+ex: 我 昨天 睡 [得] 不 好 。 | Ich habe gestern schlecht geschlafen.
+ex: 他 写 字 写 [得] 很 漂亮 。 | Er schreibt die Zeichen sehr schön.
+dist: 的 了 着 很
+
+@G2-06 | 2 | Ergebnis: Verb + 完/懂/好/错
+pattern: Verb + 完 / 懂 / 好 / 错 / 会 (Ergebnis)
+text: Ein zweites Wort nach dem Verb zeigt das Ergebnis: 看完 „fertig gelesen“, 听懂 „verstanden (gehört)“, 写错 „falsch geschrieben“, 做好 „gut erledigt“, 学会 „erlernt“.
+text: Verneinung mit 没: 我没听懂。„Ich habe es nicht verstanden.“
+ex: 我 看 [完] 了 这 本 书 。 | Ich habe das Buch zu Ende gelesen.
+ex: 你 听 [懂] 了 吗 ？ | Hast du es verstanden?
+ex: 对不起 ， 我 写 [错] 了 。 | Entschuldigung, ich habe es falsch geschrieben.
+ex: 饭 做 [好] 了 。 | Das Essen ist fertig.
+ex: 他 学 [会] 了 游泳 。 | Er hat schwimmen gelernt.
+dist: 的 很 着 吗
+
+@G2-07 | 2 | Richtung: 来 und 去 nach dem Verb
+pattern: Verb + 来 (zum Sprecher) / 去 (vom Sprecher weg)
+text: 来 nach dem Verb heißt „hierher, auf mich zu“, 去 „dorthin, weg von mir“: 进来 „herein“, 出去 „hinaus“.
+text: Genauer: 上/下/进/出/回/过 + 来/去: 上来, 下去, 回来, 过去 … Mit Ortsobjekt: 他回家去了 / 他回去了。
+ex: 请 进 [来] 。 | Bitte komm herein.
+ex: 他 回 家 [去] 了 。 | Er ist nach Hause gegangen.
+ex: 你 快 下 [来] ！ | Komm schnell herunter!
+ex: 我们 出 [去] 走走 吧 。 | Lass uns rausgehen und ein bisschen spazieren.
+ex: 他 [跑] 过来 了 。 | Er ist herübergelaufen.
+dist: 的 很 着 吗
+
+@G2-08 | 2 | Betonen: 是 … 的
+pattern: (是) + Zeit / Ort / Art / Person + Verb + 的
+text: Bei Vergangenem betont 是……的, WANN, WO, WIE oder MIT WEM etwas geschah: 我是坐飞机来的。„Ich bin mit dem Flugzeug gekommen.“
+text: 是 kann wegfallen, 的 nicht: 你什么时候来的？
+ex: 我 是 坐 飞机 来 [的] 。 | Ich bin mit dem Flugzeug gekommen.
+ex: 你 [是] 什么 时候 到 的 ？ | Wann bist du angekommen?
+ex: 这 本 书 是 在 北京{Běijīng} 买 [的] 。 | Dieses Buch habe ich in Peking gekauft.
+ex: 我 是 跟 朋友 一起 来 [的] 。 | Ich bin mit einem Freund gekommen.
+ex: 他 [是] 去年 来 中国 的 。 | Er ist letztes Jahr nach China gekommen.
+dist: 了 吗 很 和
+
+@G2-09 | 2 | Oder? – 还是 in Fragen
+pattern: (是) A + 还是 + B ？
+text: In Entscheidungsfragen heißt „oder“ 还是 (háishi): 你喝茶还是喝咖啡？ Am Ende steht kein 吗.
+text: In Aussagesätzen heißt „oder“ dagegen 或者: 我喝茶或者咖啡都可以。
+ex: 你 喝 茶 [还是] 喝 咖啡 ？ | Trinkst du Tee oder Kaffee?
+ex: 你 是 学生 [还是] 老师 ？ | Bist du Schüler oder Lehrer?
+ex: 我们 今天 去 [还是] 明天 去 ？ | Gehen wir heute oder morgen?
+ex: 你 想 坐 地铁 [还是] 打车 ？ | Willst du U-Bahn fahren oder ein Taxi nehmen?
+ex: 这 是 你 的 [还是] 他 的 ？ | Gehört das dir oder ihm?
+dist: 和 也 都 很
+
+@G2-10 | 2 | Lieber doch: 还是 … 吧
+pattern: (我们) 还是 + Verb + 吧
+text: 还是……吧 drückt eine Empfehlung nach Abwägen aus: „lieber doch …“: 下雨了，我们还是坐车去吧。
+text: Es klingt freundlich und überlegt, nicht wie ein Befehl.
+ex: 太 晚 了 ， 我们 [还是] 打车 吧 。 | Es ist spät, nehmen wir lieber ein Taxi.
+ex: 你 [还是] 去 医院 看看 吧 。 | Geh doch lieber mal zum Arzt.
+ex: 外边 很 冷 ， 还是 在 家 [吧] 。 | Draußen ist es kalt, bleib lieber zu Hause.
+ex: 这 个 太 贵 了 ， [还是] 买 那 个 吧 。 | Das hier ist zu teuer, kauf lieber das da.
+ex: 我们 还是 明天 再 去 [吧] 。 | Gehen wir lieber morgen.
+dist: 的 很 和 个
+
+@G2-11 | 2 | Weil … deshalb: 因为 … 所以 …
+pattern: 因为 + Grund ， 所以 + Folge
+text: 因为 (yīnwèi) „weil“ leitet den Grund ein, 所以 (suǒyǐ) „deshalb“ die Folge. Anders als im Deutschen stehen oft BEIDE im Satz.
+text: Der Grund kommt im Chinesischen meist zuerst.
+ex: [因为] 下雨 了 ， 所以 我 没 去 。 | Weil es geregnet hat, bin ich nicht gegangen.
+ex: 因为 他 病 了 ， [所以] 没 来 上课 。 | Weil er krank ist, kam er nicht zum Unterricht.
+ex: 我 很 累 ， [所以] 想 早 点儿 睡觉 。 | Ich bin müde, deshalb will ich früh schlafen.
+ex: [因为] 太 忙 ， 我 没有 时间 吃 饭 。 | Weil ich so beschäftigt bin, habe ich keine Zeit zum Essen.
+ex: 你 [为什么] 不 高兴 ？ | Warum bist du nicht froh?
+dist: 但是 虽然 还是 也
+
+@G2-12 | 2 | Obwohl … aber: 虽然 … 但是 …
+pattern: 虽然 + A ， 但是 / 可是 + B
+text: 虽然 (suīrán) „obwohl“ und 但是/可是 „aber“ stehen zusammen – auch das „aber“ wird im Chinesischen gesagt.
+text: 但是 kann auch allein stehen: 这个很好，但是太贵了。
+ex: [虽然] 很 累 ， 但是 我 很 高兴 。 | Obwohl ich müde bin, bin ich froh.
+ex: 虽然 下雨 了 ， [但是] 他 还是 来 了 。 | Obwohl es regnete, kam er trotzdem.
+ex: 这 件 衣服 很 漂亮 ， [但是] 太 贵 了 。 | Dieses Kleidungsstück ist hübsch, aber zu teuer.
+ex: [虽然] 他 是 外国人 ， 但是 汉语 说 得 很 好 。 | Obwohl er Ausländer ist, spricht er gut Chinesisch.
+ex: 我 想 去 ， [可是] 没有 时间 。 | Ich möchte hin, aber ich habe keine Zeit.
+dist: 因为 所以 还是 的
+
+@G2-13 | 2 | Sobald: 一 … 就 …
+pattern: 一 + A ， 就 + B
+text: 一……就…… heißt „sobald A, dann (sofort) B“: 我一到家就给你打电话。„Sobald ich zu Hause bin, rufe ich dich an.“
+text: 一 und 就 stehen jeweils vor dem Verb.
+ex: 我 一 到 家 [就] 给 你 打 电话 。 | Sobald ich zu Hause bin, rufe ich dich an.
+ex: 他 [一] 下课 就 去 吃 饭 。 | Sobald der Unterricht aus ist, geht er essen.
+ex: 天 一 冷 ， 我 [就] 不 想 出去 。 | Sobald es kalt wird, will ich nicht raus.
+ex: 我 [一] 看 就 懂 了 。 | Ich habe es sofort beim Ansehen verstanden.
+ex: 她 一 起床 [就] 喝 咖啡 。 | Sobald sie aufsteht, trinkt sie Kaffee.
+dist: 也 还 才 的
+
+@G2-14 | 2 | Gleich: 要 / 快要 / 就要 … 了
+pattern: (快)要 / 就要 + Verb + 了
+text: 要……了, 快要……了, 就要……了: „gleich, bald“: 快要下雨了。„Gleich regnet es.“
+text: Mit genauer Zeit nur 就要: 明天就要考试了。(nicht 快要)
+ex: [快要] 下雨 了 。 | Gleich regnet es.
+ex: 火车 就要 开 [了] 。 | Der Zug fährt gleich ab.
+ex: 明天 [就要] 考试 了 。 | Morgen ist schon die Prüfung.
+ex: 我们 [要] 下课 了 。 | Der Unterricht ist gleich zu Ende.
+ex: 新年 快要 到 [了] 。 | Bald ist Neujahr.
+dist: 正在 的 很 吗
+
+@G2-15 | 2 | Schon: 已经 … 了
+pattern: 已经 + Verb/Adjektiv + 了
+text: 已经 (yǐjīng) „schon“ steht vor dem Verb, am Ende meist 了: 他已经走了。„Er ist schon gegangen.“
+text: Gegenteil: 还没（有）+ Verb (+ 呢) „noch nicht“: 他还没来呢。
+ex: 他 [已经] 走 了 。 | Er ist schon gegangen.
+ex: 我 已经 吃 饭 [了] 。 | Ich habe schon gegessen.
+ex: 现在 [已经] 十 点 了 。 | Es ist schon zehn Uhr.
+ex: 他 [还没] 来 呢 。 | Er ist noch nicht gekommen.
+ex: 我 [已经] 两 年 没 见 他 了 。 | Ich habe ihn schon zwei Jahre nicht gesehen.
+dist: 正在 的 很 吗
+
+@G2-16 | 2 | Nicht! – 别
+pattern: 别 + Verb (+ 了)
+text: 别 (bié) „nicht!, lass das“ ist ein kurzes Verbot – etwas umgangssprachlicher als 不要.
+text: 别……了 heißt „hör auf mit …“: 别说了！
+ex: [别] 担心 。 | Mach dir keine Sorgen.
+ex: [别] 忘了 带 护照 。 | Vergiss nicht, den Pass mitzunehmen.
+ex: 你 别 哭 [了] 。 | Hör auf zu weinen.
+ex: 下雨 了 ， [别] 出去 了 。 | Es regnet, geh nicht raus.
+ex: [别] 着急 ， 慢慢 来 。 | Keine Eile, immer mit der Ruhe.
+dist: 的 很 吗 和
+
+@G2-17 | 2 | Kurz mal: Verben verdoppeln
+pattern: AA · A一A · ABAB (kurz, versuchsweise)
+text: Verdoppelte Verben klingen entspannt: „mal kurz“: 看看, 看一看, 试试, 休息休息.
+text: Zweisilbige Verben werden als ABAB verdoppelt: 介绍介绍, 休息休息.
+ex: 你 [看看] 这 本 书 。 | Schau dir mal dieses Buch an.
+ex: 我 可以 [试试] 吗 ？ | Darf ich es mal probieren?
+ex: 我们 [休息休息] 吧 。 | Lass uns ein bisschen ausruhen.
+ex: 你 [想一想] 。 | Denk mal kurz nach.
+ex: 我 给 你们 [介绍介绍] 。 | Ich stelle euch mal vor.
+dist: 的 很 吗 和
+
+@G2-18 | 2 | Adjektive verdoppeln: 高高 · 高高兴兴
+pattern: AA (的) · AABB (地/的)
+text: Verdoppelte Adjektive klingen lebendig und anschaulich: 高高的个子 „ein ganz großer Kerl“, 高高兴兴地 „ganz fröhlich“.
+text: Vor verdoppelten Adjektiven steht KEIN 很.
+ex: 她 有 [大大] 的 眼睛 。 | Sie hat große Augen.
+ex: 孩子们 [高高兴兴] 地 回家 了 。 | Die Kinder gingen fröhlich nach Hause.
+ex: 屋子 [干干净净] 的 。 | Das Zimmer ist blitzsauber.
+ex: 你 [慢慢] 说 。 | Sprich ganz langsam.
+ex: 他 [好好] 学习 。 | Er lernt fleißig.
+dist: 很 的 了 吗
+
+@G2-19 | 2 | Für jemanden: 给 + Person + Verb
+pattern: 给 + Person + Verb · 跟 + Person + 一起 + Verb
+text: 给 (gěi) vor dem Verb heißt „für jemanden / an jemanden“: 我给你打电话。„Ich rufe dich an.“ 我给妈妈买了一个礼物。
+text: 跟……一起 heißt „zusammen mit“: 我跟朋友一起去。
+ex: 我 [给] 你 打 电话 。 | Ich rufe dich an.
+ex: 他 [给] 妈妈 买 了 一 个 礼物 。 | Er hat seiner Mutter ein Geschenk gekauft.
+ex: 我 [跟] 朋友 一起 去 。 | Ich gehe mit Freunden zusammen hin.
+ex: 你 能 [给] 我 介绍 一下 吗 ？ | Kannst du mir das kurz erklären?
+ex: 我 想 跟 你 [一起] 学习 。 | Ich möchte mit dir zusammen lernen.
+dist: 在 很 了 吗
+
+@G2-20 | 2 | Von … bis, in Richtung: 从, 到, 往, 离
+pattern: 从 A 到 B · 往 + Richtung + Verb · A 离 B + 远/近
+text: 从……到…… „von … bis …“ (Zeit und Ort). 往 + Richtung „nach …“: 往左走 „nach links gehen“.
+text: 离 gibt Entfernungen an: 学校离我家很近。„Die Schule ist nah bei mir.“
+ex: [从] 我 家 到 学校 很 远 。 | Von mir zu Hause zur Schule ist es weit.
+ex: 我 从 九 点 [到] 十二 点 上课 。 | Ich habe von neun bis zwölf Unterricht.
+ex: 你 [往] 左 走 。 | Geh nach links.
+ex: 医院 [离] 这儿 不 远 。 | Das Krankenhaus ist nicht weit von hier.
+ex: 一直 [往] 前 走 就 到 了 。 | Immer geradeaus, dann bist du da.
+dist: 在 的 很 是
+
+@G2-21 | 2 | Wie lange: Zeitdauer nach dem Verb
+pattern: Verb + (了) + Zeitdauer (+ Objekt)
+text: Wie lange etwas dauert, steht NACH dem Verb: 我学了两年汉语。„Ich habe zwei Jahre Chinesisch gelernt.“
+text: Mit 了 am Ende heißt es „bis jetzt schon“: 我学了两年了。
+ex: 我 学 了 [两年] 汉语 。 | Ich habe zwei Jahre Chinesisch gelernt.
+ex: 他 睡 了 [八个小时] 。 | Er hat acht Stunden geschlafen.
+ex: 我 等 了 你 [半个小时] 。 | Ich habe eine halbe Stunde auf dich gewartet.
+ex: 我们 休息 [一会儿] 吧 。 | Lass uns einen Moment ausruhen.
+ex: 他 在 中国 住 了 [三年] 了 。 | Er wohnt schon drei Jahre in China.
+dist: 很 的 吗 在
+
+@G2-22 | 2 | Wie oft: Verb + Zahl + 次
+pattern: Verb + (了/过) + Zahl + 次 (+ Objekt)
+text: 次 (cì) zählt, wie oft etwas passiert. Es steht NACH dem Verb: 我去过两次中国。„Ich war zweimal in China.“
+text: Fragen: 几次？„Wie oft?“
+ex: 我 去 过{guo} 两 [次] 中国 。 | Ich war zweimal in China.
+ex: 请 再 说 一 [次] 。 | Bitte sag es noch einmal.
+ex: 这 个 电影 我 看 了 三 [次] 。 | Diesen Film habe ich dreimal gesehen.
+ex: 你 一 个 星期 运动 [几] 次 ？ | Wie oft treibst du pro Woche Sport?
+ex: 他 每 天 吃 三 [次] 药 。 | Er nimmt dreimal täglich Medizin.
+dist: 个 本 的 块
+
+@G2-23 | 2 | Jemanden etwas tun lassen: 让, 叫, 请
+pattern: A + 让/叫/请 + B + Verb
+text: 让 (ràng) „lassen“, 叫 „auffordern“, 请 „einladen, bitten“: 妈妈让我早点儿睡觉。„Mama lässt mich früh schlafen gehen.“
+text: Die Person in der Mitte ist zugleich Objekt des ersten und Subjekt des zweiten Verbs.
+ex: 妈妈 [让] 我 早 点儿 睡觉 。 | Mama sagt, ich soll früh schlafen.
+ex: 老师 [让] 我们 写 汉字 。 | Der Lehrer lässt uns Zeichen schreiben.
+ex: 我 [请] 你 吃 饭 。 | Ich lade dich zum Essen ein.
+ex: 他 [叫] 我 去 他 家 。 | Er hat mich zu sich nach Hause gerufen.
+ex: 这 件 事 [让] 我 很 高兴 。 | Diese Sache freut mich sehr.
+dist: 在 的 很 吗
+
+@G2-24 | 2 | Jeder: 每 … 都
+pattern: 每 + (Zahl) + ZW + Nomen + 都 + Verb
+text: 每 (měi) „jeder“ braucht ein Zählwort (每个人, 每本书) – nur bei 天, 年 nicht: 每天, 每年.
+text: Meistens folgt 都 vor dem Verb: 我每天都学习汉语。
+ex: 我 [每] 天 都 学习 汉语 。 | Ich lerne jeden Tag Chinesisch.
+ex: 每 个 人 [都] 很 忙 。 | Alle sind beschäftigt.
+ex: 他 [每] 个 星期 都 去 运动 。 | Er geht jede Woche Sport machen.
+ex: 每 本 书 [都] 很 有意思 。 | Jedes Buch ist interessant.
+ex: 我们 [每] 年 都 去 旅游 。 | Wir verreisen jedes Jahr.
+dist: 的 很 吗 了
+
+@G2-25 | 2 | Art und Weise: Adjektiv + 地 + Verb
+pattern: Adjektiv + 地 + Verb
+text: 地 (de) macht aus einem Adjektiv eine Beschreibung der Handlung: 他高兴地说 „er sagte fröhlich“.
+text: Drei verschiedene „de“: 的 vor Nomen, 地 vor Verben, 得 nach Verben.
+ex: 他 高兴 [地] 说 ： “ 我 来 了 ！ ” | Er sagte fröhlich: „Ich bin da!“
+ex: 我们 要 认真 [地] 学习 。 | Wir sollen gewissenhaft lernen.
+ex: 她 慢慢 [地] 走 了 。 | Sie ging langsam davon.
+ex: 孩子 很 快 [地] 跑 过来 了 。 | Das Kind kam schnell herübergelaufen.
+ex: 他 [努力] 地 工作 。 | Er arbeitet fleißig.
+dist: 得 了 很 吗
+
+@G2-26 | 2 | Ungefähr: 几, 多 und Zahlen bis 万
+pattern: 十几 + ZW · Zahl + 多 + ZW · 一万 = 10.000
+text: 几 nach 十 oder vor 十 macht eine ungefähre Zahl: 十几个 „über zehn“, 几十个 „einige Dutzend“.
+text: Zahl + 多 = „mehr als“: 二十多个人 „über zwanzig Leute“. 万 (wàn) = 10.000: 两万 = 20.000.
+ex: 教室 里 有 二十 [多] 个 学生 。 | Im Klassenzimmer sind über zwanzig Schüler.
+ex: 他 买 了 十 [几] 本 书 。 | Er hat über zehn Bücher gekauft.
+ex: 这 个 手机 要 一 [万] 块 。 | Dieses Handy kostet zehntausend Yuan.
+ex: 我 等 了 一 个 [多] 小时 。 | Ich habe über eine Stunde gewartet.
+ex: 这儿 有 [好多] 人 。 | Hier sind sehr viele Leute.
+dist: 的 了 很 都
+
+@G2-27 | 2 | So: 这么, 那么, 这样
+pattern: 这么/那么 + Adjektiv · 这样/那样 + Verb
+text: 这么 „so (hier)“ und 那么 „so (dort)“ verstärken Adjektive: 今天这么热！„Heute ist es so heiß!“
+text: 这样 „so, auf diese Weise“: 这个字这样写。„Dieses Zeichen schreibt man so.“
+ex: 今天 [这么] 热 ！ | Heute ist es so heiß!
+ex: 你 怎么 [这么] 高兴 ？ | Warum bist du so froh?
+ex: 这 个 字 [这样] 写 。 | Dieses Zeichen schreibt man so.
+ex: 北京{Běijīng} 没有 这儿 [那么] 冷 。 | In Peking ist es nicht so kalt wie hier.
+ex: 你 别 [这样] 说 。 | Sag das nicht so.
+dist: 什么 的 了 哪
+
+@G2-28 | 2 | Die Sache, die …: 的 ohne Nomen
+pattern: Adjektiv/Pronomen/Verb + 的 (Nomen fällt weg)
+text: Wenn klar ist, worum es geht, kann das Nomen nach 的 wegfallen: 我要红的。„Ich nehme das rote.“ 这本书是我的。
+text: Auch: 卖东西的 „Verkäufer(in)“, 开车的 „Fahrer“.
+ex: 这 本 书 是 我 [的] 。 | Dieses Buch gehört mir.
+ex: 我 要 [红] 的 。 | Ich nehme das rote.
+ex: 大 的 是 我 的 ， 小 [的] 是 他 的 。 | Das große ist meins, das kleine seins.
+ex: 这 是 [新] 的 吗 ？ | Ist das neu?
+ex: 我 喜欢 吃 甜 [的] 。 | Ich esse gern Süßes.
+dist: 了 吗 着 很
+
+@G2-29 | 2 | Vermutung und selbst: 可能 und 自己
+pattern: 可能 + Verb (vielleicht) · 自己 (selbst)
+text: 可能 (kěnéng) „vielleicht, wahrscheinlich“ steht vor dem Verb: 他可能不来了。
+text: 自己 (zìjǐ) „selbst“: 我自己做饭。„Ich koche selbst.“
+ex: 明天 [可能] 下雨 。 | Morgen regnet es vielleicht.
+ex: 他 [可能] 不 来 了 。 | Er kommt wohl nicht mehr.
+ex: 我 [自己] 做 饭 。 | Ich koche selbst.
+ex: 你 要 相信 [自己] 。 | Du musst an dich selbst glauben.
+ex: 这 个 问题 我 [自己] 想 了 很 久 。 | Über diese Frage habe ich selbst lange nachgedacht.
+dist: 的 很 了 吗
+
+@G2-30 | 2 | Erst und schon: 就 und 才
+pattern: Zeit + 就 + Verb (früh, schnell) · Zeit + 才 + Verb (spät)
+text: 就 (jiù) betont, dass etwas früh oder schnell passiert: 他七点就来了。„Er kam schon um sieben.“
+text: 才 (cái) betont, dass es spät oder langsam ist: 他十点才来。„Er kam erst um zehn.“ (ohne 了)
+ex: 他 七 点 [就] 来 了 。 | Er kam schon um sieben.
+ex: 他 十 点 [才] 来 。 | Er kam erst um zehn.
+ex: 我 五 分 钟 [就] 到 。 | Ich bin in fünf Minuten da.
+ex: 你 怎么 现在 [才] 起床 ？ | Warum stehst du erst jetzt auf?
+ex: 我 一 看 [就] 知道 了 。 | Ich wusste es auf den ersten Blick.
+dist: 的 很 吗 和
+
+@G2-31 | 2 | Unterwegs tun: 在 / 到 nach dem Verb
+pattern: Verb + 在 + Ort · Verb + 到 + Ziel
+text: 在 und 到 können auch NACH dem Verb stehen und zeigen, wo etwas landet: 住在北京 „in Peking wohnen“, 放在桌子上 „auf den Tisch legen“, 走到学校 „bis zur Schule gehen“.
+ex: 我 住 [在] 北京{Běijīng} 。 | Ich wohne in Peking.
+ex: 书 放 [在] 桌子 上 了 。 | Das Buch liegt jetzt auf dem Tisch.
+ex: 他 走 [到] 门口 了 。 | Er ist bis zur Tür gegangen.
+ex: 你 坐 [在] 这儿 吧 。 | Setz dich doch hierhin.
+ex: 我们 学 [到] 第 十 课 了 。 | Wir sind bis Lektion 10 gekommen.
+dist: 的 了 很 和

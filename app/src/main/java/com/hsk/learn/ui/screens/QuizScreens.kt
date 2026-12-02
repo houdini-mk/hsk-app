@@ -255,7 +255,7 @@ fun LearnResultScreen(vm: AppViewModel, speaker: Speaker, r: Screen.LearnResult)
 fun MarathonSetupScreen(vm: AppViewModel, mode: Mode) {
     val repo = vm.repo ?: return
     val s = vm.s
-    val saved = vm.progress.marathon(mode, vm.dark)
+    val saved = vm.progress.marathon(mode, vm.hard)
     val selected = remember { mutableStateListOf<String>() }
     var confirmReset by remember { mutableStateOf(false) }
     AppScaffold(vm, title = "${s.marathon} · ${s.modeTitle(mode)}") { p ->

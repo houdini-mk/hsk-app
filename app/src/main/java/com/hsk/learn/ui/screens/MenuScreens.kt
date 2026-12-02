@@ -81,6 +81,8 @@ fun HomeScreen(vm: AppViewModel) {
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Text(s.subtitle, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            CourseHomeCard(vm)
+            Text(s.trainers, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
             AreaHeader(s.areaLanguage, "说", s.areaLanguageDesc)
             ModeCard(vm, Mode.WORDS, MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
             ModeCard(vm, Mode.TONES, MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)

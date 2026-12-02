@@ -59,7 +59,7 @@ class S(val lang: Lang) {
     val showPinyinDesc = t("Aus: Pinyin erst nach der Antwort – trainiert das Lesen der Zeichen.", "Off: pinyin only after answering – trains reading the characters.")
     val showTrad = t("Langzeichen anzeigen", "Show traditional characters")
     val showTradDesc = t("Zeigt die traditionelle Schreibweise (Taiwan, Hongkong) als Zusatzinfo.", "Shows the traditional form (Taiwan, Hong Kong) as extra info.")
-    val darkModeLabel = t("Dunkler Modus", "Dark mode")
+    val darkModeLabel = t("Dunkles Design", "Dark theme")
     val about = t("Über die App & Quellen", "About & sources")
     val ok = "OK"
     val speak = t("Vorlesen", "Speak")
@@ -148,21 +148,24 @@ class S(val lang: Lang) {
     fun left(n: Int) = t("Noch übrig: $n", "Still left: $n")
     val anotherRound = t("Noch eine Runde", "Another round")
 
-    // Dunkler Modus
-    val darkIntroTitle = t("Dunkler Modus = schwerer", "Dark mode = harder")
+    // Schwierigkeit (unabhängig vom Design)
+    val hardShort = t("Schwer", "Hard")
+    val hardLabel = t("Schwerer Modus", "Hard mode")
+    val hardDesc = t("Schwerere Übungen mit eigenem Fortschritt (Trainer).", "Harder exercises with separate progress (trainers).")
+    val darkIntroTitle = t("Schwerer Modus", "Hard mode")
     val darkIntro = t(
-        "Der dunkle Modus ist nicht nur ein dunkles Design, sondern eine schwerere Übung mit eigenem Fortschritt:\n\n" +
+        "Der schwere Modus macht die Trainer anspruchsvoller und hat einen eigenen Fortschritt:\n\n" +
             "• Wortschatz: Fragen in beide Richtungen und reine Hörfragen.\n" +
             "• Töne: nur hören, ohne Schriftzeichen.\n" +
             "• Zeichen: zusätzlich Bedeutung → Zeichen und Lesung.\n" +
             "• Schreiben: aus dem Gedächtnis statt Nachzeichnen.\n\n" +
-            "Du kannst jederzeit zurückwechseln – dein heller Fortschritt bleibt erhalten.",
-        "Dark mode is not just a dark theme but a harder exercise with separate progress:\n\n" +
+            "Du kannst jederzeit zurückwechseln – dein normaler Fortschritt bleibt erhalten. Das Design (hell/dunkel) stellst du in den Einstellungen ein.",
+        "Hard mode makes the trainers more demanding and has separate progress:\n\n" +
             "• Vocabulary: questions in both directions plus listening-only questions.\n" +
             "• Tones: listening only, without characters.\n" +
             "• Characters: also meaning → character and reading.\n" +
             "• Writing: from memory instead of tracing.\n\n" +
-            "You can switch back at any time – your light-mode progress is kept.",
+            "You can switch back at any time – your normal progress is kept. The theme (light/dark) is set in the settings.",
     )
 
     // Regeln je Modus
@@ -197,10 +200,10 @@ class S(val lang: Lang) {
         )
         Mode.WRITE -> t(
             "Schreibe jedes Zeichen Strich für Strich in der richtigen Reihenfolge. Ein Strich zählt, wenn Form, Richtung und Lage ungefähr stimmen.\n\n" +
-                "Heller Modus: Die Vorlage ist sichtbar, du zeichnest nach.\nDunkler Modus: aus dem Gedächtnis – Animation und Vorlage zählen als Hilfe.\n\n" +
+                "Normal: Die Vorlage ist sichtbar, du zeichnest nach.\nSchwer: aus dem Gedächtnis – Animation und Vorlage zählen als Hilfe.\n\n" +
                 "Nach 3 Fehlversuchen am selben Strich wird er dir gezeigt. Ein Zeichen mit 3 oder mehr Fehlstrichen (oder mit Hilfe) zählt als Fehler; ab 3 Fehlern ist das Level nicht bestanden.",
             "Write each character stroke by stroke in the right order. A stroke counts if shape, direction and position roughly match.\n\n" +
-                "Light mode: the outline is visible and you trace it.\nDark mode: from memory – animation and outline count as help.\n\n" +
+                "Normal: the outline is visible and you trace it.\nHard: from memory – animation and outline count as help.\n\n" +
                 "After 3 failed attempts on a stroke it is shown to you. A character with 3 or more bad strokes (or with help) counts as a mistake; from 3 mistakes the level is failed.",
         )
     }
@@ -233,6 +236,59 @@ class S(val lang: Lang) {
     val openPlay = t("Play Store öffnen", "Open Play Store")
     val installVoice = t("Stimme installieren", "Install voice")
     val ttsSettings = t("Einstellungen", "Settings")
+
+    // Kurs
+    val course = t("Kurs", "Course")
+    val courseDesc = t("Lektionen mit Dialogen, Grammatik und Übungen", "Lessons with dialogues, grammar and exercises")
+    val continueLearning = t("Weiter lernen", "Continue learning")
+    val courseDone = t("Kurs abgeschlossen – super!", "Course completed – great!")
+    fun lessonsDone(d: Int, n: Int) = t("$d von $n Lektionen", "$d of $n lessons")
+    fun chapterLabel(c: String) = t("Kapitel ${c.drop(1).trimStart('0')}", "Chapter ${c.drop(1).trimStart('0')}")
+    fun lessonLabel(i: Int) = t("Lektion $i", "Lesson $i")
+    val review = t("Wiederholung", "Review")
+    fun dueCount(n: Int) = if (n == 0) t("Nichts fällig", "Nothing due") else t("$n fällig", "$n due")
+    val reviewDesc = t("Gelerntes in wachsenden Abständen wiederholen", "Repeat what you learned at growing intervals")
+    val grammar = t("Grammatik", "Grammar")
+    val grammarDesc = t("Satzmuster Schritt für Schritt (HSK 1–2)", "Sentence patterns step by step (HSK 1–2)")
+    fun grammarDone(d: Int, n: Int) = t("$d von $n Einheiten", "$d of $n units")
+    val practice = t("Üben", "Practise")
+    val examplesTitle = t("Beispiele", "Examples")
+    val pattern = t("Satzmuster", "Pattern")
+    val inLesson = t("Eingeführt in", "Introduced in")
+    val newWords = t("Neues Wort", "New word")
+    val dialogTitle = t("Dialog", "Dialogue")
+    val playAll = t("Alles abspielen", "Play all")
+    val showTranslation = t("Übersetzung", "Translation")
+    val tapWordHint = t("Tippe auf ein Wort für die Bedeutung.", "Tap a word to see its meaning.")
+    val comprehension = t("Verständnisfrage", "Comprehension")
+    val grammarTip = t("Grammatik-Tipp", "Grammar tip")
+    val fillGap = t("Setze das passende Wort ein", "Fill in the gap")
+    val buildSentence = t("Bilde den Satz", "Build the sentence")
+    val listenChoose = t("Hör zu – was wird gesagt?", "Listen – what is being said?")
+    val matchPairs = t("Ordne die Paare zu", "Match the pairs")
+    val speakTitle = t("Sprich den Satz nach", "Say the sentence")
+    val speakButton = t("Sprechen", "Speak")
+    val skip = t("Überspringen", "Skip")
+    val check = t("Prüfen", "Check")
+    val correct = t("Richtig!", "Correct!")
+    val wrong = t("Nicht ganz", "Not quite")
+    val youSaid = t("Erkannt", "Recognised")
+    val speakGood = t("Sehr gut ausgesprochen!", "Well pronounced!")
+    val speakOk = t("Fast – versuch es noch einmal oder mach weiter.", "Almost – try again or continue.")
+    val noSpeech = t("Keine Spracherkennung verfügbar. Installiere die Google-App bzw. aktiviere die Spracheingabe auf Chinesisch.", "No speech recognition available. Install the Google app or enable Chinese voice input.")
+    val tryAgainSpeak = t("Nochmal", "Again")
+    val lessonComplete = t("Lektion geschafft!", "Lesson complete!")
+    val grammarComplete = t("Grammatik geübt!", "Grammar practised!")
+    val reviewComplete = t("Wiederholung erledigt!", "Review done!")
+    fun accuracy(p: Int) = t("$p % beim ersten Versuch richtig", "$p % right on the first try")
+    fun learnedInfo(n: Int) = if (n == 1) t("1 Eintrag in deiner Wiederholung", "1 item in your review") else t("$n Einträge in deiner Wiederholung", "$n items in your review")
+    val nextLesson2 = t("Nächste Lektion", "Next lesson")
+    val toCourse = t("Zum Kurs", "To the course")
+    val toGrammar = t("Zur Grammatik", "To grammar")
+    val leaveLessonTitle = t("Lektion verlassen?", "Leave lesson?")
+    val leaveLessonText = t("Dein Fortschritt in dieser Lektion geht verloren.", "Your progress in this lesson will be lost.")
+    val coursePinyinNote = t("Pinyin richtet sich nach deiner Einstellung.", "Pinyin follows your setting.")
+    val trainers = t("Trainer", "Trainers")
 
     val aboutText = t(
         "Wortliste: neuer HSK-Prüfungslehrplan (CLEC, November 2025; Prüfungen ab Dezember 2026), Stufen 1–6, nach der Abschrift von hsk-tutor.com. Langzeichen und englische Bedeutungen: bezlant/hsk-3-vocabulary (CC BY-SA 4.0, auf Basis von CC-CEDICT).\n\n" +

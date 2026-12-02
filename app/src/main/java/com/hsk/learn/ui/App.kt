@@ -22,6 +22,11 @@ import com.hsk.learn.data.Lang
 import com.hsk.learn.data.Mode
 import com.hsk.learn.tts.Speaker
 import com.hsk.learn.ui.screens.CharDetailScreen
+import com.hsk.learn.ui.screens.CourseScreen
+import com.hsk.learn.ui.screens.GrammarDetailScreen
+import com.hsk.learn.ui.screens.GrammarListScreen
+import com.hsk.learn.ui.screens.RunResultScreen
+import com.hsk.learn.ui.screens.RunScreen
 import com.hsk.learn.ui.screens.ErrorsResultScreen
 import com.hsk.learn.ui.screens.ErrorsScreen
 import com.hsk.learn.ui.screens.HomeScreen
@@ -53,7 +58,7 @@ fun App(vm: AppViewModel, speaker: Speaker) {
                 val t = vm.s
                 val inLevel = (screen is Screen.Quiz && screen.kind == RunKind.LEARN) || (screen is Screen.Write && screen.kind == RunKind.LEARN)
 
-                BackHandler(enabled = vm.stack.size > 1) { if (inLevel) confirmExit = true else vm.back() }
+                BackHandler(enabled = vm.stack.size > 1 && screen !is Screen.Run) { if (inLevel) confirmExit = true else vm.back() }
 
                 when (screen) {
                     Screen.Home -> HomeScreen(vm)
@@ -80,6 +85,11 @@ fun App(vm: AppViewModel, speaker: Speaker) {
                     is Screen.MarathonResult -> MarathonResultScreen(vm, screen)
                     is Screen.Errors -> ErrorsScreen(vm, speaker, screen.mode)
                     is Screen.ErrorsResult -> ErrorsResultScreen(vm, screen)
+                    Screen.Course -> CourseScreen(vm)
+                    Screen.GrammarList -> GrammarListScreen(vm)
+                    is Screen.GrammarDetail -> GrammarDetailScreen(vm, speaker, screen.id)
+                    is Screen.Run -> RunScreen(vm, speaker, screen.kind, screen.id)
+                    is Screen.RunResult -> RunResultScreen(vm, screen)
                 }
 
                 if (confirmExit) AlertDialog(

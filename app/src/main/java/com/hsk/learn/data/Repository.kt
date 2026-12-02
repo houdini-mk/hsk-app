@@ -19,6 +19,12 @@ class Repository(
     val radicalById: Map<Int, Radical> = radicals.associateBy { it.id }
     val radicalByR: Map<String, Radical> = radicals.associateBy { it.r }
 
+    /** Wort zu einer Schreibung (bei mehreren Bedeutungen die mit der niedrigsten Stufe). */
+    val wordByHz: Map<String, Word> = words.groupBy { it.hz }.mapValues { (_, ws) -> ws.minWith(compareBy({ it.hsk }, { it.id })) }
+
+    /** Lesung eines Zeichens ohne Ton (für den Vergleich bei der Spracherkennung). */
+    fun plainReading(c: Char): String? = charByC[c.toString()]?.py?.firstOrNull()?.let { com.hsk.learn.logic.Pinyin.split(it).first }
+
     fun item(id: Int): Item? = wordById[id] ?: charById[id] ?: radicalById[id]
 
     /** Grundmenge eines Modus. */

@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -24,8 +25,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.VolumeOff
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.DarkMode
-import androidx.compose.material.icons.filled.LightMode
+import androidx.compose.material.icons.filled.Whatshot
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
@@ -93,13 +93,14 @@ fun AppScaffold(
                 },
                 actions = {
                     actions()
-                    if (showThemeToggle) IconButton(onClick = { vm.toggleDark() }) {
-                        Icon(
-                            if (vm.dark) Icons.Filled.DarkMode else Icons.Filled.LightMode,
-                            contentDescription = vm.s.darkModeLabel,
-                            tint = if (vm.dark) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary,
-                        )
-                    }
+                    // Schwierigkeit (nicht das Design – das steht in den Einstellungen)
+                    if (showThemeToggle) androidx.compose.material3.FilterChip(
+                        selected = vm.hard,
+                        onClick = { vm.toggleHard() },
+                        label = { Text(vm.s.hardShort) },
+                        leadingIcon = { Icon(Icons.Filled.Whatshot, contentDescription = vm.s.hardLabel, modifier = Modifier.size(18.dp)) },
+                        modifier = Modifier.padding(end = 8.dp),
+                    )
                 },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent, scrolledContainerColor = Color.Transparent),
             )
@@ -236,6 +237,9 @@ fun SettingsDialog(vm: AppViewModel, onDismiss: () -> Unit) {
                     }
                 }
                 HorizontalDivider(Modifier.padding(vertical = 6.dp))
+                SettingSwitch(s.darkModeLabel, "", vm.dark) { vm.setDarkTheme(it) }
+                SettingSwitch(s.hardLabel, s.hardDesc, vm.hard) { vm.toggleHard() }
+                HorizontalDivider(Modifier.padding(vertical = 6.dp))
                 SettingSwitch(s.showPinyin, s.showPinyinDesc, vm.showPinyin) { vm.setShowPinyin(it) }
                 SettingSwitch(s.showTrad, s.showTradDesc, vm.showTrad) { vm.setShowTrad(it) }
                 HorizontalDivider(Modifier.padding(vertical = 6.dp))
@@ -252,7 +256,7 @@ private fun SettingSwitch(title: String, desc: String, value: Boolean, onChange:
     Row(verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(title, fontSize = 16.sp)
-            Text(desc, fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, lineHeight = 16.sp)
+            if (desc.isNotBlank()) Text(desc, fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, lineHeight = 16.sp)
         }
         Spacer(Modifier.width(8.dp))
         Switch(checked = value, onCheckedChange = onChange)

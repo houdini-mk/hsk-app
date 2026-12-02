@@ -18,6 +18,14 @@ import com.hsk.learn.data.Repository
 import com.hsk.learn.data.levelKey
 import com.hsk.learn.data.slot
 import com.hsk.learn.data.stagesOf
+import com.hsk.learn.data.Course
+import com.hsk.learn.data.Lesson
+import com.hsk.learn.logic.LessonBuilder
+import com.hsk.learn.logic.LessonRun
+import com.hsk.learn.logic.Srs
+import com.hsk.learn.logic.SrsItem
+import com.hsk.learn.logic.Step
+import java.time.LocalDate
 import com.hsk.learn.logic.CharStrokes
 import com.hsk.learn.logic.LearningSession
 import com.hsk.learn.logic.MarathonEngine
@@ -51,7 +59,15 @@ sealed interface Screen {
     data class MarathonResult(val mode: Mode, val total: Int, val firstRoundErrors: Int, val rounds: Int) : Screen
     data class Errors(val mode: Mode) : Screen
     data class ErrorsResult(val mode: Mode, val total: Int, val removed: Int, val left: Int) : Screen
+    // Kurs (Busuu-Aufbau)
+    data object Course : Screen
+    data object GrammarList : Screen
+    data class GrammarDetail(val id: String) : Screen
+    data class Run(val kind: CourseRunKind, val id: String = "") : Screen
+    data class RunResult(val kind: CourseRunKind, val id: String, val accuracy: Int, val learned: Int) : Screen
 }
+
+enum class CourseRunKind { LESSON, GRAMMAR, REVIEW }
 
 /** Alles, was der Fragebildschirm braucht. */
 data class QuizUi(
@@ -73,7 +89,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private var factory: QuestionFactory? = null
 
     var progress by mutableStateOf(Progress()); private set
+    /** Design (dunkel/hell) – nur Farben. */
     val dark: Boolean get() = progress.darkMode
+    /** Schwierigkeit – steuert Fragetypen, Schreiben aus dem Gedächtnis und eigenen Fortschritt. */
+    val hard: Boolean get() = progress.hardMode
     val lang: Lang get() = progress.lang
     val s: S get() = strings(lang)
     val showPinyin: Boolean get() = progress.showPinyin
@@ -94,12 +113,17 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 Repository.fromJson(read("words.json"), read("chars.json"), read("radicals.json"))
             }
             factory = QuestionFactory(r)
+            val c = withContext(Dispatchers.IO) {
+                Course.fromJson(getApplication<Application>().assets.open("course.json").bufferedReader(Charsets.UTF_8).use { it.readText() })
+            }
+            course = c
+            builder = LessonBuilder(r, c, rnd)
             repo = r
         }
         viewModelScope.launch { store.progress.collect { progress = it } }
     }
 
-    private fun slotOf(mode: Mode) = slot(mode, dark)
+    private fun slotOf(mode: Mode) = slot(mode, hard)
 
     // ---------------- Navigation ----------------
 
@@ -110,6 +134,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         autoNextJob?.cancel()
         if (stack.size > 1) stack.removeAt(stack.lastIndex)
         if (screen !is Screen.Quiz) quiz = null
+        if (screen !is Screen.Run) run = null
     }
 
     private fun popTo(predicate: (Screen) -> Boolean, fallback: Screen) {
@@ -127,15 +152,17 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     // ---------------- Einstellungen ----------------
 
-    fun toggleDark() {
-        if (!progress.darkIntroShown) { showDarkIntro = true; return }
-        viewModelScope.launch { store.setDarkMode(!dark) }
+    fun setDarkTheme(v: Boolean) { viewModelScope.launch { store.setDarkMode(v) } }
+
+    /** Schwerer Modus an/aus; beim ersten Einschalten erklären. */
+    fun toggleHard() {
+        if (!hard && !progress.darkIntroShown) { showDarkIntro = true; return }
+        viewModelScope.launch { store.setHardMode(!hard) }
     }
 
     fun confirmDarkIntro() {
         showDarkIntro = false
-        val target = !dark
-        viewModelScope.launch { store.setDarkIntroShown(); store.setDarkMode(target) }
+        viewModelScope.launch { store.setDarkIntroShown(); store.setHardMode(true) }
     }
 
     fun dismissDarkIntro() { showDarkIntro = false }
@@ -143,7 +170,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun setShowPinyin(v: Boolean) { viewModelScope.launch { store.setShowPinyin(v) } }
     fun setShowTrad(v: Boolean) { viewModelScope.launch { store.setShowTrad(v) } }
 
-    fun isPassed(mode: Mode, stage: String, level: Int) = levelKey(stage, level) in progress.passed(mode, dark)
+    fun isPassed(mode: Mode, stage: String, level: Int) = levelKey(stage, level) in progress.passed(mode, hard)
 
     fun passedCount(mode: Mode, stage: String): Int {
         val r = repo ?: return 0
@@ -157,7 +184,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     private fun buildQuestion(item: Item, mode: Mode): Question {
-        val types = typesFor(mode, dark)
+        val types = typesFor(mode, hard)
         return factory!!.build(item, types.random(rnd), rnd, lang)
     }
 
@@ -172,7 +199,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val f = factory ?: return
         sessionMode = mode
         session = LearningSession(
-            r.levelItems(mode, stage, level), r.reviewPool(mode, stage, level), typesFor(mode, dark),
+            r.levelItems(mode, stage, level), r.reviewPool(mode, stage, level), typesFor(mode, hard),
             { item, type -> f.build(item, type, rnd, lang) }, rnd,
         )
         val target = Screen.Quiz(mode, RunKind.LEARN, stage, level)
@@ -248,7 +275,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         openMarathon(mode, st)
     }
 
-    fun continueMarathon(mode: Mode) { progress.marathon(mode, dark)?.let { openMarathon(mode, it) } }
+    fun continueMarathon(mode: Mode) { progress.marathon(mode, hard)?.let { openMarathon(mode, it) } }
 
     fun resetMarathon(mode: Mode) {
         val sl = slotOf(mode)
@@ -332,7 +359,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun errorItems(mode: Mode): List<Item> {
         val r = repo ?: return emptyList()
         val removed = errRemovedIds[slotOf(mode)].orEmpty()
-        return progress.errors(mode, dark).filter { it !in removed }.mapNotNull { r.item(it) }.sortedBy { it.id }
+        return progress.errors(mode, hard).filter { it !in removed }.mapNotNull { r.item(it) }.sortedBy { it.id }
     }
 
     private var errMode: Mode = Mode.WORDS
@@ -441,6 +468,93 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         return cs
     }
 
+    // ---------------- Kurs, Grammatik-Trainer, Wiederholung ----------------
+
+    var course by mutableStateOf<Course?>(null); private set
+    private var builder: LessonBuilder? = null
+    var run by mutableStateOf<LessonRun?>(null); private set
+    var runTick by mutableIntStateOf(0); private set
+    private var runKind = CourseRunKind.LESSON
+    private var runId = ""
+
+    fun today(): Long = LocalDate.now().toEpochDay()
+
+    fun dueKeys(): List<String> = Srs.due(progress.srs.values, today()).map { it.key }
+
+    fun nextLesson(): Lesson? = course?.nextLesson(progress.lessonsDone)
+
+    fun startLesson(id: String) {
+        val c = course ?: return
+        val l = c.lessonById[id] ?: return
+        val b = builder ?: return
+        startRun(CourseRunKind.LESSON, id, b.lesson(l, lang))
+    }
+
+    fun startGrammar(id: String) {
+        val g = course?.grammarById?.get(id) ?: return
+        val b = builder ?: return
+        startRun(CourseRunKind.GRAMMAR, id, b.grammarPractice(g))
+    }
+
+    fun startReview() {
+        val b = builder ?: return
+        val keys = dueKeys().take(Srs.SESSION_SIZE)
+        if (keys.isEmpty()) return
+        startRun(CourseRunKind.REVIEW, "", b.review(keys, lang).shuffled(rnd))
+    }
+
+    private fun startRun(kind: CourseRunKind, id: String, steps: List<Step>) {
+        runKind = kind
+        runId = id
+        run = LessonRun(steps)
+        runTick++
+        val target = Screen.Run(kind, id)
+        if (screen is Screen.RunResult || screen is Screen.GrammarDetail) replace(target) else push(target)
+    }
+
+    /** Antwort auf eine bewertete Übung. */
+    fun runAnswer(correct: Boolean) { run?.answer(correct); runTick++ }
+
+    fun runNext() {
+        val r = run ?: return
+        r.next()
+        runTick++
+        if (r.finished) finishRun(r)
+    }
+
+    private fun finishRun(r: LessonRun) {
+        val today = today()
+        val updates = mutableListOf<SrsItem>()
+        // Ergebnisse der Übungen auf bestehende Einträge anwenden
+        r.srsResults.forEach { (key, ok) ->
+            val existing = progress.srs[key]
+            updates += if (existing != null) Srs.answer(existing, ok, today) else if (runKind != CourseRunKind.REVIEW) Srs.learned(key, today) else return@forEach
+        }
+        var learned = 0
+        when (runKind) {
+            CourseRunKind.LESSON -> {
+                val l = course?.lessonById?.get(runId)
+                // Alle neuen Wörter und Grammatik der Lektion kommen in die Wiederholung
+                val keys = l?.wordIds.orEmpty().map { "w:$it" } + l?.grammarIds.orEmpty().map { "g:$it" }
+                keys.filter { it !in progress.srs && updates.none { u -> u.key == it } }.forEach { updates += Srs.learned(it, today) }
+                learned = keys.size
+                viewModelScope.launch { store.markLessonDone(runId) }
+            }
+            CourseRunKind.GRAMMAR -> {
+                if ("g:$runId" !in progress.srs && updates.none { it.key == "g:$runId" }) updates += Srs.learned("g:$runId", today)
+                learned = 1
+                viewModelScope.launch { store.markGrammarDone(runId) }
+            }
+            CourseRunKind.REVIEW -> learned = r.srsResults.size
+        }
+        viewModelScope.launch { store.putSrs(updates) }
+        run = null
+        replace(Screen.RunResult(runKind, runId, r.accuracy, learned))
+    }
+
+    fun openCourse() = popTo({ it is Screen.Course }, Screen.Course)
+    fun openGrammarList() = popTo({ it is Screen.GrammarList }, Screen.GrammarList)
+
     // ---------------- Schreiben ----------------
 
     var write by mutableStateOf<WriteSession?>(null); private set
@@ -455,7 +569,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         writeKind = RunKind.LEARN
         writeStage = stage
         writeLevel = level
-        write = WriteSession(r.levelItems(Mode.WRITE, stage, level).filterIsInstance<Hanzi>(), fromMemory = dark)
+        write = WriteSession(r.levelItems(Mode.WRITE, stage, level).filterIsInstance<Hanzi>(), fromMemory = hard)
         writeTick++
         val target = Screen.Write(RunKind.LEARN, stage, level)
         if (screen is Screen.Preview || screen is Screen.LearnResult) replace(target) else push(target)
@@ -463,7 +577,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun startWriteErrors(items: List<Hanzi>) {
         writeKind = RunKind.ERRORS
-        write = WriteSession(items, fromMemory = dark)
+        write = WriteSession(items, fromMemory = hard)
         writeTick++
         val target = Screen.Write(RunKind.ERRORS)
         if (screen is Screen.ErrorsResult) replace(target) else push(target)
