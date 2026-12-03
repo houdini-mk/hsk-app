@@ -44,7 +44,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlin.random.Random
 
-enum class RunKind { LEARN, MARATHON, ERRORS }
+enum class RunKind { LEARN, MARATHON, ERRORS, PRACTICE }
 
 sealed interface Screen {
     data object Home : Screen
@@ -65,6 +65,9 @@ sealed interface Screen {
     data class GrammarDetail(val id: String) : Screen
     data class Run(val kind: CourseRunKind, val id: String = "") : Screen
     data class RunResult(val kind: CourseRunKind, val id: String, val accuracy: Int, val learned: Int) : Screen
+    // Sammlung und Übungsrunden aus dem Kurs
+    data object Collection : Screen
+    data class PracticeResult(val mode: Mode, val errors: Int, val wrong: List<Item>) : Screen
 }
 
 enum class CourseRunKind { LESSON, GRAMMAR, REVIEW }
@@ -127,6 +130,26 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     private fun slotOf(mode: Mode) = slot(mode, hard)
+
+    // ---------------- Lernstand aus dem Kurs ----------------
+
+    /** Was im Kurs gelernt wurde (abgeleitet aus erledigten Lektionen und Grammatik). */
+    val learned: com.hsk.learn.logic.LearnedState
+        get() = builder?.index?.state(progress.lessonsDone, progress.grammarDone) ?: com.hsk.learn.logic.LearnedState.EMPTY
+
+    fun learnedItems(mode: Mode): List<Item> = builder?.index?.items(mode, learned).orEmpty()
+
+    /** Bausteine eines Zeichens (für die Zeichen-Einführung im Kurs). */
+    fun radicalsOf(c: Hanzi) = builder?.index?.radicalsOf(c).orEmpty()
+
+    /** Schon gelernte Zeichen mit denselben Bausteinen (gruppiertes Lernen hilft beim Merken). */
+    fun charFamily(c: Hanzi): List<Hanzi> {
+        val idx = builder?.index ?: return emptyList()
+        val mine = idx.radicalsOf(c).map { it.id }.toSet()
+        if (mine.isEmpty()) return emptyList()
+        val known = learned.chars
+        return repo?.chars.orEmpty().filter { it.id != c.id && it.id in known && idx.radicalsOf(it).any { r -> r.id in mine } }.take(8)
+    }
 
     // ---------------- Navigation ----------------
 
@@ -234,11 +257,41 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val ss = session ?: return
         val sc = screen as? Screen.Quiz ?: return
         if (ss.status == SessionStatus.IN_PROGRESS) ss.next()
+        if (sc.kind == RunKind.PRACTICE && ss.status != SessionStatus.IN_PROGRESS) { finishPractice(sc.mode, ss.errors, ss.wrongItems); return }
         when (ss.status) {
             SessionStatus.IN_PROGRESS -> refreshLearnUi()
             SessionStatus.PASSED -> { markPassed(sc.mode, sc.stage, sc.level); finishLearn(sc.mode, sc.stage, sc.level, true, ss.errors, ss.wrongItems) }
             SessionStatus.FAILED -> finishLearn(sc.mode, sc.stage, sc.level, false, ss.errors, ss.wrongItems)
         }
+    }
+
+    private fun finishPractice(mode: Mode, errors: Int, wrong: List<Item>) {
+        quiz = null
+        session = null
+        write = null
+        replace(Screen.PracticeResult(mode, errors, wrong.toList()))
+    }
+
+    /** Gemischte Übungsrunde mit allem, was der Kurs freigeschaltet hat. */
+    fun startPractice(mode: Mode) {
+        val items = learnedItems(mode).shuffled(rnd)
+        if (items.isEmpty()) return
+        val f = factory ?: return
+        if (mode == Mode.WRITE) {
+            writeKind = RunKind.PRACTICE
+            write = WriteSession(items.filterIsInstance<Hanzi>().take(10), fromMemory = hard)
+            writeTick++
+            val target = Screen.Write(RunKind.PRACTICE)
+            if (screen is Screen.PracticeResult) replace(target) else push(target)
+            return
+        }
+        sessionMode = mode
+        val pick = items.take(20)
+        val rest = items.drop(20)
+        session = LearningSession(pick, rest.ifEmpty { pick }, typesFor(mode, hard), { item, type -> f.build(item, type, rnd, lang) }, rnd)
+        val target = Screen.Quiz(mode, RunKind.PRACTICE)
+        if (screen is Screen.PracticeResult) replace(target) else push(target)
+        refreshLearnUi()
     }
 
     private fun markPassed(mode: Mode, stage: String, level: Int) {
@@ -269,9 +322,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private var marathonSelected = -1
     private var marathonAfter: MarathonState? = null
 
-    fun startMarathon(mode: Mode, stages: List<String>) {
+    fun startMarathon(mode: Mode, stages: List<String>, onlyLearned: Boolean = false) {
         val r = repo ?: return
-        val ids = stages.flatMap { st -> r.stageItems(mode, st).map { it.id } }
+        val known = if (onlyLearned) learnedItems(mode).map { it.id }.toSet() else null
+        val ids = stages.flatMap { st -> r.stageItems(mode, st).map { it.id } }.filter { known == null || it in known }
         val st = MarathonEngine.start(stages, ids, rnd)
         val sl = slotOf(mode)
         viewModelScope.launch { store.saveMarathon(sl, st) }
@@ -428,7 +482,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun answer(i: Int) {
         val sc = screen as? Screen.Quiz ?: return
         when (sc.kind) {
-            RunKind.LEARN -> answerLearn(i)
+            RunKind.LEARN, RunKind.PRACTICE -> answerLearn(i)
             RunKind.MARATHON -> answerMarathon(i)
             RunKind.ERRORS -> answerErrors(i)
         }
@@ -438,7 +492,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         autoNextJob?.cancel()
         val sc = screen as? Screen.Quiz ?: return
         when (sc.kind) {
-            RunKind.LEARN -> nextLearn()
+            RunKind.LEARN, RunKind.PRACTICE -> nextLearn()
             RunKind.MARATHON -> nextMarathon()
             RunKind.ERRORS -> nextErrors()
         }
@@ -499,6 +553,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         startRun(CourseRunKind.GRAMMAR, id, b.grammarPractice(g))
     }
 
+    /** Grammatik-Trainer: gemischte Runde aus der im Kurs gelernten Grammatik. */
+    fun startGrammarMix() {
+        val b = builder ?: return
+        val ids = learned.grammar.toList().shuffled(rnd).take(10)
+        if (ids.isEmpty()) return
+        startRun(CourseRunKind.REVIEW, "grammar", b.review(ids.map { "g:$it" }, lang).shuffled(rnd))
+    }
+
     fun startReview() {
         val b = builder ?: return
         val keys = dueKeys().take(Srs.SESSION_SIZE)
@@ -538,7 +600,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             CourseRunKind.LESSON -> {
                 val l = course?.lessonById?.get(runId)
                 // Alle neuen Wörter und Grammatik der Lektion kommen in die Wiederholung
-                val keys = l?.wordIds.orEmpty().map { "w:$it" } + l?.grammarIds.orEmpty().map { "g:$it" }
+                val keys = if (l != null) builder?.lessonKeys(l).orEmpty() else emptyList()
                 keys.filter { it !in progress.srs && updates.none { u -> u.key == it } }.forEach { updates += Srs.learned(it, today) }
                 learned = keys.size
                 viewModelScope.launch { store.markLessonDone(runId) }
@@ -612,6 +674,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             replace(Screen.ErrorsResult(Mode.WRITE, w.total, errRemoved, w.total - errRemoved))
             return
         }
+        if (writeKind == RunKind.PRACTICE) { finishPractice(Mode.WRITE, w.errors, w.wrongItems); return }
         if (w.status == SessionStatus.PASSED) markPassed(Mode.WRITE, writeStage, writeLevel)
         finishLearn(Mode.WRITE, writeStage, writeLevel, w.status == SessionStatus.PASSED, w.errors, w.wrongItems)
     }

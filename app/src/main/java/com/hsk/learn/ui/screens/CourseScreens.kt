@@ -194,6 +194,7 @@ fun GrammarListScreen(vm: AppViewModel) {
     AppScaffold(vm, title = s.grammar) { p ->
         Column(Modifier.fillMaxSize().padding(p).padding(horizontal = 16.dp).verticalScroll(rememberScrollState())) {
             Text(s.grammarDesc, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (vm.learned.grammar.isNotEmpty()) Button(onClick = { vm.startGrammarMix() }, Modifier.fillMaxWidth().padding(top = 8.dp)) { Text("▶ ${s.grammarMix} · ${s.grammarMixDesc(vm.learned.grammar.size)}") }
             listOf(1, 2).forEach { hsk ->
                 val list = c.grammar.filter { it.hsk == hsk }
                 Text("HSK $hsk · " + s.grammarDone(list.count { it.id in done }, list.size), fontSize = 20.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 14.dp, bottom = 6.dp))

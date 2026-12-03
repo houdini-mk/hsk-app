@@ -23,6 +23,8 @@ import com.hsk.learn.data.Mode
 import com.hsk.learn.tts.Speaker
 import com.hsk.learn.ui.screens.CharDetailScreen
 import com.hsk.learn.ui.screens.CourseScreen
+import com.hsk.learn.ui.screens.CollectionScreen
+import com.hsk.learn.ui.screens.PracticeResultScreen
 import com.hsk.learn.ui.screens.GrammarDetailScreen
 import com.hsk.learn.ui.screens.GrammarListScreen
 import com.hsk.learn.ui.screens.RunResultScreen
@@ -56,7 +58,7 @@ fun App(vm: AppViewModel, speaker: Speaker) {
                 var confirmExit by remember { mutableStateOf(false) }
                 val screen = vm.screen
                 val t = vm.s
-                val inLevel = (screen is Screen.Quiz && screen.kind == RunKind.LEARN) || (screen is Screen.Write && screen.kind == RunKind.LEARN)
+                val inLevel = (screen is Screen.Quiz && (screen.kind == RunKind.LEARN || screen.kind == RunKind.PRACTICE)) || (screen is Screen.Write && (screen.kind == RunKind.LEARN || screen.kind == RunKind.PRACTICE))
 
                 BackHandler(enabled = vm.stack.size > 1 && screen !is Screen.Run) { if (inLevel) confirmExit = true else vm.back() }
 
@@ -72,13 +74,18 @@ fun App(vm: AppViewModel, speaker: Speaker) {
                             RunKind.LEARN -> t.levelTitle(screen.stage, screen.level)
                             RunKind.MARATHON -> "${t.marathon} · ${t.modeTitle(screen.mode)}"
                             RunKind.ERRORS -> "${t.errors} · ${t.modeTitle(screen.mode)}"
+                            RunKind.PRACTICE -> "${t.practiceCourse} · ${t.modeTitle(screen.mode)}"
                         },
-                        onClose = { if (screen.kind == RunKind.LEARN) confirmExit = true else vm.back() },
+                        onClose = { if (screen.kind == RunKind.LEARN || screen.kind == RunKind.PRACTICE) confirmExit = true else vm.back() },
                     )
                     is Screen.Write -> WriteScreen(
                         vm, speaker,
-                        title = if (screen.kind == RunKind.LEARN) t.levelTitle(screen.stage, screen.level) else "${t.errors} · ${t.modeTitle(Mode.WRITE)}",
-                        onClose = { if (screen.kind == RunKind.LEARN) confirmExit = true else vm.back() },
+                        title = when (screen.kind) {
+                            RunKind.LEARN -> t.levelTitle(screen.stage, screen.level)
+                            RunKind.PRACTICE -> "${t.practiceCourse} · ${t.modeTitle(Mode.WRITE)}"
+                            else -> "${t.errors} · ${t.modeTitle(Mode.WRITE)}"
+                        },
+                        onClose = { if (screen.kind == RunKind.LEARN || screen.kind == RunKind.PRACTICE) confirmExit = true else vm.back() },
                     )
                     is Screen.LearnResult -> LearnResultScreen(vm, speaker, screen)
                     is Screen.MarathonSetup -> MarathonSetupScreen(vm, screen.mode)
@@ -90,6 +97,8 @@ fun App(vm: AppViewModel, speaker: Speaker) {
                     is Screen.GrammarDetail -> GrammarDetailScreen(vm, speaker, screen.id)
                     is Screen.Run -> RunScreen(vm, speaker, screen.kind, screen.id)
                     is Screen.RunResult -> RunResultScreen(vm, screen)
+                    Screen.Collection -> CollectionScreen(vm, speaker)
+                    is Screen.PracticeResult -> PracticeResultScreen(vm, speaker, screen)
                 }
 
                 if (confirmExit) AlertDialog(

@@ -82,7 +82,9 @@ fun HomeScreen(vm: AppViewModel) {
         ) {
             Text(s.subtitle, color = MaterialTheme.colorScheme.onSurfaceVariant)
             CourseHomeCard(vm)
+            CollectionCard(vm)
             Text(s.trainers, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp))
+            GrammarTrainerCard(vm)
             AreaHeader(s.areaLanguage, "说", s.areaLanguageDesc)
             ModeCard(vm, Mode.WORDS, MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
             ModeCard(vm, Mode.TONES, MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
@@ -113,8 +115,8 @@ private fun AreaHeader(title: String, glyph: String, desc: String) {
 private fun ModeCard(vm: AppViewModel, mode: Mode, bg: Color, fg: Color) {
     val s = vm.s
     val repo = vm.repo
-    val total = repo?.let { r -> stagesOf(mode).sumOf { r.levelCount(mode, it) } } ?: 0
-    val passed = stagesOf(mode).sumOf { vm.passedCount(mode, it) }
+    val total = repo?.itemsOf(mode)?.size ?: 0
+    val passed = vm.learnedItems(mode).size
     Card(
         onClick = { vm.openMode(mode) },
         modifier = Modifier.fillMaxWidth(),
@@ -132,7 +134,7 @@ private fun ModeCard(vm: AppViewModel, mode: Mode, bg: Color, fg: Color) {
                 if (total > 0) {
                     Spacer(Modifier.height(6.dp))
                     LinearProgressIndicator(progress = { passed.toFloat() / total }, modifier = Modifier.fillMaxWidth().height(5.dp))
-                    Text(s.levelsPassed(passed, total), fontSize = 12.sp, color = fg.copy(alpha = 0.7f))
+                    Text(s.learnedCount(passed, total), fontSize = 12.sp, color = fg.copy(alpha = 0.7f))
                 }
             }
             Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null)
@@ -155,6 +157,7 @@ fun StagesScreen(vm: AppViewModel, mode: Mode) {
             Modifier.fillMaxSize().padding(p).padding(horizontal = 16.dp).verticalScroll(rememberScrollState()),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
+            PracticeCard(vm, mode)
             Text(s.chooseStage, color = MaterialTheme.colorScheme.onSurfaceVariant)
             stagesOf(mode).forEach { st ->
                 val n = repo.levelCount(mode, st)
@@ -218,6 +221,7 @@ fun LevelsScreen(vm: AppViewModel, mode: Mode, stage: String) {
         actions = { IconButton(onClick = { showRules = true }) { Icon(Icons.Filled.Info, contentDescription = s.rulesTitle) } },
     ) { p ->
         Column(Modifier.fillMaxSize().padding(p).padding(horizontal = 16.dp).verticalScroll(rememberScrollState())) {
+            if (single) { PracticeCard(vm, mode); Spacer(Modifier.height(8.dp)) }
             Text(s.levelsPassed(vm.passedCount(mode, stage), n), color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(Modifier.height(12.dp))
             FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -234,6 +238,9 @@ fun LevelsScreen(vm: AppViewModel, mode: Mode, stage: String) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
                             Text("$l", fontSize = 20.sp, fontWeight = FontWeight.Bold)
                             Text(first.take(3), fontSize = 13.sp, maxLines = 1)
+                            val items = repo.levelItems(mode, stage, l)
+                            val known = items.count { it.id in vm.learned.words || it.id in vm.learned.chars || it.id in vm.learned.radicals }
+                            if (known > 0) Text("$known/${items.size}", fontSize = 10.sp)
                         }
                     }
                 }
@@ -400,5 +407,74 @@ fun CharDetailScreen(vm: AppViewModel, speaker: Speaker, charId: Int) {
 fun Badge(text: String, bg: Color, fg: Color) {
     Surface(shape = CircleShape, color = bg, contentColor = fg) {
         Text(text, modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp), fontSize = 12.sp, textAlign = TextAlign.Center)
+    }
+}
+
+// ---------------- Sammlung, Übungskarte, Grammatik-Trainer ----------------
+
+/** Karte „Sammlung“ auf der Startseite. */
+@Composable
+fun CollectionCard(vm: AppViewModel) {
+    val s = vm.s
+    val l = vm.learned
+    Card(
+        onClick = { vm.push(Screen.Collection) },
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer, contentColor = MaterialTheme.colorScheme.onSecondaryContainer),
+    ) {
+        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(56.dp), contentAlignment = Alignment.Center) { Text("集", fontSize = 38.sp, fontWeight = FontWeight.Bold) }
+            Spacer(Modifier.width(14.dp))
+            Column(Modifier.weight(1f)) {
+                Text(s.collection, fontSize = 19.sp, fontWeight = FontWeight.SemiBold)
+                Text("${l.words.size} ${s.tabWords} · ${l.chars.size} ${s.tabChars} · ${l.radicals.size} ${s.tabComponents} · ${l.grammar.size} ${s.tabGrammar}", fontSize = 13.sp)
+            }
+            Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null)
+        }
+    }
+}
+
+/** Gemischte Grammatik-Runde aus dem im Kurs Gelernten. */
+@Composable
+fun GrammarTrainerCard(vm: AppViewModel) {
+    val s = vm.s
+    val n = vm.learned.grammar.size
+    Card(
+        onClick = { if (n > 0) vm.startGrammarMix() },
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer),
+    ) {
+        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(56.dp), contentAlignment = Alignment.Center) { Text("法", fontSize = 38.sp, fontWeight = FontWeight.Bold) }
+            Spacer(Modifier.width(14.dp))
+            Column(Modifier.weight(1f)) {
+                Text(s.grammarTrainer, fontSize = 19.sp, fontWeight = FontWeight.SemiBold)
+                Text(if (n > 0) s.grammarMixDesc(n) else s.nothingLearned, fontSize = 13.sp)
+            }
+            Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null)
+        }
+    }
+}
+
+/** „Aus dem Kurs üben“: gemischte Runde mit allem, was freigeschaltet ist. */
+@Composable
+fun PracticeCard(vm: AppViewModel, mode: Mode) {
+    val s = vm.s
+    val n = vm.learnedItems(mode).size
+    Card(
+        onClick = { if (n > 0) vm.startPractice(mode) },
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer),
+    ) {
+        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text("▶ " + s.practiceCourse, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
+                Text(if (n > 0) s.practiceCourseDesc(n) else s.nothingLearned, fontSize = 13.sp)
+            }
+            Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null)
+        }
     }
 }

@@ -258,6 +258,9 @@ fun MarathonSetupScreen(vm: AppViewModel, mode: Mode) {
     val saved = vm.progress.marathon(mode, vm.hard)
     val selected = remember { mutableStateListOf<String>() }
     var confirmReset by remember { mutableStateOf(false) }
+    val learnedIds = remember(vm.progress.lessonsDone) { vm.learnedItems(mode).map { it.id }.toSet() }
+    var onlyLearned by remember { mutableStateOf(learnedIds.isNotEmpty()) }
+    fun countOf(st: String) = repo.stageItems(mode, st).count { !onlyLearned || it.id in learnedIds }
     AppScaffold(vm, title = "${s.marathon} · ${s.modeTitle(mode)}") { p ->
         Column(
             Modifier.fillMaxSize().padding(p).padding(20.dp).verticalScroll(rememberScrollState()),
@@ -284,14 +287,19 @@ fun MarathonSetupScreen(vm: AppViewModel, mode: Mode) {
                         val on = st in selected
                         FilterChip(
                             selected = on, onClick = { if (on) selected.remove(st) else selected.add(st) },
-                            label = { Text("${s.stageName(st)} · ${repo.stageItems(mode, st).size}", fontSize = 16.sp) },
+                            label = { Text("${s.stageName(st)} · ${countOf(st)}", fontSize = 16.sp) },
                         )
                     }
                 }
-                Text(s.inMarathon(selected.sumOf { repo.stageItems(mode, it).size }), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(s.onlyLearned, Modifier.weight(1f))
+                    androidx.compose.material3.Switch(checked = onlyLearned, onCheckedChange = { onlyLearned = it })
+                }
+                val total = selected.sumOf { countOf(it) }
+                Text(s.inMarathon(total), color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Button(
-                    onClick = { vm.startMarathon(mode, stagesOf(mode).filter { it in selected }) },
-                    enabled = selected.isNotEmpty(),
+                    onClick = { vm.startMarathon(mode, stagesOf(mode).filter { it in selected }, onlyLearned) },
+                    enabled = total > 0,
                     modifier = Modifier.fillMaxWidth().height(52.dp),
                 ) { Text(s.start) }
             }
@@ -371,6 +379,31 @@ fun ErrorsResultScreen(vm: AppViewModel, r: Screen.ErrorsResult) {
             Text(s.removedOf(r.removed, r.total))
             Text(s.left(r.left), color = MaterialTheme.colorScheme.onSurfaceVariant)
             if (r.left > 0) Button(onClick = { vm.startErrors(r.mode) }, Modifier.fillMaxWidth().height(52.dp)) { Text(s.anotherRound) }
+            OutlinedButton(onClick = { vm.goHome() }, Modifier.fillMaxWidth().height(52.dp)) { Text(s.home) }
+        }
+    }
+}
+
+// ---------------- Ergebnis einer Übungsrunde aus dem Kurs ----------------
+
+@Composable
+fun PracticeResultScreen(vm: AppViewModel, speaker: Speaker, r: Screen.PracticeResult) {
+    val s = vm.s
+    AppScaffold(vm, title = s.practiceCourse, onBack = { vm.goHome() }) { p ->
+        Column(
+            Modifier.fillMaxSize().padding(p).padding(20.dp).verticalScroll(rememberScrollState()),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            Text(if (r.errors < 3) "🎉" else "💪", fontSize = 64.sp)
+            Text(s.roundDone, fontSize = 28.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
+            Text(s.errorsCount(r.errors), color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (r.wrong.isNotEmpty()) Card(Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                    Text(s.wrongTitle, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(vertical = 6.dp))
+                    r.wrong.forEachIndexed { i, it -> if (i > 0) HorizontalDivider(); ItemRow(vm, speaker, it) }
+                }
+            }
+            Button(onClick = { vm.startPractice(r.mode) }, Modifier.fillMaxWidth().height(52.dp)) { Text(s.playAgain) }
             OutlinedButton(onClick = { vm.goHome() }, Modifier.fillMaxWidth().height(52.dp)) { Text(s.home) }
         }
     }

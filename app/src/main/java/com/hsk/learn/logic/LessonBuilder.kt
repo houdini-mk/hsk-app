@@ -2,6 +2,8 @@ package com.hsk.learn.logic
 
 import com.hsk.learn.data.Course
 import com.hsk.learn.data.Grammar
+import com.hsk.learn.data.Hanzi
+import com.hsk.learn.data.Item
 import com.hsk.learn.data.Lang
 import com.hsk.learn.data.Lesson
 import com.hsk.learn.data.Repository
@@ -23,6 +25,10 @@ sealed interface Step {
     data class Order(val sentence: Sentence, val pieces: List<String>, val srsKey: String? = null) : Step { override val scored get() = true }
     data class Listen(val sentence: Sentence, val options: List<String>, val correct: Int) : Step { override val scored get() = true }
     data class Speak(val sentence: Sentence) : Step
+    /** Neues Zeichen oder neuer Baustein: Strichfolge, Bausteine, Bedeutung. */
+    data class CharIntro(val item: Item) : Step
+    /** Zeichen schreiben (überspringbar). */
+    data class CharWrite(val char: Hanzi, val srsKey: String) : Step { override val scored get() = true }
 }
 
 /** Satzbau prüfen. Zeitwörter am Satzanfang dürfen mit dem Subjekt getauscht werden (明天我 = 我明天). */
@@ -46,6 +52,7 @@ object OrderCheck {
 class LessonBuilder(private val repo: Repository, private val course: Course, private val rnd: Random = Random.Default) {
 
     private val factory = QuestionFactory(repo)
+    val index = LearnedIndex(repo, course)
 
     /** Kann aus dem Satz eine Satzbau-Übung werden? (3–9 Wörter, keine Anführungszeichen) */
     private fun orderable(s: Sentence): Boolean {
@@ -81,6 +88,9 @@ class LessonBuilder(private val repo: Repository, private val course: Course, pr
             steps += Step.Choice(factory.build(w, QType.HZ_TO_MEANING, rnd, lang), "w:${w.id}")
         }
         if (words.size >= 3) steps += Step.Match(words.shuffled(rnd).take(minOf(5, words.size)))
+
+        // 1b. Schriftzeichen und Bausteine dieser Lektion mitlernen
+        steps += charBlock(lesson, lang)
 
         // 2. Dialog lesen und hören, Verständnisfragen
         if (lesson.dialog.isNotEmpty()) steps += Step.Dialog(lesson)
@@ -121,6 +131,30 @@ class LessonBuilder(private val repo: Repository, private val course: Course, pr
         return steps
     }
 
+    /** Neue Zeichen/Bausteine der Lektion: vorstellen, abfragen, ein paar schreiben. */
+    fun charBlock(lesson: Lesson, lang: Lang): List<Step> {
+        val info = index.introduced[lesson.id] ?: return emptyList()
+        val chars = info.chars.take(LearnedIndex.MAX_NEW_CHARS)
+        val radicals = info.radicals.take(LearnedIndex.MAX_NEW_RADICALS)
+        val steps = mutableListOf<Step>()
+        chars.forEach { steps += Step.CharIntro(it) }
+        radicals.forEach { steps += Step.CharIntro(it) }
+        chars.shuffled(rnd).take(LearnedIndex.MAX_QUIZ_CHARS).forEachIndexed { i, c ->
+            steps += Step.Choice(factory.build(c, if (i % 2 == 1) QType.MEANING_TO_HZ else QType.HZ_TO_MEANING, rnd, lang), "c:${c.id}")
+        }
+        radicals.forEach { steps += Step.Choice(factory.build(it, QType.HZ_TO_MEANING, rnd, lang), "c:${it.id}") }
+        chars.filter { it.n in 1..14 }.sortedBy { it.n }.take(LearnedIndex.MAX_WRITE_CHARS).forEach { steps += Step.CharWrite(it, "c:${it.id}") }
+        return steps
+    }
+
+    /** Alle Einträge einer Lektion für die Wiederholung (Wörter, Grammatik, Zeichen, Bausteine). */
+    fun lessonKeys(lesson: Lesson): List<String> {
+        val info = index.introduced[lesson.id]
+        return lesson.wordIds.map { "w:$it" } + lesson.grammarIds.map { "g:$it" } +
+            info?.chars.orEmpty().take(LearnedIndex.MAX_NEW_CHARS).map { "c:${it.id}" } +
+            info?.radicals.orEmpty().take(LearnedIndex.MAX_NEW_RADICALS).map { "c:${it.id}" }
+    }
+
     /** Grammatik-Trainer: Erklärung, dann Lückentext und Satzbau zu allen Beispielen. */
     fun grammarPractice(g: Grammar): List<Step> {
         val steps = mutableListOf<Step>(Step.GrammarTip(g))
@@ -137,6 +171,10 @@ class LessonBuilder(private val repo: Repository, private val course: Course, pr
                 val w = repo.wordById[key.drop(2).toIntOrNull()] ?: return@mapNotNull null
                 val type = listOf(QType.HZ_TO_MEANING, QType.MEANING_TO_HZ, QType.AUDIO_TO_MEANING).random(rnd)
                 Step.Choice(factory.build(w, type, rnd, lang), key)
+            }
+            key.startsWith("c:") -> {
+                val item: Item = repo.item(key.drop(2).toIntOrNull() ?: return@mapNotNull null) ?: return@mapNotNull null
+                Step.Choice(factory.build(item, if (rnd.nextBoolean()) QType.HZ_TO_MEANING else QType.MEANING_TO_HZ, rnd, lang), key)
             }
             key.startsWith("g:") -> {
                 val g = course.grammarById[key.drop(2)] ?: return@mapNotNull null

@@ -82,7 +82,7 @@ fun RunScreen(vm: AppViewModel, speaker: Speaker, kind: CourseRunKind, id: Strin
     val title = when (kind) {
         CourseRunKind.LESSON -> vm.course?.lessonById?.get(id)?.title ?: s.course
         CourseRunKind.GRAMMAR -> s.grammar
-        CourseRunKind.REVIEW -> s.review
+        CourseRunKind.REVIEW -> if (id == "grammar") s.grammarTrainer else s.review
     }
     AppScaffold(
         vm, title = title, showThemeToggle = false,
@@ -104,6 +104,8 @@ fun RunScreen(vm: AppViewModel, speaker: Speaker, kind: CourseRunKind, id: Strin
                     is Step.Order -> OrderStep(vm, speaker, step)
                     is Step.Listen -> ListenStep(vm, speaker, step)
                     is Step.Speak -> SpeakStep(vm, speaker, step)
+                    is Step.CharIntro -> CharIntroStep(vm, speaker, step.item)
+                    is Step.CharWrite -> CharWriteStep(vm, speaker, step)
                 }
             }
         }
@@ -501,6 +503,132 @@ private fun SpeakStep(vm: AppViewModel, speaker: Speaker, step: Step.Speak) {
                 colors = IconButtonDefaults.filledIconButtonColors(containerColor = MaterialTheme.colorScheme.primary),
             ) { Icon(Icons.Filled.Mic, contentDescription = s.speakButton, modifier = Modifier.size(44.dp)) }
             Text(if (score >= 0f) s.tryAgainSpeak else s.speakButton, fontSize = 14.sp)
+        }
+    }
+}
+
+// ---------------- Zeichen und Bausteine im Kurs ----------------
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun CharIntroStep(vm: AppViewModel, speaker: Speaker, item: com.hsk.learn.data.Item) {
+    val s = vm.s
+    val repo = vm.repo ?: return
+    val hanzi = (item as? com.hsk.learn.data.Hanzi) ?: repo.charByC[item.hz]
+    val strokes by androidx.compose.runtime.produceState<com.hsk.learn.logic.CharStrokes?>(null, hanzi?.c) { value = hanzi?.let { vm.strokes(it.c) } }
+    LaunchedEffect(item.id) { speaker.speak(item.hz) }
+    InfoStep(vm) {
+        StepTitle(if (item is com.hsk.learn.data.Radical) s.newComponent else s.newChar)
+        Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(24.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
+            Column(Modifier.fillMaxWidth().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(item.hz, fontSize = 64.sp)
+                PinyinPlain(item.pinyin, vm.dark, fontSize = 24.sp)
+                Text(item.meaning(vm.lang), fontSize = 22.sp, textAlign = TextAlign.Center, fontWeight = FontWeight.Medium)
+                if (item is com.hsk.learn.data.Hanzi) Text(s.strokesN(item.n), fontSize = 14.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                SpeakButton(speaker, item.hz)
+            }
+        }
+        strokes?.let { st ->
+            Box(Modifier.fillMaxWidth().padding(horizontal = 56.dp)) {
+                StrokeCanvas(
+                    st, showOutline = true, animateKey = 1,
+                    inkColor = MaterialTheme.colorScheme.onSurface, outlineColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.13f),
+                    gridColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.35f), hintColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.55f),
+                    wrongColor = Marks.wrongBorder(vm.dark),
+                )
+            }
+        }
+        if (item is com.hsk.learn.data.Hanzi) {
+            val comps = remember(item.id) { vm.radicalsOf(item) }
+            if (comps.isNotEmpty()) {
+                Text(s.components, fontWeight = FontWeight.SemiBold)
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    comps.forEach { c ->
+                        Surface(shape = RoundedCornerShape(12.dp), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)) {
+                            Row(Modifier.padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Text(c.hz, fontSize = 24.sp); Spacer(Modifier.width(8.dp)); Text(c.meaning(vm.lang).take(24), fontSize = 13.sp)
+                            }
+                        }
+                    }
+                }
+            }
+            val family = remember(item.id) { vm.charFamily(item) }
+            if (family.isNotEmpty()) {
+                Text(s.sameComponent, fontWeight = FontWeight.SemiBold)
+                Text(family.joinToString(" ") { it.c }, fontSize = 24.sp)
+            }
+            val ex = remember(item.id) { repo.wordsWithChar(item.c, 3) }
+            if (ex.isNotEmpty()) {
+                Text(s.examples, fontWeight = FontWeight.SemiBold)
+                ex.forEach { w -> Text("${w.hz} · ${w.py} · ${w.meaning(vm.lang)}", fontSize = 14.sp) }
+            }
+        } else if (item is com.hsk.learn.data.Radical) {
+            val exs = item.chars.take(8).mapNotNull { repo.charById[it]?.c }.joinToString(" ")
+            if (exs.isNotBlank()) { Text(s.examples, fontWeight = FontWeight.SemiBold); Text(exs, fontSize = 24.sp, color = MaterialTheme.colorScheme.primary) }
+        }
+    }
+}
+
+/** Zeichen schreiben: nachzeichnen (schwerer Modus: aus dem Gedächtnis). Überspringbar. */
+@Composable
+private fun CharWriteStep(vm: AppViewModel, speaker: Speaker, step: Step.CharWrite) {
+    val s = vm.s
+    val c = step.char
+    val w = remember { com.hsk.learn.logic.WriteSession(listOf(c), fromMemory = vm.hard) }
+    var tick by remember { mutableIntStateOf(0) }
+    var animKey by remember { mutableIntStateOf(0) }
+    var flash by remember { mutableIntStateOf(0) }
+    var outlineShown by remember { mutableStateOf(false) }
+    var answered by remember { mutableStateOf(false) }
+    val strokes by androidx.compose.runtime.produceState<com.hsk.learn.logic.CharStrokes?>(null, c.c) { value = vm.strokes(c.c) }
+    @Suppress("UNUSED_VARIABLE") val t = tick
+    LaunchedEffect(c.id) { speaker.speak(c.c) }
+    StepFrame(bottom = {
+        if (w.charFinished) FeedbackBar(vm, !w.currentWasWrong)
+        else OutlinedButton(onClick = { vm.runNext() }, modifier = Modifier.fillMaxWidth().height(54.dp), shape = RoundedCornerShape(16.dp)) { Text(s.skip, fontSize = 18.sp) }
+    }) {
+        StepTitle(s.writeChar)
+        Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
+            Row(Modifier.padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    PinyinPlain(c.pinyin, vm.dark, fontSize = 22.sp, fontWeight = FontWeight.SemiBold)
+                    Text(c.meaning(vm.lang), fontSize = 17.sp)
+                    strokes?.let { st -> Text(if (w.charFinished) s.strokesN(st.count) else s.strokeOf(minOf(w.stroke + 1, st.count), st.count), fontSize = 13.sp, color = MaterialTheme.colorScheme.onTertiaryContainer.copy(alpha = 0.7f)) }
+                }
+                if (w.charFinished) Text(c.c, fontSize = 44.sp, modifier = Modifier.padding(horizontal = 8.dp))
+                SpeakButton(speaker, c.c)
+            }
+        }
+        strokes?.let { st ->
+            Box(Modifier.fillMaxWidth().padding(horizontal = 24.dp)) {
+                StrokeCanvas(
+                    st,
+                    doneStrokes = if (w.charFinished) st.count else w.stroke,
+                    showOutline = !w.fromMemory || outlineShown || w.charFinished,
+                    hintStroke = if (!w.charFinished && w.showStrokeHint) w.stroke else null,
+                    animateKey = animKey, flashWrong = flash,
+                    inkColor = MaterialTheme.colorScheme.onSurface, outlineColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.13f),
+                    gridColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.35f), hintColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.55f),
+                    wrongColor = Marks.wrongBorder(vm.dark),
+                    onStroke = if (w.charFinished) null else { pts ->
+                        val res = w.onStroke(pts, st)
+                        if (res == com.hsk.learn.logic.StrokeResult.WRONG) flash++
+                        if (res == com.hsk.learn.logic.StrokeResult.CHAR_DONE && !answered) { answered = true; vm.runAnswer(!w.currentWasWrong); speaker.speak(c.c) }
+                        tick++
+                    },
+                )
+            }
+        }
+        if (w.charFinished) {
+            val ok = !w.currentWasWrong
+            Text(if (ok) s.wellDone else s.withMistakes, fontSize = 20.sp, fontWeight = FontWeight.Bold,
+                color = if (ok) Marks.correctBorder(vm.dark) else Marks.wrongBorder(vm.dark), modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
+        } else {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                OutlinedButton(onClick = { w.useHint(); animKey++; tick++ }, modifier = Modifier.weight(1f)) { Text(s.animate, fontSize = 13.sp) }
+                if (w.fromMemory) OutlinedButton(onClick = { w.useHint(); outlineShown = !outlineShown; tick++ }, modifier = Modifier.weight(1f)) { Text(s.outline, fontSize = 13.sp) }
+                OutlinedButton(onClick = { w.restartChar(); tick++ }, enabled = w.stroke > 0, modifier = Modifier.weight(1f)) { Text(s.restartChar, fontSize = 13.sp) }
+            }
         }
     }
 }

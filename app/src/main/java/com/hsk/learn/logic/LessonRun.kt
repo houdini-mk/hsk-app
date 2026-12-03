@@ -42,6 +42,7 @@ class LessonRun(steps: List<Step>) {
         is Step.Choice -> s.srsKey
         is Step.Gap -> s.srsKey
         is Step.Order -> s.srsKey
+        is Step.CharWrite -> s.srsKey
         else -> null
     }
 }
