@@ -11,14 +11,17 @@ import * as quiz from './ui/quiz.js';
 import * as course from './ui/course.js';
 import { writeScreen } from './ui/write.js';
 import { initSync } from './sync.js';
+import { collection } from './ui/collection.js';
+import { learnedItems } from './learned.js';
+import { shuffle } from './util.js';
 
 // ---------------------------------------------------------------- Navigation
 const registry = {
   home: menus.home, stages: menus.stages, levels: menus.levels, preview: menus.preview, chardetail: menus.charDetail,
   learnresult: menus.learnResult, marathonsetup: menus.marathonSetup, marathonresult: menus.marathonResult,
   errors: menus.errors, errorsresult: menus.errorsResult,
-  quiz: (s) => (s.kind === 'LEARN' ? quiz.learnQuiz(s) : s.kind === 'MARATHON' ? quiz.marathonQuiz(s) : quiz.errorsQuiz(s)),
-  write: writeScreen,
+  quiz: (s) => (s.kind === 'LEARN' ? quiz.learnQuiz(s) : s.kind === 'MARATHON' ? quiz.marathonQuiz(s) : s.kind === 'PRACTICE' ? quiz.practiceQuiz(s) : quiz.errorsQuiz(s)),
+  write: writeScreen, collection, practiceresult: menus.practiceResult,
   course: course.courseScreen, grammarlist: course.grammarList, grammardetail: course.grammarDetail,
   run: course.runScreen, runresult: course.runResult,
 };
@@ -92,8 +95,8 @@ ctx.openNextLevel = (mode, stage, level) => {
   ctx.nav.push({ id: 'preview', mode, stage: next[0], level: next[1] });
 };
 
-ctx.startMarathon = (mode, stages) => {
-  const ids = stages.flatMap((st) => ctx.repo.stageItems(mode, st).map((i) => i.id));
+ctx.startMarathon = (mode, stages, onlyIds) => {
+  const ids = stages.flatMap((st) => ctx.repo.stageItems(mode, st).map((i) => i.id)).filter((id) => !onlyIds || onlyIds.has(id));
   const m = Marathon.start(stages, ids);
   store.saveMarathon(ctx.slot(mode), m, false);
   ctx.nav.push({ id: 'quiz', kind: 'MARATHON', mode, m });
@@ -101,6 +104,17 @@ ctx.startMarathon = (mode, stages) => {
 ctx.continueMarathon = (mode) => {
   const m = store.marathon(mode, ctx.hard);
   if (m) ctx.nav.push({ id: 'quiz', kind: 'MARATHON', mode, m });
+};
+
+/** Gemischte Übungsrunde mit allem, was der Kurs freigeschaltet hat */
+ctx.startPractice = (mode) => {
+  const items = shuffle(learnedItems(ctx.repo, mode, ctx.learned()));
+  if (!items.length) return;
+  const top = ctx.nav.top();
+  const screen = mode === 'WRITE'
+    ? { id: 'write', kind: 'PRACTICE', items: items.slice(0, 10), removed: 0 }
+    : { id: 'quiz', kind: 'PRACTICE', mode, items };
+  top.id === 'practiceresult' ? ctx.nav.replace(screen) : ctx.nav.push(screen);
 };
 
 ctx.startErrors = (mode) => {

@@ -6,6 +6,7 @@ import { QT, audioOnly, autoSpeak, hanziOptions, pinyinOptions, LearningSession,
 import { meaning, pinyinOf, posText } from '../data.js';
 import { Speaker } from '../tts.js';
 import { scaffold, progress, btn, bigPlay, speakBtn, pinyinWord, pinyinText, confirmDialog } from './common.js';
+import { take } from '../util.js';
 
 const canSpeak = (item) => item.kind !== 'radical';
 
@@ -209,4 +210,44 @@ export function errorsQuiz(screen) {
     },
   };
   return quizView(ctl, `${S.errors} · ${S.modeTitle(mode)}`, () => ctx.nav.back());
+}
+
+// ---------------------------------------------------------------- Übungsrunde aus dem Kurs
+export function practiceQuiz(screen) {
+  const S = ctx.S, { mode } = screen;
+  if (!screen.ss) {
+    const f = ctx.factory, lang = ctx.lang;
+    const all = screen.items.slice();
+    const pick = take(all, 20), rest = all.filter((x) => !pick.includes(x));
+    screen.ss = new LearningSession(pick, rest.length ? rest : pick, typesFor(mode, ctx.hard), (it, t) => f.build(it, t, lang));
+    screen.slot = ctx.slot(mode);
+  }
+  const ss = screen.ss;
+  const timers = [];
+  screen.dispose = () => timers.forEach(clearTimeout);
+  const ctl = {
+    timers,
+    get header() { return S.questionOf(ss.index + 1, ss.total); },
+    get progress() { return (ss.index + (ss.answered ? 1 : 0)) / ss.total; },
+    get lives() { return Math.max(0, LearningSession.MAX_ERRORS - ss.errors); },
+    note: null,
+    get question() { return ss.current; },
+    get answered() { return ss.answered; },
+    get selected() { return ss.selected; },
+    answer(i) {
+      const ok = ss.answer(i);
+      if (!ok) store.addError(screen.slot, ss.current.item.id);
+      ctl.redraw();
+      if (ok) timers.push(setTimeout(() => ctl.next(), audioOnly(ss.current.type) ? 1300 : 800));
+    },
+    next() {
+      timers.forEach(clearTimeout); timers.length = 0;
+      if (ss.status === 'IN_PROGRESS') ss.next();
+      if (ss.status === 'IN_PROGRESS') return ctl.redraw();
+      ctx.nav.replace({ id: 'practiceresult', mode, errors: ss.errors, wrong: [...ss.wrongItems] });
+    },
+  };
+  const leave = () => confirmDialog(S.exitTitle, S.exitText, S.exitConfirm, () => ctx.nav.back(), S.stay);
+  screen.guard = leave;
+  return quizView(ctl, `${S.practiceCourse} · ${S.modeTitle(mode)}`, leave);
 }

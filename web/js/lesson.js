@@ -2,10 +2,12 @@
 // Port von LessonBuilder.kt, LessonRun.kt, Srs.kt, SpeechMatch.kt.
 import { shuffle, take, rnd } from './util.js';
 import { QT, QuestionFactory } from './questions.js';
+import { introduced } from './learned.js';
 
 // ---------------------------------------------------------------- Schritte
 // Schrittarten: intro, choice, match, dialog, comp, tip, gap, order, listen, speak
-export const isScored = (s) => ['choice', 'match', 'comp', 'gap', 'order', 'listen'].includes(s.t);
+export const isScored = (s) => ['choice', 'match', 'comp', 'gap', 'order', 'listen', 'charwrite'].includes(s.t);
+const MAX_NEW_CHARS = 5, MAX_QUIZ_CHARS = 4, MAX_NEW_RADICALS = 2, MAX_WRITE_CHARS = 2;
 
 const TIME_WORDS = new Set(['今天', '明天', '昨天', '现在', '早上', '上午', '中午', '下午', '晚上', '今年', '明年', '去年',
   '每天', '周末', '以前', '以后', '小时候', '后天', '前天']);
@@ -53,6 +55,9 @@ export class LessonBuilder {
     shuffle(words).forEach((w) => steps.push({ t: 'choice', question: this.factory.build(w, QT.HZ_TO_MEANING, lang), srsKey: 'w:' + w.id }));
     if (words.length >= 3) steps.push({ t: 'match', words: take(shuffle(words), Math.min(5, words.length)) });
 
+    // 1b. Schriftzeichen und Bausteine dieser Lektion mitlernen
+    steps.push(...this.charBlock(lesson, lang));
+
     if (lesson.dialog.length) steps.push({ t: 'dialog', lesson });
     lesson.questions.forEach((q) => {
       const opts = shuffle(q.answers);
@@ -85,6 +90,31 @@ export class LessonBuilder {
     return steps;
   }
 
+  /** Neue Zeichen/Bausteine der Lektion: vorstellen, abfragen, ein paar schreiben. */
+  charBlock(lesson, lang) {
+    const info = introduced(this.repo).get(lesson.id);
+    if (!info) return [];
+    const chars = take(info.chars, MAX_NEW_CHARS);
+    const radicals = take(info.radicals, MAX_NEW_RADICALS);
+    const steps = [];
+    chars.forEach((c) => steps.push({ t: 'charintro', char: c }));
+    radicals.forEach((r) => steps.push({ t: 'charintro', char: r }));
+    take(shuffle(chars), MAX_QUIZ_CHARS).forEach((c, i) => steps.push({ t: 'choice',
+      question: this.factory.build(c, i % 2 ? QT.MEANING_TO_HZ : QT.HZ_TO_MEANING, lang), srsKey: 'c:' + c.id }));
+    radicals.forEach((r) => steps.push({ t: 'choice', question: this.factory.build(r, QT.HZ_TO_MEANING, lang), srsKey: 'c:' + r.id }));
+    // Schreiben: die einfachsten neuen Zeichen zuerst
+    take(chars.filter((c) => c.n > 0 && c.n <= 14).sort((a, b) => a.n - b.n), MAX_WRITE_CHARS)
+      .forEach((c) => steps.push({ t: 'charwrite', char: c, srsKey: 'c:' + c.id }));
+    return steps;
+  }
+
+  /** Alle Einträge einer Lektion, die in die Wiederholung gehören (Wörter, Grammatik, Zeichen, Bausteine) */
+  lessonKeys(lesson) {
+    const info = introduced(this.repo).get(lesson.id) || { chars: [], radicals: [] };
+    return [...lesson.wordIds.map((x) => 'w:' + x), ...lesson.grammarIds.map((x) => 'g:' + x),
+      ...take(info.chars, MAX_NEW_CHARS).map((c) => 'c:' + c.id), ...take(info.radicals, MAX_NEW_RADICALS).map((r) => 'c:' + r.id)];
+  }
+
   grammarPractice(g) {
     const steps = [{ t: 'tip', grammar: g }];
     steps.push(...shuffle(g.examples.map((e) => this.gap(g, e)).filter(Boolean)));
@@ -102,6 +132,10 @@ export class LessonBuilder {
         if (!w) continue;
         const type = rnd.pick([QT.HZ_TO_MEANING, QT.MEANING_TO_HZ, QT.AUDIO_TO_MEANING]);
         out.push({ t: 'choice', question: this.factory.build(w, type, lang), srsKey: key });
+      } else if (key.startsWith('c:')) {
+        const item = this.repo.item(parseInt(key.slice(2), 10));
+        if (!item) continue;
+        out.push({ t: 'choice', question: this.factory.build(item, rnd.bool() ? QT.HZ_TO_MEANING : QT.MEANING_TO_HZ, lang), srsKey: key });
       } else if (key.startsWith('g:')) {
         const g = this.course.grammarById.get(key.slice(2));
         if (!g) continue;

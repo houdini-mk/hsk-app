@@ -181,3 +181,13 @@ h2 { font-size: 1.5rem; } h3 { font-size: 1.15rem; margin-top: 6px; }
 .sync-box { border-top: 1px solid var(--outline-v); padding-top: 12px; display: flex; flex-direction: column; gap: 8px; }
 
 @media (max-width: 480px) { .grid2 { grid-template-columns: 1fr; } .content { padding: 12px 12px 40px; } }
+
+/* Sammlung, Übungskarten */
+.mode-card.collect { background: var(--secondary-c); color: var(--on-secondary-c); }
+.card.accent { background: var(--primary-c); color: var(--on-primary-c); border: 0; }
+.card.accent:disabled { opacity: .6; }
+.seg.tabs { flex-wrap: wrap; } .seg.tabs .seg-btn { padding: 8px 6px; font-size: .9rem; }
+.search, .select { border: 1px solid var(--outline); border-radius: 12px; background: var(--surface); color: var(--ink); padding: 10px 12px; font: inherit; }
+.search { flex: 1; min-width: 0; }
+.stroke-box.small .stroke-wrap { max-width: 260px; }
+.tile .tiny { opacity: .8; }

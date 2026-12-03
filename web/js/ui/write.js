@@ -17,10 +17,10 @@ export function writeScreen(screen) {
   const root = h('div', { class: 'write' });
   let canvas = null, curId = null, strokes = null, outlineShown = false, token = 0;
 
-  const title = screen.kind === 'LEARN' ? S.levelTitle(screen.stage, screen.level) : `${S.errors} · ${S.modeTitle('WRITE')}`;
+  const title = screen.kind === 'LEARN' ? S.levelTitle(screen.stage, screen.level) : screen.kind === 'PRACTICE' ? `${S.practiceCourse} · ${S.modeTitle('WRITE')}` : `${S.errors} · ${S.modeTitle('WRITE')}`;
   const leave = () => confirmDialog(S.exitTitle, S.exitText, S.exitConfirm, () => ctx.nav.back(), S.stay);
   screen.guard = leave;
-  const livesEl = screen.kind === 'LEARN' ? h('span', { class: 'lives' }, [0, 1, 2].map(() => h('span', { class: 'heart' }, '♥'))) : null;
+  const livesEl = screen.kind !== 'ERRORS' ? h('span', { class: 'lives' }, [0, 1, 2].map(() => h('span', { class: 'heart' }, '♥'))) : null;
   const updateLives = () => { if (livesEl) [...livesEl.children].forEach((c, i) => { c.className = i < Math.max(0, WriteSession.MAX_ERRORS - w.errors) ? 'heart on' : 'heart'; }); };
 
   const info = h('div', { class: 'write-info' });
@@ -102,6 +102,7 @@ export function writeScreen(screen) {
       return ctx.nav.replace({ id: 'errorsresult', mode: 'WRITE', total: w.total, removed: screen.removed, left: w.total - screen.removed });
     }
     const passed = w.status === 'PASSED';
+    if (screen.kind === 'PRACTICE') return ctx.nav.replace({ id: 'practiceresult', mode: 'WRITE', errors: w.errors, wrong: [...w.wrongItems] });
     if (passed) store.markPassed(slot, `${screen.stage}:${screen.level}`);
     ctx.nav.replace({ id: 'learnresult', mode: 'WRITE', stage: screen.stage, level: screen.level, passed, errors: w.errors, wrong: [...w.wrongItems] });
   }

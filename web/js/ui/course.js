@@ -4,9 +4,15 @@ import { ctx } from '../ctx.js';
 import { store } from '../store.js';
 import { LessonRun, Srs, OrderCheck, SpeechMatch } from '../lesson.js';
 import { QT, audioOnly } from '../questions.js';
-import { meaning, posText } from '../data.js';
+import { meaning, posText, pinyinOf, loadStrokes } from '../data.js';
+import { radicalsOf } from '../learned.js';
+import { WriteSession } from '../strokes.js';
+import { StrokeCanvas } from './strokecanvas.js';
 import { Speaker, Recognizer } from '../tts.js';
 import { scaffold, progress, btn, speakBtn, bigPlay, pinyinWord, pinyinText, sentenceView, confirmDialog } from './common.js';
+
+/** Pinyin eines Wortes, Zeichens oder Bausteins als farbiges Element */
+const itemPinyin = (it) => (it.kind === 'word' ? pinyinWord(it) : pinyinText(pinyinOf(it)));
 
 const today = () => epochDay();
 export const dueKeys = () => Srs.due(Object.entries(store.srs).map(([key, v]) => ({ key, ...v })), today()).map((i) => i.key);
@@ -21,6 +27,14 @@ export function startGrammar(id) {
   const g = ctx.repo.course.grammarById.get(id); if (!g) return;
   startRun('GRAMMAR', id, ctx.builder.grammarPractice(g));
 }
+/** Grammatik-Trainer: gemischte Runde aus allem, was im Kurs an Grammatik vorkam */
+export function startGrammarMix() {
+  const ids = [...ctx.learned().grammar];
+  if (!ids.length) return;
+  const keys = take(shuffle(ids), 10).map((g) => 'g:' + g);
+  startRun('REVIEW', 'grammar', shuffle(ctx.builder.review(keys, ctx.lang)));
+}
+
 export function startReview() {
   const keys = take(dueKeys(), Srs.SESSION_SIZE);
   if (!keys.length) return;
@@ -44,7 +58,7 @@ function finishRun(screen) {
   let learned = 0;
   if (kind === 'LESSON') {
     const l = ctx.repo.course.lessonById.get(id);
-    const keys = [...(l?.wordIds || []).map((x) => 'w:' + x), ...(l?.grammarIds || []).map((x) => 'g:' + x)];
+    const keys = l ? ctx.builder.lessonKeys(l) : [];
     keys.filter((k) => !srs[k] && !updates.some((u) => u.key === k)).forEach((k) => updates.push(Srs.learned(k, t)));
     learned = keys.length;
     store.markLessonDone(id);
@@ -112,6 +126,7 @@ export function courseScreen(screen) {
 export function grammarList() {
   const S = ctx.S, c = ctx.repo.course, done = store.grammarDone;
   return scaffold({ title: S.grammar }, h('div', { class: 'stack' }, h('p', { class: 'muted' }, S.grammarDesc),
+    ctx.learned().grammar.size ? btn('▶ ' + S.grammarMix + ' · ' + S.grammarMixDesc(ctx.learned().grammar.size), startGrammarMix) : null,
     [1, 2].map((hsk) => {
       const list = c.grammar.filter((g) => g.hsk === hsk);
       return [h('h2', { class: 'hsk-head' }, `HSK ${hsk} · ${S.grammarDone(list.filter((g) => done.has(g.id)).length, list.length)}`),
@@ -161,7 +176,7 @@ export function runScreen(screen) {
   const bar = h('div');
   const timers = [];
   screen.dispose = () => { timers.forEach(clearTimeout); Speaker.stop(); };
-  const title = screen.kind === 'LESSON' ? ctx.repo.course.lessonById.get(screen.runId)?.title || S.course : screen.kind === 'GRAMMAR' ? S.grammar : S.review;
+  const title = screen.kind === 'LESSON' ? ctx.repo.course.lessonById.get(screen.runId)?.title || S.course : screen.kind === 'GRAMMAR' ? S.grammar : screen.runId === 'grammar' ? S.grammarTrainer : S.review;
   const leave = () => confirmDialog(S.leaveLessonTitle, S.leaveLessonText, S.exitConfirm, () => ctx.nav.back(), S.stay);
   screen.guard = leave;
 
@@ -220,8 +235,8 @@ const steps = {
       const card = h('div', { class: 'prompt-card' });
       if (q.type === QT.MEANING_TO_HZ) card.append(h('div', { class: 'prompt-meaning' }, meaning(item, ctx.lang)));
       else if (q.type === QT.AUDIO_TO_MEANING) card.append(bigPlay(item.hz));
-      else { card.append(h('div', { class: 'prompt-hz' }, item.hz)); if (ctx.showPinyin || sel >= 0) card.append(h('div', { class: 'prompt-py' }, pinyinWord(item))); }
-      if (sel >= 0 && q.type !== QT.HZ_TO_MEANING) card.append(h('div', null, `${item.hz} · ${item.py}`));
+      else { card.append(h('div', { class: 'prompt-hz' }, item.hz)); if (ctx.showPinyin || sel >= 0) card.append(h('div', { class: 'prompt-py' }, itemPinyin(item))); }
+      if (sel >= 0 && q.type !== QT.HZ_TO_MEANING) card.append(h('div', null, `${item.hz} · ${pinyinOf(item)}`));
       host.replaceChildren(stepTitle(S.prompt(q.type)), card, ...q.options.map((o, i) =>
         answerBtn(o.text, q.type === QT.MEANING_TO_HZ && (ctx.showPinyin || sel >= 0) ? o.sub : null,
           sel < 0 ? 0 : i === q.correct ? 1 : i === sel ? 2 : 0, sel < 0, q.type === QT.MEANING_TO_HZ, () => {
@@ -229,8 +244,79 @@ const steps = {
             if (i === q.correct) api.later(api.next, 900);
             draw();
           })));
-      bottom.replaceChildren(sel >= 0 && sel !== q.correct ? feedback(false, `${item.hz} · ${item.py} · ${meaning(item, ctx.lang)}`, api.next) : '');
+      bottom.replaceChildren(sel >= 0 && sel !== q.correct ? feedback(false, `${item.hz} · ${pinyinOf(item)} · ${meaning(item, ctx.lang)}`, api.next) : '');
     };
+    draw();
+    return frame(host, bottom);
+  },
+
+  /** Neues Zeichen oder neuer Baustein: Strichfolge, Bausteine, Bedeutung */
+  charintro(step, api) {
+    const S = ctx.S, c = step.char, r = ctx.repo;
+    Speaker.speak(c.hz);
+    const box = h('div', { class: 'stroke-box small' });
+    const strokeChar = c.kind === 'char' ? c : r.charByC.get(c.hz);
+    let canvas = null;
+    if (strokeChar) loadStrokes(strokeChar.c).then((st) => {
+      if (!st || !box.isConnected && !box.parentNode) return;
+      canvas = new StrokeCanvas(st, { showOutline: true }); box.appendChild(canvas.el); canvas.fit(); canvas.animate();
+    });
+    const parts = [stepTitle(c.kind === 'radical' ? S.newComponent : S.newChar),
+      h('div', { class: 'prompt-card' },
+        h('div', { class: 'prompt-hz big' }, c.hz),
+        h('div', { class: 'prompt-py' }, itemPinyin(c)),
+        h('div', { class: 'prompt-meaning' }, meaning(c, ctx.lang)),
+        c.kind === 'char' ? h('div', { class: 'small dim' }, S.strokesN(c.n)) : null,
+        speakBtn(c.hz)), box];
+    if (c.kind === 'char') {
+      const comps = radicalsOf(r, c);
+      if (comps.length) parts.push(h('div', { class: 'col' }, h('b', null, S.components),
+        h('div', { class: 'chips' }, comps.map((x) => h('span', { class: 'comp' }, h('span', { class: 'comp-hz' }, x.hz), h('span', { class: 'small' }, meaning(x, ctx.lang).slice(0, 24)))))));
+      // Zeichenfamilie: schon gelernte Zeichen mit denselben Bausteinen (gruppiertes Lernen hilft beim Merken)
+      const L = ctx.learned();
+      const mine = new Set(comps.map((x) => x.r));
+      const family = r.chars.filter((o) => o.id !== c.id && L.chars.has(o.id) && radicalsOf(r, o).some((x) => mine.has(x.r))).slice(0, 8);
+      if (family.length) parts.push(h('div', { class: 'col' }, h('b', null, S.sameComponent), h('div', { class: 'big-ex' }, family.map((o) => o.c).join(' '))));
+      const ex = r.wordsWithChar(c.c, 3);
+      if (ex.length) parts.push(h('div', { class: 'col' }, h('b', null, S.examples), ...ex.map((w) => h('div', { class: 'small' }, `${w.hz} · ${w.py} · ${meaning(w, ctx.lang)}`))));
+    } else {
+      const exs = (c.chars || []).slice(0, 8).map((id) => r.charById.get(id)?.c).filter(Boolean).join(' ');
+      if (exs) parts.push(h('div', { class: 'col' }, h('b', null, S.examples), h('div', { class: 'big-ex primary-text' }, exs)));
+    }
+    return frame(parts, feedback(null, null, api.next));
+  },
+
+  /** Zeichen schreiben (nachzeichnen, im schweren Modus aus dem Gedächtnis) */
+  charwrite(step, api) {
+    const S = ctx.S, c = step.char;
+    const ws = new WriteSession([c], ctx.hard);
+    let strokes = null, canvas = null, outlineShown = false, answered = false;
+    const host = h('div', { class: 'stack' }), canvasHost = h('div', { class: 'stroke-host' }), bottom = h('div'), info = h('div'), status = h('div', { class: 'center-text write-status' }), btns = h('div', { class: 'row-gap' });
+    host.append(stepTitle(S.writeChar), info, canvasHost, status, btns);
+    const draw = () => {
+      info.replaceChildren(h('div', { class: 'card tint row-gap center' }, h('div', { class: 'grow' }, h('div', { class: 'big-py' }, itemPinyin(c)), h('div', { class: 'big-meaning' }, meaning(c, ctx.lang)),
+        strokes ? h('div', { class: 'small dim' }, ws.charFinished ? S.strokesN(strokes.count) : S.strokeOf(Math.min(ws.stroke + 1, strokes.count), strokes.count)) : null),
+      ws.charFinished ? h('div', { class: 'finished-hz' }, c.c) : null, speakBtn(c.c)));
+      if (canvas) canvas.set({ doneStrokes: ws.charFinished ? strokes.count : ws.stroke, showOutline: !ws.fromMemory || outlineShown || ws.charFinished, hintStroke: !ws.charFinished && ws.showStrokeHint ? ws.stroke : null });
+      status.className = 'center-text write-status' + (ws.charFinished ? (ws.currentWasWrong ? ' bad' : ' good') : ' muted small');
+      status.textContent = ws.charFinished ? (ws.currentWasWrong ? S.withMistakes : S.wellDone) : S.writeHere;
+      btns.replaceChildren(
+        btn('▶ ' + S.animate, () => { ws.useHint(); canvas && canvas.animate(); draw(); }, { kind: 'outline', cls: 'grow', disabled: ws.charFinished }),
+        ws.fromMemory ? btn('👁 ' + S.outline, () => { ws.useHint(); outlineShown = !outlineShown; draw(); }, { kind: 'outline', cls: 'grow', disabled: ws.charFinished }) : null,
+        btn('↻ ' + S.restartChar, () => { if (!answered) { ws.restartChar(); draw(); } }, { kind: 'outline', cls: 'grow', disabled: answered || ws.stroke === 0 }));
+      bottom.replaceChildren(ws.charFinished ? feedback(!ws.currentWasWrong, null, api.next) : btn(S.skip, api.next, { kind: 'outline', cls: 'wide' }));
+    };
+    loadStrokes(c.c).then((st) => {
+      if (!st) { api.answer(true); api.next(); return; }
+      strokes = st;
+      canvas = new StrokeCanvas(st, { showOutline: !ws.fromMemory, onStroke: (pts, cv) => {
+        const res = ws.onStroke(pts, strokes);
+        if (res === 'WRONG') cv.flash(pts);
+        if (res === 'CHAR_DONE' && !answered) { answered = true; api.answer(!ws.currentWasWrong); Speaker.speak(c.c); }
+        draw();
+      } });
+      canvasHost.appendChild(canvas.el); canvas.fit(); draw();
+    });
     draw();
     return frame(host, bottom);
   },
