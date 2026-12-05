@@ -1,0 +1,79 @@
+N 王明{Wáng Míng} 安娜{Ānnà} 纽约{Niǔyuē} 上海{Shànghǎi} 德国{Déguó} 法国{Fǎguó}
+S 联合国 | 联合国 的 总部 在 纽约 。 | Der Hauptsitz der Vereinten Nationen ist in New York.
+S 外交 | 她 大学 学 的 是 外交 。 | Sie hat an der Universität Diplomatie studiert.
+S 大使 | 中国 驻 德国 大使 出席 了 今天 的 活动 。 | Der chinesische Botschafter in Deutschland nahm an der heutigen Veranstaltung teil.
+S 夫人 | 总统 和 夫人 一起 出席 了 晚上 的 活动 。 | Der Präsident und seine Gattin nahmen gemeinsam an der Abendveranstaltung teil.
+S 总理 | 德国 总理 下 个 月 将 访问 中国 。 | Der deutsche Regierungschef wird nächsten Monat China besuchen.
+S 官方 | 具体 时间 请 看 官方 网站 。 | Die genaue Uhrzeit findest du auf der offiziellen Website.
+S 会见 | 总统 在 首都 会见 了 来自 法国 的 客人 。 | Der Präsident empfing in der Hauptstadt die Gäste aus Frankreich.
+S 场合 | 在 正式 场合 ， 他 总是 穿 西装 。 | Bei offiziellen Anlässen trägt er immer einen Anzug.
+S 访谈 | 昨天 电视 上 有 一 个 关于 她 的 访谈 节目 。 | Gestern lief im Fernsehen eine Interviewsendung über sie.
+S 陪同 | 经理 陪同 客人 参观 了 工厂 。 | Der Manager begleitete die Gäste bei der Besichtigung der Fabrik.
+S 官员 | 几 位 政府 官员 参加 了 这 次 会议 。 | Einige Regierungsbeamte nahmen an dieser Konferenz teil.
+S 周到 | 你们 想 得 真 周到 ， 太 感谢 了 ！ | Ihr habt wirklich an alles gedacht, vielen Dank!
+S 好客 | 这里 的 人 非常 热情 好客 。 | Die Menschen hier sind sehr herzlich und gastfreundlich.
+S 谈判 | 双方 谈判 了 三 天 ， 终于 达成 了 协议 。 | Beide Seiten verhandelten drei Tage lang und erzielten schließlich eine Einigung.
+S 两岸 | 这 本 书 介绍 了 两岸 的 饮食 文化 。 | Dieses Buch stellt die Esskultur auf beiden Seiten der Taiwanstraße vor.
+S 民主 | 班长 是 大家 用 民主 的 方式 选 出来 的 。 | Der Klassensprecher wurde von allen demokratisch gewählt.
+S 海内外 | 这个 节目 受到 海内外 观众 的 喜爱 。 | Diese Sendung ist beim Publikum im In- und Ausland beliebt.
+S 国情 | 每 个 国家 的 国情 都 不 一样 。 | Die Verhältnisse sind in jedem Land anders.
+S 仪式 | 开幕 仪式 上午 十 点 开始 。 | Die Eröffnungszeremonie beginnt um zehn Uhr vormittags.
+S 宴会 | 晚上 主人 为{wèi} 客人 准备 了 一 场 宴会 。 | Am Abend gab der Gastgeber ein Bankett für die Gäste.
+S 主办 | 这 次 比赛 由 我们 学校 主办 。 | Dieser Wettbewerb wird von unserer Schule ausgerichtet.
+S 外来 | “ 沙发 ” 是 一 个 外来 词 。 | „沙发“ (Sofa) ist ein Fremdwort.
+S 国旗 | 广场 上 挂 着 很 多 国家 的 国旗 。 | Auf dem Platz hängen die Flaggen vieler Länder.
+S 国歌 | 比赛 开始 前 ， 大家 站 起来 唱 国歌 。 | Vor Beginn des Spiels stehen alle auf und singen die Nationalhymne.
+S 人山人海 | 节日 期间 ， 广场 上 人山人海 。 | Während der Feiertage ist der Platz voller Menschenmassen.
+S 承办 | 这 次 大会 由 上海 承办 。 | Diese Konferenz wird von Shanghai ausgerichtet.
+S 一道 | 欢迎 大家 和 我们 一道 参加 今天 的 活动 。 | Herzlich willkommen, nehmt alle zusammen mit uns an der heutigen Veranstaltung teil.
+S 典礼 | 下 个 星期 我们 学校 举行 毕业 典礼 。 | Nächste Woche findet an unserer Schule die Abschlussfeier statt.
+S 祖国 | 很 多 在 国外 的 留学生 很 想念 祖国 。 | Viele Studierende im Ausland vermissen ihre Heimat sehr.
+S 博览会 | 上海 每 年 都 举办 很 多 博览会 。 | In Shanghai finden jedes Jahr viele Messen statt.
+S 参展 | 今年 有 两百 多 家 公司 参展 。 | Dieses Jahr stellen mehr als zweihundert Firmen aus.
+S 论坛 | 他 在 经济 论坛 上 做 了 发言 。 | Er hat auf einem Wirtschaftsforum gesprochen.
+S 闭 | 请 大家 闭 上 眼睛 。 | Bitte schließt alle die Augen.
+S 举动 | 他 的 这个 举动 让 大家 很 感动 。 | Diese Geste von ihm hat alle sehr gerührt.
+S 来临 | 冬天 即将 来临 。 | Der Winter steht vor der Tür.
+S 和平 | 我们 都 希望 世界 和平 。 | Wir alle hoffen auf Frieden in der Welt.
+S 欢乐 | 节日 里 到处 都 是 欢乐 的 笑声 。 | An Feiertagen hört man überall fröhliches Lachen.
+S 封闭 | 由于 修路 ， 这 条 路 暂时 封闭 。 | Wegen Bauarbeiten ist diese Straße vorübergehend gesperrt.
+S 祝愿 | 祝愿 大家 身体 健康 ， 工作 顺利 ！ | Ich wünsche allen Gesundheit und Erfolg bei der Arbeit!
+S 伴随 | 伴随 着 音乐 ， 演员 们 走 上 了 舞台 。 | Von Musik begleitet traten die Darsteller auf die Bühne.
+S 招手 | 她 站 在 门口 向 我们 招手 。 | Sie steht an der Tür und winkt uns zu.
+S 协调 | 他 负责 协调 各个 部门 的 工作 。 | Er ist dafür zuständig, die Arbeit der einzelnen Abteilungen zu koordinieren.
+S 延续 | 这个 传统 已经 延续 了 几百 年 。 | Diese Tradition besteht schon seit mehreren hundert Jahren fort.
+S 祝福 | 谢谢 你 的 祝福 ！ | Danke für deine guten Wünsche!
+S 研讨 | 专家 们 在 会上 研讨 了 环境 保护 问题 。 | Die Fachleute erörterten auf der Tagung Fragen des Umweltschutzes.
+S 交际 | 她 很 善于 和 人 交际 。 | Sie versteht es sehr gut, mit Menschen umzugehen.
+S 信赖 | 他 是 一 个 值得 信赖 的 朋友 。 | Er ist ein Freund, dem man vertrauen kann.
+S 往来 | 这 两 个 国家 之间 的 贸易 往来 很 多 。 | Zwischen diesen beiden Ländern gibt es einen regen Handelsverkehr.
+S 亲密 | 他们 俩 是 很 亲密 的 朋友 。 | Die beiden sind sehr enge Freunde.
+S 协会 | 我 爸爸 参加 了 一 个 摄影 协会 。 | Mein Vater ist einem Fotoverein beigetreten.
+S 交谈 | 他们 一边 喝 茶 一边 交谈 。 | Sie unterhalten sich beim Teetrinken.
+S 战斗 | 队员 们 一直 战斗 到 最后 一 分钟 。 | Die Mannschaft hat bis zur letzten Minute gekämpft.
+S 攻击 | 公司 的 网站 受到 了 病毒 攻击 。 | Die Website der Firma wurde von Viren angegriffen.
+S 冲突 | 这 两 个 会议 的 时间 冲突 了 。 | Die Zeiten dieser beiden Besprechungen überschneiden sich.
+
+D Besuch auf der Messe
+A: 周末 你 去 博览会 了 吗 ？ | Warst du am Wochenende auf der Messe?
+B: 去 了 ， 那里 真 是 人山人海 ！ | Ja, da waren wirklich Menschenmassen!
+A: 你 看 开幕 仪式 了 吗 ？ | Hast du die Eröffnungszeremonie gesehen?
+B: 看 了 ， 很 多 官员 和 几 个 国家 的 大使 都 来 了 。 | Ja, viele Beamte und die Botschafter einiger Länder waren da.
+A: 这 次 博览会 是 哪里 主办 的 ？ | Wer hat die Messe diesmal ausgerichtet?
+B: 是 上海 主办 的 。 门口 挂 着 很 多 国家 的 国旗 ， 很 漂亮 。 | Shanghai. Am Eingang hingen die Flaggen vieler Länder, das sah sehr schön aus.
+A: 服务 怎么样 ？ | Wie war der Service?
+B: 很 周到 ， 还 有 人 陪同 我们 参观 。 | Sehr aufmerksam, wir wurden sogar beim Rundgang begleitet.
+Q Wie voll war es auf der Messe? | sehr voll | fast leer | nur am Eingang voll
+Q Wer war bei der Eröffnung? | Beamte und Botschafter | nur Studierende | der Ministerpräsident mit Gattin
+Q Was hing am Eingang? | viele Nationalflaggen | große Fotos | rote Laternen
+
+D Ein Termin für das Forum
+A: 王明 ， 下 周 的 论坛 准备 得 怎么样 了 ？ | Wang Ming, wie weit sind die Vorbereitungen für das Forum nächste Woche?
+B: 差不多 了 ， 有 三十 家 公司 参展 。 | Fast fertig, dreißig Firmen stellen aus.
+A: 宴会 安排 在 哪 天 ？ | An welchem Tag ist das Bankett?
+B: 本来 是 星期五 ， 可是 和 闭幕式 的 时间 冲突 了 。 | Ursprünglich am Freitag, aber das überschneidet sich mit der Abschlusszeremonie.
+A: 那 你 跟 协会 的 人 协调 一下 吧 。 | Dann stimm dich bitte mit den Leuten vom Verband ab.
+B: 好 的 。 改 到 星期四 晚上 ， 大家 还 可以 一边 吃 一边 交谈 。 | Gut. Wenn wir es auf Donnerstagabend verlegen, können sich alle auch beim Essen unterhalten.
+A: 好 主意 ！ 祝愿 这 次 活动 顺利 。 | Gute Idee! Möge die Veranstaltung gut laufen.
+Q Welches Problem gibt es? | Zwei Termine überschneiden sich. | Zu wenige Firmen stellen aus. | Der Verband hat abgesagt.
+Q Wann soll das Bankett nun stattfinden? | am Donnerstagabend | am Freitagabend | nach der Abschlusszeremonie

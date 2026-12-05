@@ -1,0 +1,756 @@
+{
+ "level": 1,
+ "chapters": [
+  {
+   "task": "T06",
+   "title": "Grüßen, danken, entschuldigen",
+   "cando": "Du kannst jemanden begrüßen und verabschieden, dich bedanken, dich entschuldigen und höflich nachfragen, wie es geht.",
+   "words": [
+    "你",
+    "好#71",
+    "我",
+    "很",
+    "吗",
+    "你好",
+    "也",
+    "呢",
+    "不",
+    "谢谢",
+    "您",
+    "老师",
+    "不客气",
+    "请",
+    "再见",
+    "们",
+    "你们",
+    "对不起",
+    "高兴",
+    "认识",
+    "大家",
+    "没关系",
+    "早",
+    "先生",
+    "请问",
+    "女士"
+   ],
+   "grammar": [
+    {
+     "title": "Ich, du, Sie, ihr: die ersten Personalpronomen",
+     "refs": [
+      "S1-09",
+      "S1-02",
+      "S1-35"
+     ],
+     "focus": "我, 你, 您 als Subjekt und die Mehrzahlendung 们 (你们, 老师们)."
+    },
+    {
+     "title": "„Mir geht es gut“: Eigenschaftswörter ohne „sein“",
+     "refs": [
+      "S1-43",
+      "S1-37",
+      "S1-46",
+      "S1-15"
+     ],
+     "focus": "Subjekt + 很 + Adjektiv; Verneinung mit 不 (我很好, 我不好)."
+    },
+    {
+     "title": "Fragen mit 吗 und 呢",
+     "refs": [
+      "S1-47",
+      "S1-26"
+     ],
+     "focus": "吗 macht den Aussagesatz zur Ja-Nein-Frage; Pronomen + 呢 fragt zurück („Und du?“)."
+    }
+   ]
+  },
+  {
+   "task": "T01",
+   "title": "Ich und meine Familie",
+   "cando": "Du kannst dich mit Namen, Herkunft und Alter vorstellen, nach diesen Angaben fragen und sagen, wer zu deiner Familie gehört.",
+   "words": [
+    "叫",
+    "什么",
+    "名字",
+    "是",
+    "他",
+    "的",
+    "谁",
+    "人",
+    "哪",
+    "国",
+    "中国",
+    "家",
+    "有",
+    "几",
+    "口",
+    "个",
+    "爸爸",
+    "妈妈",
+    "和",
+    "她",
+    "哥哥",
+    "姐姐",
+    "弟弟",
+    "妹妹",
+    "一",
+    "二",
+    "三",
+    "四",
+    "五",
+    "六",
+    "七",
+    "八",
+    "九",
+    "十",
+    "岁",
+    "两#111"
+   ],
+   "grammar": [
+    {
+     "title": "„Ich bin …“: Sätze mit 是",
+     "refs": [
+      "S1-52",
+      "S1-38",
+      "S1-42"
+     ],
+     "focus": "A 是 B für Name, Beruf und Herkunft; Verneinung 不是."
+    },
+    {
+     "title": "Fragen mit Fragewörtern: 什么, 谁, 哪, 几",
+     "refs": [
+      "S1-08",
+      "S1-48"
+     ],
+     "focus": "Das Fragewort steht dort, wo in der Antwort die Information steht; kein 吗."
+    },
+    {
+     "title": "Besitz und Zugehörigkeit mit 的",
+     "refs": [
+      "S1-24",
+      "S1-39",
+      "S1-29"
+     ],
+     "focus": "我的名字, 老师的家; 的 entfällt oft bei Familie (我妈妈)."
+    },
+    {
+     "title": "Zählen von 1 bis 99",
+     "refs": [
+      "S1-11"
+     ],
+     "focus": "Zehner und Einer zusammensetzen; Unterschied zwischen 二 und 两."
+    },
+    {
+     "title": "Alter ohne Verb: 我二十岁",
+     "refs": [
+      "S1-44",
+      "S1-36",
+      "S1-14"
+     ],
+     "focus": "Zahl + 岁 steht direkt als Prädikat; Fragen mit 几岁."
+    }
+   ]
+  },
+  {
+   "task": "T03",
+   "title": "Dinge um mich herum",
+   "cando": "Du kannst fragen, was etwas ist und wem es gehört, und Gegenstände und Haustiere kurz beschreiben.",
+   "words": [
+    "这",
+    "书",
+    "那",
+    "本#10",
+    "没有",
+    "我们",
+    "手机",
+    "东西",
+    "大",
+    "小",
+    "这个",
+    "新",
+    "那个",
+    "太",
+    "了",
+    "漂亮",
+    "猫",
+    "狗",
+    "只#287",
+    "它",
+    "真",
+    "些",
+    "这些",
+    "电视",
+    "看#99",
+    "好看",
+    "那些",
+    "它们"
+   ],
+   "grammar": [
+    {
+     "title": "Dies und das: 这, 那 und ihre Mehrzahl",
+     "refs": [
+      "S1-10",
+      "S1-35",
+      "S1-38"
+     ],
+     "focus": "这/那 als Subjekt, vor Zählwörtern und mit 些 (这些, 那些)."
+    },
+    {
+     "title": "Zählwörter: 个, 本, 只, 口",
+     "refs": [
+      "S1-12",
+      "S1-32"
+     ],
+     "focus": "Zahl oder 这/那 + Zählwort + Nomen; welches Zählwort zu welchen Dingen passt."
+    },
+    {
+     "title": "Haben und nicht haben: 有 und 没有",
+     "refs": [
+      "S1-53",
+      "S1-20"
+     ],
+     "focus": "Besitz mit 有; verneint wird immer mit 没, nie mit 不."
+    },
+    {
+     "title": "Staunen und loben mit 太…了 und 真",
+     "refs": [
+      "S1-51",
+      "S1-15"
+     ],
+     "focus": "Ausrufesätze wie 太好了! und 真大!"
+    }
+   ]
+  },
+  {
+   "task": "T07",
+   "title": "Essen und Trinken: Was magst du?",
+   "cando": "Du kannst sagen, was du gern isst und trinkst, und andere nach ihren Vorlieben fragen.",
+   "words": [
+    "吃",
+    "喝",
+    "喜欢",
+    "茶",
+    "水",
+    "都",
+    "他们",
+    "好吃",
+    "想",
+    "面包",
+    "牛奶",
+    "鸡蛋",
+    "杯子",
+    "还#67",
+    "爱",
+    "水果",
+    "苹果",
+    "饭",
+    "早饭",
+    "一点儿",
+    "午饭",
+    "晚饭"
+   ],
+   "grammar": [
+    {
+     "title": "Der Grundsatzbau: Wer tut was?",
+     "refs": [
+      "S1-42",
+      "S1-30",
+      "S1-31",
+      "S1-37"
+     ],
+     "focus": "Subjekt + Verb + Objekt, z. B. 我喝茶; Verneinung mit 不 vor dem Verb."
+    },
+    {
+     "title": "„Alle“, „auch“, „außerdem“: 都, 也, 还",
+     "refs": [
+      "S1-16",
+      "S1-19",
+      "S1-59",
+      "S1-60",
+      "S1-61"
+     ],
+     "focus": "Stellung vor dem Verb; zwei Sätze nebeneinander mit ……，也…… oder ……，还…… reihen."
+    },
+    {
+     "title": "Eine Tasse Tee: 杯 als Zählwort",
+     "refs": [
+      "S1-13",
+      "S1-32"
+     ],
+     "focus": "Gefäße als Zählwörter: 一杯茶, 两杯牛奶."
+    }
+   ]
+  },
+  {
+   "task": "T09",
+   "title": "Einkaufen und bezahlen",
+   "cando": "Du kannst im Geschäft nach Preisen fragen, Preise verstehen und sagen, was du kaufen möchtest.",
+   "words": [
+    "去",
+    "买",
+    "多少",
+    "钱",
+    "块",
+    "要",
+    "贵",
+    "商店",
+    "元",
+    "便宜",
+    "超市",
+    "百",
+    "卖",
+    "给",
+    "分",
+    "零",
+    "店",
+    "千",
+    "书店",
+    "一些"
+   ],
+   "grammar": [
+    {
+     "title": "Geldbeträge nennen und erfragen",
+     "refs": [
+      "S1-67",
+      "S1-11",
+      "S1-36"
+     ],
+     "focus": "块/元 und 分, Zahlen mit 百, 千, 零; Fragen mit 多少钱."
+    },
+    {
+     "title": "Wünsche äußern: 想 oder 要?",
+     "refs": [
+      "S1-05"
+     ],
+     "focus": "想 als „möchte gern“, 要 als „will, nehme“; beide vor dem Verb, 要 auch vor dem Nomen."
+    },
+    {
+     "title": "Jemandem etwas geben: 给 mit zwei Objekten",
+     "refs": [
+      "S1-58"
+     ],
+     "focus": "Subjekt + 给 + Person + Sache, z. B. 我给你钱."
+    }
+   ]
+  },
+  {
+   "task": "T02",
+   "title": "Wann passiert was?",
+   "cando": "Du kannst nach Uhrzeit, Datum und Plänen fragen und sagen, was du wann machst oder gemacht hast.",
+   "words": [
+    "现在",
+    "点#33",
+    "半",
+    "今天",
+    "做",
+    "明天",
+    "上午",
+    "下午",
+    "事",
+    "昨天",
+    "星期",
+    "号",
+    "月",
+    "中午",
+    "星期天",
+    "早上",
+    "晚上",
+    "年",
+    "今年",
+    "日",
+    "去年",
+    "星期日",
+    "明年"
+   ],
+   "grammar": [
+    {
+     "title": "Die Uhrzeit",
+     "refs": [
+      "S1-70",
+      "S1-14"
+     ],
+     "focus": "点, 分 und 半; Fragen mit 现在几点."
+    },
+    {
+     "title": "Datum und Wochentage",
+     "refs": [
+      "S1-69",
+      "S1-14"
+     ],
+     "focus": "Reihenfolge Jahr, Monat, Tag, Wochentag; 号 und 日."
+    },
+    {
+     "title": "Wann? Zeitangaben stehen vor dem Verb",
+     "refs": [
+      "S1-40"
+     ],
+     "focus": "Zeitwörter vor oder nach dem Subjekt, nie am Satzende."
+    },
+    {
+     "title": "Erledigtes ausdrücken mit 了",
+     "refs": [
+      "S1-25",
+      "S1-62"
+     ],
+     "focus": "Verb + 了 für abgeschlossene Handlungen; Verneinung mit 没."
+    }
+   ]
+  },
+  {
+   "task": "T05",
+   "title": "Wo ist was?",
+   "cando": "Du kannst nach Orten fragen, sagen, wo etwas oder jemand ist, und deine Umgebung beschreiben.",
+   "words": [
+    "在",
+    "哪儿",
+    "住",
+    "房间",
+    "这儿",
+    "里",
+    "上",
+    "下",
+    "那儿",
+    "找",
+    "前",
+    "后",
+    "哪里",
+    "外",
+    "看见",
+    "这里",
+    "边",
+    "那边",
+    "学校",
+    "椅子",
+    "桌子",
+    "哪个",
+    "那里",
+    "外边",
+    "这边"
+   ],
+   "grammar": [
+    {
+     "title": "Sich befinden und „in, an“: 在",
+     "refs": [
+      "S1-21",
+      "S1-33",
+      "S1-40"
+     ],
+     "focus": "在 als Verb (我在家) und als Präposition vor dem Verb (我在家吃饭)."
+    },
+    {
+     "title": "Ortswörter: oben, unten, drinnen, draußen",
+     "refs": [
+      "S1-03",
+      "S1-34",
+      "S1-02"
+     ],
+     "focus": "Nomen + 上/里 usw. und die Formen mit 边 (外边, 这边)."
+    },
+    {
+     "title": "„Dort ist ein …“: Sätze mit 有 und 是",
+     "refs": [
+      "S1-55",
+      "S1-54"
+     ],
+     "focus": "Ort + 有 + Zahl + Zählwort + Nomen; Ort + 是 + Nomen."
+    }
+   ]
+  },
+  {
+   "task": "T11",
+   "title": "Freizeit mit Freunden",
+   "cando": "Du kannst über Hobbys sprechen, etwas vorschlagen und dich mit Freunden zum Kino, Singen oder Spielen verabreden.",
+   "words": [
+    "朋友",
+    "电影",
+    "听",
+    "吧",
+    "唱",
+    "歌",
+    "电影院",
+    "玩",
+    "怎么样",
+    "好听",
+    "男",
+    "家人",
+    "女",
+    "听见",
+    "男朋友",
+    "好玩儿",
+    "女朋友",
+    "小朋友",
+    "对"
+   ],
+   "grammar": [
+    {
+     "title": "Vorschlagen und vermuten mit 吧",
+     "refs": [
+      "S1-26",
+      "S1-50"
+     ],
+     "focus": "吧 am Satzende für „lass uns …“ und „…, oder?“; höfliche Aufforderungen mit 请."
+    },
+    {
+     "title": "Ja oder nein? Fragen mit 好不好, 去不去",
+     "refs": [
+      "S1-49"
+     ],
+     "focus": "Verb/Adjektiv + 不 + Verb/Adjektiv; kein zusätzliches 吗."
+    },
+    {
+     "title": "Mit wem, zu wem: 和 und 对 vor dem Verb",
+     "refs": [
+      "S1-22",
+      "S1-23",
+      "S1-28",
+      "S1-33"
+     ],
+     "focus": "和/对 + Person steht vor Verb oder Adjektiv (和朋友看电影, 对我很好); 和 verbindet auch Nomen."
+    }
+   ]
+  },
+  {
+   "task": "T12",
+   "title": "Chinesisch lernen",
+   "cando": "Du kannst sagen, was du auf Chinesisch schon kannst, im Unterricht nachfragen, wie man etwas sagt, schreibt oder liest.",
+   "words": [
+    "会#82",
+    "说",
+    "汉语",
+    "学",
+    "怎么",
+    "写",
+    "问",
+    "汉字",
+    "一下",
+    "读",
+    "能",
+    "问题",
+    "课",
+    "字",
+    "学生",
+    "中文",
+    "第",
+    "学习",
+    "同学"
+   ],
+   "grammar": [
+    {
+     "title": "Zwei Arten von „können“: 会 und 能",
+     "refs": [
+      "S1-04"
+     ],
+     "focus": "会 für Erlerntes, 能 für Fähigkeit und Möglichkeit unter Umständen."
+    },
+    {
+     "title": "„Mal kurz“: Verb + 一下",
+     "refs": [
+      "S1-41"
+     ],
+     "focus": "一下 nach dem Verb macht Bitten kurz und freundlich (问一下)."
+    },
+    {
+     "title": "Der erste, die zweite: 第 (und die Vorsilbe 小)",
+     "refs": [
+      "S1-01",
+      "S1-68"
+     ],
+     "focus": "第 + Zahl + Zählwort für die Reihenfolge (第一课); Vorsilbe 小 wie in 小朋友."
+    }
+   ]
+  },
+  {
+   "task": "T13",
+   "title": "Schulalltag und nach dem Unterricht",
+   "cando": "Du kannst von Schule oder Uni erzählen und sagen, was du oder andere gerade tun und was erlaubt ist.",
+   "words": [
+    "上课",
+    "大学",
+    "可以",
+    "正在",
+    "有的",
+    "下课",
+    "大学生",
+    "说话",
+    "中学",
+    "小学",
+    "上学",
+    "她们",
+    "中学生",
+    "小学生",
+    "读书",
+    "有些",
+    "孩子"
+   ],
+   "grammar": [
+    {
+     "title": "Gerade dabei: 在, 正在 und 呢",
+     "refs": [
+      "S1-17",
+      "S1-64",
+      "S1-65",
+      "S1-66",
+      "S1-26"
+     ],
+     "focus": "在/正在 + Verb, mit oder ohne 呢, auch nur 呢 am Satzende."
+    },
+    {
+     "title": "„Darf ich?“: 可以",
+     "refs": [
+      "S1-06"
+     ],
+     "focus": "Erlaubnis fragen und geben mit 可以; Antwort mit 可以 oder 不可以."
+    }
+   ]
+  },
+  {
+   "task": "T14",
+   "title": "Arbeit und Telefonate",
+   "cando": "Du kannst sagen, wo du arbeitest, wann du anfängst und aufhörst, und ein einfaches Telefongespräch beginnen.",
+   "words": [
+    "工作",
+    "公司",
+    "上班",
+    "打电话",
+    "喂#218",
+    "忙",
+    "电脑",
+    "电话",
+    "下班",
+    "多",
+    "来",
+    "少",
+    "见"
+   ],
+   "grammar": []
+  },
+  {
+   "task": "T08",
+   "title": "Unterwegs",
+   "cando": "Du kannst fragen und sagen, wann und womit du irgendwohin fährst und wie lange es dauert.",
+   "words": [
+    "车",
+    "坐",
+    "开",
+    "到",
+    "飞机",
+    "回",
+    "火车",
+    "分钟",
+    "不要",
+    "时间",
+    "开车",
+    "出租车",
+    "小时"
+   ],
+   "grammar": [
+    {
+     "title": "Womit und wozu: zwei Verben hintereinander",
+     "refs": [
+      "S1-56",
+      "S1-57"
+     ],
+     "focus": "坐火车去 (Art und Weise) und 去超市买东西 (Zweck): Reihenfolge der Verben."
+    }
+   ]
+  },
+  {
+   "task": "T04",
+   "title": "Wie ist das Wetter?",
+   "cando": "Du kannst nach dem Wetter fragen, es beschreiben und sagen, wie es dir dabei geht und was du anziehst.",
+   "words": [
+    "天气",
+    "冷",
+    "雨",
+    "热",
+    "觉得",
+    "衣服",
+    "件",
+    "下雨",
+    "天",
+    "穿",
+    "非常",
+    "白天",
+    "雪",
+    "有点儿"
+   ],
+   "grammar": [
+    {
+     "title": "Etwas hat sich geändert: 了 am Satzende",
+     "refs": [
+      "S1-26",
+      "S1-63",
+      "S1-45"
+     ],
+     "focus": "天气热了 und subjektlos 下雨了: der neue Zustand wird mit 了 markiert."
+    },
+    {
+     "title": "„Ein bisschen“: 有点儿 oder 一点儿?",
+     "refs": [
+      "S1-15"
+     ],
+     "focus": "有点儿 vor dem Adjektiv (leicht negativ), 一点儿 danach (Vergleich, Bitte)."
+    }
+   ]
+  },
+  {
+   "task": "T10",
+   "title": "Krank sein und Krankenbesuch",
+   "cando": "Du kannst sagen, dass du oder jemand krank ist, zum Arzt geht, und einfache gute Ratschläge geben.",
+   "words": [
+    "医生",
+    "病",
+    "儿子",
+    "医院",
+    "睡",
+    "女儿",
+    "生病",
+    "休息",
+    "起床",
+    "时候",
+    "睡觉",
+    "看病",
+    "没事",
+    "晚"
+   ],
+   "grammar": [
+    {
+     "title": "Trennbare Verben: 睡觉, 看病, 上课",
+     "refs": [
+      "S1-07"
+     ],
+     "focus": "Verb und Objekt wirken wie ein Wort, können aber durch andere Wörter getrennt werden."
+    }
+   ]
+  },
+  {
+   "task": "T15",
+   "title": "Chinesische Küche",
+   "cando": "Du kannst typische chinesische Speisen nennen, nach ihnen fragen, sagen, wer kocht, und jemanden zum Weiteressen einladen.",
+   "words": [
+    "饺子",
+    "米饭",
+    "做饭",
+    "包子",
+    "知道",
+    "饭店",
+    "面条儿",
+    "再",
+    "菜",
+    "哪些",
+    "一半"
+   ],
+   "grammar": [
+    {
+     "title": "„Noch einmal“: 再",
+     "refs": [
+      "S1-18"
+     ],
+     "focus": "再 vor dem Verb für Wiederholung oder Fortsetzung, z. B. 再吃一点儿."
+    }
+   ]
+  }
+ ],
+ "coveredByWords": [
+  "S1-27"
+ ]
+}

@@ -1,0 +1,94 @@
+# HSK 4, Kapitel 1: Grüßen, danken, sich entschuldigen
+N 王明{Wáng Míng} 安娜{Ānnà} 北京{Běijīng}
+
+# Lektion 1
+S 各位 | 各位 好 ！ 欢迎 大家 来 北京 ！ | Hallo zusammen! Willkommen in Peking!
+S 打招呼 | 他 每 天 早上 都 跟 邻居 打招呼 。 | Er grüßt jeden Morgen die Nachbarn.
+S 客气 | 他 对 客人 很 客气 。 | Er ist sehr höflich zu Gästen.
+S 敢 | 晚上 我 不 敢 一 个 人 出去 。 | Abends traue ich mich nicht allein nach draußen.
+S 啊#1001 | 啊{ā} ， 是 你 ！ 好久 不见 ！ | Ah, du bist es! Lange nicht gesehen!
+
+# Lektion 2
+S 麻烦 | 太 麻烦 你 了 ， 谢谢 ！ | Das macht dir so viel Mühe, danke!
+S 打扰 | 对不起 ， 打扰 一下 。 | Entschuldigung, darf ich kurz stören?
+S 抱歉 | 很 抱歉 ， 我 来 晚 了 。 | Es tut mir leid, ich bin zu spät.
+S 能否 | 请问 ， 您 能否 帮 我 一下 ？ | Entschuldigen Sie, könnten Sie mir vielleicht kurz helfen?
+S 嗯 | 嗯 ， 好 的 ， 我 知道 了 。 | Mhm, okay, ich weiß Bescheid.
+
+# Lektion 3
+S 礼貌 | 跟 老人 打招呼 是 一 种 礼貌 。 | Ältere Menschen zu grüßen, ist ein Gebot der Höflichkeit.
+S 道歉 | 是 我 错 了 ， 我 向 你 道歉 。 | Das war mein Fehler, ich entschuldige mich bei dir.
+S 原谅 | 我 忘记 了 你 的 生日 ， 请 原谅 我 。 | Ich habe deinen Geburtstag vergessen, bitte verzeih mir.
+S 不必 | 都 是 朋友 ， 不必 这么 客气 。 | Wir sind doch Freunde, so förmlich musst du nicht sein.
+S 随便 | 吃 什么 都 可以 ， 随便 你 。 | Wir können essen, was du willst, ganz wie du magst.
+
+# Lektion 4
+S 感谢 | 非常 感谢 你 的 帮助 。 | Vielen Dank für deine Hilfe.
+S 邀请 | 他 邀请 我 参加 他 的 生日 晚会 。 | Er lädt mich zu seiner Geburtstagsfeier ein.
+S 答应 | 我 请 她 来 做客 ， 她 马上 就 答应 了{le} 。 | Ich habe sie zu mir eingeladen, und sie hat sofort zugesagt.
+S 顺便 | 你 去 超市 的话 ， 顺便 帮 我 买 一点儿 水果 吧 。 | Wenn du zum Supermarkt gehst, bring mir doch bei der Gelegenheit etwas Obst mit.
+S 陪 | 周末 我 陪 妈妈 去 公园 。 | Am Wochenende begleite ich meine Mutter in den Park.
+
+G 1 | Sich etwas trauen: 敢 und 不敢
+rule: 敢 heißt „sich trauen“. Es steht direkt vor dem, was man tut. „Sich nicht trauen“ heißt 不敢. Fragen kannst du mit 吗 oder mit 敢不敢.
+pattern: [WER] + (不) 敢 + [TUN]  /  [WER] + 敢不敢 + [TUN] ？
+trap: Im Deutschen brauchst du „sich“ und „zu“ („Ich traue mich zu fragen“). Im Chinesischen kommt nichts davon dazu: 我敢问.
+more: Als Antwort auf eine 敢-Frage reicht oft 敢 oder 不敢. 敢 meint Mut, nicht Erlaubnis oder Können: 我不敢开车 heißt, dass man Angst davor hat, auch wenn man fahren kann.
+E 你 [敢] 问 吗 ？ | Traust du dich zu fragen?
+E 我 不 [敢] 说 。 | Ich traue mich nicht, es zu sagen.
+E 他 不 [敢] 一 个 人 坐 飞机 。 | Er traut sich nicht, allein zu fliegen.
+E 你 [敢] 不 [敢] 跟 他 打招呼 ？ | Traust du dich, ihn zu grüßen?
+E 以前 我 不 [敢] 说 汉语 ， 现在 [敢] 了{le} 。 | Früher habe ich mich nicht getraut, Chinesisch zu sprechen, jetzt traue ich mich.
+X 敢 | 很 吗 的 呢
+
+D Eine Einladung
+A: 王明 ， 打扰 一下 ， 你 现在 有 时间 吗 ？ | Wang Ming, darf ich kurz stören? Hast du gerade Zeit?
+B: 啊{ā} ， 是 安娜 ！ 有 时间 ， 请 进 。 | Ah, Anna! Ja, ich habe Zeit, komm rein.
+A: 星期六 是 我 的 生日 ， 我 想 邀请 你 来 我 家 。 | Am Samstag habe ich Geburtstag, ich möchte dich zu mir einladen.
+B: 太 感谢 了{le} ！ 我 一定 去 。 能 带 一 个 朋友 吗 ？ | Vielen Dank! Ich komme auf jeden Fall. Darf ich jemanden mitbringen?
+A: 当然 可以 。 | Natürlich.
+B: 那 我 顺便 买 一点儿 饮料 吧 。 | Dann besorge ich unterwegs noch ein paar Getränke.
+A: 不用 了{le} ， 太 麻烦 你 了{le} 。 | Nicht nötig, das macht dir zu viele Umstände.
+B: 不必 这么 客气 ！ | Jetzt sei doch nicht so förmlich!
+Q Wozu lädt Anna Wang Ming ein? | zu ihrem Geburtstag | ins Kino | zum gemeinsamen Lernen
+Q Was fragt Wang Ming? | ob er jemanden mitbringen darf | ob er später kommen darf | ob er helfen soll zu kochen
+Q Was möchte Wang Ming unterwegs kaufen? | Getränke | Blumen | Obst
+
+# Lektion 5
+S 祝 | 祝 你 生日 快乐 ！ | Ich wünsche dir alles Gute zum Geburtstag!
+S 晚安 | 我 去 睡觉 了{le} ， 晚安 ！ | Ich gehe schlafen, gute Nacht!
+S 拒绝 | 他 请 我 吃 饭 ， 可是 我 拒绝 了{le} 。 | Er wollte mich zum Essen einladen, aber ich habe abgelehnt.
+S 是否 | 请 告诉 我 你 是否 能 来 。 | Bitte sag mir, ob du kommen kannst.
+S 商量 | 这 件 事 我 想 跟 你 商量 一下 。 | Diese Sache möchte ich kurz mit dir besprechen.
+
+# Lektion 6
+S 祝贺 | 祝贺 你 找 到 了{le} 新 工作 ！ | Ich gratuliere dir zur neuen Stelle!
+S 提醒 | 请 你 明天 提醒 我 给 妈妈 打电话 。 | Bitte erinnere mich morgen daran, meine Mutter anzurufen.
+S 联系 | 到 了{le} 北京 以后 ， 请 跟 我 联系 。 | Melde dich bei mir, wenn du in Peking angekommen bist.
+S 肯定 | 别 担心 ， 他 肯定 会 来 的 。 | Keine Sorge, er kommt bestimmt.
+S 对方 | 说话 的 时候 看 着{zhe} 对方 是 一 种 礼貌 。 | Beim Reden sein Gegenüber anzusehen, ist höflich.
+
+# Lektion 7
+S 解释 | 你 别 生气 ， 请 听 我 解释 。 | Sei nicht böse, lass es mich bitte erklären.
+S 开玩笑 | 别 生气 ， 我 是 跟 你 开玩笑 的 。 | Sei nicht böse, ich habe nur Spaß gemacht.
+S 回复 | 收到 邮件 以后 ， 请 马上 回复 。 | Bitte antworte gleich, wenn du die E-Mail bekommen hast.
+S 同样 | 我们 遇到 了{le} 同样 的 问题 。 | Wir sind auf das gleiche Problem gestoßen.
+S 点头 | 他 笑 着{zhe} 向 我 点头 。 | Er nickt mir lächelnd zu.
+
+# Lektion 8
+S 误会 | 你 误会 了{le} ， 我 不 是 这个 意思 。 | Du hast mich missverstanden, so habe ich das nicht gemeint.
+S 意见 | 对 这个 办法 ， 你 有 什么 意见 ？ | Was ist deine Meinung zu diesem Vorgehen?
+S 通知 | 老师 通知 我们 明天 不 上课 。 | Die Lehrerin teilt uns mit, dass morgen kein Unterricht ist.
+S 谈 | 我们 找 个 时间 谈 一下 吧 。 | Lass uns mal einen Termin finden, um darüber zu reden.
+
+D Ein Missverständnis
+A: 王明 ， 你 昨天 为什么 没 回复 我 ？ | Wang Ming, warum hast du mir gestern nicht geantwortet?
+B: 抱歉 ， 我 没 收到 。 是 不 是 你 发 错 了{le} ？ | Tut mir leid, ich habe nichts bekommen. Hast du dich vielleicht beim Senden vertan?
+A: 啊{à} ， 肯定 是 我 发 错 了{le} ！ 我 以为 你 生气 了{le} 。 | Ach so, bestimmt habe ich mich vertan! Ich dachte, du wärst sauer.
+B: 你 误会 了{le} ， 我 没 生气 。 你 找 我 有 什么 事 ？ | Da hast du etwas missverstanden, ich bin nicht sauer. Worum ging es denn?
+A: 我 想 跟 你 商量 一下 周末 的 晚会 。 | Ich wollte mit dir die Party am Wochenende besprechen.
+B: 好 啊{a} ， 我们 今天 下午 谈 一下 吧 。 | Gern, lass uns heute Nachmittag darüber reden.
+A: 嗯 ， 下午 我 再 跟 你 联系 。 | Gut, ich melde mich am Nachmittag bei dir.
+Q Warum hat B nicht geantwortet? | Die Nachricht ist nicht angekommen. | B war sauer. | B hat geschlafen.
+Q Was hatte A gedacht? | dass B böse ist | dass B krank ist | dass B verreist ist
+Q Worüber will A sprechen? | über die Party am Wochenende | über eine Prüfung | über eine neue Stelle

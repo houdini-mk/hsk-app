@@ -1,0 +1,113 @@
+# HSK 4, Kapitel 10: Beim Arzt und gesund bleiben
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 大夫 | 大夫 ， 我 今天 很 不 舒服 。 | Herr Doktor, mir geht es heute gar nicht gut.
+S 千万 | 你 千万 别 忘记 吃 药 。 | Vergiss bloß nicht, deine Medizin zu nehmen.
+S 肚子 | 我 肚子 有点儿 不 舒服 。 | Mein Bauch fühlt sich nicht so gut an.
+S 痛 | 大夫 ， 我 的 腿 很 痛 。 | Herr Doktor, mein Bein tut sehr weh.
+S 躺 | 我 想 在 床 上 躺 一会儿 。 | Ich möchte mich ein bisschen ins Bett legen.
+
+# Lektion 2
+S 护士 | 我 妈妈 是 护士 ， 工作 很 辛苦 。 | Meine Mutter ist Krankenschwester, ihre Arbeit ist sehr anstrengend.
+S 恐怕 | 恐怕 我 今天 不 能 去 上班 了{le} 。 | Ich fürchte, ich kann heute nicht zur Arbeit gehen.
+S 咳嗽 | 他 昨天 晚上 一直 咳嗽 。 | Er hat gestern Abend ständig gehustet.
+S 困 | 吃 了{le} 药 以后 ， 我 很 困 。 | Nachdem ich die Medizin genommen hatte, war ich sehr müde.
+S 只好 | 我 发烧 了{le} ， 只好 请假 。 | Ich habe Fieber und muss mich wohl oder übel krankmelden.
+
+G 1 | Vielleicht: 也许, 恐怕, 说不定
+rule: Alle drei drücken eine Vermutung aus. 也许 heißt neutral „vielleicht“. 恐怕 heißt „ich fürchte“. 说不定 heißt „kann gut sein, wer weiß“. Sie stehen vor dem Tun oder ganz am Satzanfang.
+pattern: [WER] + 也许/恐怕/说不定 + [TUT/IST]  /  也许/恐怕/说不定 + [SATZ]
+trap: Häng an so einen Satz kein 吗 an. Eine Vermutung mit 也许 ist keine Frage. Willst du nachfragen, nimm 吧: 你病了吧？
+more: 恐怕 benutzt man meist für etwas Unangenehmes oder um höflich abzusagen: 恐怕不行 („Ich fürchte, das geht nicht“). 说不定 klingt locker und oft hoffnungsvoll.
+E 他 [也许] 病 了{le} 。 | Vielleicht ist er krank.
+E [恐怕] 要 下雨 了{le} 。 | Ich fürchte, es fängt gleich an zu regnen.
+E 吃 一点儿 药 ， [说不定] 明天 就 好 了{le} 。 | Nimm etwas Medizin, vielleicht ist es morgen schon wieder gut.
+E 你 咳嗽 得{de} 很 厉害 ， [恐怕] 是 感冒 了{le} 。 | Du hustest stark, ich fürchte, du bist erkältet.
+E 他 今天 没有 来 ， [也许] 在 医院 看病 呢 。 | Er ist heute nicht gekommen, vielleicht ist er gerade beim Arzt.
+X 也许 | 吗 很 的 把
+
+# Lektion 3
+S 也许 | 也许 他 今天 太 累 了{le} 。 | Vielleicht ist er heute zu müde.
+S 鼻子 | 感冒 以后 ， 我 的 鼻子 很 不 舒服 。 | Seit ich erkältet bin, fühlt sich meine Nase ganz unangenehm an.
+S 打针 | 很 多 孩子 都{dōu} 怕 打针 。 | Viele Kinder haben Angst vor Spritzen.
+S 汗 | 天气 太 热 了{le} ， 我 出 了{le} 很 多 汗 。 | Es ist so heiß, ich habe stark geschwitzt.
+S 严重 | 别 担心 ， 你 的 病 不 严重 。 | Keine Sorge, deine Krankheit ist nicht schlimm.
+
+# Lektion 4
+S 体检 | 公司 每 年 安排 我们 体检 一 次 。 | Die Firma organisiert für uns einmal im Jahr eine ärztliche Untersuchung.
+S 胳膊 | 我 的 胳膊 有点儿 痛 。 | Mein Arm tut ein bisschen weh.
+S 血 | 你 的 手 出 血{xiě} 了{le} ！ | Deine Hand blutet!
+S 醒 | 我 今天 早上 六 点 就 醒 了{le} 。 | Ich bin heute Morgen schon um sechs aufgewacht.
+S 差点儿 | 我 起 晚 了{le} ， 差点儿 迟到 。 | Ich bin zu spät aufgestanden und wäre beinahe nicht rechtzeitig gekommen.
+
+G 2 | Bloß nicht, notgedrungen, beinahe
+rule: Diese Wörter zeigen deine Haltung: 千万 = „bloß, unbedingt“ (Bitte oder Warnung), 只好 = „es bleibt nichts anderes übrig“, 差点儿 = „um ein Haar“, 正好 = „zufällig genau passend“. Sie stehen vor dem Tun.
+pattern: 千万 + 别/要 + [TUN]  /  [WER] + 只好/差点儿/正好 + [TUT]
+trap: 千万 steht in Bitten und Warnungen, meist mit 别, 不要 oder 要. Über Vergangenes („Ich habe es unbedingt gemacht“) kannst du es nicht benutzen.
+more: 差点儿 sagt, dass etwas fast passiert wäre, aber nicht passiert ist: 我差点儿忘了 heißt, du hast noch daran gedacht.
+E 你 [千万] 别 迟到 。 | Komm bloß nicht zu spät.
+E 下雨 了{le} ， 我们 [只好] 在 家 。 | Es regnet, also bleibt uns nur, zu Hause zu bleiben.
+E 我 [差点儿] 忘记 吃 药 。 | Ich hätte beinahe vergessen, die Medizin zu nehmen.
+E 大夫 [正好] 在 ， 你 进去 吧 。 | Die Ärztin ist gerade da, geh ruhig hinein.
+E 天气 很 冷 ， 你 [千万] 别 感冒 了{le} 。 | Es ist sehr kalt, erkälte dich bloß nicht.
+X 千万 | 很 吗 的 们
+
+D Beim Arzt
+A: 大夫 ， 我 肚子 很 痛 。 | Herr Doktor, ich habe starke Bauchschmerzen.
+B: 你 先 躺 在 这儿 ， 我 检查 一下 。 从 什么 时候 开始 的 ？ | Legen Sie sich erst einmal hier hin, ich untersuche Sie. Seit wann haben Sie das?
+A: 昨天 晚上 。 今天 早上 五 点 就 痛 醒 了{le} 。 | Seit gestern Abend. Heute früh um fünf bin ich vor Schmerzen aufgewacht.
+B: 你 昨天 吃 什么 了{le} ？ | Was haben Sie gestern gegessen?
+A: 我 吃 了{le} 很 多 冰激凌 。 | Ich habe viel Eis gegessen.
+B: 恐怕 是 吃 得{de} 太 多 了{le} 。 | Ich fürchte, das war einfach zu viel.
+A: 严重 吗 ？ 要 打针 吗 ？ | Ist es schlimm? Brauche ich eine Spritze?
+B: 不 严重 ， 不用 打针 。 这 两 天 千万 别 吃 冰 的 。 | Nein, nicht schlimm, keine Spritze. Essen Sie in den nächsten zwei Tagen bloß nichts Eiskaltes.
+Q Was tut A weh? | der Bauch | der Kopf | der Arm
+Q Was hat A gestern gegessen? | viel Eis | viel Obst | viel Kuchen
+Q Was rät der Arzt? | nichts Eiskaltes zu essen | sich spritzen zu lassen | ins Krankenhaus zu gehen
+
+# Lektion 5
+S 受伤 | 他 踢 足球 的 时候 受伤 了{le} 。 | Er hat sich beim Fußballspielen verletzt.
+S 头痛 | 我 今天 头痛 ， 想 早 一点儿 睡觉 。 | Ich habe heute Kopfschmerzen und möchte früher schlafen gehen.
+S 健身 | 他 每 个 周末 都{dōu} 去 健身 。 | Er geht jedes Wochenende trainieren.
+S 吸 | 吸 烟 对 身体 不 好{hǎo} 。 | Rauchen ist schlecht für die Gesundheit.
+S 体温 | 你 的 体温 有点儿 高 。 | Deine Körpertemperatur ist etwas erhöht.
+
+# Lektion 6
+S 皮肤 | 多 喝 水 对 皮肤 很 好{hǎo} 。 | Viel Wasser trinken ist gut für die Haut.
+S 咳 | 他 咳 得{de} 很 厉害 。 | Er hustet sehr stark.
+S 全身 | 我 今天 全身 都{dōu} 痛 。 | Mir tut heute der ganze Körper weh.
+S 深 | 请 深 吸 一 口 气 。 | Bitte atmen Sie tief ein.
+S 体重 | 我 每 天 早上 都{dōu} 看 一下 自己 的 体重 。 | Ich schaue jeden Morgen nach, wie viel ich wiege.
+
+G 3 | Nie wieder und einfach nicht
+rule: 再也不 heißt „nie wieder“ (ab jetzt), 再也没 „seitdem nie mehr“ (Rückblick). 怎么都 oder 怎么也 plus 不/没 heißt „so sehr man es versucht, es klappt einfach nicht“.
+pattern: [WER] + 再也 + 不/没 + [TUN]  /  [WER] + 怎么 + 都/也 + 不/没 + [TUN]
+trap: 怎么 ist hier keine Frage. 我怎么也睡不着 heißt „Ich kann einfach nicht einschlafen“, nicht „Wie kann ich einschlafen?“.
+more: Mit 不 sprichst du über Wille und Zukunft: 我再也不喝了. Mit 没 berichtest du, was seit damals nicht mehr passiert ist: 他再也没来过.
+E 我 [再也] 不 喝 酒 了{le} 。 | Ich trinke nie wieder Alkohol.
+E 我 [怎么] 也 睡 不 着{zháo} 。 | Ich kann einfach nicht einschlafen.
+E 病 了{le} 以后 ， 他 [再也] 没 喝 过{guo} 酒 。 | Seit seiner Krankheit hat er nie wieder Alkohol getrunken.
+E 药 太 苦 了{le} ， 孩子 [怎么] 都{dōu} 不 吃 。 | Die Medizin ist zu bitter, das Kind will sie partout nicht nehmen.
+E 那 次 受伤 以后 ， 他 [再也] 没 踢 过{guo} 足球 。 | Seit der Verletzung damals hat er nie wieder Fußball gespielt.
+X 再也 | 很 吗 的 把
+
+# Lektion 7
+S 量#1472 | 护士 给{gěi} 我 量{liáng} 了{le} 体温 。 | Die Krankenschwester hat bei mir Fieber gemessen.
+S 身 | 运动 以后 ， 我 出 了{le} 一 身 汗 。 | Nach dem Sport war ich am ganzen Körper verschwitzt.
+S 健身房 | 我 家 附近 有 一 个 健身房 。 | In der Nähe meiner Wohnung gibt es ein Fitnessstudio.
+S 正常 | 你 的 体温 很 正常 。 | Deine Körpertemperatur ist ganz normal.
+S 减轻 | 这 种{zhǒng} 药 可以 减轻 头痛 。 | Dieses Medikament kann Kopfschmerzen lindern.
+
+D Gesund bleiben
+A: 王明 ， 你 的 体检 怎么样 ？ | Wang Ming, wie war deine Untersuchung?
+B: 都{dōu} 很 正常 ， 可是 大夫 说 我 应该 减轻 体重 。 | Alles ganz normal, aber der Arzt sagt, ich sollte abnehmen.
+A: 那 你 打算 怎么办 ？ | Und was hast du vor?
+B: 我 打算 每 个 星期 去 健身房 健身 三 次 。 | Ich will dreimal pro Woche ins Fitnessstudio gehen.
+A: 好 啊{a} ！ 可是 千万 别 太 累 ， 小心 受伤 。 | Gut! Aber übernimm dich bloß nicht, pass auf, dass du dich nicht verletzt.
+B: 昨天 我 去 了{le} 一 次 ， 今天 全身 都{dōu} 痛 。 | Gestern war ich einmal da, und heute tut mir alles weh.
+A: 这 很 正常 ， 休息 两 天 就 好 了{le} 。 | Das ist ganz normal, nach zwei Tagen Pause ist es wieder gut.
+B: 那 今天 我 只好 在 家 躺 着{zhe} 了{le} 。 | Dann bleibt mir heute wohl nichts anderes übrig, als zu Hause herumzuliegen.
+Q Was sagt der Arzt? | B sollte abnehmen. | B sollte mehr schlafen. | B ist ernsthaft krank.
+Q Wie oft will B pro Woche trainieren? | dreimal | einmal | jeden Tag
+Q Wie geht es B heute? | Ihm tut der ganze Körper weh. | Er hat Fieber. | Er hat Kopfschmerzen.

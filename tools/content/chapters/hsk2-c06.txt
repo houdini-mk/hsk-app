@@ -1,0 +1,81 @@
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 饭馆 | 学校 旁边 有 一 家 小 饭馆 。 | Neben der Schule gibt es ein kleines Restaurant.
+S 点#336 | 你们 想 点 什么 菜 ？ | Welche Gerichte möchtet ihr bestellen?
+S 肉 | 这个 菜 里 有 肉 吗 ？ | Ist in diesem Gericht Fleisch?
+S 奶茶 | 我 妹妹 很 喜欢 喝 奶茶 。 | Meine kleine Schwester trinkt sehr gern Milchtee.
+S 还是 | 你 吃 米饭 还是 面条儿 ？ | Isst du Reis oder Nudeln?
+
+G 1 | Dies oder das? Fragen mit 还是
+rule: Soll jemand zwischen zwei Dingen wählen, setze 还是 zwischen die beiden: A 还是 B? Am Ende steht kein 吗. Vor die erste Wahl kann 是 treten.
+pattern: [WER] + (是 / TUN) + [A] + 还是 + [B] ？
+trap: Hänge kein 吗 an. Die Frage ist durch 还是 schon eine Frage.
+more: Du antwortest nicht mit „ja“ oder „nein“, sondern nennst deine Wahl, zum Beispiel 喝 茶 („Tee trinken“). In normalen Aussagen wie „Ich trinke Tee oder Wasser“ benutzt man ein anderes Wort. 还是 für „oder“ gehört in die Frage nach einer Wahl.
+E 你 喝 茶 [还是] 喝 水 ？ | Trinkst du Tee oder Wasser?
+E 你 吃 米饭 [还是] 饺子 ？ | Isst du Reis oder Jiaozi?
+E [是] 你 去 [还是] 他 去 ？ | Gehst du oder geht er?
+E 你 [是] 学生 [还是] 老师 ？ | Bist du Student oder Lehrer?
+E 我们 去 饭馆 [还是] 在 家 吃 ？ | Gehen wir ins Restaurant oder essen wir zu Hause?
+X 还是 | 吗 很 比 太
+
+# Lektion 2
+S 面#403 | 我们 去 吃 面 吧 。 | Lass uns Nudeln essen gehen.
+S 咖啡 | 你 想 喝 咖啡 吗 ？ | Möchtest du Kaffee trinken?
+S 红茶 | 我 爸爸 喜欢 喝 红茶 。 | Mein Papa trinkt gern schwarzen Tee.
+S 不错 | 这 家 饭馆 的 面 很 不错 。 | Die Nudeln in diesem Restaurant sind richtig gut.
+
+G 2 | „Dann doch lieber …“: 还是 … 吧
+rule: Hast du kurz überlegt und schlägst nun etwas vor, setze 还是 vor das Tun-Wort und 吧 ans Satzende. Das heißt „lieber“ oder „dann doch“.
+pattern: ([WER]) + 还是 + [TUN] + 吧
+trap: 还是 steht nach der Person und vor dem Tun-Wort: 我们 还是 喝 茶 吧. Stelle es nicht ans Satzende.
+more: Hier ist 还是 keine Frage nach „oder“. Es zeigt, dass du abgewogen hast und dich nun für eine Möglichkeit entscheidest. Oft nennt man vorher den Grund, zum Beispiel 太 贵 了 („zu teuer“). Das 吧 am Ende macht daraus einen freundlichen Vorschlag statt eines Befehls.
+E [还是] 喝 茶 [吧] 。 | Trinken wir lieber Tee.
+E 你 [还是] 点 面 [吧] 。 | Bestell lieber Nudeln.
+E 太 热 了 ，[还是] 喝 水 [吧] 。 | Es ist so heiß, trinken wir lieber Wasser.
+E 咖啡 太 贵 了 ，[还是] 喝 茶 [吧] 。 | Kaffee ist zu teuer, trinken wir lieber Tee.
+E 今天 下雨 ，我们 [还是] 在 家 吃 [吧] 。 | Heute regnet es, essen wir lieber zu Hause.
+X 还是 | 吗 和 呢 很
+
+G 3 | Eine Packung davon: 包 als Zählwort
+rule: Dinge wie Tee oder Nudeln zählst du über die Verpackung: Zahl + 包 + Inhalt. 包 heißt dann „Packung“, „Beutel“ oder „Tüte“.
+pattern: [ZAHL / 这 / 那] + 包 + [INHALT]
+trap: Zwischen 包 und den Inhalt kommt kein 个. Bei „zwei Packungen“ sagst du 两 包, nicht 二 包.
+more: Ein Zählwort ist das kleine Wort zwischen Zahl und Ding, wie „Packung“ in „zwei Packungen Tee“. Auch andere Behälter können so zählen. Aus 杯子 („Tasse, Glas“) wird 杯: 一 杯 茶 ist eine Tasse Tee. 一 包 茶 ist dagegen eine Packung Tee.
+E 一 [包] 茶 | eine Packung Tee
+E 我 想 买 一 [包] 咖啡 。 | Ich möchte eine Packung Kaffee kaufen.
+E 这 [包] 红茶 多少 钱 ？ | Was kostet diese Packung schwarzer Tee?
+E 请 给 我 两 [包] 茶 。 | Geben Sie mir bitte zwei Packungen Tee.
+E 我 在 超市 买 了 两 [包] 面条儿 。 | Ich habe im Supermarkt zwei Packungen Nudeln gekauft.
+X 包 | 件 本 位 岁
+
+# Lektion 3
+S 为什么 | 你 为什么 不 吃 肉 ？ | Warum isst du kein Fleisch?
+S 绿茶 | 我 奶奶 很 喜欢 喝 绿茶 。 | Meine Oma trinkt sehr gern grünen Tee.
+S 包 | 这些 菜 请 帮 我 包 一下 。 | Packen Sie mir diese Gerichte bitte ein.
+S 但是 | 这个 菜 很 好吃 ，但是 有点儿 贵 。 | Dieses Gericht ist lecker, aber etwas teuer.
+
+G 4 | „Und so weiter“: 什么的
+rule: Hänge 什么的 hinter eine Aufzählung, wenn du nur Beispiele nennst. Es heißt „und so“ oder „und solche Sachen“.
+pattern: [A] 、[B] + 什么的
+trap: Obwohl 什么 („was“) darin steckt, ist es keine Frage. Vor 什么的 steht auch kein 和 („und“).
+more: 什么的 ist locker und typisch für die gesprochene Sprache. Man benutzt es für Dinge oder Tätigkeiten. Das Zeichen 、 ist ein besonderes chinesisches Komma, das die Teile einer Aufzählung trennt.
+E 我 喜欢 喝 咖啡 、奶茶 [什么的] 。 | Ich trinke gern Kaffee, Milchtee und so.
+E 我们 点 了 肉 、面 [什么的] 。 | Wir haben Fleisch, Nudeln und so weiter bestellt.
+E 我 去 超市 买 水果 、牛奶 [什么的] 。 | Ich gehe in den Supermarkt Obst, Milch und so kaufen.
+E 星期天 我 看{kàn} 书 、看{kàn} 电视 [什么的] 。 | Sonntags lese ich, sehe fern und so weiter.
+E 这里 有 红茶 、绿茶 [什么的] ，你 喝 什么 ？ | Hier gibt es schwarzen Tee, grünen Tee und so. Was trinkst du?
+X 什么的 | 多少 为什么 怎么 这么
+
+D Im Restaurant
+C: 两 位 好{hǎo} ！想 点 什么 ？ | Guten Tag, Sie beide! Was möchten Sie bestellen?
+A: 你们 有 面 吗 ？ | Haben Sie Nudeln?
+C: 有 。要 有 肉 的 还是 没有 肉 的 ？ | Ja. Möchten Sie welche mit Fleisch oder ohne Fleisch?
+A: 我 要 有 肉 的 。 | Ich möchte welche mit Fleisch.
+B: 我 不 吃 肉 ，要 没有 肉 的 。 | Ich esse kein Fleisch, ich nehme welche ohne.
+C: 好{hǎo} 的 。喝 什么 ？我们 有 咖啡 、奶茶 什么的 。 | Gut. Und zu trinken? Wir haben Kaffee, Milchtee und so weiter.
+A: 我 要 奶茶 。 | Ich nehme Milchtee.
+B: 我 想 喝 咖啡 ，但是 太 晚 了 。还是 喝 绿茶 吧 。 | Ich hätte gern Kaffee, aber es ist zu spät. Dann doch lieber grünen Tee.
+Q Wonach fragt die Bedienung bei den Nudeln? | ob mit oder ohne Fleisch | ob groß oder klein | ob heiß oder kalt
+Q Was trinkt Anna am Ende? | grünen Tee | Kaffee | Milchtee
+Q Warum bestellt Anna keinen Kaffee? | weil es schon spät ist | weil er zu teuer ist | weil es keinen gibt

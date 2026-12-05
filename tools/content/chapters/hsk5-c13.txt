@@ -1,0 +1,155 @@
+# HSK 5, Kapitel 13: Technik und digitale Geräte
+
+# Lektion 1
+S 软件 | 这个 软件 可以 帮 你 学 汉语 。 | Diese Software kann dir beim Chinesischlernen helfen.
+S 硬件 | 这 台 电脑 的 硬件 很 好 ， 但是 太 贵 了{le} 。 | Die Hardware dieses Computers ist sehr gut, aber er ist zu teuer.
+S 系统 | 我 的 手机 系统 太 老 了{le} 。 | Das System meines Handys ist viel zu alt.
+S 程序 | 这个 程序 是 他 自己 写 的 。 | Dieses Programm hat er selbst geschrieben.
+S 功能 | 这个 手机 有 很 多 新 功能 。 | Dieses Handy hat viele neue Funktionen.
+
+# Lektion 2
+S 屏幕 | 我 的 手机 屏幕 破 了{le} 。 | Mein Handybildschirm ist kaputt.
+S 键盘 | 这个 键盘 用 起来 很 舒服 。 | Diese Tastatur lässt sich sehr angenehm benutzen.
+S 鼠标 | 我 的 鼠标 坏 了{le} ， 能 借 我 用 一下 你 的 吗 ？ | Meine Maus ist kaputt, kann ich mir kurz deine leihen?
+S 计算机 | 他 在 大学 学 计算机 。 | Er studiert an der Universität Informatik.
+S 网络 | 这里 的 网络 不 太 好 。 | Das Netz ist hier nicht besonders gut.
+
+# Lektion 3
+S 键 | 打 完 字 以后 ， 按 一下 这个 键 。 | Wenn du fertig getippt hast, drück diese Taste.
+S 在线 | 我们 可以 在线 买 票 。 | Wir können die Karten online kaufen.
+S 用户 | 这个 软件 的 用户 越 来 越 多 。 | Diese Software hat immer mehr Nutzer.
+S 登录 | 请 先 输 密码 登录 。 | Bitte gib zuerst das Passwort ein, um dich einzuloggen.
+S 删除 | 这些 照片 我 不 想 删除 。 | Diese Fotos möchte ich nicht löschen.
+
+# Lektion 4
+S 平台 | 很 多 人 在 这个 平台 上 买 东西 。 | Viele Leute kaufen auf dieser Plattform ein.
+S 输入 | 请 输入 你 的 手机 号 。 | Bitte gib deine Handynummer ein.
+S 保存 | 关 电脑 以前 ， 别 忘 了{le} 保存 文件 。 | Vergiss nicht, die Datei zu speichern, bevor du den Computer ausschaltest.
+S 操作 | 这个 系统 操作 起来 很 简单 。 | Dieses System ist sehr einfach zu bedienen.
+S 充电 | 我 的 手机 快 没 电 了{le} ， 得{děi} 充电 了{le} 。 | Mein Handyakku ist fast leer, ich muss ihn aufladen.
+
+# Lektion 5
+S 电池 | 这个 手机 的 电池 可以 用 两 天 。 | Der Akku dieses Handys hält zwei Tage.
+S 电动 | 弟弟 有 很 多 电动 玩具 。 | Mein kleiner Bruder hat viele elektrische Spielzeuge.
+S 插 | 请 把 卡 插 进去 。 | Bitte steck die Karte hinein.
+S 设备 | 办公室 里 的 设备 都 很 新 。 | Die Geräte im Büro sind alle sehr neu.
+S 删 | 我 不 小心 把 那 张 照片 删 了{le} 。 | Ich habe das Foto aus Versehen gelöscht.
+
+G 1 | Sobald, dann sofort: 便 und 一旦
+rule: 便 bedeutet „dann, sogleich“ und ist wie 就, klingt aber schriftlicher. 一旦……就…… heißt „sobald oder falls einmal etwas eintritt, dann …“.
+pattern: [WER] + 便 + [TUT]  /  一旦 + [EREIGNIS]，就 + [FOLGE]
+trap: 便 steht wie 就 vor dem Tätigkeitswort, nicht am Satzanfang. Hier liest man es biàn, nicht pián wie in 便宜.
+more: 一旦 benutzt man für etwas, das noch nicht passiert ist und oft ernste Folgen hat. Im Alltag sagt man statt 便 meist 就. In Nachrichten, Anleitungen und Erzählungen findest du 便 häufig.
+E 他 一 到 家 [便] 打开 了{le} 电脑 。 | Kaum war er zu Hause, schaltete er den Computer ein.
+E 插 上 电 ， 设备 [便] 可以 用 了{le} 。 | Sobald der Strom angeschlossen ist, kann man das Gerät benutzen.
+E 文件 [一旦] 删除 ， 就 很 难 找 回来 了{le} 。 | Ist eine Datei einmal gelöscht, lässt sie sich kaum wiederherstellen.
+E 你 [一旦] 忘 了{le} 密码 ， 就 不 能 登录 了{le} 。 | Wenn du einmal das Passwort vergisst, kannst du dich nicht mehr einloggen.
+E 用户 只要 输入 手机 号 ， [便] 可以 登录 这个 平台 。 | Die Nutzer brauchen nur ihre Handynummer einzugeben und können sich dann auf der Plattform einloggen.
+X 便 | 虽然 但是 所以 吗
+
+D Hilfe, der Computer streikt
+A: 你 能 帮 我 看看 电脑 吗 ？ 我 登录 不 了{liǎo} 。 | Kannst du mal nach meinem Computer sehen? Ich kann mich nicht einloggen.
+B: 网络 有 没有 问题 ？ | Gibt es ein Problem mit dem Netzwerk?
+A: 网络 很 好 。 我 输入 密码 以后 ， 屏幕 上 什么 都 没有 。 | Das Netz ist gut. Nachdem ich das Passwort eingegeben habe, ist auf dem Bildschirm nichts zu sehen.
+B: 可能 是 系统 有 问题 。 你 的 文件 保存 了{le} 吗 ？ | Vielleicht stimmt etwas mit dem System nicht. Hast du deine Dateien gespeichert?
+A: 还 没有 呢 ！ | Noch nicht!
+B: 那 先 别 关 电脑 。 一旦 关 了{le} ， 文件 就 可能 没有 了{le} 。 | Dann schalte den Computer erst mal nicht aus. Wenn du ihn ausschaltest, sind die Dateien vielleicht weg.
+A: 好 ， 那 我 先 给 电脑 充电 。 | Gut, dann lade ich den Computer erst mal auf.
+Q Welches Problem hat A? | Er kann sich nicht einloggen. | Die Tastatur ist kaputt. | Er hat sein Handy verloren.
+Q Warum soll A den Computer nicht ausschalten? | Die Dateien könnten verloren gehen. | Der Akku ist voll. | Das Netz ist zu langsam.
+
+# Lektion 6
+S 智能 | 现在 很 多 家电 都 很 智能 。 | Heute sind viele Haushaltsgeräte sehr smart.
+S 机器 | 这 台 机器 是 做 什么 用 的 ？ | Wozu dient diese Maschine?
+S 产品 | 这个 公司 的 产品 质量 很 好 。 | Die Produkte dieser Firma haben eine sehr gute Qualität.
+S 高科技 | 他 在 一 家 高科技 公司 工作 。 | Er arbeitet bei einem Hightech-Unternehmen.
+S 更新 | 你 的 软件 该 更新 了{le} 。 | Du solltest deine Software mal aktualisieren.
+
+# Lektion 7
+S 机器人 | 这 家 餐厅 用 机器人 送 菜 。 | In diesem Restaurant bringen Roboter das Essen.
+S 升级 | 系统 升级 以后 ， 手机 快 多 了{le} 。 | Seit dem System-Upgrade ist das Handy viel schneller.
+S 新型 | 这 是 一 种 新型 电池 。 | Das ist eine neuartige Batterie.
+S 研发 | 他们 公司 正在 研发 一 种 新 产品 。 | Ihre Firma entwickelt gerade ein neues Produkt.
+S 创新 | 一 个 公司 要 发展 ， 就 要 不断 创新 。 | Wenn eine Firma wachsen will, muss sie ständig innovativ sein.
+
+# Lektion 8
+S 先进 | 这 家 医院 的 设备 很 先进 。 | Die Ausstattung dieses Krankenhauses ist sehr fortschrittlich.
+S 开发 | 这个 软件 是 几 个 大学生 开发 的 。 | Diese Software wurde von einigen Studenten entwickelt.
+S 全新 | 这 是 一 个 全新 的 系统 。 | Das ist ein brandneues System.
+S 搜索 | 你 在 网上 搜索 一下 就 知道 了{le} 。 | Such einfach kurz im Internet, dann weißt du es.
+S 电子版 | 这 本 书 有 电子版 吗 ？ | Gibt es dieses Buch auch als elektronische Ausgabe?
+
+# Lektion 9
+S 二维码 | 请 扫 一下 这个 二维码 。 | Bitte scanne diesen QR-Code.
+S 应用 | 这 种 技术 在 生活 中 的 应用 很 多 。 | Diese Technik wird im Alltag vielfach angewendet.
+S 设计 | 这个 网页 设计 得 很 好看 。 | Diese Webseite ist sehr schön gestaltet.
+S 自动 | 这个 门 会 自动 打开 。 | Diese Tür öffnet sich automatisch.
+S 模式 | 开会 的 时候 ， 请 把 手机 调{tiáo} 到 会议 模式 。 | Bitte stellt eure Handys während der Besprechung in den Besprechungsmodus.
+
+# Lektion 10
+S 采用 | 这 种 新型 电池 采用 了{le} 最 先进 的 技术 。 | Diese neuartige Batterie nutzt die modernste Technik.
+S 随后 | 他 先 关 了{le} 电脑 ， 随后 离开 了{le} 办公室 。 | Er schaltete zuerst den Computer aus und verließ gleich danach das Büro.
+S 类型 | 你 喜欢 哪 种 类型 的 手机 ？ | Welche Art von Handy magst du?
+S 音量 | 请 把 电视 的 音量 调{tiáo} 低 一点儿 。 | Bitte stell den Fernseher etwas leiser.
+S 录音 | 上课 的 时候 ， 我 可以 录音 吗 ？ | Darf ich während des Unterrichts eine Tonaufnahme machen?
+
+G 2 | Ganz wie du willst: 说什么就是什么, 好是它坏也是它
+rule: Wiederhole nach 什么 dasselbe Muster: 你说什么就是什么 heißt „Was du sagst, gilt“. X是它，Y也是它 heißt: ob X oder Y, es ist eben dieses eine, man nimmt es hin.
+pattern: [TÄTIGKEITSWORT] + 什么 + （就） + 是 + 什么  /  [X] + 是它，[Y] + 也是它
+trap: 什么 ist hier keine Frage, sondern bedeutet „was auch immer“. Am Ende steht deshalb kein Fragezeichen.
+more: Vor 什么 können verschiedene Tätigkeitswörter stehen: 给什么是什么 (man nimmt, was man bekommt), 买什么是什么. Der Ton ist umgangssprachlich und klingt nach Nachgeben. X und Y sind meist Gegensätze wie 好 und 坏.
+E 好 ， 你 说 什么 就是 [什么] 。 | Gut, ganz wie du meinst.
+E 我 不 会 选 ， 你 买 什么 就是 [什么] 吧 。 | Ich kenne mich beim Auswählen nicht aus, was du kaufst, nehmen wir.
+E 公司 给 什么 是 [什么] ， 我 不 能 自己 选 电脑 。 | Ich nehme, was die Firma mir gibt; meinen Computer kann ich nicht selbst aussuchen.
+E 好 是 [它] ， 坏 也 是 [它] ， 我们 只{zhǐ} 有 这 一 台 电脑 。 | Ob gut oder schlecht, wir haben eben nur diesen einen Computer.
+E 快 是 [它] ， 慢 也 是 [它] ， 这里 只{zhǐ} 有 这 一 个 网络 。 | Ob schnell oder langsam, hier gibt es nun mal nur dieses eine Netz.
+X 什么 | 怎么 吗 呢 吧
+
+D Welches Handy soll es sein?
+A: 我 的 手机 太 老 了{le} ， 系统 也 不 能 更新 了{le} 。 | Mein Handy ist zu alt, auch das System lässt sich nicht mehr aktualisieren.
+B: 那 换 一 个 吧 。 你 喜欢 哪 种 类型 的 ？ | Dann hol dir ein neues. Welche Art magst du?
+A: 我 不 太 懂 ， 你 说 什么 就是 什么 。 | Ich kenne mich nicht aus, ich mache es so, wie du sagst.
+B: 这个 不错 ， 是 新型 产品 ， 采用 了{le} 很 先进 的 技术 。 | Das hier ist gut, ein neuartiges Produkt mit sehr moderner Technik.
+A: 它 有 什么 功能 ？ | Welche Funktionen hat es?
+B: 可以 自动 保存 照片 ， 录音 的 效果 也 很 好 。 | Es kann Fotos automatisch speichern, und auch die Tonaufnahmen sind sehr gut.
+A: 声音 呢 ？ 我 常常 听 不 清楚 。 | Und der Ton? Ich höre oft nicht deutlich.
+B: 放心 吧 ， 音量 可以 调{tiáo} 得 很 大 。 | Keine Sorge, die Lautstärke lässt sich sehr hoch stellen.
+Q Warum braucht A ein neues Handy? | Das alte System lässt sich nicht mehr aktualisieren. | Das alte Handy wurde gestohlen. | A hat ein Handy gewonnen.
+Q Was kann das empfohlene Handy? | Fotos automatisch speichern | Wäsche waschen | ohne Strom funktionieren
+
+# Lektion 11
+S 语音 | 妈妈 喜欢 给 我 发 语音 。 | Mama schickt mir gern Sprachnachrichten.
+S 显示 | 手机 上 显示 密码 错误 。 | Das Handy zeigt an, dass das Passwort falsch ist.
+S 移动 | 你 移动 一下 鼠标 ， 屏幕 就 亮 了{le} 。 | Beweg mal die Maus, dann wird der Bildschirm wieder hell.
+S 便 | 天 一 亮 ， 他 便{biàn} 起床 了{le} 。 | Sobald es hell wurde, stand er auf.
+S 一旦 | 手机 一旦 丢 了{le} ， 就 很 麻烦 。 | Geht das Handy einmal verloren, hat man großen Ärger.
+
+# Lektion 12
+S 录 | 我 把 老师 的 话 录 下来 了{le} 。 | Ich habe aufgenommen, was die Lehrerin gesagt hat.
+S 连接 | 我 的 电脑 连接 不 上 网络 。 | Mein Computer kann keine Verbindung zum Netz herstellen.
+S 退出 | 用 完 以后 ， 别 忘 了{le} 退出 账号 。 | Vergiss nicht, dich nach der Benutzung abzumelden.
+S 接收 | 这里 没有 信号 ， 手机 接收 不 到 短信 。 | Hier gibt es keinen Empfang, das Handy kann keine SMS empfangen.
+
+# Lektion 13
+S 媒体 | 很 多 媒体 都 报道 了{le} 这 件 事 。 | Viele Medien haben darüber berichtet.
+S 传递 | 互联网 让 信息 传递 得 更 快 了{le} 。 | Durch das Internet werden Informationen schneller übermittelt.
+S 开通 | 你 开通 网上 支付 了{le} 吗 ？ | Hast du schon das Online-Bezahlen freigeschaltet?
+S 超级 | 这个 游戏 超级 好玩儿 。 | Dieses Spiel macht superviel Spaß.
+
+# Lektion 14
+S 人工 | 现在 人工 智能 发展 得 非常 快 。 | Die künstliche Intelligenz entwickelt sich heute rasant.
+S 适用 | 这个 软件 适用 于 各种 手机 。 | Diese Software eignet sich für alle möglichen Handys.
+S 超 | 这个 新 应用 超 好 用 。 | Diese neue App ist super praktisch.
+S 共享 | 我们 可以 在 网上 共享 这些 文件 。 | Wir können diese Dateien online miteinander teilen.
+
+D Eine neue App erklären
+A: 你 在 用 什么 应用 ？ | Welche App benutzt du da?
+B: 一 个 学 汉语 的 应用 ， 超级 好 用 。 | Eine App zum Chinesischlernen, die ist super praktisch.
+A: 怎么 用 呢 ？ 你 教 教 我 吧 。 | Wie benutzt man sie? Zeig es mir doch.
+B: 先 扫 这个 二维码 ， 然后 输入 手机 号 登录 。 | Scanne zuerst diesen QR-Code, dann gib deine Handynummer ein und logg dich ein.
+A: 屏幕 上 显示 “ 连接 网络 ” 。 | Auf dem Bildschirm steht „Mit dem Netz verbinden“.
+B: 你 把 网络 打开 。 好 了{le} ， 现在 可以 录 语音 了{le} 。 | Schalte das Netz ein. So, jetzt kannst du Sprachaufnahmen machen.
+A: 我 录 的 语音 ， 别人 能 听到 吗 ？ | Können andere meine Aufnahmen hören?
+B: 只有 你 选 了{le} 共享 ， 别人 才 能 听到 。 | Nur wenn du „Teilen“ wählst, können andere sie hören.
+Q Wozu dient die App? | zum Chinesischlernen | zum Einkaufen | zum Musikmachen
+Q Wann können andere die Aufnahmen hören? | wenn man „Teilen“ wählt | immer | nur am Wochenende

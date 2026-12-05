@@ -1,0 +1,110 @@
+# HSK 4, Kapitel 15: Natur, Wetter und Klima
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 自然 | 这里 的 自然 环境 很 好 。 | Die natürliche Umwelt hier ist sehr schön.
+S 气温 | 今天 的 气温 比 昨天 高 。 | Die Temperatur ist heute höher als gestern.
+S 不如 | 今天 的 天气 不如 昨天 好 。 | Das Wetter ist heute nicht so gut wie gestern.
+S 云 | 今天 天上 一 片 云 也 没有 。 | Heute ist keine einzige Wolke am Himmel.
+S 当#1135 | 当{dāng} 我 起床 的 时候 ， 外面 还 在 下雨 。 | Als ich aufstand, regnete es draußen noch.
+
+# Lektion 2
+S 温度 | 房间 里 的 温度 很 合适 。 | Die Temperatur im Zimmer ist genau richtig.
+S 阳光 | 今天 阳光 很 好 ， 我们 去 公园 吧 。 | Heute scheint die Sonne so schön, lass uns in den Park gehen.
+S 随着 | 随着 天气 变 暖和 ， 公园 里 的 人 多 了{le} 。 | Mit dem wärmeren Wetter sind mehr Leute im Park.
+S 空气 | 山 上 的 空气 很 新鲜 。 | Die Luft auf dem Berg ist sehr frisch.
+S 棵 | 我 家 门口 有 一 棵 大 树 。 | Vor unserer Haustür steht ein großer Baum.
+
+# Lektion 3
+S 相比 | 和 昨天 相比 ， 今天 凉快 多 了{le} 。 | Im Vergleich zu gestern ist es heute viel kühler.
+S 干#1220 | 北方 的 冬天 很 干{gān} 。 | Der Winter im Norden ist sehr trocken.
+S 森林 | 森林 里 有 很 多 动物 。 | Im Wald gibt es viele Tiere.
+S 降 | 晚上 气温 降 了{le} 很 多 。 | Am Abend ist die Temperatur stark gesunken.
+S 大自然 | 我们 一家人 都 很 喜爱 大自然 。 | Unsere ganze Familie liebt die Natur.
+
+G 1 | Vergleichen mit 不如 und 跟……相比
+rule: A 不如 B heißt: A ist nicht so gut wie B. Ein Eigenschaftswort danach sagt, worin. Mit 跟 B 相比 nennst du zuerst, womit du vergleichst, und danach, wie A ist.
+pattern: [A] + 不如 + [B] + ([WIE])  /  跟 + [B] + 相比 ， [A] + [WIE]
+trap: Bei 不如 steht kein 不 und kein 比 mehr dazu. Das Eigenschaftswort kommt ganz ans Ende, nicht vor B.
+more: Nach 不如 steht meist etwas Positives wie 好, 高, 快 oder 暖和. Im Satz mit 相比 sagst du oft, wie groß der Unterschied ist: 多了 oder 得多 heißt „viel“, zum Beispiel 高多了 „viel höher“.
+E 我 [不如] 你 。 | Ich bin nicht so gut wie du.
+E 今天 [不如] 昨天 暖和 。 | Heute ist es nicht so warm wie gestern.
+E 坐 汽车 [不如] 坐 高铁 快 。 | Mit dem Auto ist man nicht so schnell wie mit dem Schnellzug.
+E [跟] 昨天 [相比] ， 今天 的 气温 高 多 了{le} 。 | Im Vergleich zu gestern ist die Temperatur heute viel höher.
+E [跟] 城市 [相比] ， 山 上 的 空气 新鲜 得{de} 多 。 | Im Vergleich zur Stadt ist die Luft auf dem Berg viel frischer.
+X 不如 | 很 把 被 吗
+
+# Lektion 4
+S 寒冷 | 这里 的 冬天 十分 寒冷 。 | Der Winter hier ist äußerst kalt.
+S 叶子 | 秋天 到 了{le} ， 很 多 叶子 变成 了{le} 黄色 。 | Der Herbst ist da, viele Blätter sind gelb geworden.
+S 种#1959 | 爷爷 在 院子 里 种{zhòng} 了{le} 几 棵 树 。 | Opa hat im Hof ein paar Bäume gepflanzt.
+S 自 | 自 今天 起 ， 我 每天 早上 去 公园 散步 。 | Ab heute gehe ich jeden Morgen im Park spazieren.
+S 摄氏度 | 今天 最 高 气温 是 二十五 摄氏度 。 | Die Höchsttemperatur liegt heute bei 25 Grad Celsius.
+
+# Lektion 5
+S 植物 | 我 在 房间 里 养 了{le} 很 多 植物 。 | Ich habe viele Pflanzen in meinem Zimmer.
+S 零下 | 昨天 晚上 的 气温 是 零下 十 摄氏度 。 | Gestern Abend waren es minus zehn Grad.
+S 海洋 | 海洋 里 有 很 多 种{zhǒng} 动物 。 | Im Ozean gibt es viele Arten von Tieren.
+S 下降 | 最近 几 天 气温 下降 得{de} 很 快 。 | In den letzten Tagen ist die Temperatur schnell gesunken.
+S 高温 | 高温 天气 要 多 喝 水 。 | Bei Hitze sollte man viel Wasser trinken.
+
+D Wochenende in der Natur
+A: 王明 ， 这个 周末 我们 去 爬 山 ， 怎么样 ？ | Wang Ming, wie wäre es, wenn wir am Wochenende wandern gehen?
+B: 好 啊{a} ！ 不过 最近 气温 下降 得{de} 很 快 ， 山 上 会 不会 很 冷 ？ | Gern! Aber die Temperatur ist zuletzt schnell gesunken. Ist es oben auf dem Berg nicht sehr kalt?
+A: 我 查 了{le} 一下 ， 星期六 有 十五 摄氏度 。 | Ich habe nachgesehen, am Samstag sind es 15 Grad.
+B: 那 很 舒服 。 山 上 的 自然 风景 怎么样 ？ | Das ist ja angenehm. Wie ist die Landschaft dort oben?
+A: 非常 漂亮 。 现在 很 多 叶子 变成 了{le} 黄色 和 红色 。 | Wunderschön. Jetzt sind viele Blätter gelb und rot geworden.
+B: 太 好 了{le} ！ 山 上 的 空气 也 一定 很 新鲜 。 | Toll! Die Luft dort ist bestimmt auch sehr frisch.
+A: 对 ， 在 家 里 看 电视 不如 出去 走走 。 | Genau, rausgehen ist besser, als zu Hause fernzusehen.
+Q Was wollen die beiden am Wochenende machen? | auf einen Berg steigen | ans Meer fahren | zu Hause fernsehen
+Q Wie warm soll es am Samstag sein? | 15 Grad | 5 Grad | 25 Grad
+Q Was ist gerade mit vielen Blättern los? | Sie sind gelb und rot geworden. | Sie sind alle schon abgefallen. | Sie sind noch ganz grün.
+
+# Lektion 6
+S 鲜花 | 春天 的 公园 里 到处 都 是 鲜花 。 | Im Frühling ist der Park überall voller Blumen.
+S 地球 | 我们 只有 一 个 地球 。 | Wir haben nur eine Erde.
+S 高于 | 今年 夏天 的 气温 高于 去年 。 | Die Temperaturen sind diesen Sommer höher als letztes Jahr.
+S 低温 | 这 种{zhǒng} 植物 很 怕 低温 。 | Diese Pflanzenart verträgt Kälte sehr schlecht.
+S 树林 | 爷爷 每天 早上 在 树林 里 散步 。 | Opa geht jeden Morgen in dem Wäldchen spazieren.
+
+G 2 | Wann und von wo: 随着、当、自、由、等
+rule: Diese Wörter leiten Zeit oder Ort ein. 当……的时候: als/wenn. 等……: sobald, erst wenn. 随着: im Zuge von. 自 und 由: von … an, von … aus. Der Teil steht vor der Haupthandlung.
+pattern: 当 + [WAS PASSIERT] + 的时候 / 等 + [WAS] + 了 / 随着 + [VERÄNDERUNG] / 自 + [ZEIT] + 起 / 由 + [ORT] + 出发
+trap: Im Deutschen darf der Zeitteil auch hinten stehen („Ich ging, als es regnete“). Im Chinesischen steht er vor dem, was dann passiert.
+more: 自 und 由 klingen eher schriftlich, man liest sie oft auf Schildern und in Ansagen. Im Alltag sagt man meist 从. 当 braucht fast immer 的时候 am Ende des Zeitteils.
+E [等] 天气 好 了{le} ， 我们 去 爬 山 。 | Sobald das Wetter gut ist, gehen wir wandern.
+E [当{dāng}] 我 到 家 的 时候 ， 孩子 已经 睡觉 了{le} 。 | Als ich nach Hause kam, schlief das Kind schon.
+E [自] 明天 起 ， 公园 早上 六 点 开门 。 | Ab morgen öffnet der Park um sechs Uhr früh.
+E 我们 [由] 学校 门口 出发 。 | Wir starten vom Schultor aus.
+E [随着] 气温 下降 ， 叶子 的 颜色 也 变 了{le} 。 | Mit den sinkenden Temperaturen ändert sich auch die Farbe der Blätter.
+X 当 | 很 吗 呢 的
+
+# Lektion 7
+S 土 | 你 的 鞋 上 都 是 土 。 | Deine Schuhe sind voller Erde.
+S 老虎 | 我 儿子 最 喜欢 去 动物园 看 老虎 。 | Mein Sohn geht am liebsten in den Zoo, um die Tiger zu sehen.
+S 低于 | 今天 的 气温 低于 十 摄氏度 。 | Heute liegt die Temperatur unter zehn Grad.
+S 降温 | 明天 要 降温 了{le} ， 多 穿 点儿 衣服 。 | Morgen kühlt es ab, zieh dich wärmer an.
+
+# Lektion 8
+S 低 | 冬天 这里 的 气温 很 低 。 | Im Winter sind die Temperaturen hier sehr niedrig.
+S 熊 | 很 多 熊 冬天 一直 在 睡觉 。 | Viele Bären schlafen den ganzen Winter durch.
+S 吹 | 风 吹 在 脸 上 很 舒服 。 | Es ist angenehm, wenn der Wind ins Gesicht weht.
+S 落#1493 | 秋天 到 了{le} ， 树 上 的 叶子 都 落{luò} 了{le} 。 | Der Herbst ist da, alle Blätter sind von den Bäumen gefallen.
+
+# Lektion 9
+S 火 | 天气 很 干{gān} ， 在 森林 里 不 能 用 火 。 | Es ist sehr trocken, im Wald darf man kein Feuer machen.
+S 出现 | 雨 停 了{le} ， 太阳 又 出现 了{le} 。 | Der Regen hat aufgehört, die Sonne ist wieder da.
+S 着火 | 天气 太 干{gān} 的 时候 ， 森林 容易 着火 。 | Wenn es zu trocken ist, fängt der Wald leicht Feuer.
+S 亮 | 今天 晚上 的 月亮 很 亮 。 | Der Mond ist heute Abend sehr hell.
+
+D Besuch im Zoo
+A: 安娜 ， 明天 要 降温 了{le} ， 我们 还 去 动物园 吗 ？ | Anna, morgen kühlt es ab. Gehen wir trotzdem in den Zoo?
+B: 去 啊{a} ！ 气温 低 一点儿 ， 老虎 和 熊 更 喜欢 出来 活动 。 | Klar! Wenn es etwas kühler ist, sind Tiger und Bären lieber draußen unterwegs.
+A: 真的 吗 ？ 我 还 没 见 过{guo} 熊 呢 。 | Wirklich? Ich habe noch nie einen Bären gesehen.
+B: 那 你 一定 要 去 看看 。 | Dann musst du sie dir unbedingt ansehen.
+A: 可是 明天 风 很 大 ， 吹 在 脸 上 会 很 冷 。 | Aber morgen ist es sehr windig, das wird im Gesicht ganz schön kalt.
+B: 看 ， 天气 网站 说 下午 太阳 会 出现 。 | Schau, laut der Wetterseite kommt am Nachmittag die Sonne heraus.
+A: 好 ， 那 我们 下午 去 吧 。 | Gut, dann gehen wir am Nachmittag.
+Q Wohin wollen die beiden? | in den Zoo | in den Wald | ans Meer
+Q Was hat A noch nie gesehen? | einen Bären | einen Tiger | den Ozean
+Q Wann gehen sie los? | am Nachmittag | am Morgen | am Abend

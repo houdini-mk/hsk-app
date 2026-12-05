@@ -1,0 +1,140 @@
+N 王{Wáng} 李{Lǐ}
+S 社区 | 我们 社区 很 安静 。 | Unser Wohnviertel ist sehr ruhig.
+S 居民 | 这里 的 居民 都 很 友好 。 | Die Einwohner hier sind alle sehr freundlich.
+S 公寓 | 我 在 学校 附近 租 了 一 个 公寓 。 | Ich habe in der Nähe der Schule ein Apartment gemietet.
+S 房屋 | 这些 房屋 已经 很 旧 了 。 | Diese Häuser sind schon sehr alt.
+S 租金 | 这个 公寓 的 租金 不 太 高 。 | Die Miete für dieses Apartment ist nicht besonders hoch.
+S 居住 | 他们 一 家 在 这个 社区 居住 了 十 年 。 | Die Familie hat zehn Jahre in diesem Viertel gewohnt.
+S 住房 | 他们 的 住房 条件 比 以前 好 多 了 。 | Ihre Wohnverhältnisse sind viel besser als früher.
+S 物业 | 电梯 坏 了 ，快 给 物业 打 电话 吧 。 | Der Aufzug ist kaputt, ruf schnell die Hausverwaltung an.
+S 装修 | 楼 上 的 邻居 正在 装修 房子 。 | Die Nachbarn von oben renovieren gerade ihre Wohnung.
+S 维修 | 电梯 正在 维修 ，请 大家 走 楼梯 。 | Der Aufzug wird gerade repariert, bitte nehmt alle die Treppe.
+S 中介 | 我们 是 通过 中介 找 到 这个 公寓 的 。 | Wir haben dieses Apartment über einen Makler gefunden.
+S 安装 | 师傅 下午 来 安装 空调 。 | Der Handwerker kommt am Nachmittag, um die Klimaanlage zu installieren.
+S 更换 | 物业 今天 要 更换 楼 里 的 灯 。 | Die Hausverwaltung will heute die Lampen im Haus austauschen.
+S 设施 | 这个 社区 的 运动 设施 很 多 。 | In diesem Viertel gibt es viele Sporteinrichtungen.
+S 便利 | 住 在 地铁站 附近 ，交通 很 便利 。 | Wenn man nahe der U-Bahn-Station wohnt, ist die Verkehrsanbindung sehr praktisch.
+S 广场 | 晚上 很 多 老人 在 广场 上 跳舞 。 | Abends tanzen viele ältere Leute auf dem Platz.
+S 市民 | 周末 很 多 市民 来 公园 散步 。 | Am Wochenende kommen viele Stadtbewohner zum Spazierengehen in den Park.
+S 舒适 | 新 公寓 又 干净 又 舒适 。 | Das neue Apartment ist sauber und gemütlich.
+S 固定 | 每 个 车主 都 有 固定 的 车位 。 | Jeder Autobesitzer hat einen festen Stellplatz.
+S 保安 | 门口 的 保安 认识 这里 的 每 一 个 居民 。 | Der Wachmann am Eingang kennt jeden einzelnen Bewohner hier.
+
+G 1 | Die Nachsilbe 头
+rule: Hänge 头 an Ortswörter wie 里, 外, 前, 上, um „drinnen“, „draußen“ oder „vorne“ zu sagen. Auch manche Dingwörter enden auf 头, zum Beispiel 石头 (Stein). Sprich 头 hier leicht und ohne Ton.
+pattern: [里 / 外 / 前 / 后 / 上 / 下] + 头 ； [石 / 木] + 头
+trap: 头 allein heißt „Kopf“. Als Endung hat es diese Bedeutung nicht: 里头 ist nicht „Innenkopf“, sondern einfach „drinnen“.
+more: 里头, 外头 und die anderen bedeuten dasselbe wie 里面, 外面 oder 里边, 外边. Die Formen mit 头 klingen etwas mehr nach gesprochener Alltagssprache. 木头 heißt „Holz“.
+E 地{dì} 上 有 一 块 [石头] 。 | Auf dem Boden liegt ein Stein.
+E [外头] 很 冷 ，快 进来 吧 。 | Draußen ist es kalt, komm schnell rein.
+E 你 的 钥匙 在 包 [里头] 。 | Dein Schlüssel ist in der Tasche.
+E 保安 就 在 [前头] ，你 去 问 问 他 吧 。 | Der Wachmann ist gleich da vorne, frag ihn doch.
+E 这个 房子 [外头] 看 起来 很 旧 ，[里头] 却 很 舒适 。 | Von außen sieht dieses Haus alt aus, drinnen ist es aber sehr gemütlich.
+X 里头 | 石头 时候 以后 已经
+
+S 设置 | 手机 密码 你 设置 好 了 吗 ？ | Hast du das Passwort für dein Handy schon eingerichtet?
+S 派出所 | 派出所 离 我们 社区 很 近 。 | Die Polizeiwache ist ganz nah an unserem Viertel.
+S 报警 | 发现 自行车 不见 了 ，他 马上 报警 了 。 | Als er merkte, dass sein Fahrrad weg war, rief er sofort die Polizei.
+S 安 | 你 不 回 个 电话 ，我 心里 不 安 。 | Wenn du nicht zurückrufst, habe ich keine Ruhe.
+S 热心 | 王 阿姨 很 热心 ，常常 帮助 邻居 。 | Tante Wang ist sehr hilfsbereit und hilft oft den Nachbarn.
+
+D Eine neue Wohnung
+A: 听说 你 搬家 了 ，新 公寓 怎么样 ？ | Ich habe gehört, du bist umgezogen. Wie ist das neue Apartment?
+B: 很 舒适 ，租金 也 不 高 。 | Sehr gemütlich, und die Miete ist auch nicht hoch.
+A: 社区 里 的 设施 多 吗 ？ | Gibt es im Viertel viele Einrichtungen?
+B: 很 多 ，门口 还 有 一 个 广场 ，买 东西 也 很 便利 。 | Ja, viele. Vor dem Tor ist auch ein Platz, und einkaufen kann man sehr bequem.
+A: 安全 吗 ？ | Ist es sicher?
+B: 很 安全 ，有 保安 ，派出所 也 在 附近 。 | Sehr sicher. Es gibt einen Wachdienst, und die Polizeiwache ist auch in der Nähe.
+Q Wie ist die Miete des neuen Apartments? | nicht hoch | sehr hoch | kostenlos
+Q Was befindet sich vor dem Tor? | ein Platz | eine Schule | ein Bahnhof
+
+S 志愿者 | 周末 他 在 社区 当 志愿者 。 | Am Wochenende hilft er als Freiwilliger im Viertel.
+S 平安 | 祝 你 一路 平安 ！ | Ich wünsche dir eine gute und sichere Reise!
+S 捐 | 我 把 不 穿 的 衣服 捐 给 了 需要 的 人 。 | Ich habe die Kleidung, die ich nicht mehr trage, an Bedürftige gespendet.
+S 义务 | 保护 环境 是 每 个 人 的 义务 。 | Die Umwelt zu schützen ist die Pflicht jedes Menschen.
+S 组织 | 社区 组织 大家 打扫 公园 。 | Die Gemeinde organisiert, dass alle gemeinsam den Park sauber machen.
+S 发起 | 几 位 居民 发起 了 一 个 爱心 活动 。 | Einige Bewohner haben eine Hilfsaktion ins Leben gerufen.
+S 参与 | 欢迎 大家 参与 这 次 活动 。 | Alle sind herzlich eingeladen, bei dieser Aktion mitzumachen.
+S 配合 | 维修 的 时候 ，请 大家 配合 一下 。 | Bitte unterstützt uns alle während der Reparaturarbeiten.
+S 互动 | 老师 在 课堂 上 常常 和 学生 互动 。 | Die Lehrerin bezieht die Schüler im Unterricht oft aktiv ein.
+S 公布 | 比赛 结果 明天 公布 。 | Das Ergebnis des Wettbewerbs wird morgen bekannt gegeben.
+
+G 2 | Das braucht es nicht: 用不着
+rule: Setze 用不着 vor ein Verb, um „nicht nötig“ oder „du brauchst nicht“ zu sagen. Bei Dingen heißt es „etwas nicht brauchen“. Das Gegenteil ist 用得着: „brauchen können“.
+pattern: [WER] + 用不着 + [TUN] ； [DING] + [WER] + 用不着 / 用得着
+trap: Sag nicht Wort für Wort 不需要用 für „du brauchst dich nicht zu sorgen“. Einfach 用不着担心.
+more: 用不着 klingt umgangssprachlich und manchmal etwas direkt. 得 und 不 in der Mitte zeigen, ob etwas „geht“ oder „nicht geht“. 着 spricht man hier zháo.
+E 你 [用不着] 担心 。 | Du brauchst dir keine Sorgen zu machen.
+E 今天 不 冷 ，[用不着] 穿 毛衣 。 | Heute ist es nicht kalt, man braucht keinen Pullover.
+E 这 件 事 很 小 ，[用不着] 报警 。 | Die Sache ist ganz klein, da muss man nicht die Polizei rufen.
+E 这些 旧 书 我 [用不着] 了 ，可以 捐 给 别人 。 | Diese alten Bücher brauche ich nicht mehr, ich kann sie spenden.
+E 这个 盒子 你 先 留 着 吧 ，以后 也许 [用得着] 。 | Behalte die Schachtel erst mal, vielleicht kannst du sie später brauchen.
+X 用不着 | 对不起 了不起 差不多
+
+S 宣传 | 志愿者 正在 宣传 环保 知识 。 | Die Freiwilligen informieren gerade über Umweltschutz.
+S 一致 | 大家 的 意见 完全 一致 。 | Alle sind völlig einer Meinung.
+S 吵 | 他们 太 吵 了 ，我 睡 不 着{zháo} 。 | Sie sind zu laut, ich kann nicht einschlafen.
+S 闹 | 孩子 们 在 外面 又 喊 又 闹 。 | Die Kinder schreien und toben draußen.
+S 骂 | 有 话 好好 说 ，别 骂 人 。 | Rede in Ruhe darüber und beschimpf niemanden.
+S 发布 | 物业 在 网上 发布 了 一 个 通知 。 | Die Hausverwaltung hat online eine Mitteilung veröffentlicht.
+S 劝 | 两 个 邻居 吵 起来 了 ，大家 都 去 劝 他们 。 | Zwei Nachbarn fingen an zu streiten, und alle versuchten, sie zu beschwichtigen.
+S 动手 | 大家 一起 动手 ，很 快 就 打扫 干净 了 。 | Alle packten mit an, und schnell war alles sauber.
+S 场所 | 在 公共 场所 请 不要 大声 说话 。 | Bitte sprich an öffentlichen Orten nicht laut.
+S 范围 | 这 家 店 的 配送 范围 是 三 公里 以内 。 | Der Lieferbereich dieses Ladens liegt innerhalb von drei Kilometern.
+S 区域 | 这个 区域 禁止 停车 。 | In diesem Bereich ist Parken verboten.
+S 四周 | 公寓 四周 都 是 树 。 | Rings um das Wohnhaus stehen Bäume.
+S 墙 | 墙 上 挂 着 一 幅 画儿 。 | An der Wand hängt ein Bild.
+S 台阶 | 小心 台阶 ！ | Vorsicht, Stufe!
+S 地面 | 下雨 了 ，地面 很 滑 。 | Es hat geregnet, der Boden ist sehr rutschig.
+
+D Lärm im Haus
+A: 昨天 晚上 楼 下 为什么 那么 吵 ？ | Warum war es gestern Abend unten so laut?
+B: 两 个 邻居 为了 车位 吵 起来 了 。 | Zwei Nachbarn haben sich wegen eines Stellplatzes gestritten.
+A: 他们 动手 了 吗 ？ | Sind sie handgreiflich geworden?
+B: 没有 ，就是 骂 了 几 句 。保安 和 王 阿姨 一直 在 劝 他们 。 | Nein, sie haben nur ein bisschen geschimpft. Der Wachmann und Tante Wang haben die ganze Zeit auf sie eingeredet.
+A: 后来 呢 ？ | Und dann?
+B: 物业 今天 发布 了 通知 ，每 个 车 都 有 固定 的 车位 。 | Die Hausverwaltung hat heute mitgeteilt, dass jedes Auto einen festen Stellplatz hat.
+A: 太 好 了 ，大家 配合 一下 就 没 问题 了 。 | Sehr gut. Wenn alle mitmachen, gibt es kein Problem mehr.
+Q Worum ging der Streit? | um einen Stellplatz | um laute Musik | um die Miete
+Q Wurden die Nachbarn handgreiflich? | nein, sie haben nur geschimpft | ja, beide | nur einer von ihnen
+
+S 洞 | 墙 上 有 一 个 小 洞 。 | In der Wand ist ein kleines Loch.
+S 漏 | 这个 桶 有 个 洞 ，一直 漏 水 。 | Der Eimer hat ein Loch und verliert ständig Wasser.
+S 里头 | 盒子 里头 是 什么 ？ | Was ist in der Schachtel drin?
+S 处#2182 | 这 面 墙 有 好 几 处{chù} 都 破 了 。 | Diese Wand ist an mehreren Stellen beschädigt.
+S 某 | 每 个 人 在 某 个 方面 都 有 优点 。 | Jeder Mensch hat in irgendeinem Bereich Stärken.
+
+G 3 | Gesagt, getan: 说走就走
+rule: Setze dasselbe Verb zweimal ein: 说 + Verb + 就 + Verb. So sagst du, dass etwas ganz plötzlich oder sofort passiert, ohne lange Vorbereitung.
+pattern: [WER] + 说 + [TUN] + 就 + [TUN]
+trap: 说 heißt hier nicht wirklich, dass jemand etwas sagt. Auch das Wetter kann 说下雨就下雨: Es regnet ganz plötzlich.
+more: Die Wendung 说走就走的旅行 ist sehr bekannt: eine spontane Reise, bei der man einfach losfährt. Je nach Zusammenhang klingt die Form bewundernd („entschlossen“) oder etwas klagend („einfach so“).
+E 他 [说] 走 [就] 走 。 | Er sagt, er geht, und schon ist er weg.
+E 小 孩子 [说] 哭 [就] 哭 。 | Kleine Kinder fangen ganz plötzlich an zu weinen.
+E 夏天 常常 [说] 下雨 [就] 下雨 。 | Im Sommer regnet es oft ganz plötzlich.
+E 她 [说] 搬家 [就] 搬家 ，第 二 天 就 走 了 。 | Sie beschloss umzuziehen und tat es sofort: Am nächsten Tag war sie weg.
+E 我们 来 一 次 [说] 走 [就] 走 的 旅行 吧 ！ | Lass uns einfach mal ganz spontan verreisen!
+X 就 | 才 都 还 又
+
+S 所#3098 | 我们 社区 附近 有 一 所 小学 。 | In der Nähe unseres Viertels gibt es eine Grundschule.
+S 他人 | 帮助 他人 也 能 让 自己 快乐 。 | Anderen zu helfen kann auch einen selbst glücklich machen.
+S 个人 | 这 只是 我 个人 的 看法 。 | Das ist nur meine persönliche Meinung.
+S 各自 | 吃 完 饭 ，大家 各自 回 家 了 。 | Nach dem Essen ging jeder für sich nach Hause.
+S 单独 | 我 想 和 你 单独 谈 一 谈 。 | Ich würde gern unter vier Augen mit dir reden.
+S 个别 | 只有 个别 居民 不 同意 。 | Nur vereinzelte Bewohner sind nicht einverstanden.
+S 温暖 | 邻居 的 关心 让 我 觉得 很 温暖 。 | Die Anteilnahme der Nachbarn wärmt mir das Herz.
+S 夜间 | 夜间 开车 要 小心 。 | Beim Autofahren in der Nacht muss man vorsichtig sein.
+S 响声 | 楼 上 突然 发出 很 大 的 响声 。 | Von oben kam plötzlich ein lautes Geräusch.
+S 移 | 请 把 桌子 往 左边 移 一下 。 | Schieb den Tisch bitte etwas nach links.
+S 半夜 | 他 半夜 还 在 看 电视 。 | Er sieht mitten in der Nacht noch fern.
+S 背后 | 我们 不 应该 在 背后 说 别人 。 | Wir sollten nicht hinter dem Rücken über andere reden.
+
+D Geräusche in der Nacht
+A: 小 李 ，你 昨天 半夜 听 到 响声 了 吗 ？ | Xiao Li, hast du gestern mitten in der Nacht das Geräusch gehört?
+B: 听 到 了 ，是 我 。对不起 ！ | Ja, das war ich. Entschuldige!
+A: 你 夜间 在 做 什么 ？ | Was hast du denn nachts gemacht?
+B: 厨房 漏 水 了 ，我 一 个 人 在 移 柜子 。 | In der Küche lief Wasser aus, und ich habe allein den Schrank verschoben.
+A: 你 用不着 单独 做 ，叫 我 一 声 就 行{xíng} 了 。 | Du musst das nicht allein machen, sag mir einfach Bescheid.
+B: 谢谢 你 ！有 你 这样 的 邻居 ，真 温暖 。 | Danke! Mit so einem Nachbarn fühlt man sich richtig gut aufgehoben.
+Q Warum gab es nachts Geräusche? | B hat wegen eines Wasserschadens einen Schrank verschoben | B hat eine Feier gemacht | B hat die Wohnung gestrichen
+Q Was bietet A an? | beim nächsten Mal zu helfen | die Polizei zu rufen | die Miete zu bezahlen

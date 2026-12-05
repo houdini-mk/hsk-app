@@ -1,0 +1,136 @@
+N 王明{Wáng Míng} 安娜{Ānnà} 李华{Lǐ Huá} 张丽{Zhāng Lì}
+S 创办 | 这 家 公司 是 他 二十 年 前 创办 的 。 | Diese Firma hat er vor zwanzig Jahren gegründet.
+S 经商 | 我 爷爷 年轻 的 时候 在 南方 经商 。 | Mein Opa hat als junger Mann im Süden Handel getrieben.
+S 打造 | 我们 想 打造 一 个 年轻人 喜欢 的 品牌 。 | Wir wollen eine Marke aufbauen, die junge Leute mögen.
+S 运营 | 这个 网站 由 一 个 很 小 的 团队 运营 。 | Diese Website wird von einem sehr kleinen Team betrieben.
+S 主导 | 这个 项目 由 我们 部门 主导 。 | Dieses Projekt steht unter der Leitung unserer Abteilung.
+S 创建 | 她 和 两 个 朋友 一起 创建 了 一 家 网络 公司 。 | Sie hat zusammen mit zwei Freunden eine Internetfirma gegründet.
+S 策划 | 这次 活动 是 谁 策划 的 ？ | Wer hat diese Veranstaltung geplant?
+S 筹备 | 他们 正在 筹备 新 店 的 开业 活动 。 | Sie bereiten gerade die Eröffnungsaktion für den neuen Laden vor.
+S 合并 | 这 两 家 公司 明年 要 合并 了 。 | Diese beiden Firmen werden nächstes Jahr fusionieren.
+S 收购 | 一 家 大 公司 收购 了 我们 公司 。 | Ein großes Unternehmen hat unsere Firma übernommen.
+S 集团 | 他 在 一 家 汽车 集团 工作 。 | Er arbeitet bei einem Automobilkonzern.
+S 决策 | 这么 重要 的 决策 不 能 由 一 个 人 来 做 。 | So eine wichtige Entscheidung darf nicht von einer einzelnen Person getroffen werden.
+S 规划 | 公司 正在 规划 未来 五 年 的 发展 。 | Die Firma plant gerade ihre Entwicklung für die nächsten fünf Jahre.
+S 间接 | 油价 上涨 间接 影响 了 我们 的 成本 。 | Der Anstieg des Ölpreises hat sich indirekt auf unsere Kosten ausgewirkt.
+S 资本 | 创办 公司 需要 一定 的 资本 。 | Um eine Firma zu gründen, braucht man ein gewisses Kapital.
+S 采购 | 她 在 公司 负责 采购 办公 用品 。 | Sie ist in der Firma für den Einkauf von Büromaterial zuständig.
+S 策略 | 我们 得{děi} 调整 一下 销售 策略 。 | Wir müssen unsere Verkaufsstrategie etwas anpassen.
+S 供应 | 这 家 工厂 为 我们 供应 原料 。 | Diese Fabrik beliefert uns mit Rohstoffen.
+S 仓库 | 仓库 里 还 有 很多 货物 。 | Im Lager sind noch viele Waren.
+S 资产 | 这个 集团 的 资产 超过 十 亿 元 。 | Das Vermögen dieses Konzerns übersteigt eine Milliarde Yuan.
+S 成交 | 价格 合适 的话 ， 我们 今天 就 可以 成交 。 | Wenn der Preis passt, können wir das Geschäft noch heute abschließen.
+S 代价 | 为了 成功 ， 他 付出 了 很 大 的 代价 。 | Für den Erfolg hat er einen hohen Preis bezahlt.
+S 供给 | 山区 学校 的 午饭 由 政府 免费 供给 。 | Das Mittagessen an den Schulen in den Bergregionen wird kostenlos vom Staat bereitgestellt.
+S 分期 | 这 台 电脑 可以 分期 付款 吗 ？ | Kann man diesen Computer in Raten bezahlen?
+S 抽奖 | 今天 买 东西 满 一百 元 可以 参加 抽奖 。 | Wer heute für mindestens hundert Yuan einkauft, kann an der Verlosung teilnehmen.
+S 彩票 | 我 爸爸 有时候 买 彩票 。 | Mein Vater kauft manchmal Lotterielose.
+S 定价 | 这个 新 产品 怎么 定价 比较 合理 ？ | Wie setzt man den Preis für dieses neue Produkt am besten fest?
+S 店铺 | 这 条 街 两边 都 是 小 店铺 。 | Auf beiden Seiten dieser Straße sind kleine Läden.
+S 百货 | 市中心 新 开 了 一 家 百货 商店 。 | Im Stadtzentrum hat ein neues Kaufhaus eröffnet.
+S 中奖 | 我 买 了 这么 多 次 彩票 ， 从来 没 中奖{zhòngjiǎng} 。 | Ich habe so oft Lose gekauft und noch nie etwas gewonnen.
+
+G 1 | Bis jetzt: 到……为止
+rule: Mit 到 + Zeitpunkt + 为止 sagst du, welcher Stand bis zu diesem Zeitpunkt erreicht ist. Sehr häufig ist 到目前为止, also „bis jetzt“.
+pattern: 到 + [ZEITPUNKT] + 为止 ， + [WER] + [STAND]
+trap: Im Deutschen reicht „bis“. Im Chinesischen brauchst du meist beide Teile: 到 steht vor dem Zeitpunkt, 为止 dahinter.
+more: Statt 到 hört man in förmlichen Texten auch 到……时为止. 为止 kann auch ein Ende ankündigen: 今天就到这儿为止 heißt „Für heute machen wir hier Schluss“.
+E 到 现在 [为止] ， 一切 都 很 好 。 | Bis jetzt läuft alles gut.
+E 到 目前 [为止] ， 我们 还 没有 决定 。 | Bis jetzt haben wir uns noch nicht entschieden.
+E 到 昨天 [为止] ， 已经 有 两百 人 报名 了 。 | Bis gestern hatten sich schon zweihundert Personen angemeldet.
+E 到 上个月 [为止] ， 他们 一共 开 了 十 家 店铺 。 | Bis letzten Monat hatten sie insgesamt zehn Läden eröffnet.
+E 到 目前 [为止] ， 这 是 我们 公司 最 成功 的 一次 收购 。 | Bis jetzt ist das die erfolgreichste Übernahme unserer Firma.
+X 为止 | 开始 以后 以来 之间
+
+D Der neue Laden
+A: 听说 你 想 自己 创办 一 家 公司 ？ | Ich habe gehört, du willst selbst eine Firma gründen?
+B: 对 ， 我 打算 开 一 个 卖 茶 的 网上 店铺 。 | Ja, ich will einen Online-Laden für Tee aufmachen.
+A: 你 的 资本 够 吗 ？ | Reicht dein Kapital?
+B: 不太 够 ， 所以 电脑 和 设备 我 想 分期 付款 。 | Nicht ganz, deshalb will ich Computer und Ausstattung in Raten bezahlen.
+A: 茶叶 由 谁 供应 ？ | Wer liefert den Tee?
+B: 我 叔叔 在 南方 经商 ， 他 可以 帮 我 采购 。 | Mein Onkel treibt im Süden Handel, er kann mir beim Einkauf helfen.
+A: 太 好 了 ！ 开业 的 时候 搞 个 抽奖 活动 吧 。 | Super! Mach doch zur Eröffnung eine Verlosung.
+Q Was für einen Laden will B eröffnen? | einen Online-Laden für Tee | ein Kaufhaus im Stadtzentrum | ein Geschäft für Computer
+Q Wie will B die Ausstattung bezahlen? | in Raten | mit einem Lotteriegewinn | sofort in bar
+
+S 可行 | 你 这个 办法 听起来 很 可行 。 | Dein Vorschlag klingt sehr gut machbar.
+S 产出 | 投入 这么 多 ， 产出 却 很 少 。 | So viel Einsatz, aber nur wenig Output.
+S 工地 | 工地 上 很 危险 ， 进去 要 戴 安全帽 。 | Auf der Baustelle ist es gefährlich, beim Betreten muss man einen Helm tragen.
+S 拆除 | 那 座 旧 楼 上个月 被 拆除 了 。 | Das alte Gebäude wurde letzten Monat abgerissen.
+S 重建 | 地震 以后 ， 这个 小学 很快 就 重建 起来 了 。 | Nach dem Erdbeben wurde diese Grundschule schnell wiederaufgebaut.
+S 改造 | 他们 打算 改造 这个 旧 工厂 。 | Sie haben vor, diese alte Fabrik umzubauen.
+S 扩展 | 公司 打算 把 业务 扩展 到 欧洲 。 | Die Firma will ihr Geschäft auf Europa ausweiten.
+S 产地 | 买 茶叶 的 时候 ， 我 常常 看 产地 。 | Beim Teekauf schaue ich oft auf den Herkunftsort.
+S 减弱 | 最近 市场 的 需求 明显 减弱 了 。 | In letzter Zeit hat die Nachfrage am Markt deutlich nachgelassen.
+S 抑制 | 价格 太 高 会 抑制 消费 。 | Zu hohe Preise bremsen den Konsum.
+S 倒闭 | 我 家 附近 那 家 书店 倒闭 了 。 | Die Buchhandlung in unserer Nähe ist pleitegegangen.
+S 亏损 | 公司 去年 亏损 了 两百万 元 。 | Die Firma hat letztes Jahr zwei Millionen Yuan Verlust gemacht.
+S 基地 | 这里 是 公司 最 大 的 生产 基地 。 | Hier ist der größte Produktionsstandort der Firma.
+S 收益 | 这个 项目 的 收益 比 我们 想象 的 高 。 | Der Ertrag dieses Projekts ist höher, als wir gedacht hatten.
+S 支出 | 这个 月 的 支出 太 多 了 。 | Diesen Monat waren die Ausgaben zu hoch.
+S 破产 | 由于 经营 不 好 ， 那 家 公司 破产 了 。 | Wegen schlechter Geschäftsführung ist die Firma bankrottgegangen.
+S 赔偿 | 货物 要是 在 路上 损坏 了 ， 我们 会 赔偿 。 | Falls die Ware unterwegs beschädigt wird, leisten wir Schadensersatz.
+S 一律 | 本 店 商品 今天 一律 八 折 。 | In unserem Laden gibt es heute ausnahmslos auf alle Artikel zwanzig Prozent Rabatt.
+S 总计 | 这次 采购 的 费用 总计 五万 元 。 | Die Kosten für diesen Einkauf betragen in der Summe fünfzigtausend Yuan.
+S 数目 | 这 可 不 是 一 个 小 数目 。 | Das ist wirklich keine kleine Summe.
+S 为期 | 新 员工 要 参加 为期 一 周 的 培训 。 | Neue Mitarbeiter nehmen an einer einwöchigen Schulung teil.
+S 补偿 | 周末 加班 的话 ， 公司 会 给 我们 一些 补偿 。 | Wenn wir am Wochenende Überstunden machen, gibt uns die Firma einen Ausgleich.
+S 截至 | 截至 昨天 ， 已经 有 三百 人 报名 。 | Stand gestern haben sich schon dreihundert Personen angemeldet.
+S 共计 | 参加 这次 活动 的 公司 共计 八十 家 。 | An dieser Veranstaltung nehmen insgesamt achtzig Firmen teil.
+S 次数 | 他 出差 的 次数 越来越 多 了 。 | Er ist immer häufiger auf Dienstreise.
+
+G 2 | Das eine ist das eine: X归X, Y归Y
+rule: Mit X归X，Y归Y trennst du zwei Dinge klar: Das eine hat mit dem anderen nichts zu tun. Vor und nach 归 steht dasselbe Wort.
+pattern: [A] + 归 + [A] ， + [B] + 归 + [B]
+trap: 归 bedeutet hier nicht „zurückgeben“. Auch ein Wort wie „ist“ passt nicht: Du wiederholst das Wort einfach rund um 归.
+more: Oft folgt noch ein Satz, der die Folge nennt, zum Beispiel 朋友归朋友，钱还是要还的. Man kann auch nur die erste Hälfte benutzen: 喜欢归喜欢，可是太贵了 („Es gefällt mir ja, aber es ist zu teuer“).
+E 工作 [归] 工作 ， 生活 [归] 生活 。 | Arbeit ist Arbeit, und Privatleben ist Privatleben.
+E 朋友 [归] 朋友 ， 生意 [归] 生意 。 | Freundschaft ist Freundschaft, und Geschäft ist Geschäft.
+E 批评 [归] 批评 ， 奖励 [归] 奖励 ， 我们 要 分开 说 。 | Kritik ist das eine, Belohnung das andere, wir besprechen das getrennt.
+E 喜欢 [归] 喜欢 ， 可是 这个 价格 我 接受 不 了{liǎo} 。 | Es gefällt mir ja, aber diesen Preis kann ich nicht akzeptieren.
+E 理想 [归] 理想 ， 现实 [归] 现实 ， 开 公司 以前 要 想 清楚 。 | Traum ist Traum und Wirklichkeit ist Wirklichkeit, vor einer Firmengründung muss man gut nachdenken.
+X 归 | 给 跟 对 比
+
+D Schlechte Zahlen
+A: 经理 ， 上个月 的 支出 总计 八十万 元 。 | Chef, die Ausgaben im letzten Monat betrugen in der Summe achthunderttausend Yuan.
+B: 这个 数目 太 大 了 ！ 收益 呢 ？ | Das ist eine riesige Summe! Und die Erträge?
+A: 市场 需求 减弱 了 ， 我们 亏损 了 十万 元 。 | Die Nachfrage ist zurückgegangen, wir haben hunderttausend Yuan Verlust gemacht.
+B: 再 这样 下去 ， 公司 可能 会 倒闭 。 | Wenn das so weitergeht, macht die Firma vielleicht pleite.
+A: 我 觉得{juéde} 可以 把 业务 扩展 到 网上 。 | Ich denke, wir könnten unser Geschäft aufs Internet ausweiten.
+B: 这个 办法 可行 吗 ？ | Ist das machbar?
+A: 可行 。 我们 可以 先 做 一 个 为期 三 个 月 的 试验 。 | Ja. Wir können zuerst einen dreimonatigen Versuch machen.
+Q Wie lief der letzte Monat? | Die Firma machte Verlust. | Die Firma machte hohen Gewinn. | Die Firma wurde verkauft.
+Q Was schlägt A vor? | das Geschäft aufs Internet auszuweiten | ein altes Gebäude abzureißen | die Preise stark zu erhöhen
+
+S 探讨 | 今天 我们 一起 探讨 一下 公司 的 管理 问题 。 | Heute erörtern wir gemeinsam Fragen der Unternehmensführung.
+S 专题 | 这 期 杂志 有 一 个 关于 创业 的 专题 。 | Diese Ausgabe der Zeitschrift hat ein Sonderthema zur Unternehmensgründung.
+S 为止 | 今天 的 会 就 到 这里 为止 。 | Damit beenden wir die heutige Besprechung.
+S 引入 | 公司 从 国外 引入 了 先进 的 管理 方法 。 | Die Firma hat moderne Führungsmethoden aus dem Ausland eingeführt.
+S 简介 | 网站 上 有 我们 公司 的 简介 。 | Auf der Website gibt es eine Kurzbeschreibung unserer Firma.
+S 图表 | 这个 图表 显示 了 今年 的 销售 情况 。 | Dieses Diagramm zeigt die diesjährigen Verkaufszahlen.
+S 上述 | 上述 问题 我们 会 尽快 解决 。 | Die oben genannten Probleme werden wir so bald wie möglich lösen.
+S 一一 | 经理 对 大家 的 问题 一一 做 了 回答 。 | Der Manager hat die Fragen aller einzeln beantwortet.
+S 一系列 | 公司 采取 了 一系列 措施 来 降低 成本 。 | Die Firma hat eine Reihe von Maßnahmen ergriffen, um die Kosten zu senken.
+S 诸多 | 创业 的 时候 ， 我们 遇到 了 诸多 困难 。 | Bei der Gründung sind wir auf viele Schwierigkeiten gestoßen.
+S 齐全 | 这 家 店 虽然 不 大 ， 但是 东西 很 齐全 。 | Der Laden ist zwar nicht groß, hat aber ein vollständiges Sortiment.
+S 大致 | 情况 我 大致 了解 了 。 | Ich habe die Lage im Großen und Ganzen verstanden.
+S 考察 | 经理 下 周 去 南方 考察 市场 。 | Der Manager fährt nächste Woche in den Süden, um den Markt zu untersuchen.
+S 系列 | 我们 今年 推出 了 一 个 新 的 产品 系列 。 | Wir haben dieses Jahr eine neue Produktreihe herausgebracht.
+S 率先 | 这 家 公司 在 行业 内 率先 使用 了 机器人 。 | Diese Firma hat als erste in der Branche Roboter eingesetzt.
+S 带领 | 她 带领 团队 完成 了 这个 项目 。 | Sie hat das Team angeführt und dieses Projekt abgeschlossen.
+S 指挥 | 工地 上 有 人 专门 指挥 车辆 。 | Auf der Baustelle weist eine Person eigens die Fahrzeuge ein.
+S 成千上万 | 每 天 都 有 成千上万 的 人 在 这个 网站 上 买 东西 。 | Jeden Tag kaufen Tausende auf dieser Website ein.
+S 一帆风顺 | 做生意 不 可能 总是 一帆风顺 。 | Im Geschäftsleben kann nicht immer alles reibungslos laufen.
+S 圆满 | 这次 活动 取得 了 圆满 成功 。 | Die Veranstaltung war ein voller Erfolg.
+S 率领 | 总裁 率领 代表团 访问 了 中国 。 | Der Konzernchef besuchte China an der Spitze einer Delegation.
+
+D Eine Firmengeschichte
+A: 今天 的 专题 是 一 家 公司 的 故事 。 | Unser Sonderthema heute ist die Geschichte einer Firma.
+A: 十 年 前 ， 张丽 带领 三 个 朋友 创办 了 这 家 公司 。 | Vor zehn Jahren gründete Zhang Li an der Spitze von drei Freunden diese Firma.
+A: 开始 的 时候 并 不 一帆风顺 ， 他们 遇到 了 诸多 困难 。 | Am Anfang lief es keineswegs glatt, sie stießen auf viele Schwierigkeiten.
+A: 后来 ， 他们 率先 引入 了 网上 下单 的 办法 。 | Später führten sie als Erste die Bestellung über das Internet ein.
+A: 现在 ， 每 天 有 成千上万 的 人 使用 他们 的 产品 。 | Heute benutzen jeden Tag Tausende ihre Produkte.
+A: 下面 我们 请 张丽 一一 回答 大家 的 问题 。 | Nun bitten wir Zhang Li, die Fragen aller nacheinander zu beantworten.
+Q Wie war der Anfang der Firma? | schwierig | völlig reibungslos | sofort sehr erfolgreich
+Q Was führte die Firma als Erste ein? | Bestellungen über das Internet | eine Verlosung | Ratenzahlung
+Q Was passiert als Nächstes? | Zhang Li beantwortet Fragen. | Die Veranstaltung ist zu Ende. | Die Gäste besichtigen das Lager.

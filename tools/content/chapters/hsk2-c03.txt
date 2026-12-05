@@ -1,0 +1,45 @@
+# HSK 2, Kapitel 3: Menschen richtig anreden
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 位 | 这 位 是 我们 的 老师 。 | Das ist unser Lehrer.
+S 爷爷 | 我 爷爷 今年 七十 岁 。 | Mein Opa ist dieses Jahr siebzig.
+S 奶奶 | 奶奶 做 的 饺子 很 好吃 。 | Omas Jiaozi schmecken sehr gut.
+S 跟 | 我 想 跟 你 说话 。 | Ich möchte mit dir sprechen.
+
+# Lektion 2
+S 男孩儿 | 那个 男孩儿 是 谁 ？ | Wer ist der Junge da?
+S 名 | 我们 学校 有 三百 名 学生 。 | Unsere Schule hat dreihundert Schüler.
+S 丈夫 | 她 丈夫 是 医生 。 | Ihr Ehemann ist Arzt.
+S 妻子 | 他 妻子 在 医院 工作 。 | Seine Frau arbeitet im Krankenhaus.
+
+G 1 | Mit wem? 跟 … 一起
+rule: 跟 heißt „mit“ oder „und“. Willst du sagen, dass man etwas gemeinsam tut, bildest du: 跟 + Person + 一起 + Verb. Alles mit 跟 steht vor dem Verb.
+pattern: [WER] + 跟 + [PERSON] + 一起 + [TUT WAS]
+trap: Im Deutschen kommt „mit mir“ oft nach dem Verb („Er geht mit mir“). Im Chinesischen steht 跟我 immer davor.
+more: Als „und“ verbindet 跟 Personen oder Dinge, ähnlich wie 和: 爸爸跟妈妈. 一起 heißt „zusammen“ und kann auch ohne 跟 stehen: 我们一起去. Willst du verneinen, setzt du 不 vor 跟: 我不跟他一起去.
+E 我 [跟] 你 一起 去 。 | Ich gehe mit dir.
+E 爸爸 [跟] 妈妈 都 是 老师 。 | Papa und Mama sind beide Lehrer.
+E 他 跟 爷爷 [一起] 喝 茶 。 | Er trinkt mit Opa Tee.
+E 我 想 [跟] 朋友 一起 看 电影 。 | Ich möchte mit Freunden einen Film sehen.
+E 你 能 跟 我们 [一起] 吃 晚饭 吗 ？ | Kannst du mit uns zu Abend essen?
+X 跟 | 吗 很 个
+
+# Lektion 3
+S 女孩儿 | 那个 女孩儿 很 爱 笑 。 | Das Mädchen da lacht sehr gern.
+S 一起 | 我们 一起 去 超市 吧 。 | Lass uns zusammen in den Supermarkt gehen.
+S 小孩儿 | 他们 有 两 个 小孩儿 。 | Sie haben zwei Kinder.
+S 这么 | 今天 怎么 这么 热 ？ | Warum ist es heute so heiß?
+
+D Die Familie kennenlernen
+A: 王明 ， 这 位 是 谁 ？ | Wang Ming, wer ist das?
+B: 这 位 是 我 奶奶 ， 那 位 是 我 爷爷 。 | Das ist meine Oma, und das dort ist mein Opa.
+A: 爷爷 、 奶奶 ， 你们 好 ！ | Guten Tag, Opa und Oma!
+A: 那个 小 女孩儿 是 你 妹妹 吗 ？ | Ist das kleine Mädchen deine Schwester?
+B: 不 是 ， 她 是 我 哥哥 的 女儿 。 | Nein, sie ist die Tochter meines älteren Bruders.
+A: 她 这么 小 ， 真 好玩儿 ！ | Sie ist ja noch so klein und richtig niedlich!
+B: 我 哥哥 跟 他 妻子 今天 很 忙 。 | Mein Bruder und seine Frau sind heute sehr beschäftigt.
+B: 你 想 跟 我们 一起 吃 午饭 吗 ？ | Möchtest du mit uns zu Mittag essen?
+A: 好 啊{a} ！ 谢谢 ！ | Ja, gern! Danke!
+Q Wer ist das kleine Mädchen? | die Tochter von Wang Mings Bruder | Wang Mings Schwester | Annas Tochter
+Q Wozu lädt Wang Ming Anna ein? | zum Mittagessen | zum Teetrinken | ins Kino

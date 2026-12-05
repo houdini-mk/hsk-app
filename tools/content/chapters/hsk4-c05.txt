@@ -1,0 +1,102 @@
+# HSK 4, Kapitel 5: Einkaufen und bezahlen
+N 王明{Wáng Míng} 安娜{Ānnà} 小美{Xiǎoměi}
+
+# Lektion 1
+S 购物 | 周末 来 这儿 购物 的 人 很 多 。 | Am Wochenende kommen viele Leute zum Einkaufen hierher.
+S 顾客 | 这 家 商店 每 天 都 有 很 多 顾客 。 | Dieses Geschäft hat jeden Tag viele Kunden.
+S 价格 | 这 件 衬衫 的 价格 很 合适 。 | Der Preis dieses Hemds ist sehr angemessen.
+S 付 | 今天 我 请客 ， 我 来 付 钱 。 | Heute lade ich ein, ich bezahle.
+S 仅 | 这 双 鞋 现在 仅 卖 九十九 块 。 | Diese Schuhe kosten jetzt nur 99 Yuan.
+
+# Lektion 2
+S 商品 | 这 家 超市 的 商品 很 多 。 | Dieser Supermarkt hat viele Waren.
+S 逛 | 周末 我 喜欢 和 朋友 去 逛 商店 。 | Am Wochenende bummle ich gern mit Freunden durch die Geschäfte.
+S 打折 | 今天 这些 衣服 都 打折 。 | Heute sind alle diese Kleidungsstücke reduziert.
+S 现金 | 对不起 ， 我 没 带 现金 。 | Entschuldigung, ich habe kein Bargeld dabei.
+S 大约 | 买 这些 东西 大约 要 两百 块 。 | Diese Sachen kosten ungefähr zweihundert Yuan.
+
+# Lektion 3
+S 左右 | 这个 手机 的 价格 在 两千 块 左右 。 | Dieses Handy kostet etwa zweitausend Yuan.
+S 免费 | 这儿 的 咖啡 是 免费 的 。 | Der Kaffee hier ist kostenlos.
+S 支付 | 您 可以 用 手机 支付 。 | Sie können mit dem Handy bezahlen.
+S 质量 | 这 件 衣服 很 便宜 ， 可是 质量 不 太 好 。 | Dieses Kleidungsstück ist billig, aber die Qualität ist nicht besonders gut.
+S 光 | 这个 月 我 光 买 衣服 就 用 了{le} 一千 块 。 | Diesen Monat habe ich allein für Kleidung tausend Yuan ausgegeben.
+
+G 1 | Alle und jeder: 各, 任何, 此
+rule: 各 steht für „die verschiedenen, jeder einzelne“: 各种 (alle Arten), 各位 (alle Anwesenden). 任何 heißt „jeder beliebige“ und steht vor dem Nomen. 此 heißt „dieser“ und klingt wie auf Schildern.
+pattern: 各 + 种 / 位 + [NOMEN]  /  任何 + [NOMEN] + 都 + [AUSSAGE]  /  此 + [NOMEN]
+trap: 任何 braucht meist 都 im selben Satz: 任何人都可以. 此 sagt man im Gespräch kaum, dort heißt „dieser“ einfach 这个.
+more: 各位 ist eine höfliche Anrede an mehrere Leute, etwa 各位顾客 („liebe Kundinnen und Kunden“) in einer Durchsage. Nach 各位 und 各种 kommt kein 们 und kein 很多. 此 findest du vor allem geschrieben: 此商品 („dieser Artikel“), 此门 („diese Tür“).
+E 超市 里 有 [各种] 水果 。 | Im Supermarkt gibt es alle möglichen Früchte.
+E [各位] 顾客 ， 大家 好 ！ | Liebe Kundinnen und Kunden, guten Tag!
+E [任何] 人 都 可以 免费 参加 。 | Jeder kann kostenlos teilnehmen.
+E 你 有 [任何] 问题 ， 都 可以 问 我 。 | Egal welche Frage du hast, du kannst mich fragen.
+E [此] 商品 不 打折 。 | Auf diesen Artikel gibt es keinen Rabatt.
+X 任何 | 很 吗 了 们
+
+# Lektion 4
+S 价钱 | 这个 价钱 太 贵 了{le} ， 能 便宜 点儿 吗 ？ | Der Preis ist zu hoch. Geht es etwas billiger?
+S 扫码 | 请 在 这儿 扫码 支付 。 | Bitte scannen Sie hier den Code, um zu bezahlen.
+S 广告 | 我 在 网站 上 看 到 了{le} 一 个 广告 。 | Ich habe auf einer Website eine Werbung gesehen.
+S 适合 | 这 条 裙子 很 适合 你 。 | Dieses Kleid steht dir sehr gut.
+S 网购 | 我 平时 喜欢 网购 ， 又 方便 又 便宜 。 | Normalerweise kaufe ich gern online ein, das ist bequem und günstig.
+
+D Im Kleidergeschäft
+A: 您 好 ， 这 件 大衣 今天 打折 。 | Guten Tag, dieser Mantel ist heute reduziert.
+B: 打折 以后 价格 是 多少 ？ | Was kostet er mit Rabatt?
+A: 五百 块 左右 。 这个 颜色 很 适合 您 。 | Ungefähr fünfhundert Yuan. Die Farbe steht Ihnen sehr gut.
+B: 质量 怎么样 ？ | Und wie ist die Qualität?
+A: 质量 很 好 ， 很 多 顾客 都 喜欢 。 | Sehr gut, viele Kunden mögen ihn.
+B: 好 ， 我 买 了{le} 。 可以 扫码 支付 吗 ？ | Gut, ich nehme ihn. Kann ich per QR-Code bezahlen?
+A: 可以 ， 现金 也 行 。 | Ja, Bargeld geht auch.
+Q Was kostet der Mantel mit Rabatt ungefähr? | 500 Yuan | 200 Yuan | 1000 Yuan
+Q Wie möchte B bezahlen? | per QR-Code | mit Bargeld | mit Kreditkarte
+
+# Lektion 5
+S 零钱 | 不好意思 ， 我 没有 零钱 。 | Tut mir leid, ich habe kein Kleingeld.
+S 购买 | 您 可以 在 我们 的 网站 上 购买 。 | Sie können es auf unserer Website kaufen.
+S 降价 | 这个 手机 上 个 星期 降价 了{le} 。 | Dieses Handy ist letzte Woche billiger geworden.
+S 值得 | 这 本 书 很 值得 买 。 | Es lohnt sich sehr, dieses Buch zu kaufen.
+S 快递 | 我 的 快递 到 了{le} 吗 ？ | Ist mein Paket schon da?
+
+# Lektion 6
+S 结账 | 服务员 ， 我们 要 结账 。 | Bedienung, wir möchten zahlen.
+S 至少 | 这样 的 鞋 至少 要 五百 块 。 | Solche Schuhe kosten mindestens fünfhundert Yuan.
+S 牌子 | 这个 牌子 的 手机 很 有名 。 | Handys dieser Marke sind sehr bekannt.
+S 订 | 我 在 网上 订 了{le} 一 个 蛋糕 。 | Ich habe online einen Kuchen bestellt.
+S 各种 | 这 家 商店 卖 各种 茶 。 | Dieses Geschäft verkauft alle möglichen Teesorten.
+
+G 2 | Ungefähre und große Mengen
+rule: 来 nach einer runden Zahl und vor dem Zählwort heißt „etwa“: 十来个. 大约 steht vor der Menge, 左右 danach. 前后 heißt „um die Zeit herum“. 有的是 heißt „es gibt reichlich“.
+pattern: [RUNDE ZAHL] + 来 + [ZÄHLWORT]  /  大约 + [MENGE]  /  [MENGE] + 左右  /  [ZEITPUNKT] + 前后  /  [SACHE] + 有的是
+trap: 前后 passt nur zu Zeitpunkten, nicht zu Preisen: „etwa hundert Yuan“ heißt 一百块左右, nicht 一百块前后. 有的是 ist etwas anderes als 有的 („manche“).
+more: 来 passt vor allem zu Zahlen wie 十, 二十 oder 一百: 二十来个人 sind ungefähr zwanzig Leute. 有的是 steht oft nach der Sache: 时间有的是 („Zeit haben wir genug“). Es klingt locker und beruhigend, manchmal auch ein bisschen angeberisch: 他有的是钱.
+E 他 买 了{le} 十 [来] 个 苹果 。 | Er hat etwa zehn Äpfel gekauft.
+E 这 件 毛衣 一百 [来] 块 钱 。 | Dieser Pullover kostet um die hundert Yuan.
+E 快递 [大约] 三 天 能 到 。 | Das Paket kommt in ungefähr drei Tagen an.
+E 新年 [前后] ， 很 多 商店 都 打折 。 | Rund um Neujahr geben viele Geschäfte Rabatt.
+E 别 着急 ， 好看 的 衣服 [有的是] 。 | Keine Eile, schöne Kleidung gibt es mehr als genug.
+X 来 | 吗 很 们 把
+
+# Lektion 7
+S 皮鞋 | 爸爸 上班 的{de} 时候 常常 穿 皮鞋 。 | Bei der Arbeit trägt Papa oft Lederschuhe.
+S 盒子 | 这个 盒子 里 是 什么 ？ | Was ist in dieser Schachtel?
+S 台 | 我们 想 买 一 台 新 电视 。 | Wir möchten einen neuen Fernseher kaufen.
+S 取 | 下班 以后 我 去 取 快递 。 | Nach Feierabend hole ich mein Paket ab.
+S 仅仅 | 仅仅 一 个 小时 ， 蛋糕 就 卖 完 了{le} 。 | Nach nur einer Stunde waren die Kuchen schon ausverkauft.
+
+# Lektion 8
+S 保证 | 我们 保证 商品 的 质量 。 | Wir garantieren die Qualität unserer Waren.
+S 说明书 | 请 先 看 一下 说明书 。 | Lies bitte zuerst die Gebrauchsanweisung.
+S 排队 | 买 咖啡 的 人 很 多 ， 我们 得{děi} 排队 。 | Viele wollen Kaffee kaufen, wir müssen uns anstellen.
+S 各 | 周末 ， 各 个 商店 的 人 都 很 多 。 | Am Wochenende ist jedes Geschäft voller Menschen.
+
+D Ein Paket ist da
+A: 安娜 ， 这个 盒子 里 是 什么 ？ | Anna, was ist in dieser Schachtel?
+B: 是 我 网购 的 耳机 ， 刚 取 的 快递 。 | Kopfhörer, die ich online gekauft habe. Ich habe das Paket gerade abgeholt.
+A: 这个 牌子 很 贵 吧 ？ | Die Marke ist doch sicher teuer, oder?
+B: 降价 了{le} ， 仅仅 三百 来 块 。 | Sie waren reduziert, nur um die dreihundert Yuan.
+A: 真 值得 ！ 怎么 用 ？ | Das hat sich ja wirklich gelohnt! Wie benutzt man die?
+B: 我 也 不 知道 ， 先 看 一下 说明书 吧 。 | Das weiß ich auch nicht, schauen wir erst in die Anleitung.
+Q Was ist in der Schachtel? | Kopfhörer | ein Fernseher | Lederschuhe
+Q Warum waren die Kopfhörer günstig? | Der Preis war gesenkt. | Sie waren gebraucht. | Sie waren ein Geschenk.

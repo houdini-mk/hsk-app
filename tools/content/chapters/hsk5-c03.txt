@@ -1,0 +1,162 @@
+# HSK 5, Kapitel 3: Familie und Zusammenleben
+N 王{Wáng} 小李{Xiǎo Lǐ} 北京{Běijīng}
+
+# Lektion 1
+S 太太 | 王 太太 就 住 在 我们 楼 上 。 | Frau Wang wohnt direkt über uns.
+S 老公 | 我 老公 做饭 做 得{de} 很 好 。 | Mein Mann kocht sehr gut.
+S 老婆 | 他 每 天 下班 以后 都 给 老婆 打 电话 。 | Er ruft jeden Tag nach Feierabend seine Frau an.
+S 彼此 | 家人 之间 应该 彼此 理解 。 | In der Familie sollte man einander verstehen.
+S 相处 | 我 和 邻居 相处 得{de} 很 好 。 | Ich komme sehr gut mit meinen Nachbarn aus.
+
+# Lektion 2
+S 外公 | 我 外公 今年 八十 岁 了{le} 。 | Mein Opa mütterlicherseits ist dieses Jahr achtzig geworden.
+S 外婆 | 周末 我 常常 去 外婆 家 吃 饭 。 | Am Wochenende gehe ich oft zu Oma (mütterlicherseits) zum Essen.
+S 儿女 | 他们 的 儿女 都 在 北京 工作 。 | Ihre Kinder arbeiten alle in Peking.
+S 夫妇 | 这 对 夫妇 结婚 五十 年 了{le} 。 | Dieses Ehepaar ist seit fünfzig Jahren verheiratet.
+S 亲 | 妈妈 亲 了{le} 一下 孩子 的 脸 。 | Die Mutter gab dem Kind einen Kuss auf die Wange.
+
+# Lektion 3
+S 大爷 | 大爷 ， 请问 地铁 站 怎么 走 ？ | Entschuldigen Sie, Onkel, wie komme ich zur U-Bahn-Station?
+S 大妈 | 楼 下 的 大妈 每 天 早上 去 公园 跳舞 。 | Die ältere Dame von unten geht jeden Morgen in den Park tanzen.
+S 宝贝 | 宝贝 ， 该 睡觉 了{le} 。 | Schatz, es ist Zeit zu schlafen.
+S 熟人 | 我 在 超市 遇到 了{le} 一 个 熟人 。 | Ich habe im Supermarkt einen Bekannten getroffen.
+S 亲切 | 这 位 老师 说话 很 亲切 。 | Diese Lehrerin spricht sehr herzlich.
+
+# Lektion 4
+S 姥姥 | 姥姥 做 的 饺子 最 好吃 。 | Omas Jiaozi schmecken am besten.
+S 姥爷 | 姥爷 每 天 早上 去 公园 散步 。 | Opa geht jeden Morgen im Park spazieren.
+S 子女 | 父母 都 希望 子女 生活 幸福 。 | Alle Eltern wünschen sich, dass ihre Kinder ein glückliches Leben führen.
+S 亲人 | 过节 的 时候 ， 我 特别 想 家 里 的 亲人 。 | An Festtagen vermisse ich meine Verwandten zu Hause besonders.
+S 亲爱 | 亲爱 的 妈妈 ， 祝 您 生日 快乐 ！ | Liebe Mama, alles Gute zum Geburtstag!
+
+# Lektion 5
+S 家务 | 我们 家 的 家务 大家 一起 做 。 | Bei uns zu Hause machen alle gemeinsam die Hausarbeit.
+S 卧室 | 我 的 卧室 不 大 ， 但是 很 舒服 。 | Mein Schlafzimmer ist nicht groß, aber sehr gemütlich.
+S 书房 | 爸爸 正在 书房 里 看 书 。 | Papa liest gerade im Arbeitszimmer.
+S 阳台 | 妈妈 在 阳台 上 种{zhòng} 了{le} 很 多 花 。 | Mama hat auf dem Balkon viele Blumen gepflanzt.
+S 窗台 | 窗台 上 放 着{zhe} 一 盆 花 。 | Auf der Fensterbank steht ein Blumentopf.
+
+G 1 | Seit damals: 自从……以来
+rule: Setze 自从 vor das Ereignis und schließe die Zeitangabe mit 以后 oder 以来 ab. Danach kommt, was seitdem so ist. 以来 betont: von damals bis heute ununterbrochen.
+pattern: 自从 + [EREIGNIS] + 以后 / 以来 + ， + [WER] + [WAS SEITDEM IST]
+trap: Im Deutschen reicht „seit“ am Anfang. Im Chinesischen braucht die Zeitangabe meist auch hinten ein Wort: 以后 oder 以来.
+more: 自从 benutzt du nur für etwas, das in der Vergangenheit begonnen hat. Das 从 in 自从 kann man weglassen, vor allem beim Schreiben: 自去年以来 (seit letztem Jahr). Bei einer Zeitdauer steht nur 以来 dahinter, ohne 自从: 三年以来 (in den letzten drei Jahren).
+E [自从] 上 大学 [以后] ， 我 很 少 回 家 。 | Seit ich studiere, fahre ich selten nach Hause.
+E [自从] 结婚 [以后] ， 他 每 天 都 做 家务 。 | Seit er verheiratet ist, macht er jeden Tag Hausarbeit.
+E [自从] 去年 [以来] ， 外公 的 身体 一直 很 好 。 | Seit letztem Jahr geht es Opa gesundheitlich durchgehend gut.
+E [自从] 搬家 [以后] ， 爸爸 就 有 了{le} 自己 的 书房 。 | Seit dem Umzug hat Papa sein eigenes Arbeitszimmer.
+E 三 年 [以来] ， 我们 两 家 一直 相处 得{de} 很 好 。 | Seit drei Jahren kommen unsere beiden Familien durchweg gut miteinander aus.
+X 自从 | 对于 按照 关于 为了
+
+D Die neue Wohnung
+A: 王 太太 ， 好久 不 见 ！ 听说 你们 搬家 了{le} ？ | Frau Wang, lange nicht gesehen! Ich habe gehört, Sie sind umgezogen?
+B: 是 啊 ， 自从 搬家 以后 ， 我们 住 得{de} 舒服 多 了{le} 。 | Ja, seit dem Umzug wohnen wir viel angenehmer.
+A: 新 房子 怎么样 ？ | Wie ist die neue Wohnung?
+B: 有 两 个 卧室 、 一 个 书房 ， 还{hái} 有 一 个 大 阳台 。 | Sie hat zwei Schlafzimmer, ein Arbeitszimmer und noch einen großen Balkon.
+A: 房子 大 了{le} ， 家务 也 多 了{le} 吧 ？ | Mit der größeren Wohnung gibt es sicher auch mehr Hausarbeit, oder?
+B: 没关系 ， 我 和 我 老公 一起 做 。 | Das macht nichts, mein Mann und ich erledigen sie zusammen.
+A: 你们 俩 相处 得{de} 真 好 ！ | Ihr zwei versteht euch wirklich gut!
+B: 周末 有 时间 的话 ， 来 我们 家 玩 吧 。 | Wenn du am Wochenende Zeit hast, komm uns doch besuchen.
+Q Wie wohnt B seit dem Umzug? | viel angenehmer als vorher | enger als vorher | weit weg vom Ehemann
+Q Was hat die neue Wohnung? | zwei Schlafzimmer, ein Arbeitszimmer und einen großen Balkon | ein Schlafzimmer und einen Garten | drei Arbeitszimmer und keinen Balkon
+Q Wer macht bei B die Hausarbeit? | B und ihr Mann zusammen | nur B | nur der Ehemann
+
+# Lektion 6
+S 被子 | 天气 冷 了{le} ， 我 换 了{le} 一 条 厚 被子 。 | Es ist kalt geworden, ich habe zu einer dicken Bettdecke gewechselt.
+S 床单 | 这 条 床单 脏 了{le} ， 该 洗 了{le} 。 | Dieses Bettlaken ist schmutzig und muss gewaschen werden.
+S 柜子 | 冬天 的 衣服 都 放 在 柜子 里 。 | Die Wintersachen sind alle im Schrank.
+S 书架 | 书架 上 放 满 了{le} 书 。 | Das Bücherregal ist voller Bücher.
+S 台灯 | 晚上 看 书 的 时候 ， 我 喜欢 开 台灯 。 | Wenn ich abends lese, mache ich gern die Schreibtischlampe an.
+
+# Lektion 7
+S 拖鞋 | 进 门 以后 请 换 拖鞋 。 | Zieh bitte nach dem Hereinkommen Hausschuhe an.
+S 宠物 | 你 家 有 宠物 吗 ？ | Habt ihr zu Hause ein Haustier?
+S 兔子 | 女儿 很 喜欢 这 只 小 兔子 。 | Meine Tochter mag dieses kleine Kaninchen sehr.
+S 玩具 | 地{dì} 上 到处 都 是 孩子 的 玩具 。 | Überall auf dem Boden liegt das Spielzeug der Kinder.
+S 喂#3195 | 别 忘 了{le} 喂{wèi} 兔子 。 | Vergiss nicht, das Kaninchen zu füttern.
+
+# Lektion 8
+S 调皮 | 我 弟弟 小时候 特别 调皮 。 | Mein kleiner Bruder war als Kind besonders frech.
+S 傻 | 别 傻 了{le} ， 他 是 跟 你 开玩笑 的 。 | Sei nicht dumm, er hat nur einen Scherz mit dir gemacht.
+S 胆小 | 这 只 兔子 很 胆小 ， 一 听 到 声音 就 跑 。 | Dieses Kaninchen ist sehr ängstlich und läuft beim kleinsten Geräusch weg.
+S 看#2657 | 你 能 帮 我 看{kān} 一下 孩子 吗 ？ | Kannst du kurz auf mein Kind aufpassen?
+S 恋爱 | 他们 谈 了{le} 三 年 恋爱 才 结婚 。 | Sie waren drei Jahre lang ein Paar, bevor sie geheiratet haben.
+
+# Lektion 9
+S 对象 | 你 有 对象 了{le} 吗 ？ | Hast du schon einen Partner?
+S 婚礼 | 下 个 月 我 要 参加 朋友 的 婚礼 。 | Nächsten Monat gehe ich auf die Hochzeit eines Freundes.
+S 新郎 | 新郎 今天 看 起来 有点儿 紧张 。 | Der Bräutigam wirkt heute etwas nervös.
+S 新娘 | 新娘 穿 着{zhe} 一 条 红色 的 裙子 ， 漂亮 极 了{le} 。 | Die Braut trägt ein rotes Kleid und sieht wunderschön aus.
+S 分手 | 他 和 女朋友 去年 分手 了{le} 。 | Er und seine Freundin haben sich letztes Jahr getrennt.
+
+# Lektion 10
+S 离婚 | 他 父母 离婚 以后 ， 他 一直 跟 妈妈 住 。 | Seit der Scheidung seiner Eltern wohnt er bei seiner Mutter.
+S 失恋 | 她 最近 失恋 了{le} ， 心情 不 好 。 | Sie hat gerade Liebeskummer und ist schlecht gelaunt.
+S 想念 | 我 在 外国 的 时候 非常 想念 家人 。 | Als ich im Ausland war, habe ich meine Familie sehr vermisst.
+S 曾经 | 我 曾经 在 北京 住 过{guo} 两 年 。 | Ich habe früher einmal zwei Jahre in Peking gewohnt.
+S 看望 | 周末 我们 打算 去 看望 姥姥 和 姥爷 。 | Am Wochenende wollen wir Oma und Opa besuchen.
+
+G 2 | Locker widersprechen und staunen: 什么X不X, 真有你的
+rule: Wink ab, indem du ein Wort aufgreifst: 什么 + Wort + 不 + Wort + 的 („Ach was, von wegen …“) oder Tätigkeit + 什么 + Tätigkeit („Was gibt es da zu …?“). 真有你的 heißt halb bewundernd: „Du bist mir vielleicht einer!“
+pattern: 什么 + [X] + 不 + [X] + 的  /  [X] + 什么 + [X]  /  真有你的
+trap: Das 什么 fragt hier nicht „was“. Es weist etwas zurück. 笑什么笑 bedeutet also nicht „Worüber lachst du?“, sondern eher „Hör auf zu lachen!“.
+more: X ist meist das Wort, das dein Gegenüber gerade benutzt hat. 什么X不X的 klingt freundlich, wenn man Dank oder Höflichkeit abwehrt. X什么X klingt dagegen schnell ungeduldig, benutze es nur bei Menschen, die dir nahe sind. 真有你的 kann Lob oder Spott sein, je nach Ton. Über andere sagt man 真有他的.
+E [什么] 客气 [不] 客气 的 ， 都 是 熟人 。 | Ach was, nichts zu danken, wir kennen uns doch.
+E 笑 [什么] 笑 ？ | Was gibt es da zu lachen?
+E 哭 [什么] 哭 ， 玩具 不 是 找 到 了{le} 吗 ？ | Was weinst du denn, das Spielzeug ist doch wieder da!
+E [什么] 钱 [不] 钱 的 ， 你 先 拿 去 用 。 | Ach, vergiss das Geld, nimm es erst einmal.
+E 你 连 老婆 的 生日 都 忘 了{le} ？ [真 有 你 的] ！ | Du hast sogar den Geburtstag deiner Frau vergessen? Du bist mir vielleicht einer!
+X 什么 | 怎么 为什么 多么 那么
+
+D Eine Hochzeit mit Vorgeschichte
+A: 下 个 星期 六 是 小李 的 婚礼 ， 你 去 吗 ？ | Nächsten Samstag ist Xiao Lis Hochzeit, gehst du hin?
+B: 当然 去 ！ 新娘 是 谁 啊 ？ | Natürlich! Wer ist denn die Braut?
+A: 是 他 的 大学 同学 ， 他们 谈 了{le} 五 年 恋爱 。 | Eine Kommilitonin von ihm, sie waren fünf Jahre zusammen.
+B: 我 记得 他们 曾经 分手 过{guo} 。 | Ich erinnere mich, dass sie sich einmal getrennt hatten.
+A: 是 啊 ， 那 时候 小李 失恋 了{le} ， 天 天 给 她 写 信 。 | Ja, damals hatte Xiao Li Liebeskummer und schrieb ihr jeden Tag.
+B: 他 写 了{le} 多少 封 信 ？ | Wie viele Briefe hat er geschrieben?
+A: 一百 封 ！ 最后 她 就 回来 了{le} 。 | Hundert! Am Ende ist sie zurückgekommen.
+B: 这个 小李 ， 真 有 他 的 ！ | Dieser Xiao Li, das muss man ihm lassen!
+Q Wer ist die Braut? | eine Studienkollegin von Xiao Li | eine Kollegin von B | eine Nachbarin von A
+Q Was tat Xiao Li nach der Trennung? | Er schrieb ihr jeden Tag. | Er suchte sich eine neue Partnerin. | Er zog ins Ausland.
+
+# Lektion 11
+S 陪伴 | 老人 最 需要 的 是 子女 的 陪伴 。 | Was alte Menschen am meisten brauchen, ist die Gesellschaft ihrer Kinder.
+S 拥抱 | 一 见面 ， 她们 就 高兴 地{de} 拥抱 在 一起 。 | Kaum sahen sie sich, fielen sie sich fröhlich in die Arme.
+S 安慰 | 我 难过 的 时候 ， 妈妈 总是 安慰 我 。 | Wenn ich traurig bin, tröstet mich Mama immer.
+S 亲情 | 对 我 来 说 ， 亲情 比 钱 更 重要 。 | Für mich ist die Liebe in der Familie wichtiger als Geld.
+S 舍得 | 爷爷 很 节约 ， 给 孙子 买 东西 却 很 舍得 花 钱 。 | Opa ist sehr sparsam, aber für seinen Enkel gibt er gern Geld aus.
+
+# Lektion 12
+S 扶 | 他 扶 着{zhe} 奶奶 慢 慢 地{de} 走 。 | Er stützt Oma und geht langsam mit ihr.
+S 摸 | 我 可以 摸 一下 你 的 小 狗 吗 ？ | Darf ich deinen Welpen mal streicheln?
+S 成员 | 小 狗 也 是 我们 家 的 一 个 成员 。 | Auch der kleine Hund ist ein Mitglied unserer Familie.
+S 主人 | 小 狗 在 门口 等 主人 回 家 。 | Der kleine Hund wartet an der Tür darauf, dass sein Besitzer heimkommt.
+S 自从 | 自从 有 了{le} 孩子 以后 ， 他们 很 少 去 看 电影 了{le} 。 | Seit sie ein Kind haben, gehen sie nur noch selten ins Kino.
+
+# Lektion 13
+S 舍不得 | 这些 旧 玩具 ， 我 一直 舍不得 扔 。 | Ich bringe es bis heute nicht übers Herz, dieses alte Spielzeug wegzuwerfen.
+S 毕竟 | 别 生气 了{le} ， 他 毕竟 还{hái} 是 个 孩子 。 | Sei nicht mehr böse, er ist schließlich noch ein Kind.
+S 藏 | 小 猫 藏 在 床 下面 不 出来 。 | Das Kätzchen versteckt sich unter dem Bett und kommt nicht hervor.
+S 怪 | 这 只 猫 今天 有点儿 怪 ， 什么 都 不 吃 。 | Die Katze ist heute etwas seltsam, sie frisst gar nichts.
+
+# Lektion 14
+S 在乎 | 我 不 在乎 房子 大 不 大 。 | Es ist mir egal, ob die Wohnung groß ist.
+S 秘密 | 这 是 我们 俩 的 秘密 ， 别 告诉 别人 。 | Das ist unser Geheimnis, erzähl es niemandem.
+S 私人 | 这 是 我 的 私人 日记 ， 你 不 能 看 。 | Das ist mein privates Tagebuch, das darfst du nicht lesen.
+S 付出 | 父母 为 子女 付出 了{le} 很 多 。 | Eltern geben sehr viel für ihre Kinder.
+
+D Ein neues Familienmitglied
+A: 听说 你 家 来 了{le} 一 个 新 成员 ？ | Ich habe gehört, ihr habt ein neues Familienmitglied?
+B: 对 ， 是 一 只 小 狗 。 自从 它 来 了{le} 以后 ， 家 里 热闹 多 了{le} 。 | Ja, einen Welpen. Seit er da ist, ist bei uns viel mehr los.
+A: 它 调皮 吗 ？ | Ist er frech?
+B: 特别 调皮 ， 昨天 把 爸爸 的 拖鞋 藏 起来 了{le} 。 | Und wie, gestern hat er Papas Hausschuhe versteckt.
+A: 你 爸爸 没有 生气 吗 ？ | War dein Vater nicht sauer?
+B: 没有 ， 他 可 舍不得 怪 它 。 | Nein, er bringt es gar nicht übers Herz, ihm die Schuld zu geben.
+A: 你们 上班 的 时候 ， 谁 陪伴 它 ？ | Wer leistet ihm Gesellschaft, wenn ihr bei der Arbeit seid?
+B: 我 姥姥 。 她 每 天 喂{wèi} 它 ， 还{hái} 带 它 去 散步 。 | Meine Oma. Sie füttert ihn jeden Tag und geht auch mit ihm spazieren.
+A: 看来 你们 都 很 在乎 它 。 | Anscheinend liegt er euch allen sehr am Herzen.
+B: 是 啊 ， 它 毕竟 也 是 我们 的 亲人 了{le} 。 | Ja, schließlich gehört er jetzt auch zur Familie.
+Q Was hat der Welpe gestern gemacht? | die Hausschuhe des Vaters versteckt | das Bettlaken zerrissen | das Kaninchen gejagt
+Q Wer kümmert sich tagsüber um den Hund? | Bs Oma | Bs Vater | die Nachbarin
+Q Wie hat Bs Vater reagiert? | Er war nicht böse. | Er hat den Hund ausgeschimpft. | Er hat den Hund weggegeben.

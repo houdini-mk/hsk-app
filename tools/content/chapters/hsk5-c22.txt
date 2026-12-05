@@ -1,0 +1,106 @@
+# HSK 5, Kapitel 22: China im Überblick
+N 王明{Wáng Míng} 安娜{Ānnà} 北京{Běijīng} 上海{Shànghǎi} 成都{Chéngdū} 四川{Sìchuān} 长城{Chángchéng} 汉{Hàn} 德国{Déguó}
+
+# Lektion 1
+S 中华 | 中华 文化 有 很 长{cháng} 的 历史 。 | Die chinesische Kultur hat eine lange Geschichte.
+S 位于 | 中国 位于 亚洲 东部 。 | China liegt im Osten Asiens.
+S 分布 | 中国 的 人口 分布 很 不 平均 。 | Die Bevölkerung Chinas ist sehr ungleich verteilt.
+S 包括 | 中国 的 大 城市 包括 北京 和 上海 。 | Zu Chinas großen Städten gehören Peking und Shanghai.
+S 面#2767 | 房子 朝 南 的 那 一 面 阳光 很 好 。 | Die Südseite des Hauses bekommt viel Sonne.
+
+# Lektion 2
+S 族 | 在 中国 ， 汉 族 的 人口 最 多 。 | In China ist die Volksgruppe der Han die größte.
+S 位置 | 你 能 在 地图 上 找到 这个 城市 的 位置 吗 ？ | Kannst du die Lage dieser Stadt auf der Karte finden?
+S 占 | 汉 族 占 中国 人口 的 百分之 九十 以上 。 | Die Han machen über 90 Prozent der Bevölkerung Chinas aus.
+S 如下 | 具体 的 时间 安排 如下 。 | Der genaue Zeitplan ist wie folgt.
+S 省会 | 成都 是 四川 省 的 省会 。 | Chengdu ist die Hauptstadt der Provinz Sichuan.
+
+# Lektion 3
+S 中华民族 | 中华民族 包括 五十六 个 民族 。 | Die chinesische Nation umfasst 56 Volksgruppen.
+S 处于 | 这个 城市 正 处于 快速 发展 的 阶段 。 | Diese Stadt befindet sich gerade in einer Phase raschen Wachstums.
+S 在内 | 包括 我 在内 ， 一共 有 十 个 人 。 | Mich eingeschlossen sind es insgesamt zehn Personen.
+S 其余 | 两 个 同事 去 上海 出差 ， 其余 的 人 都{dōu} 留 在 北京 。 | Zwei Kollegen reisen dienstlich nach Shanghai, alle übrigen bleiben in Peking.
+S 城区 | 老 城区 有 很 多 小 饭店 。 | In der Altstadt gibt es viele kleine Restaurants.
+
+# Lektion 4
+S 上下 | 这个 县 的 人口 在 五十万 上下 。 | Dieser Landkreis hat ungefähr 500.000 Einwohner.
+S 当地 | 去 旅行 的 时候 ， 应该 尝尝 当地 的 美食 。 | Auf Reisen sollte man die Köstlichkeiten der Gegend probieren.
+S 中心 | 我们 住 在 市 中心 。 | Wir wohnen im Stadtzentrum.
+S 宽度 | 这 条 路 的 宽度 是 十 米 左右 。 | Diese Straße ist ungefähr zehn Meter breit.
+S 高度 | 飞机 现在 的 飞行 高度 是 一万 米 。 | Das Flugzeug fliegt jetzt in einer Höhe von 10.000 Metern.
+
+# Lektion 5
+S 深度 | 这个 湖 的 平均 深度 只有 两 米 。 | Dieser See ist im Durchschnitt nur zwei Meter tief.
+S 厚度 | 这 本 书 的 厚度 差不多 有 十 厘米 。 | Dieses Buch ist fast zehn Zentimeter dick.
+S 厘米 | 我 儿子 今年 长{zhǎng} 高 了{le} 五 厘米 。 | Mein Sohn ist dieses Jahr fünf Zentimeter gewachsen.
+S 轻重 | 这 两 个 箱子 轻重 差不多 。 | Diese zwei Koffer sind ungefähr gleich schwer.
+S 特征 | 大熊猫 的 外形 特征 很 明显 。 | Der Panda hat sehr auffällige äußere Merkmale.
+
+G 1 | Etwas aufweisen: 有着 und 动词 + 有
+rule: 有着 heißt „(in sich) haben, besitzen“, meist bei Dingen wie Geschichte, Kultur oder Beziehungen. Nach einem Tun-Wort wie 写 oder 印 zeigt 有, dass danach etwas darauf zu sehen ist.
+pattern: [WER/WAS] + 有着 + [WAS]  /  [ORT] + 写有/印有 + [WAS]
+trap: 有着 nimmst du nicht für kleine Alltagsdinge: „Ich habe einen Stift“ ist einfach 我有一支笔. Außerdem verneinst du 有着 normalerweise nicht.
+more: 有着 klingt gehoben und steht oft in Vorstellungen und Berichten. 写有 und 印有 liest du häufig bei Beschreibungen: 写有名字 („mit dem Namen beschriftet“), 印有花 („mit Blumen bedruckt“).
+E 中国 [有着] 很 长{cháng} 的 历史 。 | China hat eine lange Geschichte.
+E 盒子 上 写 [有] 你 的 名字 。 | Auf der Schachtel steht dein Name.
+E 这个 城市 [有着] 丰富 的 美食 文化 。 | Diese Stadt hat eine reiche Esskultur.
+E 这 件 衣服 上 印 [有] 一 朵 花 。 | Auf dieses Kleidungsstück ist eine Blume gedruckt.
+E 这 两 个 地方 [有着] 很 多 相似 的 特征 。 | Diese beiden Gegenden haben viele ähnliche Merkmale.
+X 有着 | 很 被 把 对
+
+D Wo liegt Chengdu?
+A: 安娜{Ānnà} ， 你 想 去 中国 的 哪个 地方 ？ | Anna, wohin in China möchtest du?
+B: 我 想 去 成都 。 它 的 位置 在 哪儿 ？ | Ich möchte nach Chengdu. Wo liegt es denn?
+A: 成都 位于 中国 西部 ， 是 四川 省 的 省会 。 | Chengdu liegt im Westen Chinas und ist die Hauptstadt der Provinz Sichuan.
+B: 听说 当地 的 菜 很 辣 。 | Ich habe gehört, das Essen dort ist sehr scharf.
+A: 对 ， 这 是 四川 菜 的 特征 。 | Ja, das ist typisch für die Küche aus Sichuan.
+B: 我 还 想 看 大熊猫 。 市 中心 有 吗 ？ | Ich möchte auch Pandas sehen. Gibt es welche im Stadtzentrum?
+A: 市 中心 没有 ， 你 得{děi} 坐 车 去 。 | Im Zentrum nicht, du musst mit dem Auto oder Bus hinfahren.
+Q Wo liegt Chengdu? | im Westen Chinas | im Osten Chinas | im Norden Chinas
+Q Was ist typisch für das Essen dort? | Es ist scharf. | Es ist sehr süß. | Es ist immer kalt.
+
+# Lektion 6
+S 强度 | 刚 开始 运动 ， 强度 不要 太 大 。 | Wenn du gerade erst mit dem Sport anfängst, sollte er nicht zu anstrengend sein.
+S 量#2719 | 冬天 喝 水 的 量{liàng} 也 不 能 太 少 。 | Auch im Winter darf die Trinkmenge nicht zu gering sein.
+S 海外 | 很 多 中国 人 在 海外 生活 。 | Viele Chinesen leben im Ausland.
+S 特产 | 回 国 以前 ， 我 想 买 一些 当地 的 特产 。 | Vor der Heimreise möchte ich ein paar Spezialitäten aus der Gegend kaufen.
+S 建设 | 新 机场 正在 建设 中 。 | Der neue Flughafen ist gerade im Bau.
+
+# Lektion 7
+S 数#3063 | 孩子 在 数{shǔ} 天上 的 星星 。 | Das Kind zählt die Sterne am Himmel.
+S 特有 | 大熊猫 是 中国 特有 的 动物 。 | Der Große Panda ist ein Tier, das es von Natur aus nur in China gibt.
+S 现代 | 我 对 现代 艺术 很 感 兴趣 。 | Ich interessiere mich sehr für moderne Kunst.
+S 众多 | 中国 有 众多 的 河流 和 湖 。 | China hat zahlreiche Flüsse und Seen.
+S 拥有 | 上海 拥有 两 个 大 机场 。 | Shanghai verfügt über zwei große Flughäfen.
+
+# Lektion 8
+S 特殊 | 今天 是 一 个 很 特殊 的 日子 。 | Heute ist ein ganz besonderer Tag.
+S 展现 | 这些 照片 展现 了{le} 乡村 的 美丽 风景 。 | Diese Fotos zeigen die schöne Landschaft auf dem Land.
+S 大型 | 周末 我们 去 了{le} 一 家 大型 超市 。 | Am Wochenende waren wir in einem großen Supermarkt.
+S 小型 | 公司 明天 有 一 个 小型 聚会 。 | Morgen gibt es in der Firma eine kleine Feier.
+S 建筑 | 北京 有 很 多 有名 的 老 建筑 。 | In Peking gibt es viele berühmte alte Gebäude.
+
+# Lektion 9
+S 现代化 | 上海 是 一 座 现代化 的 城市 。 | Shanghai ist eine moderne Stadt.
+S 具有 | 京剧 具有 很 高 的 艺术 价值 。 | Die Pekingoper hat einen hohen künstlerischen Wert.
+S 高大 | 公园 里 有 很 多 高大 的 树木 。 | Im Park stehen viele große, kräftige Bäume.
+S 唯一 | 她 是 我们 班 唯一 的 德国 人 。 | Sie ist die einzige Deutsche in unserer Klasse.
+S 中外 | 长城 每 年 都{dōu} 吸引 大量 中外 游客 。 | Die Große Mauer zieht jedes Jahr viele Touristen aus China und dem Ausland an.
+
+# Lektion 10
+S 具备 | 这个 地方 具备 发展 旅游 的 条件 。 | Dieser Ort bringt die Voraussetzungen für den Tourismus mit.
+S 大厦 | 我们 公司 在 那 座 大厦 的 十 层 。 | Unsere Firma ist im zehnten Stock des Hochhauses dort.
+S 大批 | 节假日 的 时候 ， 大批 游客 来到 这里 。 | An Feiertagen kommen die Touristen in großer Zahl hierher.
+S 最佳 | 秋天 是 去 北京 旅游 的 最佳 时间 。 | Der Herbst ist die beste Zeit für eine Reise nach Peking.
+
+D Ein Wochenende in Shanghai
+A: 王明{Wáng Míng} ， 你 周末 在 上海 看 了{le} 什么 ？ | Wang Ming, was hast du dir am Wochenende in Shanghai angesehen?
+B: 我 看 了{le} 很 多 建筑 ， 有 老 的{de} ， 也 有 现代 的{de} 。 | Ich habe viele Gebäude gesehen, alte und auch moderne.
+A: 你 最 喜欢 哪儿 ？ | Wo hat es dir am besten gefallen?
+B: 一 座 很 高 的 大厦 。 从 上面 能 看到 整个 城区 。 | In einem sehr hohen Hochhaus. Von oben sieht man das ganze Stadtgebiet.
+A: 人 多 吗 ？ | War es voll?
+B: 很 多 ， 大批 中外 游客 都{dōu} 在 排队 。 | Sehr, Scharen von Touristen aus China und dem Ausland standen Schlange.
+A: 你 觉得{juéde} 什么 时候 去 最佳 ？ | Wann geht man deiner Meinung nach am besten hin?
+B: 晚上 。 那个 时候 最 能 展现 这 座 城市 的 美 。 | Abends. Dann zeigt sich die Schönheit der Stadt am besten.
+Q Was hat B in Shanghai gesehen? | alte und moderne Gebäude | nur moderne Kunst | zwei Flughäfen
+Q Wann sollte man laut B hingehen? | abends | früh am Morgen | mittags

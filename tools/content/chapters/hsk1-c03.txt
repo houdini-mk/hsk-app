@@ -1,0 +1,102 @@
+N 王明{Wáng Míng} 安娜{Ānnà} 小白{Xiǎobái}
+
+# Lektion 1
+S 这 | 这 是 什么 ？ | Was ist das?
+S 书 | 这 是 我 的 书 。 | Das ist mein Buch.
+S 那 | 那 是 谁 ？ | Wer ist das da?
+S 本#10 | 我 有 两 本 书 。 | Ich habe zwei Bücher.
+S 没有 | 我 没有 书 。 | Ich habe kein Buch.
+
+# Lektion 2
+S 我们 | 我们 家 有 四 口 人 。 | Wir sind zu Hause zu viert.
+S 手机 | 这 是 谁 的 手机 ？ | Wessen Handy ist das?
+S 东西 | 那 是 谁 的 东西 ？ | Wem gehören die Sachen da?
+S 大 | 你们 家 很 大 。 | Euer Zuhause ist sehr groß.
+S 小 | 我 的 手机 很 小 。 | Mein Handy ist sehr klein.
+
+# Lektion 3
+S 这个 | 这个 很 好 。 | Das hier ist sehr gut.
+S 新 | 这 是 我 的 新 手机 。 | Das ist mein neues Handy.
+S 那个 | 那个 人 是 谁 ？ | Wer ist die Person da?
+S 太 | 这个 手机 太 小 了 。 | Dieses Handy ist zu klein.
+S 了 | 我 弟弟 八 岁 了 。 | Mein kleiner Bruder ist jetzt acht Jahre alt.
+
+# Lektion 4
+S 漂亮 | 你 妈妈 很 漂亮 。 | Deine Mama ist sehr hübsch.
+S 猫 | 我 家 有 一 只 猫 。 | Wir haben zu Hause eine Katze.
+S 狗 | 你们 家 有 狗 吗 ？ | Habt ihr zu Hause einen Hund?
+S 只#287 | 他 有 两 只 狗 。 | Er hat zwei Hunde.
+S 它 | 它 叫 什么 名字 ？ | Wie heißt es (das Tier)?
+
+# Lektion 5
+S 真 | 你 的 狗 真 大 ！ | Dein Hund ist aber groß!
+S 些 | 我 有 些 新 书 。 | Ich habe ein paar neue Bücher.
+S 这些 | 这些 是 我 的 书 。 | Das hier sind meine Bücher.
+S 电视 | 我们 家 的 电视 太 小 了 。 | Unser Fernseher zu Hause ist zu klein.
+
+# Lektion 6
+S 看#99 | 爸爸 看 书 ，妈妈 看 电视 。 | Papa liest ein Buch, Mama sieht fern.
+S 好看 | 这个 手机 很 好看 。 | Dieses Handy sieht sehr schön aus.
+S 那些 | 那些 书 是 老师 的 。 | Die Bücher da gehören dem Lehrer.
+S 它们 | 我 有 两 只 猫 ，它们 很 小 。 | Ich habe zwei Katzen, sie sind sehr klein.
+
+G 1 | Dies und das: 这, 那 und ihre Mehrzahl
+rule: 这 (zhè) zeigt auf etwas Nahes, 那 (nà) auf etwas weiter Entferntes. Vor einem Ding steht meist noch ein Zählwort: 这本书 („dieses Buch“). Für die Mehrzahl hängst du 些 an: 这些, 那些.
+pattern: [这 / 那] + 是 + [WAS] oder [这 / 那] + [ZÄHLWORT] + [DING] oder [这些 / 那些] + [DINGE]
+trap: Im Deutschen sagst du „Das sind Bücher“. 是 ändert sich in der Mehrzahl aber nicht, und auch 书 bleibt gleich. Nach 些 steht außerdem kein Zählwort: 这些书, nicht 这些本书.
+more: Ein Zählwort ist ein kleines Wort zwischen 这/那 und dem Ding, zum Beispiel 本 bei Büchern. Mehr dazu lernst du bald. Allein stehen 这 und 那 vor allem am Satzanfang vor 是: 这是我的书。 那是什么？
+E [这] 是 什么 ？ | Was ist das?
+E [那] 是 我 的 手机 。 | Das da ist mein Handy.
+E [这] 本 书 很 大 。 | Dieses Buch ist sehr groß.
+E [这些] 是 你 的 东西 吗 ？ | Sind das deine Sachen?
+E [那些] 书 是 老师 的 。 | Die Bücher da gehören dem Lehrer.
+X 这 | 很 吗 呢 们
+
+G 2 | Zählwörter: 个, 本, 只, 口
+rule: Zwischen eine Zahl (oder 这/那) und das Ding gehört ein Zählwort. 个 passt für Menschen und viele Dinge, 本 für Bücher und Hefte, 只 für viele Tiere, 口 zählt die Personen einer Familie.
+pattern: [ZAHL / 这 / 那] + [个 / 本 / 只 / 口] + [DING / PERSON]
+trap: Im Deutschen sagt man „drei Bücher“ ohne Zwischenwort. Im Chinesischen geht 三书 nicht, es heißt 三本书. Und für „zwei“ steht vor einem Zählwort 两, nicht 二.
+more: Etwas Ähnliches kennst du aus dem Deutschen: „drei Blatt Papier“ oder „zwei Glas Saft“. Wenn dir das passende Zählwort nicht einfällt, wirst du mit 个 meist trotzdem verstanden. Trotzdem lohnt es sich, jedes neue Ding gleich mit seinem Zählwort zu lernen: 一本书, 一只猫, 一个手机.
+E 这 是 一 [个] 手机 。 | Das ist ein Handy.
+E 我 有 三 [本] 书 。 | Ich habe drei Bücher.
+E 我 家 有 五 [口] 人 。 | In meiner Familie sind wir zu fünft.
+E 那 [只] 狗 很 大 。 | Der Hund da ist sehr groß.
+E 这 两 [本] 新 书 是 老师 的 。 | Diese zwei neuen Bücher gehören dem Lehrer.
+X 个 | 很 吗 的 岁
+
+G 3 | Haben und nicht haben: 有 und 没有
+rule: Mit 有 sagst du, dass jemand etwas hat. Verneint wird 有 immer mit 没: 没有 („nicht haben“). Für eine Ja/Nein-Frage setzt du 吗 ans Satzende.
+pattern: [WER] + 有 / 没有 + [WAS] (+ 吗？)
+trap: Im Deutschen sagst du „Ich habe keinen Hund“ und verneinst das Ding. Im Chinesischen verneinst du das „Haben“: 我没有狗。 Sag nie 不有.
+more: Beim Verneinen fallen Zahl und Zählwort meist weg: 我有一只猫, aber 我没有猫. Als kurze Antwort auf eine Frage mit 有 reicht 有 („ja“) oder 没有 („nein“). In der Umgangssprache hört man auch nur 没 vor dem Ding: 我没狗.
+E 我 [有] 手机 。 | Ich habe ein Handy.
+E 我 [没有] 狗 。 | Ich habe keinen Hund.
+E 你 [有] 弟弟 吗 ？ | Hast du einen jüngeren Bruder?
+E 他 [没有] 哥哥 ，他 有 两 个 姐姐 。 | Er hat keinen älteren Bruder, er hat zwei ältere Schwestern.
+E 我 家 [没有] 猫 ，有 一 只 狗 。 | Bei uns zu Hause gibt es keine Katze, aber einen Hund.
+X 有 | 不 很 吗 呢
+
+G 4 | Staunen und loben mit 太…了 und 真
+rule: Zum Staunen und Loben setzt du 真 („wirklich“) vor ein Eigenschaftswort: 真大！ Bei 太 kommt meist noch 了 dahinter: 太好了！ 太 kann „total“ oder „zu“ bedeuten.
+pattern: [WAS] + 真 + [EIGENSCHAFT]！ oder [WAS] + 太 + [EIGENSCHAFT] + 了！
+trap: Im Deutschen brauchst du „ist“: „Der Hund ist wirklich groß.“ Im Chinesischen steht hier kein 是, und 很 fällt weg: 狗真大, nicht 狗是真很大.
+more: 太好了！ heißt „Super!“ oder „Wie schön!“. Bei 太大了 entscheidet der Zusammenhang: Es kann begeistert klingen („Riesig!“) oder eine Klage sein („Zu groß!“). Mit 不 davor wird 太 ganz sanft: 不太好 heißt „nicht so gut“, dann ohne 了.
+E [太] 好 了 ！ | Super!
+E [真] 漂亮 ！ | Wie hübsch!
+E 你们 家 [真] 大 ！ | Ihr habt aber ein großes Zuhause!
+E 这 只 猫 [太] 小 了 ！ | Diese Katze ist ja winzig!
+E 你 的 新 手机 [真] 漂亮 ！ | Dein neues Handy ist wirklich schön!
+X 太 | 吗 呢 们 本
+
+D Fotos auf dem Handy
+A: 安娜 ，你 看 ！ | Anna, schau mal!
+B: 王明 ，这 是 你 的 新 手机 吗 ？ 真 好看 ！ | Wang Ming, ist das dein neues Handy? Sieht echt schön aus!
+A: 你 看 ，这 是 我们 家 的 狗 。 | Schau, das ist unser Hund.
+B: 它 真 漂亮 ！ 它 叫 什么 名字 ？ | Der ist ja hübsch! Wie heißt er?
+A: 它 叫 小白 。 | Er heißt Xiaobai.
+B: 那 两 只 猫 也 是 你们 的 吗 ？ | Gehören die zwei Katzen da auch euch?
+A: 不 是 ，它们 是 我 姐姐 的 猫 。 | Nein, das sind die Katzen meiner älteren Schwester.
+B: 真 好 ！ 我 没有 猫 ，也 没有 狗 。 | Wie schön! Ich habe weder eine Katze noch einen Hund.
+Q Was ist bei Wang Ming neu? | sein Handy | sein Hund | sein Fernseher
+Q Wem gehören die zwei Katzen? | seiner älteren Schwester | seiner Mutter | Anna
+Q Welche Haustiere hat Anna? | weder Hund noch Katze | einen Hund | zwei Katzen

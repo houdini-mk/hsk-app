@@ -1,0 +1,168 @@
+# HSK 5, Kapitel 1: Alltägliches erledigen
+N 王{Wáng} 李{Lǐ}
+
+# Lektion 1
+S 替 | 今天 我 替 他 上班 。 | Heute arbeite ich an seiner Stelle.
+S 填 | 请 您 先 填 一下 这 张 表 。 | Bitte füllen Sie zuerst dieses Formular aus.
+S 单 | 麻烦 您 填 一下 这 张 单 。 | Füllen Sie doch bitte diesen Zettel aus.
+S 尽快 | 请 尽快 回复 我 。 | Bitte antworte mir so schnell wie möglich.
+S 手续 | 办 手续 要 多 长{cháng} 时间 ？ | Wie lange dauern die Formalitäten?
+
+# Lektion 2
+S 如何 | 请问 ， 这个 手续 如何 办理 ？ | Entschuldigung, wie erledigt man diese Formalität?
+S 需 | 办理 手续 时 需 带 身份证 。 | Für die Formalitäten muss man den Personalausweis mitbringen.
+S 领取 | 请 到 三 楼 领取 您 的 证件 。 | Bitte holen Sie Ihre Papiere im zweiten Stock ab.
+S 身份 | 请问 ， 您 怎么 证明 自己 的 身份 ？ | Entschuldigung, wie können Sie sich ausweisen?
+S 凭 | 顾客 可以 凭 身份证 领取 。 | Kunden können es gegen Vorlage des Ausweises abholen.
+
+# Lektion 3
+S 打听 | 我 想 跟 您 打听 一下 ， 邮局 在 哪儿 ？ | Ich wollte mich bei Ihnen erkundigen: Wo ist das Postamt?
+S 邮局 | 邮局 就 在 银行 旁边 。 | Das Postamt ist direkt neben der Bank.
+S 包裹 | 我 去 邮局 取 一 个 包裹 。 | Ich gehe zur Post, um ein Paket abzuholen.
+S 递 | 请 把 那 本 书 递 给 我 。 | Reich mir bitte das Buch da.
+S 到期 | 我 的 签证 下 个 月 到期 。 | Mein Visum läuft nächsten Monat ab.
+
+# Lektion 4
+S 拨打 | 您 拨打 的 电话 已 关机 。 | Das von Ihnen angerufene Telefon ist ausgeschaltet.
+S 占线 | 我 打 了{le} 三 次 ， 电话 一直 占线 。 | Ich habe dreimal angerufen, es war immer besetzt.
+S 留言 | 他 现在 不 在 ， 您 要 留言 吗 ？ | Er ist gerade nicht da, möchten Sie eine Nachricht hinterlassen?
+S 转告 | 请 你 转告 他 ， 明天 的 会 取消 了{le} 。 | Richte ihm bitte aus, dass die Besprechung morgen ausfällt.
+S 临时 | 我 临时 有 事 ， 不 能 去 了{le} 。 | Mir ist kurzfristig etwas dazwischengekommen, ich kann nicht mehr hingehen.
+
+# Lektion 5
+S 改天 | 今天 太 忙 了{le} ， 我们 改天 再 聊 吧 。 | Heute ist zu viel los, lass uns ein andermal weiterreden.
+S 约定 | 我们 约定 星期六 上午 见面 。 | Wir haben vereinbart, uns am Samstagvormittag zu treffen.
+S 确认 | 请 你 打电话 确认 一下 时间 。 | Bitte ruf an und lass dir die Uhrzeit bestätigen.
+S 刚好 | 我 刚好 有 时间 ， 可以 帮 你 。 | Ich habe gerade zufällig Zeit und kann dir helfen.
+S 哎 | 哎 ， 你 的 包裹 到 了{le} ！ | He, dein Paket ist da!
+
+G 1 | So bald wie möglich, selbst erledigen: 尽快, 尽量, 亲自
+rule: Diese Wörter sagen, wie man etwas tut. Sie stehen direkt vor der Handlung: 尽快 (so schnell wie möglich), 尽量 (nach Möglichkeit, so gut es geht), 亲自 (persönlich, selbst).
+pattern: [WER] + 尽快 / 尽量 / 亲自 + [TUN]
+trap: Im Deutschen steht „so bald wie möglich“ oft am Satzende. Im Chinesischen muss es vor die Handlung: 请尽快回复, nicht 请回复尽快.
+more: 尽快 geht nur um Tempo. 尽量 bedeutet, dass du dich bemühst, ohne etwas fest zu versprechen: 我尽量来. 亲自 betont, dass jemand selbst handelt und niemanden schickt. Man benutzt es oft bei wichtigen Dingen.
+E 请 [尽快] 回复 。 | Bitte antworte so schnell wie möglich.
+E 我 [尽量] 早 一点儿 来 。 | Ich versuche, etwas früher zu kommen.
+E 这 件 事 你 得{děi} [亲自] 去 办 。 | Diese Sache musst du persönlich erledigen.
+E 我们 会 [尽快] 替 您 办 手续 。 | Wir erledigen die Formalitäten so schnell wie möglich für Sie.
+E 经理 很 忙 ， 可是 他 还是 [亲自] 给 我 打 了{le} 电话 。 | Der Chef ist sehr beschäftigt, trotzdem hat er mich persönlich angerufen.
+X 尽快 | 很 吗 呢 的
+
+D Anruf beim Postamt
+A: 喂{wéi} ， 您 好 ， 请问 是 邮局 吗 ？ | Hallo, guten Tag, bin ich beim Postamt?
+B: 是 的 ， 您 有 什么 事 ？ | Ja. Was kann ich für Sie tun?
+A: 我 想 打听 一下 ， 我 的 包裹 如何 领取 ？ | Ich wollte fragen, wie ich mein Paket abholen kann.
+B: 您 带 身份证 来 邮局 ， 填 一 张 单 就 可以 了{le} 。 | Kommen Sie mit Ihrem Ausweis zur Post und füllen Sie einen Zettel aus, mehr ist nicht nötig.
+A: 我 临时 要 出差 ， 朋友 可以 替 我 领取 吗 ？ | Ich muss kurzfristig auf Dienstreise. Kann ein Freund es für mich abholen?
+B: 可以 。 他 需 带 您 和 他 自己 的 身份证 。 | Ja. Er muss Ihren und seinen eigenen Ausweis mitbringen.
+A: 好 的 ， 我 让 他 尽快 去 。 谢谢 ！ | Gut, ich bitte ihn, möglichst bald hinzugehen. Danke!
+Q Was möchte A wissen? | wie man ein Paket abholt | wie viel ein Paket kostet | wann die Post schließt
+Q Warum kann A nicht selbst kommen? | wegen einer kurzfristigen Dienstreise | weil A krank ist | weil A den Ausweis verloren hat
+Q Was muss der Freund mitbringen? | beide Ausweise | nur seinen eigenen Ausweis | das Paketgeld
+
+# Lektion 6
+S 邮寄 | 这些 文件 可以 邮寄 给 我们 。 | Diese Unterlagen können Sie uns per Post schicken.
+S 要不 | 今天 太 晚 了{le} ， 要不 我们 明天 再 去 吧 。 | Heute ist es zu spät. Wie wär's, wenn wir morgen gehen?
+S 催 | 妈妈 又 打电话 催 我 回 家 了{le} 。 | Mama hat schon wieder angerufen und gedrängt, dass ich heimkomme.
+S 抓紧 | 时间 不 多 了{le} ， 我们 得{děi} 抓紧 。 | Wir haben nicht mehr viel Zeit, wir müssen uns beeilen.
+S 闹钟 | 我 定 了{le} 一 个 七 点 的 闹钟 。 | Ich habe mir den Wecker auf sieben Uhr gestellt.
+
+# Lektion 7
+S 日历 | 我 把 看 病 的 时间 记 在 日历 上 了{le} 。 | Ich habe den Arzttermin im Kalender notiert.
+S 预约 | 看 这个 大夫 要 先 预约 。 | Bei diesem Arzt braucht man vorher einen Termin.
+S 事先 | 你 要 来 的话 ， 请 事先 告诉 我 。 | Wenn du kommen willst, sag mir bitte vorher Bescheid.
+S 信封 | 请 把 照片 放 在 信封 里 。 | Bitte steck die Fotos in den Umschlag.
+S 过期 | 我 的 护照 过期 了{le} 。 | Mein Reisepass ist abgelaufen.
+
+# Lektion 8
+S 邮票 | 我 想 买 两 张 邮票 。 | Ich möchte zwei Briefmarken kaufen.
+S 签字 | 请 您 在 这儿 签字 。 | Bitte unterschreiben Sie hier.
+S 住址 | 请 在 单 上 填写 您 的 住址 。 | Bitte tragen Sie Ihre Adresse in das Formular ein.
+S 贵姓 | 您 好 ， 请问 您 贵姓 ？ | Guten Tag, wie ist Ihr werter Name?
+S 本人 | 办 这个 手续 需要 本人 来 。 | Für diese Formalität muss man persönlich erscheinen.
+
+# Lektion 9
+S 小姐 | 王 小姐 ， 这 是 您 的 包裹 。 | Frau Wang, hier ist Ihr Paket.
+S 名片 | 这 是 我 的 名片 ， 请 多 联系 。 | Das ist meine Visitenkarte, melden Sie sich gern.
+S 咨询 | 我 想 咨询 一下 办 签证 的 事 。 | Ich möchte mich wegen eines Visums beraten lassen.
+S 请教 | 我 想 请教 您 一 个 问题 。 | Ich möchte Sie in einer Frage um Rat bitten.
+S 账号 | 请 告诉 我 您 的 账号 。 | Bitte nennen Sie mir Ihre Kontonummer.
+
+# Lektion 10
+S 登记 | 请 您 先 在 这儿 登记 一下 。 | Bitte registrieren Sie sich zuerst hier.
+S 话费 | 这个 月 的 话费 比 上 个 月 高 。 | Die Telefonrechnung ist diesen Monat höher als im letzten.
+S 充值 | 手机 里 没 钱 了{le} ， 我 得{děi} 充值 了{le} 。 | Auf meinem Handy ist kein Guthaben mehr, ich muss aufladen.
+S 哦 | 哦 ， 原来 是 这样 ！ | Ach so, so ist das also!
+S 不要紧 | 不要紧 ， 我们 可以 再 等 一会儿 。 | Das macht nichts, wir können noch ein bisschen warten.
+
+G 2 | Falls etwas passiert: 假如, 万一, 不然
+rule: 假如 (falls, angenommen) und 万一 (falls doch einmal) stehen im ersten Satzteil, danach kommt oft 就 (dann). 不然 (sonst) beginnt den zweiten Satzteil und sagt, was andernfalls passiert.
+pattern: 假如 / 万一 + [FALL] ， [WER] + 就 + [TUN]  /  [RAT] ， 不然 + [FOLGE]
+trap: 就 steht nach der Person, nicht davor: 我们就不去了, nicht 就我们不去了. Nach „sonst“ rückt im Chinesischen auch kein Wort nach vorn.
+more: 万一 benutzt man für Fälle, die unwahrscheinlich, aber unangenehm sind. 假如 ist eine reine Annahme und klingt etwas gehobener als 如果. Statt 不然 kann man auch 要不然 sagen: 快点儿，要不然来不及了.
+E 快 走 吧 ， [不然] 要 迟到 了{le} 。 | Lass uns schnell gehen, sonst kommen wir zu spät.
+E [假如] 明天 下雨 ， 我们 就 不 去 了{le} 。 | Falls es morgen regnet, gehen wir nicht hin.
+E [万一] 他 不 在 ， 你 就 给 他 留言 。 | Falls er nicht da sein sollte, hinterlass ihm eine Nachricht.
+E 你 最好 事先 预约 ， [不然] 要 等 很 久 。 | Mach am besten vorher einen Termin, sonst musst du lange warten.
+E [万一] 护照 过期 了{le} ， 你 就 不 能 坐 飞机 了{le} 。 | Wenn der Pass doch abgelaufen sein sollte, kannst du nicht fliegen.
+X 不然 | 所以 一直 很 吗
+
+D Am Postschalter
+A: 您 好 ！ 我 想 邮寄 这些 文件 。 | Guten Tag! Ich möchte diese Unterlagen verschicken.
+B: 好 的 。 请问 您 贵姓 ？ | Gern. Wie ist Ihr Name, bitte?
+A: 我 姓 李 。 | Ich heiße Li.
+B: 李 小姐 ， 请 填 一下 这 张 单 ， 写 上 您 的 住址 。 | Frau Li, bitte füllen Sie diesen Schein aus und schreiben Sie Ihre Adresse dazu.
+A: 填 好 了{le} ， 您 看 这样 可以 吗 ？ | Fertig. Ist das so in Ordnung?
+B: 您 还 没 签字 呢 。 | Sie haben noch nicht unterschrieben.
+A: 哦 ， 对不起 ， 我 现在 就 签字 。 几 天 能 到 ？ | Oh, Entschuldigung, ich unterschreibe sofort. In wie vielen Tagen kommt es an?
+B: 不要紧 。 大约 三 天 就 能 到 。 | Kein Problem. In etwa drei Tagen ist es da.
+Q Was möchte Frau Li tun? | Unterlagen verschicken | ein Paket abholen | Briefmarken sammeln
+Q Was hat sie zunächst vergessen? | zu unterschreiben | ihre Adresse zu schreiben | zu bezahlen
+Q Wie lange dauert die Zustellung ungefähr? | drei Tage | einen Tag | eine Woche
+
+# Lektion 11
+S 没法儿 | 手机 没 电 了{le} ， 我 没法儿 给 他 打电话 。 | Mein Handy-Akku ist leer, ich kann ihn unmöglich anrufen.
+S 万一 | 带 上 伞 吧 ， 万一 下雨 呢 ？ | Nimm einen Schirm mit. Was, wenn es doch regnet?
+S 锁 | 出门 的 时候 别 忘 了{le} 锁 门 。 | Vergiss nicht, die Tür abzuschließen, wenn du gehst.
+S 丢失 | 如果 证件 丢失 ， 请 马上 告诉 我们 。 | Falls Ausweispapiere verloren gehen, sagen Sie uns bitte sofort Bescheid.
+S 账户 | 我 想 在 这个 银行 开 一 个 账户 。 | Ich möchte bei dieser Bank ein Konto eröffnen.
+
+# Lektion 12
+S 捡 | 我 在 路上 捡 到 了{le} 一 个 钱包 。 | Ich habe unterwegs ein Portemonnaie gefunden.
+S 随时 | 有 问题 可以 随时 给 我 打电话 。 | Bei Fragen kannst du mich jederzeit anrufen.
+S 处理 | 这个 问题 我们 会 尽快 处理 。 | Wir werden das Problem so schnell wie möglich bearbeiten.
+S 亲自 | 这 件 事 需要 你 亲自 去 办 。 | Diese Sache musst du persönlich erledigen.
+S 假如 | 假如 你 是 我 ， 你 会 怎么 办 ？ | Angenommen, du wärst ich, was würdest du tun?
+
+# Lektion 13
+S 唉 | 唉 ， 我 的 钥匙 又 找 不 到 了{le} 。 | Ach, ich finde schon wieder meinen Schlüssel nicht.
+S 抱怨 | 他 总是 抱怨 工作 太 多 。 | Er beschwert sich ständig, dass er zu viel Arbeit hat.
+S 说不定 | 你 再 找 一下 ， 说不定 就 在 包 里 。 | Such noch mal, vielleicht ist es ja in der Tasche.
+S 反正 | 我 可以 等 你 ， 反正 我 今天 没 事 。 | Ich kann auf dich warten, ich habe heute sowieso nichts vor.
+S 哎呀 | 哎呀 ， 我 忘 了{le} 带 身份证 了{le} ！ | Oje, ich habe meinen Ausweis vergessen!
+
+# Lektion 14
+S 随手 | 请 随手 关 门 。 | Bitte schließen Sie die Tür hinter sich.
+S 不然 | 我们 快 走 吧 ， 不然 要 迟到 了{le} 。 | Lass uns schnell gehen, sonst kommen wir zu spät.
+S 今日 | 银行 今日 休息 。 | Die Bank bleibt heute geschlossen.
+S 等待 | 谢谢 您 的 耐心 等待 。 | Vielen Dank für Ihr geduldiges Warten.
+S 尽量 | 我 尽量 在 五 点 以前 到 。 | Ich versuche, vor fünf Uhr da zu sein.
+
+# Lektion 15
+S 呀 | 是 你 呀 ！ 快 请 进 。 | Ach, du bist es! Komm schnell rein.
+S 立即 | 收到 通知 以后 ， 请 立即 回复 。 | Bitte antworten Sie sofort, wenn Sie die Mitteilung erhalten.
+S 领 | 你 的 包裹 到 了{le} ， 快 去 领 吧 。 | Dein Paket ist da, hol es schnell ab.
+S 询问 | 他 打电话 询问 考试 结果 。 | Er ruft an, um sich nach dem Prüfungsergebnis zu erkundigen.
+
+D Das verlorene Portemonnaie
+A: 哎呀 ， 我 的 钱包 不见 了{le} ！ 里面 有 现金 和 身份证 。 | Oje, mein Portemonnaie ist weg! Da sind Bargeld und mein Ausweis drin.
+B: 别 着急 。 你 最后 一 次 看见 它 是 在 哪儿 ？ | Keine Panik. Wo hast du es zuletzt gesehen?
+A: 好像 是 在 食堂 。 唉 ， 我 总是 这么 粗心 。 | Ich glaube, in der Mensa. Ach, ich bin immer so schusselig.
+B: 我 陪 你 去 食堂 询问 一下 ， 说不定 有 人 捡 到 了{le} 。 | Ich gehe mit dir in die Mensa und wir fragen nach. Vielleicht hat es jemand gefunden.
+C: 同学 ， 你 找 钱包 吗 ？ 刚才 有 人 捡 到 了{le} 一 个 。 | Suchst du ein Portemonnaie? Gerade hat jemand eins gefunden.
+A: 是 我 的 ！ 太 感谢 了{le} ！ | Das ist meins! Vielen, vielen Dank!
+C: 不 客气 。 请 在 这儿 签字 领取 。 | Gern geschehen. Bitte unterschreib hier, dann bekommst du es.
+B: 以后 要 随手 把 钱包 放 好 ， 不然 还 会 丢 的 。 | Pack dein Portemonnaie in Zukunft immer gleich gut weg, sonst verlierst du es wieder.
+Q Was hat A verloren? | das Portemonnaie | den Schlüssel | das Handy
+Q Wo hat A es vermutlich liegen lassen? | in der Mensa | in der Bank | im Postamt
+Q Was muss A tun, um es zurückzubekommen? | unterschreiben | Geld bezahlen | einen Termin vereinbaren

@@ -1,0 +1,101 @@
+# HSK 5, Kapitel 23: Bräuche und Sehenswürdigkeiten
+N 王明{Wáng Míng} 安娜{Ānnà} 北京{Běijīng} 中国{Zhōngguó} 长城{Chángchéng} 中秋节{Zhōngqiū Jié}
+
+# Lektion 1
+S 传统 | 春节 是 中国 最 重要 的 传统 节日 。 | Das Frühlingsfest ist Chinas wichtigstes traditionelles Fest.
+S 风俗 | 每 个 地方 过年 的 风俗 都 不 太 一样 。 | Die Neujahrsbräuche sind in jeder Gegend etwas anders.
+S 除夕 | 除夕 晚上 ， 一家 人 常常 一起 看 电视 、 聊天儿 。 | Am Silvesterabend sieht die Familie oft gemeinsam fern und plaudert.
+S 元旦 | 元旦 我们 放 一 天 假{jià} 。 | An Neujahr haben wir einen Tag frei.
+S 国庆 | 国庆 放假 的 时候 ， 很 多 人 出去 旅游 。 | In den Ferien zum Nationalfeiertag verreisen viele Menschen.
+
+# Lektion 2
+S 年夜饭 | 今年 的 年夜饭 是 爸爸 做 的 。 | Das Silvesteressen hat dieses Jahr Papa gekocht.
+S 压岁钱 | 奶奶 每 年 都 给 孩子 们 压岁钱 。 | Oma gibt den Kindern jedes Jahr Neujahrsgeld.
+S 恭喜 | 恭喜 你 找到 了 新 工作 ！ | Herzlichen Glückwunsch zur neuen Stelle!
+S 福 | 过年 的 时候 ， 很 多 人家 的 门 上 都 有 一 个 “ 福 ” 字 。 | Zum Neujahr hängt bei vielen Familien das Zeichen für „Glück“ an der Tür.
+S 好运 | 祝 你 新 的 一 年 好运 ！ | Ich wünsche dir viel Glück im neuen Jahr!
+
+# Lektion 3
+S 剪 | 奶奶 会 用 红 纸 剪 出 很 漂亮 的 小 动物 。 | Oma kann aus rotem Papier sehr hübsche kleine Tiere ausschneiden.
+S 扇子 | 天气 太 热 了 ， 她 手 里 拿 着 一 把 扇子 。 | Es ist so heiß, dass sie einen Fächer in der Hand hält.
+S 贴 | 过年 以前 ， 我们 在 门 上 贴 了 一 个 红色 的 “ 福 ” 字 。 | Vor dem Neujahr haben wir ein rotes Glückszeichen an die Tür geklebt.
+S 装饰 | 他们 用 鲜花 装饰 了 客厅 。 | Sie haben das Wohnzimmer mit frischen Blumen geschmückt.
+S 灯光 | 晚上 的 灯光 让 这 条 街 看起来 特别 美 。 | Abends lässt die Beleuchtung diese Straße besonders schön aussehen.
+
+# Lektion 4
+S 生肖 | 你 的 生肖 是 什么 ？ | Was ist dein chinesisches Tierkreiszeichen?
+S 龙 | 很 多 中国 人 认为 龙 能 带来 好运 。 | Viele Chinesen glauben, dass der Drache Glück bringt.
+S 鼓 | 过节 的 时候 ， 老人 们 在 广场 上 打 鼓 。 | An Festtagen schlagen die älteren Leute auf dem Platz die Trommel.
+S 热烈 | 观众 热烈 欢迎 他们 的 到来 。 | Das Publikum begrüßt ihre Ankunft begeistert.
+S 结#2600 | 她 在 礼物 盒子 上 打 了 一 个 漂亮 的 结{jié} 。 | Sie hat einen hübschen Knoten auf die Geschenkschachtel gebunden.
+
+# Lektion 5
+S 扇#2949 | 太 热 了 ， 他 一边 走 一边 用 帽子 扇{shān} 风 。 | Es ist so heiß, dass er sich beim Gehen mit seiner Mütze Luft zufächelt.
+S 鼓掌 | 表演 结束 以后 ， 大家 都 站起来 鼓掌 。 | Nach der Aufführung standen alle auf und klatschten.
+S 运气 | 今天 运气 真 好 ， 我 一 到 车站 车 就 来 了 。 | Was für ein Glück heute: Kaum war ich an der Haltestelle, kam schon der Bus.
+S 亲朋好友 | 过年 的 时候 ， 我们 常常 去 看望 亲朋好友 。 | Zum Neujahr besuchen wir oft Verwandte und Freunde.
+S 夜市 | 这个 夜市 的 小吃 又 多 又 便宜 。 | Auf diesem Nachtmarkt gibt es viele und günstige Snacks.
+
+# Lektion 6
+S 戏 | 爷爷 很 喜欢 看 戏 。 | Opa geht sehr gern ins Theater.
+S 舞蹈 | 她 从 小 就 学习 舞蹈 。 | Sie lernt seit ihrer Kindheit Tanz.
+S 传 | 这个 故事 是 一代 一代 传 下来 的 。 | Diese Geschichte wurde von Generation zu Generation weitergegeben.
+S 神话 | 很 多 中国 神话 都 很 有意思 。 | Viele chinesische Mythen sind sehr interessant.
+S 故乡 | 每 到 过节 ， 我 就 特别 想念 我 的 故乡 。 | Immer wenn ein Fest ansteht, vermisse ich meine Heimat besonders.
+
+D Einladung zum Neujahr
+A: 安娜 ， 春节 你 打算 怎么 过 ？ | Anna, wie willst du das Frühlingsfest verbringen?
+B: 王明 请 我 去 他 家 吃 年夜饭 。 | Wang Ming hat mich zum Silvesteressen bei sich eingeladen.
+A: 太 好 了 ！ 那 你 能 看到 很 多 传统 风俗 。 | Super! Dann wirst du viele traditionelle Bräuche sehen.
+B: 是 啊 。 他 有 一 个 五 岁 的 妹妹 ， 我 应该 带 什么 礼物 ？ | Ja. Er hat eine fünfjährige Schwester. Was soll ich ihr mitbringen?
+A: 你 可以 给 她 一 个 红包 ， 当{dàng} 压岁钱 。 | Du kannst ihr einen roten Umschlag als Neujahrsgeld geben.
+B: 好 主意 ！ 除夕 晚上 大家 还 做 什么 ？ | Gute Idee! Was macht man am Silvesterabend noch?
+A: 一起 聊天儿 、 看 节目 ， 还 有 好多 好吃 的 。 | Man plaudert, sieht sich Sendungen an, und es gibt viel Leckeres.
+Q Wo isst Anna das Silvesteressen? | bei Wang Ming zu Hause | in einem Restaurant | auf einem Nachtmarkt
+Q Was kann Anna der kleinen Schwester schenken? | Neujahrsgeld in einem roten Umschlag | einen Fächer | eine Trommel
+
+# Lektion 7
+S 传说 | 关于 这 座 山 ， 有 一 个 很 美 的 传说 。 | Über diesen Berg gibt es eine sehr schöne Legende.
+S 古老 | 这 是 一 座 非常 古老 的 城市 。 | Das ist eine uralte Stadt.
+S 保 | 老人 们 常 说 ， 红色 能 保 平安 。 | Die Alten sagen oft, dass Rot Unheil fernhält.
+S 宝 | 在 爷爷 眼里 ， 这些 老 照片 都 是 宝 。 | In Opas Augen sind all diese alten Fotos ein Schatz.
+S 迎接 | 大家 都 在 忙 着 打扫 房间 ， 准备 迎接 新 年 。 | Alle putzen eifrig die Zimmer, um das neue Jahr zu begrüßen.
+
+# Lektion 8
+S 悠久 | 中国 的 茶 文化 历史 悠久 。 | Chinas Teekultur hat eine lange Geschichte.
+S 珍贵 | 这 张 照片 对 我 来说 非常 珍贵 。 | Dieses Foto ist für mich sehr kostbar.
+S 珍惜 | 我们 应该 珍惜 和 家人 在 一起 的 时间 。 | Wir sollten die Zeit mit der Familie wertschätzen.
+S 静 | 晚上 的 公园 很 静 ， 一点儿 声音 也 没有 。 | Abends ist der Park ganz still, man hört keinen Laut.
+S 胡同 | 我们 骑 车 逛 了 逛 北京 的 老 胡同 。 | Wir sind mit dem Rad durch die alten Hutongs von Peking gebummelt.
+
+# Lektion 9
+S 宝贵 | 老师 给 了 我 很 多 宝贵 的 意见 。 | Der Lehrer hat mir viele wertvolle Ratschläge gegeben.
+S 保留 | 这 条 胡同 还 保留 着 以前 的 样子 。 | Diese Gasse hat noch ihr früheres Aussehen bewahrt.
+S 博物馆 | 周末 我们 去 博物馆 看 了 一 个 展览 。 | Am Wochenende haben wir uns im Museum eine Ausstellung angesehen.
+S 游览 | 我们 花 了 一 天 时间 游览 长城 。 | Wir haben einen ganzen Tag lang die Große Mauer besichtigt.
+S 修建 | 这 座 桥 是 五百 年 以前 修建 的 。 | Diese Brücke wurde vor fünfhundert Jahren gebaut.
+
+# Lektion 10
+S 特色 | 这 家 饭馆 的 菜 很 有 地方{dìfāng} 特色 。 | Die Gerichte in diesem Restaurant haben eine ausgeprägte regionale Note.
+S 围 | 孩子 们 围 着 奶奶 ， 听 她 讲 故事 。 | Die Kinder umringen Oma und hören ihren Geschichten zu.
+S 盖 | 村 里 最近 盖 了 很 多 新 房子 。 | Im Dorf wurden in letzter Zeit viele neue Häuser gebaut.
+S 拆 | 那 座 旧 楼 上 个 月 被 拆 了 。 | Das alte Gebäude wurde letzten Monat abgerissen.
+
+# Lektion 11
+S 赏 | 中秋节 晚上 ， 我们 一边 吃 月饼 一边 赏 月 。 | Am Abend des Mittherbstfestes essen wir Mondkuchen und bewundern den Mond.
+S 建 | 他们 打算 在 这儿 建 一 个 新 的 博物馆 。 | Sie wollen hier ein neues Museum bauen.
+S 丰富多彩 | 这里 的 节日 活动 丰富多彩 。 | Die Festveranstaltungen hier sind bunt und vielfältig.
+S 五颜六色 | 过节 时 ， 街 上 挂 满 了 五颜六色 的 灯 。 | An Festtagen hängen die Straßen voller bunter Lampen.
+
+D Was gibt es zu sehen?
+A: 王明 ， 北京 有 什么 值得 游览 的 地方 ？ | Wang Ming, was lohnt sich in Peking zu besichtigen?
+B: 你 可以 先 去 博物馆 看 一 看 ， 然后 去 胡同 走 一 走 。 | Geh zuerst ins Museum und dann durch die Hutongs spazieren.
+A: 胡同 有 什么 特色 ？ | Was ist das Besondere an den Hutongs?
+B: 那里 很 静 ， 还 保留 着 很 多 古老 的 房子 。 | Dort ist es sehr ruhig, und viele uralte Häuser sind noch erhalten.
+A: 那些 房子 是 什么 时候 修建 的 ？ | Wann wurden diese Häuser gebaut?
+B: 有的 已经 有 五百 年 了 ， 还 有 很 多 有意思 的 传说 呢 。 | Manche sind schon fünfhundert Jahre alt, und es gibt viele spannende Legenden dazu.
+A: 太 好 了 ！ 那 晚上 呢 ？ | Toll! Und abends?
+B: 晚上 可以 去 夜市 ， 那儿 的 小吃 丰富多彩 。 | Abends kannst du auf den Nachtmarkt gehen, dort gibt es allerlei Snacks.
+Q Was soll man laut B zuerst besuchen? | das Museum | den Nachtmarkt | die Große Mauer
+Q Wie sind die Hutongs? | ruhig, mit vielen sehr alten Häusern | laut und ganz modern | vor Kurzem abgerissen
+Q Was empfiehlt B für den Abend? | den Nachtmarkt | ein Theaterstück | eine Ausstellung

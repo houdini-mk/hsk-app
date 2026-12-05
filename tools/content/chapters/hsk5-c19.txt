@@ -1,0 +1,130 @@
+# HSK 5, Kapitel 19: Unternehmen führen
+N 德国{Déguó} 上海{Shànghǎi} 北京{Běijīng}
+
+# Lektion 1
+S 企业 | 这 家 企业 有 两千 多 名 员工 。 | Dieses Unternehmen hat über zweitausend Beschäftigte.
+S 经营 | 我 父母 经营 着{zhe} 一 家 小 饭馆 。 | Meine Eltern führen ein kleines Restaurant.
+S 创业 | 毕业 以后 ， 他 打算 自己 创业 。 | Nach dem Abschluss will er selbst ein Unternehmen gründen.
+S 成立 | 我们 公司 是 十 年 前 成立 的 。 | Unsere Firma wurde vor zehn Jahren gegründet.
+S 内部 | 这 是 公司 内部 的 事情 。 | Das ist eine firmeninterne Angelegenheit.
+
+# Lektion 2
+S 总部 | 我们 公司 的 总部 在 上海 。 | Der Hauptsitz unserer Firma ist in Shanghai.
+S 外部 | 公司 外部 的 人 不 能 进入 这里 。 | Firmenfremde dürfen hier nicht hinein.
+S 机构 | 这 是 一 家 专门 研究 环保 的 机构 。 | Das ist eine Einrichtung, die sich auf Umweltschutzforschung spezialisiert hat.
+S 领导 | 领导 对 他 的 工作 很 满意 。 | Der Vorgesetzte ist mit seiner Arbeit sehr zufrieden.
+S 开展 | 公司 正在 开展 一 项 新 的 活动 。 | Die Firma führt gerade eine neue Aktion durch.
+
+# Lektion 3
+S 开业 | 这 家 商店 下 个 月 开业 。 | Dieses Geschäft eröffnet nächsten Monat.
+S 设立 | 公司 打算 在 北京 设立 一 个 新 部门 。 | Die Firma will in Peking eine neue Abteilung einrichten.
+S 组成 | 五 个 年轻 人 组成 了{le} 一 个 团队 。 | Fünf junge Leute haben ein Team gebildet.
+S 带动 | 旅游 的 发展 带动 了{le} 本地 经济 。 | Der wachsende Tourismus hat die Wirtschaft vor Ort angekurbelt.
+S 资金 | 创业 需要 很 多 资金 。 | Um ein Unternehmen zu gründen, braucht man viel Kapital.
+
+# Lektion 4
+S 推进 | 我们 要 加快 推进 这个 项目 。 | Wir müssen dieses Projekt schneller vorantreiben.
+S 成本 | 这 种 产品 的 成本 很 高 。 | Die Herstellungskosten dieses Produkts sind hoch.
+S 利润 | 去年 公司 的 利润 增加 了{le} 很 多 。 | Letztes Jahr ist der Gewinn der Firma stark gestiegen.
+S 亏 | 这个 月 生意 不 好 ， 我们 亏 了{le} 不 少 钱 。 | Diesen Monat lief das Geschäft schlecht, wir haben viel Geld verloren.
+S 生产 | 这 家 工厂 主要 生产 家具 。 | Diese Fabrik produziert hauptsächlich Möbel.
+
+D Ein eigenes Café
+A: 听说 你 打算 创业 ？ | Ich habe gehört, du willst dich selbstständig machen?
+B: 对 ， 我 想 跟 两 个 朋友 一起 经营 一 家 咖啡 店 。 | Ja, ich möchte mit zwei Freunden ein Café führen.
+A: 资金 够 吗 ？ | Reicht denn das Kapital?
+B: 差不多 够 了{le} ， 不过 房租 太 高 ， 成本 不 低 。 | Es reicht ungefähr, aber die Miete ist sehr hoch, die Kosten sind nicht gering.
+A: 那 你 不 怕 亏 钱 吗 ？ | Hast du keine Angst, Verlust zu machen?
+B: 开始 的 时候 可能 没有 什么 利润 ， 但是 我 想 试 一 试 。 | Am Anfang gibt es vielleicht kaum Gewinn, aber ich will es versuchen.
+A: 开业 那 天 一定 要 告诉 我 ！ | Sag mir unbedingt Bescheid, wenn ihr eröffnet!
+Q Was plant B? | mit zwei Freunden ein Café zu führen | in einer Fabrik zu arbeiten | eine Wohnung zu vermieten
+Q Welches Problem nennt B? | die hohe Miete | zu wenige Gäste | fehlende Mitarbeiter
+
+# Lektion 5
+S 损失 | 这 次 大 雨 给 公司 造成 了{le} 很 大 的 损失 。 | Der starke Regen hat der Firma großen Schaden zugefügt.
+S 销售 | 他 在 一 家 公司 做 销售 工作 。 | Er arbeitet bei einer Firma im Vertrieb.
+S 推广 | 公司 正在 网上 推广 新 产品 。 | Die Firma bewirbt gerade online ihr neues Produkt.
+S 买卖 | 他 做 了{le} 二十 年 买卖 。 | Er ist seit zwanzig Jahren als Händler tätig.
+S 品 | 这 是 我们 店 今年 的 新 品 。 | Das ist das neue Produkt unseres Ladens in diesem Jahr.
+
+# Lektion 6
+S 产量 | 今年 的 产量 比 去年 高 。 | Die Produktionsmenge ist dieses Jahr höher als letztes Jahr.
+S 商人 | 他 是 一 个 很 成功 的 商人 。 | Er ist ein sehr erfolgreicher Geschäftsmann.
+S 电商 | 现在 很 多 企业 都 开始 做 电商 了{le} 。 | Inzwischen steigen viele Unternehmen in den Onlinehandel ein.
+S 制订 | 我们 需要 制订 一 个 详细 的 计划 。 | Wir müssen einen ausführlichen Plan ausarbeiten.
+S 采取 | 公司 采取 了{le} 很 多 措施 来 降低 成本 。 | Die Firma hat viele Maßnahmen ergriffen, um die Kosten zu senken.
+
+G 1 | Woraus etwas besteht: 由……组成
+rule: Zuerst kommt das Ganze, dann 由, dann die Teile und am Ende 组成. So sagst du: Etwas besteht aus diesen Teilen.
+pattern: [DAS GANZE] + 由 + [TEILE] + 组成
+trap: Auf Deutsch heißt es „besteht aus“, und danach ist der Satz fertig. Im Chinesischen darf 组成 am Ende nicht fehlen. Auch 从 passt hier nicht für „aus“.
+more: Statt 组成 hört man auch 构成 (gòuchéng, bilden), vor allem in der Schriftsprache. Mehrere Teile verbindest du mit 和 oder mit dem Aufzählungskomma 、. Ohne 由 geht es umgekehrt: Erst die Teile, dann 组成, dann das Ganze: 五个人组成了一个团队.
+E 我们 班 [由] 二十 个 学生 [组成] 。 | Unsere Klasse besteht aus zwanzig Schülern.
+E 这个 团队 [由] 五 个 年轻 人 [组成] 。 | Dieses Team besteht aus fünf jungen Leuten.
+E 我们 公司 [由] 三 个 部门 [组成] 。 | Unsere Firma besteht aus drei Abteilungen.
+E 这 套 家具 [由] 一 张 桌子 和 四 把 椅子 [组成] 。 | Diese Möbelgarnitur besteht aus einem Tisch und vier Stühlen.
+E 这个 小组 [由] 商人 、 记者 和 大学 教授 [组成] 。 | Diese Gruppe setzt sich aus Geschäftsleuten, Journalisten und Universitätsprofessoren zusammen.
+X 由 | 被 把 从 对
+
+# Lektion 7
+S 产 | 这个 地方 产 的 茶叶 很 有名 。 | Der Tee, der in dieser Gegend erzeugt wird, ist berühmt.
+S 商业 | 这里 是 北京 有名 的 商业 区 。 | Das hier ist ein bekanntes Geschäftsviertel Pekings.
+S 制作 | 这 种 点心 制作 起来 很 简单 。 | Dieses Gebäck ist ganz einfach herzustellen.
+S 手段 | 广告 是 推广 产品 的 重要 手段 。 | Werbung ist ein wichtiges Mittel, um Produkte bekannt zu machen.
+S 运用 | 我们 应该 把 学 到 的 知识 运用 到 工作 中 。 | Wir sollten das Gelernte in der Arbeit anwenden.
+
+# Lektion 8
+S 销量 | 这 种 手机 的 销量 很 好 。 | Dieses Handy verkauft sich sehr gut.
+S 利用 | 他 利用 周末 的 时间 学习 汉语 。 | Er nutzt die Wochenenden, um Chinesisch zu lernen.
+S 造 | 这 家 工厂 是 造 汽车 的 。 | Diese Fabrik baut Autos.
+S 应对 | 我们 要 想 办法 应对 市场 的 变化 。 | Wir müssen Wege finden, auf die Veränderungen des Marktes zu reagieren.
+S 调整 | 公司 决定 调整 产品 的 价格 。 | Die Firma hat beschlossen, die Produktpreise anzupassen.
+
+D Besprechung zum Absatz
+A: 经理 ， 这个 月 新 产品 的 销量 不 太 好 。 | Chef, das neue Produkt verkauft sich diesen Monat nicht besonders gut.
+B: 你 觉得 原因 是 什么 ？ | Was ist Ihrer Meinung nach der Grund?
+A: 可能 是 价格 太 高 了{le} ， 而且 知道 的 人 也 不 多 。 | Vielleicht ist der Preis zu hoch, außerdem kennen es nicht viele.
+B: 那 我们 可以 调整 一下 价格 。 | Dann können wir den Preis etwas anpassen.
+A: 我们 还 可以 利用 网络 来 推广 。 | Wir können auch das Internet nutzen, um dafür zu werben.
+B: 好 主意 。 请 你 制订 一 个 详细 的 计划 。 | Gute Idee. Bitte arbeiten Sie einen ausführlichen Plan aus.
+A: 好 的 ， 我 下 个 星期 交 给 您 。 | In Ordnung, ich gebe ihn Ihnen nächste Woche.
+Q Wie läuft der Absatz des neuen Produkts? | nicht besonders gut | besser als erwartet | es ist ausverkauft
+Q Was soll A tun? | einen ausführlichen Plan ausarbeiten | den Preis erhöhen | eine neue Fabrik suchen
+
+# Lektion 9
+S 制定 | 学校 制定 了{le} 新 的 规定 。 | Die Schule hat neue Regeln festgelegt.
+S 变动 | 会议 时间 有 变动 ， 请 大家 注意 。 | Achtung, die Zeit der Besprechung hat sich geändert.
+S 缩短 | 新 机器 缩短 了{le} 生产 时间 。 | Die neuen Maschinen haben die Produktionszeit verkürzt.
+S 延长 | 商店 决定 延长 营业 时间 。 | Das Geschäft hat beschlossen, die Öffnungszeiten zu verlängern.
+S 确保 | 我们 必须 确保 产品 的 质量 。 | Wir müssen die Qualität der Produkte sicherstellen.
+
+# Lektion 10
+S 有利 | 降低 价格 对 增加 销量 很 有利 。 | Eine Preissenkung ist gut, um den Absatz zu steigern.
+S 确定 | 开会 的 时间 确定 了{le} 吗 ？ | Steht der Termin für die Besprechung schon fest?
+S 具体 | 你 能 说 得{de} 具体 一点儿 吗 ？ | Kannst du das etwas konkreter sagen?
+S 引进 | 我们 公司 从 德国 引进 了{le} 先进 的 技术 。 | Unsere Firma hat moderne Technik aus Deutschland eingeführt.
+
+# Lektion 11
+S 事物 | 年轻 人 往往 更 容易 接受 新 事物 。 | Junge Leute nehmen Neues oft leichter an.
+S 明确 | 每 个 人 的 责任 都 很 明确 。 | Die Verantwortung jedes Einzelnen ist klar geregelt.
+S 分配 | 经理 给 每 个 人 分配 了{le} 任务 。 | Der Chef hat jedem eine Aufgabe zugewiesen.
+S 人力 | 这样 做 可以 节省 很 多 人力 。 | So kann man viel Arbeitskraft einsparen.
+
+# Lektion 12
+S 规模 | 这 家 企业 的 规模 很 大 。 | Dieses Unternehmen ist sehr groß.
+S 大力 | 公司 正在 大力 推广 新 产品 。 | Die Firma wirbt gerade mit aller Kraft für das neue Produkt.
+S 搞 | 他 是 搞 销售 的 。 | Er macht Vertrieb.
+S 环节 | 质量 检查 是 生产 中 很 重要 的 环节 。 | Die Qualitätskontrolle ist ein wichtiger Abschnitt der Produktion.
+
+D Interview mit einem Unternehmer
+A: 您 的 企业 是 什么 时候 成立 的 ？ | Wann wurde Ihr Unternehmen gegründet?
+B: 十 年 前 。 当时 只{zhǐ} 有 三 个 人 ， 规模 很 小 。 | Vor zehn Jahren. Damals waren wir nur zu dritt, alles war sehr klein.
+A: 现在 呢 ？ | Und heute?
+B: 现在 我们 有 五百 多 名 员工 ， 总部 在 上海 。 | Heute haben wir über fünfhundert Beschäftigte, der Hauptsitz ist in Shanghai.
+A: 您 成功 的 原因 是 什么 ？ | Was ist der Grund für Ihren Erfolg?
+B: 我们 一直 很 重视 质量 ， 确保 每 个 环节 都 没有 问题 。 | Wir haben immer großen Wert auf Qualität gelegt und stellen sicher, dass jeder Schritt einwandfrei ist.
+A: 今后 有 什么 具体 的 计划 吗 ？ | Gibt es konkrete Pläne für die Zukunft?
+B: 我们 打算 引进 新 技术 ， 缩短 生产 时间 。 | Wir wollen neue Technik einführen und die Produktionszeit verkürzen.
+Q Wie groß war die Firma am Anfang? | drei Personen | dreißig Personen | fünfhundert Personen
+Q Was ist laut B der Grund für den Erfolg? | die große Aufmerksamkeit für Qualität | niedrige Preise | viel Werbung
+Q Was hat die Firma vor? | neue Technik einzuführen | den Hauptsitz zu verlegen | weniger zu produzieren

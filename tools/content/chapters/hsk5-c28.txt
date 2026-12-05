@@ -1,0 +1,88 @@
+# HSK 5, Kapitel 28: Erfindungen im alten China
+N 王明{Wáng Míng} 安娜{Ānnà} 长城{Chángchéng} 张衡{Zhāng Héng} 蔡伦{Cài Lún} 毕昇{Bì Shēng} 宋朝{Sòngcháo}
+
+# Lektion 1
+S 发明 | 纸 是 中国 古代 的 重要 发明 。 | Papier ist eine wichtige Erfindung des alten China.
+S 工具 | 很 早 以前 ， 人 就 会 用 工具 了{le} 。 | Schon vor sehr langer Zeit konnte der Mensch Werkzeuge benutzen.
+S 木头 | 这 张 桌子 是 用 木头 做 的 。 | Dieser Tisch ist aus Holz gemacht.
+S 石头 | 这 座 桥 是 用 石头 建 的 。 | Diese Brücke ist aus Stein gebaut.
+S 竹子 | 熊猫 最 喜欢 吃 竹子 。 | Pandas fressen am liebsten Bambus.
+
+# Lektion 2
+S 黄金 | 在 古代 ， 黄金 就 已经 很 贵 了{le} 。 | Schon im Altertum war Gold sehr teuer.
+S 玻璃 | 小心 ， 地上 有 碎 玻璃 ！ | Vorsicht, auf dem Boden liegen Glasscherben!
+S 工艺 | 这 种 传统 工艺 已经 有 几 百 年 的 历史 了{le} 。 | Dieses traditionelle Handwerk hat schon eine jahrhundertelange Geschichte.
+S 记载 | 很 多 古代 的 书 都{dōu} 记载 过{guo} 这 件 事 。 | Viele alte Bücher haben dieses Ereignis festgehalten.
+S 制造 | 这 家 工厂 主要 制造 汽车 。 | Diese Fabrik stellt hauptsächlich Autos her.
+
+# Lektion 3
+S 手工 | 这 双 鞋 是 手工 做 的 。 | Dieses Paar Schuhe ist von Hand gemacht.
+S 计算 | 请 你 计算 一下 一共 要 花 多少 钱 。 | Bitte rechne mal aus, wie viel das insgesamt kostet.
+S 尺子 | 你 有 尺子 吗 ？ 借 我 用 一下 。 | Hast du ein Lineal? Leih es mir kurz.
+S 重量 | 这个 箱子 的 重量 是 二十 公斤 。 | Der Koffer wiegt zwanzig Kilo.
+S 长度 | 请 用 尺子 量{liáng} 一下 桌子 的 长度 。 | Bitte miss mit dem Lineal die Länge des Tisches.
+
+# Lektion 4
+S 建造 | 古代 人 用 木头 建造 了{le} 很 多 漂亮 的 房子 。 | Im Altertum errichtete man viele schöne Häuser aus Holz.
+S 工程 | 长城 是 一 个 非常 大 的 工程 。 | Die Große Mauer ist ein gewaltiges Bauprojekt.
+S 种植 | 中国 人 几 千 年 前 就 开始 种植 水稻 了{le} 。 | In China begann man schon vor Jahrtausenden, Reis anzubauen.
+S 农业 | 这个 地区 的 农业 很 发达 。 | Die Landwirtschaft in dieser Gegend ist hoch entwickelt.
+S 农民 | 农民 正在 地{dì} 里 干活儿 。 | Die Bauern arbeiten gerade auf dem Feld.
+
+# Lektion 5
+S 粮食 | 我们 不 应该 浪费 粮食 。 | Wir sollten keine Lebensmittel verschwenden.
+S 智慧 | 这些 发明 体现 了{le} 古代 人 的 智慧 。 | Diese Erfindungen zeigen die Weisheit der Menschen im Altertum.
+S 实践 | 只有 通过 实践 ， 才 能 知道 方法 好 不 好 。 | Nur durch die Praxis erfährt man, ob eine Methode gut ist.
+S 成果 | 这 是 他们 很 多 年 研究 的 成果 。 | Das ist das Ergebnis ihrer langjährigen Forschung.
+S 用途 | 竹子 的 用途 很 多 。 | Bambus hat viele Verwendungszwecke.
+
+D Alte Werkzeuge
+A: 安娜 ， 快 来 看 ， 这些 都{dōu} 是 古代 农民 用 的 工具 。 | Anna, komm schnell, das sind alles Werkzeuge, die die Bauern früher benutzt haben.
+B: 有 木头 做 的 ， 也 有 石头 做 的 。 这个 是 干 什么 用 的 ？ | Manche sind aus Holz, manche aus Stein. Wozu war das hier gut?
+A: 这 是 种植 粮食 用 的 。 | Das brauchte man zum Getreideanbau.
+B: 那个 用 竹子 做 的 呢 ？ | Und das aus Bambus?
+A: 那个 的 用途 很 多 ， 可以 放 东西 ， 也 可以 运 水 。 | Das hatte viele Verwendungen, man konnte Dinge darin aufbewahren oder Wasser transportieren.
+B: 古代 人 真 有 智慧 ！ | Die Menschen damals waren wirklich klug!
+A: 是 啊{a} ， 很 多 发明 到 现在 还 在 使用 。 | Ja, viele Erfindungen werden bis heute benutzt.
+Q Wozu diente das erste Werkzeug, nach dem B fragt? | zum Getreideanbau | zum Brückenbau | zum Messen von Gewicht
+Q Woraus ist der Gegenstand mit den vielen Verwendungen? | aus Bambus | aus Glas | aus Gold
+
+# Lektion 6
+S 测 | 护士 给 我 测 了{le} 一下 体温 。 | Die Krankenschwester hat bei mir Fieber gemessen.
+S 观察 | 他 每 天 晚上 观察 星星 。 | Er beobachtet jeden Abend die Sterne.
+S 规律 | 古代 人 发现 了{le} 月亮 变化 的 规律 。 | Die Menschen im Altertum entdeckten die Gesetzmäßigkeit der Mondphasen.
+S 地震 | 张衡 发明 了{le} 一 种 可以 测 地震 的 工具 。 | Zhang Heng erfand ein Gerät, mit dem man Erdbeben feststellen konnte.
+S 流传 | 这个 故事 已经 流传 了{le} 两千 多 年 。 | Diese Geschichte wird schon seit über zweitausend Jahren weitererzählt.
+
+# Lektion 7
+S 传播 | 后来 ， 造 纸 的 方法 传播 到 了{le} 世界 各地 。 | Später verbreitete sich die Papierherstellung in die ganze Welt.
+S 领先 | 当时 ， 中国 的 很 多 技术 在 世界 上 是 领先 的 。 | Damals waren viele Techniken Chinas weltweit führend.
+S 贡献 | 蔡伦 对 造 纸 技术 的 贡献 很 大 。 | Cai Lun hat viel zur Technik der Papierherstellung beigetragen.
+S 深远 | 这 项 发明 对 世界 的 影响 非常 深远 。 | Diese Erfindung hatte einen äußerst weitreichenden Einfluss auf die Welt.
+S 改进 | 蔡伦 改进 了{le} 造 纸 的 方法 。 | Cai Lun verbesserte das Verfahren der Papierherstellung.
+
+# Lektion 8
+S 印刷 | 有 了{le} 印刷 技术 ， 书 就 便宜 多 了{le} 。 | Dank der Drucktechnik wurden Bücher viel billiger.
+S 创造 | 古代 人 用 智慧 创造 了{le} 很 多 奇迹 。 | Mit ihrer Weisheit schufen die Menschen im Altertum viele Wunder.
+S 式 | 这 套 家具 是 中国 式 的 。 | Diese Möbelgarnitur ist im chinesischen Stil.
+S 加速 | 印刷 技术 加速 了{le} 知识 的 传播 。 | Die Drucktechnik beschleunigte die Verbreitung von Wissen.
+S 推动 | 这些 发明 推动 了{le} 社会 的 发展 。 | Diese Erfindungen haben die Entwicklung der Gesellschaft vorangetrieben.
+
+# Lektion 9
+S 运输 | 古代 人 常常 用 船 运输 粮食 。 | Im Altertum transportierte man Getreide oft mit Schiffen.
+S 燃烧 | 木头 还 在 慢慢 地{de} 燃烧 。 | Das Holz brennt noch langsam weiter.
+S 结构 | 这 座 老 桥 的 结构 很 特别 。 | Die Struktur dieser alten Brücke ist sehr besonders.
+S 排列 | 工人 把 这些 字 按照 顺序 排列 好 。 | Der Arbeiter ordnet diese Zeichen der Reihe nach an.
+S 隔 | 我 家 和 他 家 只{zhǐ} 隔 一 条 街 。 | Zwischen meinem und seinem Zuhause liegt nur eine Straße.
+
+D Papier und Buchdruck
+A: 王明 ， 你 在 看 什么 呢 ？ | Wang Ming, was schaust du dir da an?
+B: 一 个 关于 古代 发明 的 节目 ， 正在 介绍 印刷 技术 。 | Eine Sendung über alte Erfindungen, gerade geht es um die Drucktechnik.
+A: 我 只{zhǐ} 知道 蔡伦 改进 了{le} 造 纸 的 方法 。 | Ich weiß nur, dass Cai Lun die Papierherstellung verbessert hat.
+B: 后来 ， 宋朝 的 毕昇 又 创造 了{le} 一 种 新 的 印刷 方法 。 | Später, in der Song-Zeit, schuf Bi Sheng dann eine neue Druckmethode.
+A: 新 在 哪里 ？ | Was war daran neu?
+B: 每 个 字 都{dōu} 是 分开 的 ， 可以 重新 排列 ， 用 很 多 次 。 | Jedes Zeichen war einzeln, man konnte sie neu anordnen und oft verwenden.
+A: 这样 印 书 就 快 多 了{le} 。 | So ging das Drucken von Büchern viel schneller.
+B: 对 ， 它 加速 了{le} 知识 的 传播 ， 影响 非常 深远 。 | Genau, es hat die Verbreitung von Wissen beschleunigt und weitreichend gewirkt.
+Q Worum geht es in der Sendung gerade? | um die Drucktechnik | um den Getreideanbau | um Erdbeben
+Q Was war an Bi Shengs Methode neu? | Die einzelnen Zeichen konnte man neu anordnen. | Die Bücher waren aus Bambus. | Man schrieb alles mit dem Pinsel.

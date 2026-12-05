@@ -1,0 +1,114 @@
+# HSK 4, Kapitel 6: Unterwegs mit Auto, Bahn und Flugzeug
+N 小林{Xiǎo Lín} 大伟{Dàwěi} 北京{Běijīng} 天津{Tiānjīn} 上海{Shànghǎi} 成都{Chéngdū} 柏林{Bólín}
+
+# Lektion 1
+S 交通 | 这个 城市 的 交通 很 方便 。 | Der Verkehr in dieser Stadt ist sehr praktisch organisiert.
+S 来得及 | 别 着急 ， 现在 出发 还 来得及 。 | Keine Sorge, wenn wir jetzt losgehen, schaffen wir es noch rechtzeitig.
+S 赶 | 我 得{děi} 赶 火车 ， 先 走 了{le} 。 | Ich muss mich beeilen, um den Zug zu kriegen, ich gehe schon mal.
+S 要是 | 要是 你 有 时间 ， 就 跟 我们 一起 去 吧 。 | Wenn du Zeit hast, komm doch mit uns mit.
+S 堵车 | 路上 堵车 了{le} ， 我 要 晚 一点儿 到 。 | Ich stehe im Stau und komme etwas später.
+
+# Lektion 2
+S 出行 | 过节 的 时候 ， 出行 的 人 特别 多 。 | An Feiertagen sind besonders viele Menschen unterwegs.
+S 停 | 你 的 车 停 在 哪儿 了{le} ？ | Wo hast du dein Auto geparkt?
+S 否则 | 我们 得{děi} 快 一点儿 ， 否则 要 迟到 了{le} 。 | Wir müssen uns beeilen, sonst kommen wir zu spät.
+S 乘坐 | 乘坐 地铁 比 开车 方便 。 | Mit der U-Bahn zu fahren ist praktischer als mit dem Auto.
+S 错过 | 快 走 吧 ， 别 错过 了{le} 最后 一 班 车 。 | Los, schnell, damit wir den letzten Bus nicht verpassen.
+
+# Lektion 3
+S 道路 | 下 了{le} 大 雨 以后 ， 道路 很 难 走 。 | Nach starkem Regen kommt man auf den Straßen schlecht voran.
+S 来不及 | 来不及 了{le} ， 我们 打车 去 吧 。 | Die Zeit reicht nicht mehr, nehmen wir ein Taxi.
+S 对面 | 银行 就 在 车站 对面 。 | Die Bank ist direkt gegenüber vom Bahnhof.
+S 乘客 | 今天 车 上 的 乘客 不 多 。 | Heute sind nicht viele Fahrgäste im Bus.
+S 路过 | 我 下班 的 时候 路过 超市 ， 顺便 买 了{le} 一些 水果 。 | Nach der Arbeit bin ich am Supermarkt vorbeigekommen und habe gleich etwas Obst gekauft.
+
+G 1 | Schaffe ich es noch? 来得及 und 动词+得了
+rule: 来得及 heißt: Die Zeit reicht noch. 来不及 heißt: Dafür ist es zu spät. Verb + 得了 bedeutet, dass man etwas tun oder schaffen kann, Verb + 不了, dass man es nicht kann. 了 spricht man hier liǎo.
+pattern: 来得及 / 来不及 + [TUN]  /  [VERB] + 得了 / 不了
+trap: „Ich kann nicht kommen“ heißt bei einem Hindernis oft 我来不了. Das 不了 steht hinter dem Verb, nicht davor.
+more: Fragen kannst du mit 吗 (去得了吗？) oder mit 来得及吗？ („Schaffen wir das noch?“). 吃不了 kann auch heißen, dass es zu viel ist, um alles aufzuessen. Nach 来得及 und 来不及 steht ein Tun, kein Ding.
+E 别 急 ， 还 [来得及] 。 | Keine Eile, wir schaffen es noch.
+E 太 晚 了{le} ， [来不及] 吃 早饭 了{le} 。 | Es ist zu spät, fürs Frühstück reicht die Zeit nicht mehr.
+E 明天 我 有 事 ， 去 [不] 了{liǎo} 。 | Morgen habe ich etwas vor, ich kann nicht hingehen.
+E 这么 多 菜 ， 你 吃 [得{de}] 了{liǎo} 吗 ？ | So viele Gerichte, schaffst du die alle?
+E 路上 堵车 ， 八 点 以前 我们 到 [不] 了{liǎo} 。 | Wegen des Staus können wir nicht vor acht Uhr da sein.
+X 来得及 | 很 把 被 比
+
+# Lektion 4
+S 十字路口 | 到 了{le} 前面 的 十字路口 ， 请 向 左 走 。 | Gehen Sie an der Kreuzung da vorne bitte nach links.
+S 换乘 | 请问 ， 去 机场 要 在 哪儿 换乘 ？ | Entschuldigung, wo muss man zum Flughafen umsteigen?
+S 动车 | 从 北京 坐 动车 去 天津 很 快 。 | Mit dem Schnellzug kommt man von Peking sehr schnell nach Tianjin.
+S 赶上 | 我 跑 得{de} 很 快 ， 终于 赶上 了{le} 最后 一 班 车 。 | Ich bin sehr schnell gerannt und habe den letzten Bus doch noch erwischt.
+S 加油 | 汽车 的 油 不 多 了{le} ， 我们 得{děi} 去 加油 。 | Der Tank ist fast leer, wir müssen tanken.
+
+# Lektion 5
+S 大巴 | 我们 坐 大巴 去 机场 吧 。 | Fahren wir doch mit dem Reisebus zum Flughafen.
+S 速度 | 这 条 路 车 很 多 ， 大家 开车 的 速度 很 慢 。 | Auf dieser Straße sind viele Autos, alle fahren mit sehr geringer Geschwindigkeit.
+S 危险 | 开车 的 时候 看 手机 太 危险 了{le} 。 | Beim Autofahren aufs Handy zu schauen ist viel zu gefährlich.
+S 交警 | 前面 有 交警 在 检查 。 | Da vorne kontrolliert die Verkehrspolizei.
+S 停车场 | 超市 后面 有 一 个 很 大 的 停车场 。 | Hinter dem Supermarkt gibt es einen großen Parkplatz.
+
+D Schaffen wir den Zug?
+A: 快 一点儿 ， 我们 要 迟到 了{le} ！ | Beeil dich, wir kommen zu spät!
+B: 别 着急 ， 动车 十 点 才 开 ， 还 来得及 。 | Ganz ruhig, der Schnellzug fährt erst um zehn, das schaffen wir noch.
+A: 可是 现在 堵车 ， 要是 打车 ， 可能 来不及 。 | Aber es ist gerade Stau. Wenn wir ein Taxi nehmen, wird die Zeit vielleicht nicht reichen.
+B: 那 我们 坐 地铁 吧 。 | Dann nehmen wir die U-Bahn.
+A: 要 换乘 吗 ？ | Müssen wir umsteigen?
+B: 要 换乘 一 次 ， 可是 比 打车 快 多 了{le} 。 | Einmal, aber das ist viel schneller als mit dem Taxi.
+A: 好 ， 那 快 走 吧 ！ | Gut, dann nichts wie los!
+Q Wann fährt der Zug? | um zehn Uhr | um acht Uhr | um zwölf Uhr
+Q Warum will A kein Taxi nehmen? | weil Stau ist | weil das Taxi zu teuer ist | weil kein Taxi kommt
+Q Wie kommen die beiden zum Zug? | mit der U-Bahn | mit dem Taxi | zu Fuß
+
+# Lektion 6
+S 公路 | 这 条 公路 两 边 都 是 树 。 | Auf beiden Seiten dieser Landstraße stehen Bäume.
+S 高速 | 过节 的 时候 ， 高速 上 常常 堵车 。 | An Feiertagen gibt es auf der Autobahn oft Stau.
+S 警察 | 找 不 到 路 的话 ， 可以 问 警察 。 | Wenn du den Weg nicht findest, kannst du die Polizei fragen.
+S 转#1970 | 到 了{le} 路口 向 右 转{zhuǎn} 。 | Bieg an der Kreuzung rechts ab.
+S 车位 | 这儿 一 个 车位 也 没有 了{le} 。 | Hier ist kein einziger Parkplatz mehr frei.
+
+G 2 | Wenn … dann, sonst …: 要是, 就 und 否则
+rule: 要是 leitet eine Bedingung ein („wenn, falls“). Im zweiten Teil steht oft 就 („dann“). 否则 heißt „sonst“ und nennt, was passiert, wenn man das vorher Gesagte nicht tut.
+pattern: 要是 + [BEDINGUNG] ， [WER] + 就 + [FOLGE]  /  [RAT] ， 否则 + [PROBLEM]
+trap: 就 steht nach der Person und vor dem Tun: 我就不去. Es steht nicht wie „dann“ vor der Person.
+more: Alle Teile lassen sich verbinden: 要是堵车，我们就坐地铁，否则会迟到. 要是 ist typisch für die gesprochene Sprache. Am Ende des ersten Teils hört man manchmal noch 的话: 要是下雨的话.
+E [要是] 下雨 ， 我 就 不 去 了{le} 。 | Wenn es regnet, gehe ich nicht hin.
+E 要是 你 累 了{le} ， [就] 休息 一下 吧 。 | Wenn du müde bist, dann ruh dich kurz aus.
+E 快 一点儿 走 ， [否则] 要 迟到 了{le} 。 | Geh schneller, sonst kommen wir zu spät.
+E 我们 最好 早 一点儿 出发 ， [否则] 会 堵车 。 | Wir fahren am besten früher los, sonst geraten wir in den Stau.
+E [要是] 堵车 ， 我们 就 坐 地铁 ， 否则 会 来不及 。 | Falls Stau ist, nehmen wir die U-Bahn, sonst wird die Zeit nicht reichen.
+X 要是 | 虽然 把 被 比
+
+# Lektion 7
+S 停车 | 对不起 ， 这儿 不 能 停车 。 | Entschuldigung, hier darf man nicht parken.
+S 车速 | 雨 很 大 ， 车速 不要 太 快 。 | Es regnet stark, fahr nicht zu schnell.
+S 座位 | 请问 ， 这个 座位 有 人 吗 ？ | Entschuldigung, ist dieser Platz besetzt?
+S 准时 | 火车 八 点 准时 出发 。 | Der Zug fährt pünktlich um acht Uhr ab.
+S 加油站 | 前面 有 一 个 加油站 ， 我们 去 加 一点儿 油 吧 。 | Da vorne ist eine Tankstelle, lass uns ein bisschen tanken.
+
+# Lektion 8
+S 航班 | 我 的 航班 晚点 了{le} 。 | Mein Flug hat Verspätung.
+S 登机 | 九 点 开始 登机 ， 请 别 迟到 。 | Das Boarding beginnt um neun, bitte kommen Sie nicht zu spät.
+S 安检 | 过 安检 的 时候 ， 要 把 电脑 拿 出来 。 | Bei der Sicherheitskontrolle muss man den Computer herausnehmen.
+S 售票员 | 你 可以 问 一下 售票员 还 有 没有 票 。 | Du kannst am Schalter fragen, ob es noch Karten gibt.
+S 旅客 | 放假 的 时候 ， 机场 里 的 旅客 特别 多 。 | In den Ferien sind am Flughafen besonders viele Reisende.
+
+# Lektion 9
+S 降落 | 飞机 下午 三 点 在 上海 降落 。 | Das Flugzeug landet um drei Uhr nachmittags in Shanghai.
+S 转机 | 从 柏林 去 成都 ， 要 在 北京 转机 。 | Von Berlin nach Chengdu muss man in Peking umsteigen.
+S 迟 | 对不起 ， 我 来 迟 了{le} 。 | Entschuldigung, ich bin zu spät gekommen.
+S 前后 | 我们 晚上 八 点 前后 到 。 | Wir kommen abends ungefähr um acht an.
+S 提 | 这个 箱子 太 重{zhòng} 了{le} ， 我 提 不 动 。 | Dieser Koffer ist zu schwer, ich kann ihn nicht tragen.
+
+D Am Flughafen
+A: 请问 ， 去 成都 的 航班 几 点 登机 ？ | Entschuldigung, wann ist das Boarding für den Flug nach Chengdu?
+B: 对不起 ， 这个 航班 晚点 了{le} ， 两 点 前后 登机 。 | Tut mir leid, der Flug hat Verspätung. Das Boarding ist gegen zwei Uhr.
+A: 啊{á} ？ 我 还 要 在 成都 转机 呢 。 | Oh? Ich muss doch in Chengdu noch umsteigen.
+B: 您 下 一 个 航班 几 点 起飞 ？ | Wann startet Ihr Anschlussflug?
+A: 晚上 八 点 。 | Um acht Uhr abends.
+B: 那 来得及 ， 您 的 飞机 五 点 前后 就 能 降落 。 | Dann schaffen Sie das, Ihr Flugzeug landet schon gegen fünf.
+A: 太 好 了{le} 。 请问 ， 安检 在 哪儿 ？ | Sehr gut. Und wo ist bitte die Sicherheitskontrolle?
+B: 就 在 对面 。 | Gleich gegenüber.
+Q Was ist mit dem Flug nach Chengdu? | Er hat Verspätung. | Er fällt aus. | Er startet früher.
+Q Wann startet der Anschlussflug von A? | um acht Uhr abends | um zwei Uhr | um fünf Uhr
+Q Wo ist die Sicherheitskontrolle? | gleich gegenüber | im ersten Stock | neben dem Parkplatz

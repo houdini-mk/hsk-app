@@ -1,0 +1,59 @@
+# HSK 1, Kapitel 13: Wie ist das Wetter?
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Wörter 1
+S 天气 | 今天 天气 怎么样 ？ | Wie ist das Wetter heute?
+S 冷 | 外边 很 冷 。 | Draußen ist es kalt.
+S 雨 | 今天 雨 很 大 。 | Heute regnet es stark.
+S 热 | 今天 太 热 了 ！ | Heute ist es viel zu heiß!
+S 觉得 | 我 觉得 这个 电影 很 好看 。 | Ich finde diesen Film sehr gut.
+
+G 1 | Etwas hat sich geändert: 了 am Satzende
+rule: Setze 了 ans Satzende, wenn jetzt etwas anders ist als vorher. 天气热了 heißt: Es ist jetzt heiß geworden. Auch Sätze ohne „wer oder was“ gehen so: 下雨了.
+pattern: ([WAS]) + [WIE ODER WAS PASSIERT] + 了
+trap: Dieses 了 ist keine Vergangenheit. 天气冷了 heißt nicht „Das Wetter war kalt“, sondern „Es ist jetzt kalt geworden“.
+more: Im Deutschen braucht man „es“ in „Es regnet“. Im Chinesischen nicht: 下雨了！ Mit 不 und 了 zusammen sagst du, dass etwas nicht mehr so ist oder doch nicht passiert: 我不去了 – Ich gehe doch nicht hin.
+E 下雨 [了] ！ | Jetzt regnet es!
+E 天气 热 [了] 。 | Es ist heiß geworden.
+E 现在 不 冷 [了] 。 | Jetzt ist es nicht mehr kalt.
+E 我 今天 不 去 [了] 。 | Ich gehe heute doch nicht hin.
+E 我 弟弟 今年 五 岁 [了] 。 | Mein jüngerer Bruder ist dieses Jahr fünf geworden.
+X 了 | 很 个 在 太
+
+# Wörter 2
+S 衣服 | 这些 衣服 很 漂亮 。 | Diese Kleidung ist sehr schön.
+S 件 | 我 想 买 一 件 衣服 。 | Ich möchte ein Kleidungsstück kaufen.
+S 下雨 | 明天 会 下雨 吗 ？ | Wird es morgen regnen?
+S 天 | 一 个 星期 有 七 天 。 | Eine Woche hat sieben Tage.
+S 穿 | 今天 很 冷 ， 多 穿 一点儿 。 | Heute ist es kalt, zieh dich wärmer an.
+
+G 2 | „Ein bisschen“: 有点儿 oder 一点儿?
+rule: 有点儿 steht vor dem Eigenschaftswort und klingt leicht unzufrieden: „etwas zu …“. 一点儿 steht dahinter, wenn du vergleichst oder um etwas bittest: „ein bisschen …er“.
+pattern: 有点儿 + [WIE]  ／  [WIE] + 一点儿
+trap: Sag nicht 一点儿冷 für „ein bisschen kalt“. Das heißt 有点儿冷. 冷一点儿 bedeutet dagegen „ein bisschen kälter“.
+more: 一点儿 kann auch vor einer Sache stehen und heißt dann „ein wenig“: 喝一点儿水 – ein wenig Wasser trinken. Weil 有点儿 meist etwas Unangenehmes ausdrückt, benutzt man es normalerweise nicht für Lob. Dafür nimmst du 很.
+E [有点儿] 冷 。 | Es ist ein bisschen kalt.
+E 今天 [有点儿] 热 。 | Heute ist es etwas zu heiß.
+E 便宜 [一点儿] 吧 。 | Machen Sie es doch ein bisschen billiger.
+E 这 件 衣服 [有点儿] 大 。 | Dieses Kleidungsstück ist etwas zu groß.
+E 我 想 要 大 [一点儿] 的 。 | Ich hätte gern eins, das ein bisschen größer ist.
+X 有点儿 | 有点儿 一点儿 吗 们 和
+
+# Wörter 3
+S 非常 | 今天 天气 非常 好 。 | Das Wetter ist heute ausgesprochen schön.
+S 白天 | 白天 很 热 ， 晚上 很 冷 。 | Tagsüber ist es heiß, abends kalt.
+S 雪 | 昨天 的 雪 很 大 。 | Gestern hat es stark geschneit.
+S 有点儿 | 我 觉得 有点儿 冷 。 | Mir ist etwas kalt.
+
+D Draußen regnet es
+A: 今天 天气 怎么样 ？ | Wie ist das Wetter heute?
+B: 外边 下雨 了 ， 有点儿 冷 。 | Draußen regnet es, und es ist etwas kalt.
+A: 那 我 穿 什么 ？ | Was soll ich dann anziehen?
+B: 多 穿 一 件 衣服 吧 。 | Zieh lieber noch etwas drüber.
+A: 明天 也 下雨 吗 ？ | Regnet es morgen auch?
+B: 明天 不 下雨 ， 会 下 雪 。 | Morgen regnet es nicht, es wird schneien.
+A: 太 好 了 ！ 我 非常 喜欢 雪 。 | Toll! Ich liebe Schnee.
+B: 我 不 喜欢 ， 我 觉得 太 冷 了 。 | Ich nicht, ich finde, dann ist es zu kalt.
+Q Wie ist das Wetter heute? | regnerisch und etwas kalt | sonnig und heiß | verschneit
+Q Was rät B? | mehr anzuziehen | zu Hause zu bleiben | ein Taxi zu nehmen
+Q Was wird für morgen erwartet? | Schnee | Regen | große Hitze

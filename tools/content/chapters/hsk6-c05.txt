@@ -1,0 +1,188 @@
+# HSK 6, Kapitel 5: Gesundheit und Medizin
+
+# Lektion 1
+S 患 | 他 患 有 严重 的 失眠 。 | Er leidet an schweren Schlafstörungen.
+S 不适 | 如果 感到 身体 不适 ， 请 马上 告诉 医生 。 | Wenn Sie sich unwohl fühlen, sagen Sie bitte sofort dem Arzt Bescheid.
+S 脖子 | 昨天 睡觉 的 姿势 不 好 ， 今天 脖子 很 疼 。 | Ich habe gestern in einer schlechten Haltung geschlafen, heute tut mir der Hals sehr weh.
+S 部位 | 请 告诉 我 ， 具体 是 哪 个 部位 疼 ？ | Sagen Sie mir bitte, welche Stelle genau tut weh?
+S 肩膀 | 我 在 电脑 前 坐 了{le} 一 天 ， 肩膀 又 酸 又 疼 。 | Ich habe den ganzen Tag am Computer gesessen, meine Schultern sind verspannt und tun weh.
+
+# Lektion 2
+S 患者 | 这 位 患者 需要 马上 做 手术 。 | Dieser Patient muss sofort operiert werden.
+S 胸 | 我 一 咳嗽 ， 胸 就 疼 。 | Sobald ich huste, tut mir die Brust weh.
+S 肝 | 经常 熬夜 、 喝 酒 对 肝 不 好 。 | Häufig die Nacht durchzumachen und Alkohol zu trinken ist schlecht für die Leber.
+S 心脏 | 爷爷 的 心脏 不 太 好 ， 不 能 太 累 。 | Opas Herz ist nicht das beste, er darf sich nicht überanstrengen.
+S 神经 | 长期 的 压力 会 让 人 的 神经 非常 紧张 。 | Anhaltender Stress kann die Nerven stark anspannen.
+
+# Lektion 3
+S 血液 | 医生 要 检查 一下 你 的 血液 。 | Der Arzt möchte dein Blut untersuchen.
+S 肺 | 抽 烟 对 肺 的 伤害 很 大 。 | Rauchen schadet der Lunge sehr.
+S 肠 | 吃 了{le} 不 干净 的 东西 ， 肠 和 胃 都 会 不 舒服 。 | Wenn man etwas Unsauberes isst, machen Darm und Magen Probleme.
+S 常规 | 这 只是 一 次 常规 检查 ， 你 不用 担心 。 | Das ist nur eine Routineuntersuchung, du brauchst dir keine Sorgen zu machen.
+S 细胞 | 人体 是 由 很 多 细胞 组成 的 。 | Der menschliche Körper besteht aus sehr vielen Zellen.
+
+# Lektion 4
+S 血压 | 我 爸爸 血压 有点儿 高 ， 每 天 早上 都 要 测 一下 。 | Mein Vater hat etwas hohen Blutdruck und muss ihn jeden Morgen messen.
+S 骨头 | 老人 的 骨头 比较 脆 ， 摔 一下 就 可能 受伤 。 | Die Knochen alter Menschen sind recht brüchig, schon bei einem Sturz können sie sich verletzen.
+S 颈椎 | 总是 低头 看 手机 ， 对 颈椎 很 不 好 。 | Ständig mit gesenktem Kopf aufs Handy zu schauen ist sehr schlecht für die Halswirbel.
+S 口腔 | 每 天 认真 刷 牙 ， 才 能 保持 口腔 健康 。 | Nur wenn man sich täglich gründlich die Zähne putzt, bleibt die Mundhöhle gesund.
+S 脑袋 | 我 昨天 没 睡 好 ， 今天 脑袋 有点儿 疼 。 | Ich habe gestern schlecht geschlafen, heute tut mir ein bisschen der Kopf weh.
+
+# Lektion 5
+S 血型 | 你 知道 自己 的 血型 吗 ？ | Kennst du deine Blutgruppe?
+S 嗓子 | 唱 了{le} 一 个 晚上 的 歌 ， 我 的 嗓子 都 疼 了{le} 。 | Ich habe den ganzen Abend gesungen, jetzt tut mir sogar die Kehle weh.
+S 眉毛 | 她 的 眉毛 又 黑 又 长{cháng} 。 | Ihre Augenbrauen sind dunkel und lang.
+S 面部 | 他 的 面部 表情 很 严肃 。 | Sein Gesichtsausdruck ist sehr ernst.
+S 胡子 | 他 留 了{le} 胡子 ， 看 起来 成熟 多 了{le} 。 | Er hat sich einen Bart wachsen lassen und sieht viel reifer aus.
+
+# Lektion 6
+S 血管 | 吃 得 太 油 ， 对 血管 不 好 。 | Zu fettiges Essen ist schlecht für die Blutgefäße.
+S 恶心 | 我 一 坐 船 就 觉得 恶心 。 | Sobald ich mit dem Schiff fahre, wird mir übel.
+S 频繁 | 他 最近 频繁 地{de} 头 疼 ， 应该 去 医院 看 看 。 | Er hat in letzter Zeit häufig Kopfschmerzen und sollte im Krankenhaus nachsehen lassen.
+S 吐#4935 | 他 晕车 很 厉害 ， 刚 下 车 就 吐{tù} 了{le} 。 | Ihm wird beim Autofahren sehr schlecht, kaum war er ausgestiegen, musste er sich übergeben.
+S 痒 | 我 的 眼睛 很 痒 ， 可能 是 过敏 了{le} 。 | Meine Augen jucken stark, vielleicht ist es eine Allergie.
+
+# Lektion 7
+S 肿 | 他 的 脚 摔 伤 了{le} ， 现在 肿 得 很 厉害 。 | Er ist gestürzt und hat sich den Fuß verletzt, jetzt ist er stark geschwollen.
+S 伤口 | 伤口 还 没 好 ， 先 别 碰 水 。 | Die Wunde ist noch nicht verheilt, lass vorerst kein Wasser daran kommen.
+S 症状 | 感冒 的 常见 症状 有 发烧 、 咳嗽 和 嗓子 疼 。 | Häufige Erkältungssymptome sind Fieber, Husten und Halsschmerzen.
+S 发病 | 天气 突然 变 冷 的 时候 ， 老人 容易 发病 。 | Wenn es plötzlich kalt wird, erkranken alte Menschen leicht.
+S 疲劳 | 开车 时间 太 长{cháng} ， 容易 感到 疲劳 。 | Wenn man zu lange am Steuer sitzt, wird man leicht müde.
+
+D Beim Arzt
+A: 医生 ， 我 最近 身体 有点儿 不适 。 | Herr Doktor, ich fühle mich in letzter Zeit etwas unwohl.
+B: 具体 有 什么 症状 ？ | Welche Symptome haben Sie genau?
+A: 脖子 和 肩膀 总是 疼 ， 有时候 还 觉得 恶心 。 | Hals und Schultern tun ständig weh, und manchmal ist mir auch übel.
+B: 你 每 天 用 电脑 多 长{cháng} 时间 ？ | Wie lange arbeiten Sie täglich am Computer?
+A: 差不多 十 个 小时 ， 下班 以后 感到 特别 疲劳 。 | Fast zehn Stunden, nach Feierabend bin ich völlig erschöpft.
+B: 可能 是 颈椎 的 问题 。 我们 先 做 个 常规 检查 ， 再 测 一下 血压 。 | Vielleicht liegt es an den Halswirbeln. Wir machen erst eine Routineuntersuchung und messen dann den Blutdruck.
+A: 严重 吗 ？ | Ist es schlimm?
+B: 别 担心 。 少 低头 ， 每 工作 一 个 小时 就 起来 活动 一下 。 | Keine Sorge. Senken Sie seltener den Kopf und stehen Sie nach jeder Arbeitsstunde auf, um sich etwas zu bewegen.
+Q Welche Beschwerden hat A? | Schmerzen an Hals und Schultern und manchmal Übelkeit | Husten und Fieber | einen geschwollenen Fuß
+Q Was rät der Arzt? | den Kopf seltener zu senken und sich jede Stunde zu bewegen | jeden Abend früher ins Bett zu gehen | weniger fettig zu essen
+
+# Lektion 8
+S 肺炎 | 他 得{dé} 了{le} 肺炎 ， 住 了{le} 一 个 星期 医院 。 | Er hatte eine Lungenentzündung und lag eine Woche im Krankenhaus.
+S 感染 | 伤口 要 保持 干净 ， 不然 容易 感染 。 | Die Wunde muss sauber bleiben, sonst infiziert sie sich leicht.
+S 细菌 | 饭 前 洗 手 可以 减少 手 上 的 细菌 。 | Händewaschen vor dem Essen verringert die Bakterien an den Händen.
+S 病毒 | 这 次 感冒 是 由 病毒 引起 的 。 | Diese Erkältung wurde durch ein Virus verursacht.
+S 中暑 | 天气 这么 热 ， 多 喝 水 ， 小心 中暑 。 | Es ist so heiß, trink viel Wasser und pass auf, dass du keinen Hitzschlag bekommst.
+
+# Lektion 9
+S 发炎 | 我 的 嗓子 发炎 了{le} ， 一 说话 就 疼 。 | Mein Hals ist entzündet, sobald ich spreche, tut er weh.
+S 传染 | 流感 很 容易 传染 ， 要 多 注意 。 | Die Grippe ist sehr ansteckend, man muss gut aufpassen.
+S 免疫 | 得{dé} 过{guo} 这 种 病 的 人 ， 一般 就 对 它 免疫 了{le} 。 | Wer diese Krankheit einmal hatte, ist normalerweise immun dagegen.
+S 毒 | 这 种 蛇 有 毒 ， 千万 别 靠近 。 | Diese Schlangenart ist giftig, komm ihr auf keinen Fall zu nahe.
+S 内科 | 发烧 、 咳嗽 应该 挂 内科 。 | Bei Fieber und Husten sollte man sich bei der Inneren Medizin anmelden.
+
+# Lektion 10
+S 炎症 | 他 身体 里 有 炎症 ， 所以 一直 发烧 。 | Er hat eine Entzündung im Körper, deshalb hat er ständig Fieber.
+S 染 | 她 把 头发 染 成 了{le} 红色 。 | Sie hat sich die Haare rot gefärbt.
+S 医药 | 这 次 住院 的 医药 费 不 太 贵 。 | Die Behandlungs- und Arzneikosten für diesen Krankenhausaufenthalt waren nicht sehr hoch.
+S 中毒 | 吃 了{le} 变质 的 食物 ， 可能 会 中毒{zhòngdú} 。 | Wenn man verdorbene Lebensmittel isst, kann man eine Vergiftung bekommen.
+S 外科 | 他 的 手 摔 伤 了{le} ， 要 去 看 外科 。 | Er hat sich bei einem Sturz die Hand verletzt und muss zur Chirurgie.
+
+G 1 | Ausgerechnet jetzt: 早不…晚不… und 这也不…那也不…
+rule: Ärgert dich der Zeitpunkt, sag 早不 + Verb, 晚不 + dasselbe Verb, dann was wirklich passiert. Ist gar nichts recht oder erlaubt, sag 这也不 + Verb, 那也不 + Verb.
+pattern: 早（也）不 + [TUN] + ，晚（也）不 + [DASSELBE] + ，[AUSGERECHNET DANN]  /  这也不 + [TUN/IST] + ，那也不 + [TUN/IST]
+trap: Deutsch sagt „ausgerechnet jetzt“ mit einem Wort. Chinesisch zählt auf: nicht früher, nicht später. Das Verb steht dabei zweimal, lass es beim zweiten Mal nicht weg.
+more: 也 kann in 早也不…晚也不… stehen oder fehlen. Nach den beiden Teilen folgt oft 现在 oder ein Satz mit 就: genau in diesem Moment passiert es. Bei 这也不…那也不… stehen 这 und 那 für „dies und das“, also für alles Mögliche. Oft folgt eine genervte Frage wie 你到底想怎么样？ (Was willst du eigentlich?). Beide Muster klingen nach Beschwerde.
+E 这 也 [不] 吃 ， 那 也 [不] 吃 ， 你 到底 想 吃 什么 ？ | Dies isst du nicht, das isst du nicht, was willst du denn eigentlich essen?
+E 早 [不] 下雨 ， 晚 [不] 下雨 ， 我们 一 出门 就 下雨 。 | Ausgerechnet als wir aus dem Haus gehen, regnet es.
+E 你 怎么 早 [不] 说 晚 [不] 说 ， 现在 才 说 ？ | Warum sagst du das ausgerechnet jetzt und nicht früher?
+E 爷爷 住院 以后 ， 医生 这 也 [不] 让 吃 ， 那 也 [不] 让 做 。 | Seit Opa im Krankenhaus ist, verbietet ihm der Arzt, dies zu essen und das zu tun.
+E 早 也 [不] 发烧 ， 晚 也 [不] 发烧 ， 刚 要 去 旅行 就 发烧 了{le} 。 | Ausgerechnet kurz vor der Reise bekomme ich Fieber.
+X 不 | 很 就 把 吗
+
+# Lektion 11
+S 服用 | 这 种 药 要 在 饭 后 服用 ， 每 天 两 次 。 | Dieses Medikament ist zweimal täglich nach dem Essen einzunehmen.
+S 传染病 | 经常 洗 手 可以 预防 很 多 传染病 。 | Häufiges Händewaschen kann vielen Infektionskrankheiten vorbeugen.
+S 睁 | 我 困 得 眼睛 都 睁 不 开 了{le} 。 | Ich bin so müde, dass ich die Augen nicht mehr aufbekomme.
+S 消毒 | 打针 以前 ， 护士 要 先 给 皮肤 消毒 。 | Vor der Spritze desinfiziert die Krankenschwester zuerst die Haut.
+S 儿科 | 孩子 发烧 了{le} ， 我们 带 他 去 看 儿科 吧 。 | Das Kind hat Fieber, gehen wir mit ihm zum Kinderarzt.
+
+# Lektion 12
+S 服 | 你 连 这个 都 能 忘 ， 我 真 服{fú} 了{le} 你 了{le} 。 | Sogar das kannst du vergessen – da muss ich mich echt geschlagen geben.
+S 按摩 | 下班 以后 ， 我 常常 去 按摩 ， 放松 一下 。 | Nach Feierabend gehe ich oft zur Massage, um mich zu entspannen.
+S 功效 | 这 种 茶 到底 有 什么 功效 ？ | Welche Wirkung hat dieser Tee eigentlich?
+S 急救 | 学 会 一些 急救 知识 ， 关键 时候 能 救 人 。 | Wer etwas über Erste Hilfe lernt, kann im entscheidenden Moment Menschen retten.
+S 轮椅 | 奶奶 走路 不 方便 ， 出门 要 坐 轮椅 。 | Oma kann schlecht laufen und braucht draußen einen Rollstuhl.
+
+# Lektion 13
+S 残疾 | 虽然 他 腿 有 残疾 ， 但是 生活 很 独立 。 | Obwohl er eine Behinderung am Bein hat, lebt er sehr selbstständig.
+S 盲人 | 城市 里 有 很 多 方便 盲人 走路 的 设施 。 | In der Stadt gibt es viele Einrichtungen, die blinden Menschen das Gehen erleichtern.
+S 视力 | 长期 看 屏幕 会 影响 视力 。 | Dauerhaft auf Bildschirme zu schauen beeinträchtigt die Sehkraft.
+S 救命 | 救命 啊 ！ 有 人 掉 进 河 里 了{le} ！ | Hilfe! Jemand ist in den Fluss gefallen!
+S 听觉 | 狗 的 听觉 比 人 好 得 多 。 | Das Gehör von Hunden ist viel besser als das von Menschen.
+
+# Lektion 14
+S 保健 | 爷爷 很 注重 保健 ， 每 天 早上 都 去 公园 锻炼 。 | Opa legt viel Wert auf Gesundheitsvorsorge und macht jeden Morgen im Park Sport.
+S 以免 | 出门 多 穿 点儿 ， 以免 着凉 。 | Zieh dir draußen etwas mehr an, damit du dich nicht erkältest.
+S 近视 | 他 从 小学 开始 就 近视 了{le} 。 | Er ist seit der Grundschule kurzsichtig.
+S 求救 | 遇到 危险 时 ， 要 马上 打电话 求救 。 | In Gefahr sollte man sofort telefonisch um Hilfe rufen.
+S 防治 | 防治 近视 要 从 小 开始 。 | Kurzsichtigkeit muss man schon von klein auf vorbeugen und behandeln.
+
+D Der Erste-Hilfe-Kurs
+A: 你 周末 干 什么 了{le} ？ | Was hast du am Wochenende gemacht?
+B: 我 参加 了{le} 一 个 急救 培训 。 | Ich habe an einem Erste-Hilfe-Kurs teilgenommen.
+A: 都 学 了{le} 些 什么 ？ | Was habt ihr alles gelernt?
+B: 比如 有 人 中暑 了{le} 怎么办 ， 怎么 给 伤口 消毒 ， 以免 感染 。 | Zum Beispiel, was man bei einem Hitzschlag tut und wie man eine Wunde desinfiziert, damit sie sich nicht entzündet.
+A: 很 实用 啊 。 要是 遇到 严重 的 情况 呢 ？ | Das ist ja sehr nützlich. Und wenn es etwas Ernstes ist?
+B: 要 马上 打电话 求救 ， 不要 随便 移动 患者 。 | Dann ruft man sofort Hilfe und bewegt den Patienten nicht einfach.
+A: 我 奶奶 平时 坐 轮椅 ， 视力 也 不 好 ， 我 也 应该 学 一 学 。 | Meine Oma sitzt im Rollstuhl und sieht auch schlecht, ich sollte das ebenfalls lernen.
+B: 下 个 月 还 有 一 次 ， 你 快 去 报名 吧 。 | Nächsten Monat gibt es noch einen Kurs, melde dich schnell an.
+Q Was hat B am Wochenende gemacht? | an einem Erste-Hilfe-Kurs teilgenommen | die Großmutter ins Krankenhaus gebracht | die Augen untersuchen lassen
+Q Was soll man in ernsten Fällen tun? | sofort telefonisch Hilfe rufen | den Patienten schnell wegtragen | dem Patienten ein Medikament geben
+Q Warum möchte A das auch lernen? | wegen der Großmutter | wegen der Arbeit | weil A oft einen Hitzschlag bekommt
+
+# Lektion 15
+S 保暖 | 天气 冷 了{le} ， 要 注意 保暖 ， 别 着凉 。 | Es ist kalt geworden, halt dich warm und erkälte dich nicht.
+S 康复 | 祝 你 早日 康复 ！ | Ich wünsche dir eine baldige Genesung!
+S 视觉 | 这 部 电影 给 人 很 好 的 视觉 享受 。 | Dieser Film ist ein echter Genuss für die Augen.
+S 寿命 | 现在 人 的 平均 寿命 比 以前 长{cháng} 多 了{le} 。 | Die durchschnittliche Lebenserwartung ist heute viel höher als früher.
+S 衰老 | 经常 运动 可以 让 人 衰老 得 慢 一些 。 | Regelmäßige Bewegung kann dazu führen, dass man langsamer altert.
+
+# Lektion 16
+S 发育 | 这个 年纪 的 孩子 正在 发育 ， 需要 充足 的 营养 和 睡眠 。 | Kinder in diesem Alter entwickeln sich körperlich und brauchen genug Nährstoffe und Schlaf.
+S 遗传 | 近视 有 可能 遗传 给 孩子 。 | Kurzsichtigkeit kann an die Kinder vererbt werden.
+S 基因 | 每 个 人 的 基因 都 不 一样 。 | Die Gene jedes Menschen sind anders.
+S 长寿 | 我 奶奶 很 长寿 ， 今年 已经 九十八 岁 了{le} 。 | Meine Oma ist sehr langlebig, sie ist dieses Jahr schon 98.
+S 清醒 | 喝 了{le} 一 杯 咖啡 以后 ， 我 清醒 多 了{le} 。 | Nach einer Tasse Kaffee bin ich viel wacher.
+
+# Lektion 17
+S 酒精 | 这 种 饮料 不 含 酒精 ， 开车 的 人 也 可以 喝 。 | Dieses Getränk enthält keinen Alkohol, auch wer fährt, kann es trinken.
+S 障碍 | 语言 不 再 是 我们 交流 的 障碍 。 | Die Sprache ist kein Hindernis mehr für unsere Verständigung.
+S 烂 | 这些 水果 放 得 太 久 ， 都 烂 了{le} 。 | Dieses Obst lag zu lange herum, es ist ganz verfault.
+S 焦虑 | 考试 以前 ， 他 感到 很 焦虑 ， 晚上 睡 不 着{zháo} 。 | Vor der Prüfung ist er sehr unruhig und kann nachts nicht schlafen.
+S 清洁 | 房间 要 经常 打扫 ， 保持 清洁 。 | Das Zimmer sollte man oft putzen, damit es sauber bleibt.
+
+# Lektion 18
+S 减压 | 听 音乐 是 一 种 很 好 的 减压 方法 。 | Musik hören ist eine gute Methode, um Stress abzubauen.
+S 身心 | 旅行 能 让 人 身心 放松 。 | Reisen kann Körper und Geist entspannen.
+S 歇 | 你 忙 了{le} 一 上午 了{le} ， 快 坐 下 歇 一会儿 吧 。 | Du warst den ganzen Vormittag beschäftigt, setz dich und ruh dich kurz aus.
+S 活力 | 睡 了{le} 个 好 觉{jiào} ， 今天 感觉 充满 活力 。 | Ich habe gut geschlafen und fühle mich heute voller Energie.
+S 薄弱 | 老人 和 小 孩子 的 免疫 力 比较 薄弱 。 | Die Abwehrkräfte alter Menschen und kleiner Kinder sind eher schwach.
+
+# Lektion 19
+S 清洗 | 先 用 干净 的 水 清洗 伤口 ， 然后 再 消毒 。 | Reinige die Wunde erst mit sauberem Wasser und desinfiziere sie dann.
+S 强壮 | 他 每 天 锻炼 ， 身体 越 来 越 强壮 。 | Er trainiert jeden Tag und wird immer kräftiger.
+S 心灵 | 好 的 音乐 能 安慰 人 的 心灵 。 | Gute Musik kann der Seele Trost spenden.
+S 结实 | 他 经常 游泳 ， 胳膊 很 结实 。 | Er schwimmt oft und hat kräftige Arme.
+
+# Lektion 20
+S 脆弱 | 生病 的 时候 ， 人 的 心理 往往 比较 脆弱 。 | Wenn man krank ist, ist man seelisch oft verletzlicher.
+S 加重 | 如果 不 按时 吃 药 ， 病情 可能 会 加重 。 | Wenn man die Medikamente nicht pünktlich nimmt, kann sich die Krankheit verschlimmern.
+S 恶劣 | 天气 这么 恶劣 ， 你 还是 别 出门 了{le} 。 | Bei so schlechtem Wetter gehst du besser nicht aus dem Haus.
+S 呆 | 听 到 这个 消息 ， 他 一下 就 呆{dāi} 住 了{le} 。 | Als er die Nachricht hörte, war er plötzlich wie gelähmt.
+
+D Wieder auf den Beinen
+A: 听说 你 病 了{le} ， 现在 怎么样 ？ | Ich habe gehört, du warst krank. Wie geht es dir jetzt?
+B: 好多 了{le} 。 一 开始 只是 嗓子 疼 ， 我 没 在意 ， 后来 病情 加重 ， 变成 了{le} 肺炎 。 | Viel besser. Anfangs hatte ich nur Halsweh und habe nicht darauf geachtet, dann wurde es schlimmer und eine Lungenentzündung daraus.
+A: 最近 天气 这么 恶劣 ， 你 要 注意 保暖 啊 。 | Bei dem miesen Wetter zurzeit musst du dich wirklich warm halten.
+B: 是 啊 ， 医生 也 让 我 多 歇 几 天 。 | Ja, der Arzt will auch, dass ich mich noch ein paar Tage ausruhe.
+A: 别 为 工作 的 事 焦虑 ， 身体 最 重要 。 | Mach dir keine Sorgen wegen der Arbeit, die Gesundheit ist das Wichtigste.
+B: 以前 总 觉得 自己 很 强壮 ， 没 想到 免疫 力 这么 薄弱 。 | Ich dachte immer, ich sei robust, und hätte nicht erwartet, dass meine Abwehr so schwach ist.
+A: 等 你 康复 了{le} ， 我们 周末 一起 去 爬 山 吧 ， 既 能 减压 ， 又 能 锻炼 身体 。 | Wenn du wieder gesund bist, gehen wir am Wochenende zusammen in die Berge, das baut Stress ab und hält fit.
+B: 好 主意 ！ 到 时候 你 可 别 说 没 时间 。 | Gute Idee! Sag dann aber bloß nicht, du hättest keine Zeit.
+Q Wie begann Bs Krankheit? | mit Halsschmerzen | mit hohem Fieber | mit Bauchschmerzen
+Q Was schlägt A vor? | nach der Genesung am Wochenende zusammen in die Berge zu gehen | gemeinsam zum Arzt zu gehen | sofort eine längere Reise zu machen

@@ -1,0 +1,64 @@
+# HSK 3, Kapitel 16: Chinesische Küche und Essgeschirr
+N 安娜{Ānnà} 王明{Wáng Míng} 德国{Déguó} 四川{Sìchuān}
+
+# Lektion 1
+S 筷子 | 你 会 用 筷子 吗 ？ | Kannst du mit Stäbchen essen?
+S 碗 | 这个 碗 很 好看 。 | Diese Schale ist sehr hübsch.
+S 米 | 家 里 没有 米 了 ， 我 去 买 一点儿 。 | Wir haben keinen Reis mehr zu Hause, ich gehe welchen kaufen.
+S 不但 | 他 不但 会 做饭 ， 而且 做 得{de} 很 好 。 | Er kann nicht nur kochen, er kocht sogar sehr gut.
+S 而且 | 这个 菜 很 好吃 ， 而且 不 贵 。 | Dieses Gericht ist sehr lecker und außerdem nicht teuer.
+
+# Lektion 2
+S 勺子 | 请 给 我 一 个 勺子 。 | Gib mir bitte einen Löffel.
+S 盘子 | 吃 完 饭 ， 我 洗 盘子 和 碗 。 | Nach dem Essen spüle ich Teller und Schüsseln.
+S 南方 | 南方 人 很 喜欢 吃 米饭 。 | Die Menschen in Südchina essen sehr gern Reis.
+S 糖 | 我 喝 咖啡 不 放 糖 。 | Ich trinke Kaffee ohne Zucker.
+
+G 1 | Eine Schale Reis: Gefäße als Zählwörter
+rule: Ein Gefäß kann selbst als Zählwort dienen: Zahl + 碗 / 盘 / 杯 + Essen oder Getränk. 一碗米饭 ist „eine Schale Reis“. Ein 个 brauchst du dann nicht mehr.
+pattern: [ZAHL] + [碗 / 盘 / 杯 / 瓶] + [ESSEN / GETRÄNK]
+trap: Nicht 一个碗米饭 sagen. Das Gefäß ersetzt 个. 一个碗 meint nur die Schale selbst, also das Geschirr.
+more: 碗 nutzt man für Reis, Nudeln und Suppe, 盘 für Gerichte auf dem Teller, 杯 für Tee, Kaffee und Wasser, 瓶 für Flaschen. Vor diesen Zählwörtern wird „zwei“ zu 两: 两碗米饭. Mit 这 und 那 geht es genauso: 这盘菜 (dieses Gericht).
+E 一 [碗] 米饭 。 | Eine Schale Reis.
+E 我 要 两 [碗] 米饭 。 | Ich möchte zwei Schalen Reis.
+E 这 [盘] 菜 很 好吃 。 | Dieses Gericht hier schmeckt sehr gut.
+E 我们 要 了 三 [盘] 菜 。 | Wir haben drei Gerichte bestellt.
+E 他 太 饿 了 ， 吃 了 三 大 [碗] 米饭 。 | Er war so hungrig, dass er drei große Schalen Reis gegessen hat.
+X 碗 | 本 辆 张 位
+
+# Lektion 3
+S 北方 | 北方 的 冬天 很 冷 。 | Der Winter in Nordchina ist sehr kalt.
+S 常见 | 在 中国 ， 这个 菜 很 常见 。 | In China ist dieses Gericht sehr verbreitet.
+S 牛 | 你 看 ， 草地 上 有 很 多 牛 。 | Schau mal, auf der Wiese sind viele Kühe.
+S 地方#591 | 中国 很 大 ， 每 个 地方 的 菜 都 不 一样 。 | China ist sehr groß, jede Gegend hat andere Gerichte.
+
+G 2 | Nicht nur, sondern auch: 不但……而且
+rule: 不但 heißt „nicht nur“, 而且 „sondern auch“. Du verbindest damit zwei Satzteile, wobei der zweite noch eins draufsetzt. Im zweiten Teil steht oft zusätzlich 也 oder 还.
+pattern: [WER] + 不但 + [A]，而且 (+ 也 / 还) + [B]
+trap: Wenn beide Teile von derselben Person oder Sache handeln, steht sie vor 不但: 他不但……. Bei zwei verschiedenen steht 不但 ganz vorne: 不但我喜欢，而且我妈妈也喜欢.
+more: Der zweite Teil sollte stärker oder zusätzlich überraschend sein: nicht nur billig, sondern auch lecker. 而且 kannst du auch allein verwenden, im Sinn von „und außerdem“.
+E 这个 菜 [不但] 好吃 ， [而且] 好看 。 | Dieses Gericht ist nicht nur lecker, sondern sieht auch gut aus.
+E 他 [不但] 会 游泳 ， [而且] 会 跳舞 。 | Er kann nicht nur schwimmen, sondern auch tanzen.
+E 那个 饭馆 [不但] 很 近 ， [而且] 很 便宜 。 | Das Restaurant ist nicht nur sehr nah, sondern auch sehr günstig.
+E 她 [不但] 会 用 筷子 ， [而且] 用 得{de} 很 好 。 | Sie kann nicht nur mit Stäbchen essen, sie macht das sogar sehr gut.
+E [不但] 我 喜欢 吃 中国 菜 ， [而且] 我 妈妈 也 喜欢 。 | Nicht nur ich mag chinesisches Essen, meine Mutter mag es auch.
+X 不但…而且 | 虽然…所以 因为…但是 不但…所以
+
+# Lektion 4
+S 比如 | 我 喜欢 吃 甜 的 东西 ， 比如 蛋糕 和 冰激凌 。 | Ich esse gern Süßes, zum Beispiel Kuchen und Eis.
+S 面前 | 你 面前 的 这 碗 米饭 是 我 的 。 | Die Schale Reis, die vor dir steht, ist meine.
+S 不同 | 南方 和 北方 的 菜 很 不同 。 | Die Küche im Süden und im Norden ist sehr unterschiedlich.
+S 常用 | 筷子 和 勺子 都 很 常用 。 | Stäbchen und Löffel werden beide viel benutzt.
+
+D Beim Essen
+A: 安娜 ， 你 会 用 筷子 吗 ？ | Anna, kannst du mit Stäbchen essen?
+B: 会 一点儿 ， 可是 用 得{de} 不 好 。 | Ein bisschen, aber nicht gut.
+A: 没关系 ， 你 面前 有 勺子 。 | Macht nichts, vor dir liegt ein Löffel.
+B: 谢谢 ！ 这 盘 菜 是 什么 ？ | Danke! Was ist das für ein Gericht?
+A: 是 牛肉 。 这个 菜 在 四川 很 常见 。 | Das ist Rindfleisch. Dieses Gericht ist in Sichuan sehr verbreitet.
+B: 南方 菜 和 北方 菜 有 什么 不同 ？ | Worin unterscheiden sich die Küchen im Süden und im Norden?
+A: 比如 ， 南方 人 常 吃 米饭 ， 北方 人 常 吃 面 。 | Zum Beispiel essen die Leute im Süden oft Reis und die im Norden oft Nudeln.
+B: 这 盘 牛肉 不但 好看 ， 而且 很 好吃 ！ | Dieses Rindfleisch sieht nicht nur gut aus, es schmeckt auch sehr gut!
+Q Womit kann Anna nicht gut essen? | mit Stäbchen | mit dem Löffel | mit der Gabel
+Q Was essen die Menschen in Nordchina laut dem Gespräch oft? | Nudeln | Reis | Kuchen
+Q Wie findet Anna das Rindfleisch? | schön anzusehen und lecker | zu süß | nicht so gut

@@ -1,0 +1,120 @@
+# HSK 4, Kapitel 7: Formalitäten erledigen
+N 安娜{Ānnà} 大伟{Dàwěi} 德国{Déguó} 中国{Zhōngguó}
+
+# Lektion 1
+S 办事 | 我 下午 要 去 银行 办事 。 | Ich muss am Nachmittag etwas bei der Bank erledigen.
+S 首先 | 到 了{le} 银行 ， 首先 要 排队 。 | In der Bank muss man sich zuerst anstellen.
+S 按照 | 请 按照 老师 的 要求 完成 作业 。 | Mach die Hausaufgaben bitte nach den Vorgaben der Lehrerin.
+S 填写 | 请 在 这儿 填写 您 的 名字 和 电话 号码 。 | Bitte tragen Sie hier Ihren Namen und Ihre Telefonnummer ein.
+S 已 | 您 的 邮件 已 收到 。 | Ihre E-Mail ist bereits eingegangen.
+
+# Lektion 2
+S 办理 | 办理 银行卡 要 带 护照 。 | Um eine Bankkarte zu beantragen, muss man den Reisepass mitbringen.
+S 安排 | 经理 安排 我 明天 去 机场 接 客人 。 | Der Chef hat mich eingeteilt, morgen die Gäste vom Flughafen abzuholen.
+S 表格 | 请 先 看 一下 这 张 表格 。 | Sehen Sie sich bitte zuerst dieses Formular an.
+S 交 | 明天 以前 要 把 作业 交 给 老师 。 | Bis morgen muss man die Hausaufgaben beim Lehrer abgeben.
+S 赶紧 | 银行 快 关门 了{le} ， 我们 赶紧 去 吧 。 | Die Bank macht gleich zu, gehen wir schnell hin.
+
+G 1 | Schritt für Schritt: 首先……然后 / 其次
+rule: Mit 首先 („zuerst“) beginnst du eine Reihenfolge. 然后 („danach“) führt den nächsten Schritt ein. Zählst du Gründe oder Punkte auf, nimmst du 首先……其次 („erstens … zweitens“).
+pattern: 首先 + [SCHRITT 1] ， 然后 + [SCHRITT 2]  /  首先 + [PUNKT 1] ， 其次 + [PUNKT 2]
+trap: Nach 然后 oder 其次 rückt nichts um. Anders als bei „danach gehen wir“ bleibt die Reihenfolge wer, dann Tun: 然后我们去.
+more: 首先 und 然后 beschreiben, was nacheinander geschieht. 其次 ist etwas förmlicher und passt gut, wenn du eine Meinung begründest. Es heißt nicht, dass etwas zeitlich später passiert, sondern dass es der nächste Punkt ist.
+E [首先] 洗 手 ， 然后 吃饭 。 | Zuerst Hände waschen, dann essen.
+E 我们 首先 吃饭 ， [然后] 去 看 电影 。 | Wir essen zuerst und gehen dann ins Kino.
+E 你 首先 填写 表格 ， [然后] 去 那边 排队 。 | Füllen Sie zuerst das Formular aus und stellen Sie sich dann dort drüben an.
+E 学 汉语 ， 首先 要 多 听 ， [其次] 要 多 说 。 | Beim Chinesischlernen muss man erstens viel hören und zweitens viel sprechen.
+E [首先] ， 这儿 的 房子 很 贵 ； 其次 ， 交通 也 不 方便 。 | Erstens sind die Wohnungen hier teuer, zweitens ist auch die Verkehrsanbindung schlecht.
+X 首先 | 虽然 把 比 被
+
+# Lektion 3
+S 签证 | 我 的 签证 已经 办 好 了{le} 。 | Mein Visum ist schon fertig.
+S 提前 | 要是 不 能 来 ， 请 提前 告诉 我 。 | Falls du nicht kommen kannst, sag mir bitte vorher Bescheid.
+S 按 | 电梯 来 了{le} ， 你 按 几 层 ？ | Der Aufzug ist da. Welches Stockwerk soll ich drücken?
+S 寄 | 我 想 把 这些 书 寄 回 德国 。 | Ich möchte diese Bücher per Post nach Deutschland zurückschicken.
+S 其次 | 首先 ， 时间 不 够 ； 其次 ， 钱 也 不 够 。 | Erstens reicht die Zeit nicht, zweitens reicht auch das Geld nicht.
+
+# Lektion 4
+S 申请 | 我 想 申请 去 中国 留学 。 | Ich möchte mich für ein Studium in China bewerben.
+S 证件 | 办 银行卡 要 带 什么 证件 ？ | Welchen Ausweis braucht man für eine Bankkarte?
+S 复印 | 请 帮 我 把 护照 复印 一下 。 | Kopieren Sie mir bitte kurz den Reisepass.
+S 密码 | 我 忘记 密码 了{le} 。 | Ich habe das Passwort vergessen.
+S 空#1439 | 你 明天 下午 有 空{kòng} 吗 ？ | Hast du morgen Nachmittag Zeit?
+
+G 2 | Nach Vorschrift: 按、按照、作为
+rule: 按 und 按照 heißen „gemäß, nach“: Sie nennen, woran man sich hält. 作为 heißt „als“ und nennt die Rolle, in der jemand ist. Alle drei Teile stehen vor dem Tun, oft vor dem ganzen Satz.
+pattern: 按 / 按照 + [REGEL / WUNSCH] + [TUT]  /  作为 + [ROLLE] ， [WER] + [TUT / SOLL]
+trap: Im Deutschen steht „nach Plan“ oft am Satzende. Im Chinesischen kommt es vor das Tun: 按照计划做, nicht 做按照计划.
+more: 按 ist kürzer und häufig in festen Wendungen wie 按时 („pünktlich“) oder 按说的做. 按照 klingt etwas förmlicher und steht gern vor 要求 (Anforderung). 按 kann außerdem „drücken“ bedeuten: 按电梯.
+E 请 [按照] 要求 填写 表格 。 | Bitte füllen Sie das Formular vorschriftsgemäß aus.
+E 我们 [按] 老师 说 的 做 吧 。 | Machen wir es so, wie die Lehrerin gesagt hat.
+E 请 大家 [按照] 号码 排队 。 | Bitte stellen Sie sich alle nach Ihren Nummern an.
+E [作为] 朋友 ， 我 应该 帮助 你 。 | Als Freund sollte ich dir helfen.
+E [作为] 学生 ， 学习 是 最 重要 的 。 | Für Studierende ist das Lernen das Wichtigste.
+X 按照 | 很 吗 过 着
+
+D Ein Konto eröffnen
+A: 你 好 ， 我 想 办理 一 张 银行卡 。 | Guten Tag, ich möchte eine Bankkarte beantragen.
+B: 好的 。 请 首先 填写 这 张 表格 。 | Gern. Bitte füllen Sie zuerst dieses Formular aus.
+A: 写 好 了{le} 。 | Fertig.
+B: 您 带 证件 了{le} 吗 ？ | Haben Sie einen Ausweis dabei?
+A: 带 了{le} ， 这 是 我 的 护照 。 | Ja, hier ist mein Reisepass.
+B: 我 要 复印 一下 。 然后 请 您 在 这儿 按 一下 密码 。 | Ich mache kurz eine Kopie. Dann geben Sie bitte hier Ihr Passwort ein.
+A: 好的 。 卡 什么 时候 能 拿 到 ？ | In Ordnung. Wann bekomme ich die Karte?
+B: 下 个 星期 就 可以 来 拿 。 | Schon nächste Woche können Sie sie abholen.
+Q Was möchte A? | eine Bankkarte beantragen | ein Visum beantragen | Geld abheben
+Q Welchen Ausweis zeigt A? | den Reisepass | den Studentenausweis | den Führerschein
+Q Wann kann A die Karte abholen? | nächste Woche | noch heute | in einem Monat
+
+# Lektion 5
+S 身份证 | 请 给 我 看 一下 您 的 身份证 。 | Zeigen Sie mir bitte Ihren Personalausweis.
+S 打印机 | 办公室 的 打印机 坏 了{le} 。 | Der Drucker im Büro ist kaputt.
+S 钥匙 | 我 的 钥匙 不见 了{le} 。 | Mein Schlüssel ist weg.
+S 赶快 | 要 下雨 了{le} ， 我们 赶快 回家 吧 。 | Es fängt gleich an zu regnen, lass uns schnell nach Hause gehen.
+S 取消 | 因为 天气 不 好 ， 航班 取消 了{le} 。 | Wegen des schlechten Wetters wurde der Flug gestrichen.
+
+# Lektion 6
+S 按时 | 请 大家 按时 交 作业 。 | Bitte gebt alle eure Hausaufgaben pünktlich ab.
+S 日期 | 表格 上 别 忘记 写 日期 。 | Vergiss nicht, das Datum auf das Formular zu schreiben.
+S 地址 | 请 把 你 的 地址 发 给 我 。 | Schick mir bitte deine Adresse.
+S 打印 | 我 想 打印 两 页 东西 。 | Ich möchte zwei Seiten ausdrucken.
+S 存 | 我 想 在 银行 存 一些 钱 。 | Ich möchte etwas Geld bei der Bank einzahlen.
+
+G 3 | Zeitwörter: schon, schnell, plötzlich
+rule: Diese Wörter stehen vor dem Tun, nach der Person: 按时 (pünktlich), 赶紧 / 赶快 (schnell), 从来 (jemals, meist mit 不 / 没), 本来 (eigentlich, ursprünglich), 忽然 (plötzlich), 已 (bereits), 将 / 将要 (wird gleich).
+pattern: [WER] + 按时 / 赶紧 / 从来 / 本来 / 忽然 + [TUT]
+trap: 从来 braucht fast immer eine Verneinung: 我从来没去过 („ich war noch nie dort“). Für „ich war schon immer“ passt es nicht einfach so.
+more: 已, 将 und 将要 klingen schriftlich; man liest sie in Nachrichten und auf Schildern: 会议将要开始. Gesprochen sagt man eher 已经 und 要……了. 从 steht auch in 从不 („niemals“): 他从不迟到.
+E 他 每 天 都 [按时] 起床 。 | Er steht jeden Tag pünktlich auf.
+E 要 迟到 了{le} ， 我们 [赶紧] 走 吧 ！ | Wir kommen zu spät, nichts wie los!
+E 我 [从来] 没 去 过{guo} 中国 。 | Ich war noch nie in China.
+E 我 [本来] 想 去 ， 可是 太 忙 了{le} 。 | Eigentlich wollte ich hingehen, aber ich hatte zu viel zu tun.
+E 刚才 天气 很 好 ， 现在 [忽然] 下雨 了{le} 。 | Eben war das Wetter noch schön, jetzt regnet es plötzlich.
+X 按时 | 吗 比 被 呢
+
+# Lektion 7
+S 使馆 | 办 签证 要 去 使馆 吗 ？ | Muss man für das Visum zur Botschaft gehen?
+S 证明 | 请 带 上 学校 开 的 证明 。 | Bitte bringen Sie eine Bescheinigung der Hochschule mit.
+S 查看 | 请 查看 一下 您 的 邮箱 。 | Bitte sehen Sie in Ihrem E-Mail-Postfach nach.
+S 理发 | 周末 我 想 去 理发 。 | Am Wochenende möchte ich mir die Haare schneiden lassen.
+
+# Lektion 8
+S 目的 | 您 来 中国 的 目的 是 什么 ？ | Was ist der Zweck Ihres Aufenthalts in China?
+S 证 | 进 图书馆 要 看 学生 证 。 | Beim Betreten der Bibliothek wird der Studentenausweis kontrolliert.
+S 表 | 请 把 这 张 表 交 给 我 。 | Geben Sie mir bitte dieses Formular.
+S 符合 | 对不起 ， 你 的 照片 不 符合 要求 。 | Tut mir leid, dein Foto entspricht nicht den Anforderungen.
+
+D Das Visum
+A: 你 好 ， 我 想 申请 签证 。 | Guten Tag, ich möchte ein Visum beantragen.
+B: 好的 。 您 的 表格 和 照片 呢 ？ | Gern. Wo sind Ihr Formular und Ihr Foto?
+A: 都 在 这儿 。 | Hier ist beides.
+B: 对不起 ， 这 张 照片 不 符合 要求 。 | Entschuldigung, dieses Foto entspricht nicht den Anforderungen.
+A: 那 怎么办 ？ | Und was mache ich jetzt?
+B: 对面 可以 拍照 ， 您 赶快 去 吧 。 | Gegenüber kann man Fotos machen lassen, gehen Sie schnell hin.
+A: 还 要 别的 证明 吗 ？ | Brauchen Sie noch andere Bescheinigungen?
+B: 要 学校 的 证明 。 您 的 护照 也 要 复印 一下 。 | Ja, eine von der Hochschule. Und Ihr Reisepass muss kopiert werden.
+A: 签证 什么 时候 能 办 好 ？ | Wann ist das Visum fertig?
+B: 一般 要 四 个 工作日 。 | In der Regel dauert es vier Werktage.
+Q Was ist das Problem? | Das Foto entspricht nicht den Anforderungen. | Das Formular fehlt. | Der Reisepass ist abgelaufen.
+Q Wo kann A ein neues Foto machen? | gegenüber | in der Hochschule | am Bahnhof
+Q Wie lange dauert die Bearbeitung in der Regel? | vier Werktage | einen Tag | vier Wochen

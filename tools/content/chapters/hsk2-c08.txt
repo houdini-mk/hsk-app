@@ -1,0 +1,91 @@
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 比 | 他 比 我 高 。 | Er ist größer als ich.
+S 裤子 | 我 的 裤子 在 哪儿 ？ | Wo ist meine Hose?
+S 条 | 这 条 路 很 长{cháng} 。 | Dieser Weg ist sehr lang.
+S 长#314 | 这 条 裤子 太 长{cháng} 了 。 | Diese Hose ist zu lang.
+
+G 1 | Zählwörter richtig einsetzen: 位, 名, 间, 条
+rule: Zwischen Zahl und Ding steht ein Zählwort: 位 für Personen (höflich), 名 für Personen in einer Rolle wie Schüler, 间 für Zimmer, 条 für Langes wie Hosen oder Wege.
+pattern: [ZAHL / 这 / 那] + 位 / 名 / 间 / 条 + ([PERSON / DING])
+trap: Im Deutschen sagst du „drei Zimmer“ ohne Zwischenwort. Im Chinesischen darf das Zählwort nicht fehlen: 三 间 房间.
+more: Mit 位 zeigst du Respekt, deshalb sagst du es nie über dich selbst. Im Restaurant fragt man 几 位 ？ („Wie viele Personen?“). 名 klingt eher sachlich und kommt oft bei Zahlenangaben vor, etwa über Schüler oder Ärzte. 条 passt auch zu Straßen und anderen langen, schmalen Dingen.
+E 您 好{hǎo} ，几 [位] ？ | Guten Tag, wie viele Personen?
+E 这 [位] 是 我 的 老师 。 | Das ist meine Lehrerin.
+E 我们 学校 有 三百 [名] 学生 。 | Unsere Schule hat dreihundert Schüler.
+E 这 家 酒店 有 一百 [间] 房间 。 | Dieses Hotel hat hundert Zimmer.
+E 我 想 买 一 [条] 裤子 。 | Ich möchte eine Hose kaufen.
+X 位 | 本 件 块
+
+G 2 | Vergleichen: A 比 B + Adjektiv
+rule: A 比 B + Eigenschaft heißt „A ist …er als B“. Das Eigenschaftswort bleibt unverändert und bekommt kein 很.
+pattern: [A] + 比 + [B] + [EIGENSCHAFT]
+trap: Sage nicht 他 比 我 很 高. Vor die Eigenschaft gehört beim Vergleich kein 很, und sie steht erst hinter beiden verglichenen Dingen.
+more: Chinesische Eigenschaftswörter haben keine Steigerungsform wie „größer“. Allein 比 zeigt den Vergleich. Verglichen werden können auch Tätigkeiten: 坐 地铁 比 坐 公交车 快. Ist klar, was gemeint ist, reicht das Zählwort: 这 条 比 那 条 长 („Diese ist länger als jene“).
+E 哥哥 [比] 我 高 。 | Mein großer Bruder ist größer als ich.
+E 今天 [比] 昨天 热 。 | Heute ist es heißer als gestern.
+E 飞机 [比] 火车 快 。 | Das Flugzeug ist schneller als der Zug.
+E 这 条 裤子 [比] 那 条 长{cháng} 。 | Diese Hose ist länger als jene.
+E 坐 地铁 [比] 坐 公交车 快 。 | Mit der U-Bahn ist man schneller als mit dem Bus.
+X 比 | 很 吗 也 都
+
+# Lektion 2
+S 商场 | 我们 去 商场 买 衣服 吧 。 | Lass uns ins Einkaufszentrum gehen und Kleidung kaufen.
+S 花#357 | 我 今天 花 了 两百 块 钱 。 | Ich habe heute zweihundert Kuai ausgegeben.
+S 万 | 这个 手表 要 两 万 块 。 | Diese Uhr kostet zwanzigtausend Kuai.
+S 那么 | 那个 商场 的 东西 那么 贵 ！ | Die Sachen in dem Einkaufszentrum sind ja so teuer!
+
+G 3 | Um wie viel? Die Menge nach dem Adjektiv
+rule: Wie groß der Unterschied ist, sagst du hinter dem Eigenschaftswort: 一点儿 („etwas“), 多 了 („viel“) oder eine genaue Menge wie 十 块 oder 两 岁.
+pattern: [A] + 比 + [B] + [EIGENSCHAFT] + [UNTERSCHIED]
+trap: „Viel teurer“ heißt nicht 很 贵. Das „viel“ steht hinten: 贵 多 了.
+more: Die Reihenfolge ist anders als im Deutschen: nicht „zwei Jahre älter“, sondern „alt zwei Jahre“, also 大 两 岁. Ohne 比 geht es auch, wenn klar ist, womit du vergleichst: 我 想 要 长 一点儿 的 („Ich möchte eine etwas längere“).
+E 哥哥 比 我 高 [一点儿] 。 | Mein großer Bruder ist etwas größer als ich.
+E 他 比 我 大 [两 岁] 。 | Er ist zwei Jahre älter als ich.
+E 这 件 比 那 件 贵 [十 块] 。 | Dieses Teil ist zehn Kuai teurer als jenes.
+E 商场 比 超市 贵 [多] 了 。 | Das Einkaufszentrum ist viel teurer als der Supermarkt.
+E 这 条 裤子 比 那 条 长{cháng} [一点儿] 。 | Diese Hose ist etwas länger als jene.
+X 一点儿 | 很 太 真 有点儿
+
+G 4 | Nicht so … wie: 没有 … 这么 / 那么
+rule: A 没有 B + Eigenschaft heißt „A ist nicht so … wie B“. In Fragen heißt 有 „so … wie“. Vor die Eigenschaft kann 这么 oder 那么 treten.
+pattern: [A] + 有 / 没有 + [B] + (这么 / 那么) + [EIGENSCHAFT]
+trap: Für „nicht so groß wie er“ brauchst du kein 比, sondern 没有: 我 没有 他 高.
+more: 有 vor einer Zahl bedeutet auch, dass ein Maß erreicht wird: 这个 商场 有 两百 多 个 商店 („Es gibt hier über 200 Läden“). 这么 („so wie dieses hier“) zeigt eher auf etwas Nahes, 那么 eher auf etwas Fernes.
+E 我 [没有] 他 高 。 | Ich bin nicht so groß wie er.
+E 今天 [没有] 昨天 [那么] 热 。 | Heute ist es nicht so heiß wie gestern.
+E 超市 [没有] 商场 [那么] 大 。 | Der Supermarkt ist nicht so groß wie das Einkaufszentrum.
+E 你 弟弟 [有] 你 [这么] 高 吗 ？ | Ist dein kleiner Bruder so groß wie du?
+E 这个 商场 [有] 两百 多 个 商店 。 | In diesem Einkaufszentrum gibt es über zweihundert Läden.
+X 没有 | 很 不 太 吗
+
+# Lektion 3
+S 虽然 | 虽然 很 贵 ，但是 我 很 喜欢 。 | Obwohl es teuer ist, gefällt es mir sehr.
+S 但 | 东西 不错 ，但 太 贵 了 。 | Die Sachen sind gut, aber zu teuer.
+S 那样 | 我 不 喜欢 那样 的 衣服 。 | Solche Kleidung mag ich nicht.
+
+G 5 | Obwohl …, aber …: 虽然 … 但是
+rule: Für „obwohl A, B“ setzt du 虽然 in den ersten Satzteil und 但是 (oder kurz 但) an den Anfang des zweiten.
+pattern: 虽然 + [A] ，但是 + [B]
+trap: Im Deutschen reicht „obwohl“. Im Chinesischen kommt zusätzlich noch „aber“ dazu. Lass 但是 also nicht weg.
+more: 虽然 kann vor oder hinter der Person stehen: 虽然 他 很 小 oder 他 虽然 很 小. Die Wortstellung bleibt ganz normal. Anders als nach „obwohl“ rückt das Tun-Wort nicht ans Ende.
+E [虽然] 很 贵 ，[但是] 很 好看 。 | Es ist zwar teuer, aber sehr hübsch.
+E 他 [虽然] 小 ，[但是] 会 做饭 。 | Er ist zwar noch klein, kann aber schon kochen.
+E [虽然] 下雨 ，[但是] 我 想 去 商场 。 | Obwohl es regnet, möchte ich ins Einkaufszentrum gehen.
+E 裤子 [虽然] 便宜 ，[但] 太 长{cháng} 了 。 | Die Hose ist zwar billig, aber zu lang.
+E [虽然] 天气 不 好{hǎo} ，[但是] 我 很 高兴 。 | Obwohl das Wetter nicht gut ist, bin ich froh.
+X 虽然 | 比 吗 次 和
+
+D Zwei Hosen
+A: 你 看{kàn} ，这 条 裤子 怎么样 ？ | Schau mal, wie findest du diese Hose?
+B: 很 好看 ，但是 有点儿 长{cháng} 。 | Sehr hübsch, aber etwas zu lang.
+A: 那 条 呢 ？ | Und die da?
+B: 那 条 没有 这 条 那么 好看 。 | Die ist nicht so hübsch wie diese hier.
+A: 这 条 三百 块 。比 那 条 贵 一百 。 | Diese kostet dreihundert Kuai. Das sind hundert mehr als die andere.
+B: 你 今天 花 了 很 多 钱 了 ！ | Du hast heute schon viel Geld ausgegeben!
+A: 虽然 贵 一点儿 ，但是 我 很 喜欢 。 | Sie ist zwar etwas teurer, aber sie gefällt mir sehr.
+B: 好{hǎo} ，买 了 这 条 就 回 家 。 | Gut, wir kaufen diese und gehen dann nach Hause.
+Q Was stört Wang Ming an der ersten Hose? | Sie ist etwas zu lang | Sie ist zu klein | Die Farbe ist nicht schön
+Q Wie viel teurer ist die erste Hose als die zweite? | 100 Kuai | 10 Kuai | 300 Kuai
+Q Warum will Anna die erste Hose trotzdem? | weil sie ihr sehr gefällt | weil sie billiger ist | weil die andere zu lang ist

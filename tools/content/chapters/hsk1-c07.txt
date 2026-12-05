@@ -1,0 +1,85 @@
+# HSK 1, Kapitel 7: Wo ist was?
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Wörter, Lektion 1
+S 在 | 妈妈 现在 在 家 。 | Mama ist gerade zu Hause.
+S 哪儿 | 你 的 书 在 哪儿 ？ | Wo ist dein Buch?
+S 住 | 你 住 哪儿 ？ | Wo wohnst du?
+S 房间 | 我 的 房间 很 小 。 | Mein Zimmer ist klein.
+S 这儿 | 我 住 在 这儿 。 | Ich wohne hier.
+
+# Wörter, Lektion 2
+S 里 | 房间 里 没有 人 。 | Im Zimmer ist niemand.
+S 上 | 你 的 手机 在 书 上 。 | Dein Handy liegt auf dem Buch.
+S 下 | 下 个 星期 我们 去 中国 。 | Nächste Woche reisen wir nach China.
+S 那儿 | 你 的 书 在 那儿 。 | Dein Buch ist dort.
+S 找 | 你 找 什么 ？ | Was suchst du?
+
+G 1 | Sich befinden und „in, an“: 在
+rule: 在 hat zwei Aufgaben. Ohne weiteres Verb heißt es „sich befinden“: 我在家. Vor einer Tätigkeit heißt es „in, an, bei“: 我在家吃饭. Der Ort mit 在 steht dann VOR der Tätigkeit.
+pattern: [WER] + 在 + [ORT]  oder  [WER] + 在 + [ORT] + [TUT]
+trap: Nicht 我吃饭在家, denn der Ort kommt vor die Tätigkeit. Und „Ich bin zu Hause“ heißt einfach 我在家, ohne 是.
+more: Verneint wird mit 不 vor 在: 他不在家 („Er ist nicht zu Hause“). Beim Wohnen darf 在 mit dem Ort hinter 住 stehen: 我住在这儿. Außerdem kann 在 vor einer Tätigkeit „gerade“ bedeuten: 他在看书 heißt „Er liest gerade“.
+E 我 [在] 家 。 | Ich bin zu Hause.
+E 你 [在] 哪儿 ？ | Wo bist du?
+E 妈妈 不 [在] 房间 里 。 | Mama ist nicht im Zimmer.
+E 我 [在] 家 吃 饭 。 | Ich esse zu Hause.
+E 爸爸 [在] 超市 买 水果 。 | Papa kauft im Supermarkt Obst.
+X 在 | 很 吗 太 个
+
+# Wörter, Lektion 3
+S 前 | 吃 饭 前 ， 我 喝 一点儿 水 。 | Vor dem Essen trinke ich etwas Wasser.
+S 后 | 晚饭 后 我 看 电视 。 | Nach dem Abendessen sehe ich fern.
+S 哪里 | 你 住 在 哪里 ？ | Wo wohnst du?
+S 外 | 房间 外 有 人 。 | Draußen vor dem Zimmer ist jemand.
+S 看见 | 你 看见 我 的 手机 了 吗 ？ | Hast du mein Handy gesehen?
+
+G 2 | Ortswörter: oben, unten, drinnen, draußen
+rule: Hänge das Ortswort HINTER die Sache: 房间里 (im Zimmer), 书上 (auf dem Buch). Mit 边 wird daraus ein Wort, das auch allein stehen kann: 里边 (drinnen), 外边 (draußen).
+pattern: [WER/WAS] + 在 + [SACHE] + 上 / 下 / 里 / 外 / 前 / 后
+trap: Die Reihenfolge ist umgekehrt wie im Deutschen: „im Zimmer“ heißt nicht 里房间, sondern 房间里.
+more: Namen von Ländern und Städten bekommen kein 里: 我在中国. Für „zu Hause“ reicht 在家. 这边 heißt „hier, auf dieser Seite“. Mit 边 kannst du bilden: 上边 (oben), 下边 (unten), 前边 (vorne), 后边 (hinten). Im Alltag hörst du auch 里面 und 外面 für „drinnen“ und „draußen“.
+E 书 在 房间 [里] 。 | Das Buch ist im Zimmer.
+E 手机 在 书 [上] 。 | Das Handy liegt auf dem Buch.
+E 猫 在 [外边] 。 | Die Katze ist draußen.
+E 爸爸 在 超市 [前边] 。 | Papa ist vor dem Supermarkt.
+E 我 的 书 不 在 [这边] 。 | Mein Buch ist nicht hier auf dieser Seite.
+X 里 | 很 和 个 太
+
+# Wörter, Lektion 4
+S 这里 | 这里 很 漂亮 。 | Hier ist es sehr schön.
+S 边 | 两 边 都 是 商店 。 | Auf beiden Seiten sind lauter Geschäfte.
+S 那边 | 超市 在 那边 。 | Der Supermarkt ist dort drüben.
+S 学校 | 我们 学校 很 大 。 | Unsere Schule ist groß.
+S 椅子 | 椅子 上 有 一 本 书 。 | Auf dem Stuhl liegt ein Buch.
+
+G 3 | „Dort ist ein …“: Sätze mit 有 und 是
+rule: Beginne mit dem Ort. Mit 有 nennst du etwas Neues: „Dort gibt es ein …“. Mit 是 sagst du, was genau sich an diesem Platz befindet: „Hinter dem Supermarkt ist unsere Schule.“
+pattern: [ORT] + 有 + [ZAHL] + [ZÄHLWORT] + [SACHE]  oder  [ORT] + 是 + [SACHE]
+trap: Nicht 一本书有在椅子上. Der Ort steht ganz vorne und ohne 在: 椅子上有一本书.
+more: Ein Zählwort ist das kleine Wort zwischen Zahl und Sache, etwa 个 oder 本. Verneint wird mit 没有, dann fällt meist die Zahl weg: 房间里没有人. Kennt man die Sache schon, drehst du den Satz um und nimmst 在: 书在椅子上 („Das Buch liegt auf dem Stuhl“).
+E 这儿 [有] 一 个 商店 。 | Hier gibt es ein Geschäft.
+E 椅子 上 [有] 两 本 书 。 | Auf dem Stuhl liegen zwei Bücher.
+E 房间 里 [有] 一 只 猫 。 | Im Zimmer ist eine Katze.
+E 超市 后边 [是] 我们 学校 。 | Hinter dem Supermarkt ist unsere Schule.
+E 学校 前边 [是] 一 个 书店 。 | Vor der Schule ist eine Buchhandlung.
+X 有 | 很 和 在 吗
+
+# Wörter, Lektion 5
+S 桌子 | 你 的 手机 在 桌子 上 。 | Dein Handy liegt auf dem Tisch.
+S 哪个 | 你 喜欢 哪个 房间 ？ | Welches Zimmer gefällt dir?
+S 那里 | 我 不 想 去 那里 。 | Ich möchte nicht dorthin.
+S 外边 | 爸爸 在 外边 看 书 。 | Papa liest draußen.
+S 这边 | 请 看 这边 。 | Bitte schau hierher.
+
+D Wo ist mein Handy?
+A: 安娜 ， 你 看见 我 的 手机 了 吗 ？ | Anna, hast du mein Handy gesehen?
+B: 没有 ， 王明 。 在 桌子 上 吗 ？ | Nein, Wang Ming. Liegt es auf dem Tisch?
+A: 桌子 上 没有 ， 椅子 上 也 没有 。 | Auf dem Tisch ist es nicht und auf dem Stuhl auch nicht.
+B: 你 房间 里 呢 ？ | Und in deinem Zimmer?
+A: 我 找 了 ， 房间 里 也 没有 。 | Da habe ich gesucht, im Zimmer ist es auch nicht.
+B: 你 看 ， 在 这儿 ！ 在 书 下边 呢 ！ | Schau mal, hier ist es! Es liegt unter dem Buch!
+A: 谢谢 你 ！ | Danke dir!
+B: 不客气 。 | Gern geschehen.
+Q Was sucht Wang Ming? | sein Handy | sein Buch | seine Katze
+Q Wo findet sich das Handy am Ende? | unter einem Buch | auf dem Tisch | auf dem Stuhl

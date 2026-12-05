@@ -1,0 +1,94 @@
+# HSK 4, Kapitel 13: Hobbys und Urlaub
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 度假 | 今年 夏天 我们 打算 去 南方 度假 。 | Diesen Sommer wollen wir im Süden Urlaub machen.
+S 旅行 | 我 喜欢 一 个 人 旅行 。 | Ich reise gern allein.
+S 偶尔 | 我 偶尔 去 看 电影 。 | Ich gehe gelegentlich ins Kino.
+S 趟 | 周末 我 要 回 一 趟 家 。 | Am Wochenende muss ich mal nach Hause fahren.
+S 计划 | 这个 假期 你 有 什么 计划 ？ | Was hast du für diese Ferien geplant?
+
+# Lektion 2
+S 旅馆 | 这 家 旅馆 又 干净 又 安静 。 | Dieses Hotel ist sauber und ruhig.
+S 导游 | 导游 给 我们 讲 了{le} 很多 故事 。 | Der Reiseführer hat uns viele Geschichten erzählt.
+S 往往 | 周末 公园 里 往往 有 很多 人 。 | Am Wochenende sind oft viele Leute im Park.
+S 拍 | 请 帮 我们 拍 一 张 照片 ， 好 吗 ？ | Könnten Sie bitte ein Foto von uns machen?
+S 有趣 | 这 本 书 很 有趣 。 | Dieses Buch ist sehr interessant.
+
+# Lektion 3
+S 游玩 | 很多 游客 来 这里 游玩 。 | Viele Touristen kommen zum Vergnügen hierher.
+S 参观 | 明天 我们 去 参观 他们 的 校园 。 | Morgen besichtigen wir ihren Campus.
+S 钢琴 | 她 的 房间 里 有 一 台 钢琴 。 | In ihrem Zimmer steht ein Klavier.
+S 弹 | 她 钢琴 弹{tán} 得{de} 很 好 。 | Sie spielt sehr gut Klavier.
+S 无聊 | 一 个 人 在 家 很 无聊 。 | Allein zu Hause ist es sehr langweilig.
+
+# Lektion 4
+S 外出 | 外出 的 时候 别 忘记 带 伞 。 | Vergiss nicht, einen Schirm mitzunehmen, wenn du rausgehst.
+S 风景 | 山 上 的 风景 很 漂亮 。 | Die Landschaft oben auf dem Berg ist sehr schön.
+S 老是 | 他 老是 迟到 。 | Er kommt immer wieder zu spät.
+S 小说 | 我 最近 在 看 一 本 小说 。 | Ich lese in letzter Zeit einen Roman.
+S 图片 | 这 张 图片 很 好看 。 | Dieses Bild sieht schön aus.
+
+G 1 | Wie oft passiert etwas? 场, 顿, 趟
+rule: Diese Zählwörter stehen nach der Zahl. 场 zählt Veranstaltungen wie Filme oder Spiele, 顿 zählt Mahlzeiten, 趟 zählt Gänge und Fahrten hin und zurück.
+pattern: [TUN] + [了] + [ZAHL] + 场 / 顿 / 趟 + [DING]
+trap: Im Deutschen sagst du „ein Essen“ oder „einen Film“ ohne Zählwort. Im Chinesischen steht zwischen Zahl und Ding immer eines: 一顿饭, nicht 一饭.
+more: 趟 steht auch vor dem Ziel: 去一趟银行 heißt „kurz zur Bank gehen (und zurückkommen)“. Das 场 für Veranstaltungen wird chǎng mit dem dritten Ton gesprochen. 一天三顿饭 bedeutet „drei Mahlzeiten am Tag“.
+E 我 请 你 吃 一 [顿] 饭 。 | Ich lade dich zum Essen ein.
+E 我 要 去 一 [趟] 银行 。 | Ich muss mal kurz zur Bank.
+E 我们 看 了{le} 一 [场{chǎng}] 电影 。 | Wir haben uns einen Film angesehen.
+E 他 每天 吃 三 [顿] 饭 。 | Er isst jeden Tag drei Mahlzeiten.
+E 这个 月 我 去 了{le} 两 [趟] 北京 ， 看 了{le} 一 [场{chǎng}] 比赛 。 | Diesen Monat war ich zweimal in Peking und habe mir einen Wettkampf angesehen.
+X 趟 | 本 张 件 位
+
+D Pläne für die Ferien
+A: 王明 ， 这个 假期 你 有 什么 计划 ？ | Wang Ming, was hast du für diese Ferien geplant?
+B: 我 打算 去 南方 旅行 。 你 呢 ？ | Ich will in den Süden reisen. Und du?
+A: 我 要 回 一 趟 家 ， 然后 去 北京 度假 。 | Ich fahre erst mal nach Hause und mache dann Urlaub in Peking.
+B: 北京 很 有趣 ， 你 可以 参观 很多 地方 。 | Peking ist sehr interessant, du kannst viele Orte besichtigen.
+A: 你 知道 哪 家 旅馆 比较 好 吗 ？ | Weißt du, welches Hotel gut ist?
+B: 我 知道 一 家 ， 又 干净 又 便宜 。 | Ich kenne eines, das sauber und günstig ist.
+A: 太 好 了{le} ！ 南方 的 风景 很 漂亮 ， 你 多 拍 照片 啊{a} ！ | Super! Die Landschaft im Süden ist schön, mach viele Fotos!
+Q Wohin will B reisen? | in den Süden | nach Peking | nach Hause
+Q Wohin fährt A zuerst? | nach Hause | in den Süden | ins Hotel
+Q Wie ist das Hotel, das B kennt? | sauber und günstig | groß und teuer | alt und laut
+
+# Lektion 5
+S 假日 | 假日 的 时候 ， 公园 里 人 很 多 。 | An Feiertagen sind viele Menschen im Park.
+S 美景 | 我们 一边 走 ， 一边 看 美景 。 | Wir spazieren und genießen dabei die schöne Landschaft.
+S 琴 | 她 每天 晚上 都 练 琴 。 | Sie übt jeden Abend auf ihrem Instrument.
+S 视频 | 我 在 手机 上 看 了{le} 一 个 很 有趣 的 视频 。 | Ich habe auf dem Handy ein sehr interessantes Video gesehen.
+S 播放 | 电视 里 正在 播放 我 喜欢 的 节目 。 | Im Fernsehen läuft gerade meine Lieblingssendung.
+
+# Lektion 6
+S 节假日 | 节假日 出去 旅行 的 人 特别 多 。 | An den Feiertagen verreisen besonders viele Leute.
+S 收听 | 爷爷 喜欢 收听 音乐 节目 。 | Opa hört gern Musiksendungen im Radio.
+S 广播 | 他 每天 早上 听 广播 。 | Er hört jeden Morgen Radio.
+S 好笑 | 这个 故事 太 好笑 了{le} 。 | Diese Geschichte ist zu lustig.
+S 夜晚 | 夏天 的 夜晚 很 凉快 。 | Die Sommernächte sind angenehm kühl.
+
+# Lektion 7
+S 星星 | 今天 晚上 天 上 有 很多 星星 。 | Heute Abend sind viele Sterne am Himmel.
+S 聚 | 周末 我们 几 个 老 朋友 聚 一 聚 吧 。 | Wir alten Freunde sollten uns am Wochenende mal wieder treffen.
+S 难忘 | 这 是 一 次 难忘 的 旅行 。 | Das war eine unvergessliche Reise.
+S 听众 | 很多 听众 喜欢 这个 节目 。 | Viele Zuhörer mögen diese Sendung.
+S 读者 | 这 本 杂志 的 读者 很 多 。 | Diese Zeitschrift hat viele Leser.
+
+# Lektion 8
+S 梦想 | 我 的 梦想 是 去 世界 各 地{dì} 旅行 。 | Mein Traum ist es, durch die ganze Welt zu reisen.
+S 夜 | 昨天 夜 里 下 雨 了{le} 。 | Letzte Nacht hat es geregnet.
+S 待#1131 | 周末 我 喜欢 待{dāi} 在 家 里 看 小说 。 | Am Wochenende bleibe ich gern zu Hause und lese Romane.
+S 忽然 | 忽然 下 雨 了{le} 。 | Plötzlich fing es an zu regnen.
+
+D Eine unvergessliche Nacht
+A: 安娜 ， 假日 你 去 哪儿 了{le} ？ | Anna, wo warst du an den Feiertagen?
+B: 我 跟 朋友 去 山 上 了{le} 。 你 看 ， 这 是 我 拍 的 视频 。 | Ich war mit Freunden in den Bergen. Schau, das Video habe ich gedreht.
+A: 哇 ， 天 上 的 星星 真 多 ！ | Wow, so viele Sterne am Himmel!
+B: 是 啊{a} ， 那 是 一 个 难忘 的 夜晚 。 | Ja, das war eine unvergessliche Nacht.
+A: 你们 晚上 做 什么 了{le} ？ | Was habt ihr am Abend gemacht?
+B: 我们 一边 聊天儿 ， 一边 听 朋友 弹{tán} 琴 。 | Wir haben geplaudert und dabei einem Freund beim Spielen zugehört.
+A: 听 起来 很 有趣 。 我 老是 待{dāi} 在 家 里 ， 太 无聊 了{le} 。 | Das klingt toll. Ich hocke immer nur zu Hause, wie langweilig.
+B: 下 次 跟 我们 一起 去 吧 ！ | Komm doch nächstes Mal mit uns!
+Q Was zeigt Anna? | ein Video | ein Buch | eine Zeitschrift
+Q Was hat Anna am Abend gemacht? | geplaudert und Musik gehört | ferngesehen | gelernt
+Q Wie findet A die eigenen Feiertage zu Hause? | langweilig | unvergesslich | anstrengend

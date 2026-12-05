@@ -1,8 +1,12 @@
-// Sprachausgabe und Spracherkennung über die Web-Speech-API.
+// Sprachausgabe und Spracherkennung: im Browser über die Web-Speech-API, in der Android-App über die Brücke.
+import { bridge, isApp, ask } from './platform.js';
+
 let voice = null;
 let rate = parseFloat(localStorage.getItem('hsk.rate') || '0.85');
+const synth = () => 'speechSynthesis' in window;
 
 function pickVoice() {
+  if (!synth()) return null;
   const vs = speechSynthesis.getVoices();
   const zh = vs.filter((v) => /^zh/i.test(v.lang));
   voice = zh.find((v) => /zh[-_]CN/i.test(v.lang) && /Natural|Online|Google/i.test(v.name))
@@ -10,53 +14,50 @@ function pickVoice() {
   return voice;
 }
 
+function utterance(text) {
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'zh-CN';
+  if (voice || pickVoice()) u.voice = voice;
+  u.rate = rate;
+  return u;
+}
+
 export const Speaker = {
-  available() { return 'speechSynthesis' in window; },
-  hasVoice() { return !!(voice || pickVoice()); },
+  available() { return isApp || synth(); },
+  hasVoice() { return isApp ? !!bridge.hasVoice?.() : !!(voice || pickVoice()); },
   get rate() { return rate; },
   set rate(v) { rate = v; try { localStorage.setItem('hsk.rate', String(v)); } catch {} },
   init() {
-    if (!this.available()) return;
+    if (isApp || !synth()) return;
     pickVoice();
     speechSynthesis.addEventListener('voiceschanged', pickVoice);
   },
-  speak(text) {
-    if (!this.available() || !text) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'zh-CN';
-    if (voice || pickVoice()) u.voice = voice;
-    u.rate = rate;
-    speechSynthesis.speak(u);
-  },
-  /** Mehrere Sätze nacheinander */
+  speak(text) { if (text) this.speakAll([text]); },
+  /** Mehrere Sätze nacheinander; bricht Laufendes ab */
   speakAll(texts) {
-    if (!this.available()) return;
+    if (isApp) return bridge.speak?.(JSON.stringify(texts), rate);
+    if (!synth()) return;
     speechSynthesis.cancel();
-    texts.forEach((t) => {
-      const u = new SpeechSynthesisUtterance(t);
-      u.lang = 'zh-CN'; if (voice || pickVoice()) u.voice = voice; u.rate = rate;
-      speechSynthesis.speak(u);
-    });
+    texts.forEach((t) => speechSynthesis.speak(utterance(t)));
   },
-  stop() { if (this.available()) speechSynthesis.cancel(); },
+  stop() {
+    if (isApp) return bridge.stopSpeaking?.();
+    if (synth()) speechSynthesis.cancel();
+  },
 };
 
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 export const Recognizer = {
-  available: () => !!SR,
-  /** Liefert die erkannte Zeichenkette oder wirft einen Fehler (z. B. 'not-allowed', 'no-speech'). */
+  available: () => (isApp ? !!bridge.canRecognize?.() : !!SR),
+  /** Liefert mögliche Erkennungen oder wirft einen Fehler (z. B. 'not-allowed', 'no-speech'). */
   listen() {
+    if (isApp) return ask('recognize').then((payload) => JSON.parse(payload));
     return new Promise((resolve, reject) => {
       if (!SR) return reject(new Error('unsupported'));
       const r = new SR();
       r.lang = 'zh-CN'; r.interimResults = false; r.maxAlternatives = 3;
       let done = false;
-      r.onresult = (e) => {
-        done = true;
-        const alts = [...e.results[0]].map((a) => a.transcript);
-        resolve(alts);
-      };
+      r.onresult = (e) => { done = true; resolve([...e.results[0]].map((a) => a.transcript)); };
       r.onerror = (e) => { if (!done) { done = true; reject(new Error(e.error || 'error')); } };
       r.onend = () => { if (!done) { done = true; reject(new Error('no-speech')); } };
       try { r.start(); } catch (e) { reject(e); }

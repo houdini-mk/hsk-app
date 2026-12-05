@@ -1,0 +1,128 @@
+# HSK 5, Kapitel 10: Leben auf dem Campus
+N 王{Wáng} 北京{Běijīng} 上海{Shànghǎi}
+
+# Lektion 1
+S 宿舍 | 我 住 在 学校 宿舍 ， 房间 里 一共 有 四 个 人 。 | Ich wohne im Wohnheim der Uni, in meinem Zimmer sind wir insgesamt zu viert.
+S 系#3226 | 我们 系{xì} 有 很 多 外国 学生 。 | An unserem Fachbereich gibt es viele ausländische Studierende.
+S 学年 | 新 学年 九 月 开始 。 | Das neue Studienjahr beginnt im September.
+S 学分 | 这 门 课 有 三 个 学分 。 | Für diesen Kurs gibt es drei Leistungspunkte.
+S 讲座 | 今天 晚上 图书馆 有 一 个 讲座 。 | Heute Abend gibt es in der Bibliothek einen Vortrag.
+
+# Lektion 2
+S 报到 | 新 学生 九 月 一 号 来 学校 报到 。 | Die neuen Studierenden melden sich am 1. September an der Uni an.
+S 注册 | 开学 以前 要 先 在 网上 注册 。 | Vor Semesterbeginn muss man sich zuerst online registrieren.
+S 录取 | 我 弟弟 被 北京 的 一 所 大学 录取 了{le} 。 | Mein jüngerer Bruder wurde von einer Universität in Peking aufgenommen.
+S 教材 | 这 门 课 的 教材 在 学校 书店 可以 买 到 。 | Das Lehrmaterial für diesen Kurs kann man in der Uni-Buchhandlung kaufen.
+S 图书 | 学校 图书馆 的 图书 非常 丰富 。 | Der Bücherbestand der Uni-Bibliothek ist sehr reichhaltig.
+
+# Lektion 3
+S 演讲 | 他 今天 的 演讲 很 精彩 。 | Seine Rede heute war großartig.
+S 舞台 | 第 一 次 站 在 舞台 上 ， 我 紧张 得{de} 不得了 。 | Als ich zum ersten Mal auf der Bühne stand, war ich furchtbar nervös.
+S 掌声 | 让 我们 用 掌声 欢迎 王 老师 ！ | Begrüßen wir Lehrer Wang mit einem Applaus!
+S 集合 | 明天 早上 八 点 在 学校 门口 集合 。 | Morgen früh um acht versammeln wir uns am Eingang der Uni.
+S 队伍 | 中午 食堂 门口 的 队伍 很 长{cháng} 。 | Mittags ist die Schlange vor der Mensa sehr lang.
+
+# Lektion 4
+S 集体 | 住 在 宿舍 就是 过 集体 生活 。 | Im Wohnheim zu wohnen heißt, in der Gemeinschaft zu leben.
+S 齐 | 人 都 到 齐 了{le} 吗 ？ | Sind alle vollzählig da?
+S 告别 | 毕业 以前 ， 我们 去 跟 老师 告别 。 | Vor dem Abschluss verabschieden wir uns von unseren Lehrern.
+S 微笑 | 老师 微笑 着{zhe} 对 我们 点头 。 | Die Lehrerin nickt uns lächelnd zu.
+S 表情 | 看 他 的 表情 ， 考试 一定 考 得{de} 不错 。 | Seinem Gesichtsausdruck nach ist die Prüfung sicher gut gelaufen.
+
+G 1 | Wie sehr? 得 mit Wortgruppe oder Satz
+rule: Nach einer Eigenschaft oder einem Verb zeigt 得, wie stark etwas ist: Danach steht, was dadurch passiert. Das kann eine Verbgruppe, ein ganzer kleiner Satz oder eine feste Wendung sein.
+pattern: [EIGENSCHAFT/VERB] + 得 + [FOLGE: was dann passiert]
+trap: Im Deutschen sagst du „so müde, dass …“. Im Chinesischen brauchst du kein Wort für „so“ oder „dass“, 得 allein verbindet beides.
+more: Nach 得 kann eine neue Person stehen: 笑得肚子都疼了 (so lachen, dass der Bauch wehtut). Feste Wendungen wie 不得了 bedeuten einfach „unglaublich, extrem“: 忙得不得了. Das 得 wird hier leicht und ohne Ton als „de“ gesprochen.
+E 我 累 [得{de}] 不 想 说话 。 | Ich bin so müde, dass ich nicht reden will.
+E 她 激动 [得{de}] 说 不 出 话 来 。 | Sie ist so aufgeregt, dass sie kein Wort herausbringt.
+E 听 了{le} 这个 笑话 ， 大家 笑 [得{de}] 肚子 都 疼 了{le} 。 | Bei dem Witz haben alle so gelacht, dass ihnen der Bauch wehtat.
+E 昨天 晚上 宿舍 里 热 [得{de}] 我 睡 不 着{zháo} 。 | Gestern Abend war es im Wohnheim so heiß, dass ich nicht schlafen konnte.
+E 开学 的 时候 ， 老师 们 都 忙 [得{de}] 不得了 。 | Zu Semesterbeginn haben die Lehrer unglaublich viel zu tun.
+X 得 | 地 的 着 过
+
+# Lektion 5
+S 整齐 | 他 的 房间 又 干净 又 整齐 。 | Sein Zimmer ist sauber und ordentlich.
+S 目光 | 大家 的 目光 都 集中 在 舞台 上 。 | Alle Blicke sind auf die Bühne gerichtet.
+S 碰见 | 昨天 我 在 食堂 碰见 了{le} 一 个 老 同学 。 | Gestern habe ich in der Mensa zufällig einen früheren Mitschüler getroffen.
+S 陌生 | 刚 来 的 时候 ， 这里 的 一切 对 我 都 很 陌生 。 | Als ich neu hier war, war mir alles fremd.
+S 同情 | 他 的 电脑 坏 了{le} ， 作业 全 没 了{le} ， 我 很 同情 他 。 | Sein Computer ist kaputt und die ganzen Hausaufgaben sind weg, er tut mir wirklich leid.
+
+# Lektion 6
+S 偶然 | 一 次 偶然 的 机会 ， 我 认识 了{le} 现在 的 女朋友 。 | Durch einen Zufall habe ich meine jetzige Freundin kennengelernt.
+S 信任 | 好 朋友 之间 应该 互相 信任 。 | Gute Freunde sollten einander vertrauen.
+S 伙伴 | 他 是 我 最 好 的 学习 伙伴 。 | Er ist mein bester Lernpartner.
+S 团 | 他 参加 了{le} 学校 的 艺术 团 。 | Er ist der Kunst- und Kulturgruppe der Uni beigetreten.
+S 愿 | 毕业 了{le} ， 愿 你们 一切 顺利 ！ | Ihr habt euren Abschluss, ich wünsche euch, dass alles gut läuft!
+
+D Die erste Zeit im Wohnheim
+A: 刚 来 的 时候 ， 你 习惯 宿舍 生活 吗 ？ | Hast du dich am Anfang an das Leben im Wohnheim gewöhnen können?
+B: 不 习惯 。 一切 都 很 陌生 ， 我 紧张 得{de} 睡 不 着{zháo} 。 | Nein. Alles war fremd, ich war so angespannt, dass ich nicht schlafen konnte.
+A: 后来 呢 ？ | Und dann?
+B: 有 一 天 ， 我 偶然 碰见 了{le} 一 个 老 同学 。 | Eines Tages habe ich zufällig einen früheren Mitschüler getroffen.
+A: 这么 巧 ！ | So ein Zufall!
+B: 是 啊{a} 。 他 带 我 参加 了{le} 学校 的 艺术 团 。 | Ja. Er hat mich in die Kunstgruppe der Uni mitgenommen.
+A: 所以 你 现在 每 天 都 这么 开心 。 | Deshalb bist du jetzt jeden Tag so gut gelaunt.
+B: 对 ， 团 里 的 伙伴 都 很 好 ， 大家 互相 信任 。 | Genau, die Leute in der Gruppe sind alle nett, wir vertrauen einander.
+Q Wie ging es B am Anfang? | B fand alles fremd und konnte nicht schlafen. | B hat sich sofort wohlgefühlt. | B war oft krank.
+Q Wen hat B zufällig getroffen? | einen früheren Mitschüler | eine Lehrerin | den großen Bruder
+Q Wo ist B jetzt Mitglied? | in der Kunstgruppe der Uni | in der Fußballmannschaft | in einem Kochkurs
+
+# Lektion 7
+S 了不起 | 你 会 说 四 种 语言 ， 真 了不起 ！ | Du sprichst vier Sprachen, das ist wirklich großartig!
+S 决心 | 他 下 决心 每 天 早上 六 点 起床 学习 。 | Er hat fest beschlossen, jeden Morgen um sechs aufzustehen und zu lernen.
+S 勇气 | 我 没有 勇气 在 那么 多 人 面前 唱 歌 。 | Ich habe nicht den Mut, vor so vielen Leuten zu singen.
+S 大胆 | 别 害羞 ， 大胆 地{de} 说 吧 。 | Sei nicht schüchtern, trau dich und sprich einfach.
+S 伙 | 他们 几 个 人 是 一 伙 的 。 | Die paar Leute da gehören zusammen.
+
+# Lektion 8
+S 愿望 | 我 最 大 的 愿望 是 去 中国 留学 。 | Mein größter Wunsch ist, in China zu studieren.
+S 奋斗 | 为了 自己 的 梦想 ， 他 一直 在 努力 奋斗 。 | Für seinen Traum strengt er sich unermüdlich an.
+S 坚强 | 遇到 困难 的 时候 ， 她 总是 很 坚强 。 | Wenn es Schwierigkeiten gibt, bleibt sie immer stark.
+S 艰苦 | 那 时候 学校 的 条件 很 艰苦 。 | Damals waren die Bedingungen an der Schule sehr hart.
+S 忙碌 | 忙碌 的 一 个 学期 终于 结束 了{le} 。 | Ein geschäftiges Semester ist endlich zu Ende.
+
+G 2 | Ohne jedes Maß: 没A没B
+rule: In festen Mustern 没A没B setzt du zweimal 没 vor zwei verwandte oder gegensätzliche Wörter. Das Ganze bedeutet, dass etwas ohne Grenze oder ohne Rücksicht passiert. Lerne jede Wendung als Ganzes.
+pattern: 没 + [A] + 没 + [B]
+trap: Übersetze nicht Wort für Wort: 没大没小 heißt nicht „weder groß noch klein“, sondern „ohne Respekt gegenüber Älteren“.
+more: Die drei häufigsten: 没完没了 (ohne Ende, 了 wird hier „liǎo“ gesprochen), 没日没夜 (Tag und Nacht ohne Pause), 没大没小 (respektlos, als gäbe es keine Älteren und Jüngeren). Meist klingt darin eine leichte Klage mit. Man kann nicht beliebig neue Wörter einsetzen.
+E 他 说 起来 [没] 完 [没] 了{liǎo} 。 | Wenn er einmal anfängt zu reden, hört er nicht mehr auf.
+E 这 孩子 真 [没] 大 [没] 小 。 | Dieses Kind ist wirklich respektlos.
+E 考试 以前 ， 大家 [没] 日 [没] 夜 地{de} 复习 。 | Vor den Prüfungen wiederholen alle Tag und Nacht den Stoff.
+E 这 雨 下 得{de} [没] 完 [没] 了{liǎo} ， 我们 都 不 能 出去 。 | Dieser Regen hört einfach nicht auf, wir können alle nicht raus.
+E 跟 老师 说话 ， 不 能 这么 [没] 大 [没] 小 的 。 | Wenn man mit einem Lehrer spricht, darf man nicht so respektlos sein.
+X 没 | 很 吗 把 被
+
+# Lektion 9
+S 精力 | 他 把 很 多 精力 放 在 学习 上 。 | Er steckt viel Energie in sein Studium.
+S 如今 | 以前 宿舍 没有 空调 ， 如今 每 个 房间 都 有 。 | Früher gab es im Wohnheim keine Klimaanlage, heutzutage hat jedes Zimmer eine.
+S 此时 | 就 要 毕业 了{le} ， 此时 我 的 心情 很 复杂 。 | Bald ist der Abschluss, in diesem Moment habe ich gemischte Gefühle.
+S 体验 | 我 想 体验 一下 中国 的 大学 生活 。 | Ich möchte das Unileben in China einmal selbst erleben.
+S 个性 | 我们 宿舍 四 个 人 的 个性 都 不 一样 。 | Wir vier in unserem Wohnheimzimmer haben alle ganz unterschiedliche Persönlichkeiten.
+
+# Lektion 10
+S 体会 | 住 了{le} 一 年 宿舍 ， 我 体会 到 了{le} 集体 生活 的 乐趣 。 | Nach einem Jahr im Wohnheim habe ich erfahren, wie viel Spaß das Leben in der Gemeinschaft machen kann.
+S 铃 | 上课 铃 响 了{le} ， 快 进 教室 吧 。 | Es hat zum Unterricht geklingelt, schnell ins Klassenzimmer.
+S 分别 | 毕业 以后 ， 我们 俩 分别 去 了{le} 北京 和 上海 。 | Nach dem Abschluss sind wir beide nach Peking beziehungsweise Shanghai gegangen.
+S 当中 | 在 我们 班 同学 当中 ， 他 的 汉语 说 得{de} 最 好 。 | Unter allen in unserer Klasse spricht er am besten Chinesisch.
+
+# Lektion 11
+S 充满 | 大学 生活 充满 了{le} 乐趣 。 | Das Unileben ist voller Freude.
+S 沉默 | 听 了{le} 这个 消息 ， 大家 都 沉默 了{le} 。 | Als sie die Nachricht hörten, verstummten alle.
+S 未来 | 我们 常常 一起 聊 未来 的 计划 。 | Wir plaudern oft zusammen über unsere Zukunftspläne.
+S 轻易 | 遇到 困难 ， 不要 轻易 放弃 。 | Gib bei Schwierigkeiten nicht so leicht auf.
+
+D Kurz vor dem Abschluss
+A: 下 个 月 就 要 毕业 了{le} ， 这 几 年 你 有 什么 体会 ？ | Nächsten Monat ist schon der Abschluss. Was nimmst du aus diesen Jahren mit?
+B: 大学 生活 很 忙碌 ， 也 充满 了{le} 乐趣 。 | Das Studium war stressig, aber auch voller schöner Momente.
+A: 最 难忘 的 是 什么 ？ | Was war am unvergesslichsten?
+B: 第 一 次 在 舞台 上 演讲 ， 我 紧张 得{de} 说 不 出 话 来 。 | Meine erste Rede auf der Bühne. Ich war so nervös, dass ich kein Wort herausbrachte.
+A: 如今 你 可 一点儿 也 不 紧张 了{le} 。 | Heute bist du aber kein bisschen mehr nervös.
+B: 对 ， 是 宿舍 的 朋友 给 了{le} 我 勇气 。 | Stimmt, meine Freunde aus dem Wohnheim haben mir Mut gemacht.
+A: 对 未来 ， 你 有 什么 愿望 ？ | Was wünschst du dir für die Zukunft?
+B: 我 想 当 老师 。 虽然 不 容易 ， 但是 我 不 会 轻易 放弃 。 | Ich möchte Lehrer werden. Das ist zwar nicht leicht, aber ich gebe nicht so schnell auf.
+A: 了不起 ！ 祝 你 成功 ！ | Großartig! Viel Erfolg!
+Q Was war für B am unvergesslichsten? | die erste Rede auf der Bühne | die erste Prüfung | eine Reise nach Shanghai
+Q Wer hat B Mut gemacht? | die Freunde aus dem Wohnheim | die Eltern | ein Professor
+Q Was möchte B werden? | Lehrer | Schauspieler | Anwalt

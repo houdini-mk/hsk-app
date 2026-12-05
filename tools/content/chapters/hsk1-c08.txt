@@ -1,0 +1,78 @@
+# HSK 1, Kapitel 8: Freizeit mit Freunden
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Wörter, Lektion 1
+S 朋友 | 他 是 我 的 好 朋友 。 | Er ist ein guter Freund von mir.
+S 电影 | 你 喜欢 看 电影 吗 ？ | Siehst du gern Filme?
+S 听 | 你 在 听 什么 ？ | Was hörst du gerade?
+S 吧 | 我们 看 电影 吧 。 | Lass uns einen Film anschauen.
+S 唱 | 你 想 唱 什么 ？ | Was möchtest du singen?
+
+G 1 | Vorschlagen und vermuten mit 吧
+rule: Setze 吧 ans Satzende für einen Vorschlag („Lass uns …“) oder eine Vermutung („…, oder?“). Mit 请 am Anfang bittest du höflich um etwas: 请看 („Schau bitte“).
+pattern: [VORSCHLAG] + 吧  oder  [VERMUTUNG] + 吧？  oder  请 + [TUT]
+trap: 吗 fragt offen, 吧 vermutet schon die Antwort: 你是老师吧？ heißt „Du bist doch Lehrer, oder?“. 吗 und 吧 stehen nie zusammen.
+more: 吧 macht den Ton weicher. Eine Aufforderung ohne 请 oder 吧 kann schnell wie ein Befehl klingen. Oft hörst du auch 好吧 als Antwort. Es bedeutet etwa „Na gut“ oder „Also schön“.
+E 我们 去 [吧] 。 | Gehen wir hin!
+E 你 是 老师 [吧] ？ | Du bist Lehrer, oder?
+E 我们 在 家 吃 [吧] 。 | Lass uns zu Hause essen.
+E 他 是 你 朋友 [吧] ？ | Er ist dein Freund, oder?
+E [请] 看 这边 。 | Bitte schau hierher.
+X 吧 | 很 个 和 本
+
+# Wörter, Lektion 2
+S 歌 | 你 喜欢 听 什么 歌 ？ | Was für Lieder hörst du gern?
+S 电影院 | 请问 ， 电影院 在 哪儿 ？ | Entschuldigung, wo ist das Kino?
+S 玩 | 你 想 去 哪儿 玩 ？ | Wo möchtest du hingehen, um Spaß zu haben?
+S 怎么样 | 明天 去 看 电影 ， 怎么样 ？ | Wie wäre es, morgen ins Kino zu gehen?
+S 好听 | 你 的 名字 很 好听 。 | Dein Name klingt sehr schön.
+
+G 2 | Ja oder nein? Fragen mit 好不好, 去不去
+rule: Nenne das Verb oder Eigenschaftswort zweimal, mit 不 dazwischen: 去不去？ („Gehst du oder nicht?“), 好不好？ („Ist das gut?“). So eine Frage braucht kein 吗.
+pattern: [WER] + [VERB] + 不 + [VERB] + [WAS]？  oder  [VORSCHLAG] ，好不好？
+trap: Nie beides zusammen: 你去不去吗 ist falsch. Sag entweder 你去吗？ oder 你去不去？
+more: Bei 有 heißt die Frage 有没有, nicht „有不有“. Bei Wörtern aus zwei Zeichen kann man kürzen: 喜不喜欢. Als Antwort wiederholst du das Verb (去 = „ja, ich gehe“) oder verneinst es (不去).
+E 你 去 [不] 去 ？ | Gehst du hin oder nicht?
+E 我们 看 电影 ， 好 [不] 好 ？ | Wir schauen einen Film, ja?
+E 你 唱 [不] 唱 ？ | Singst du oder nicht?
+E 他 唱 歌 好听 [不] 好听 ？ | Singt er schön?
+E 你 想 [不] 想 去 电影院 ？ | Möchtest du ins Kino gehen?
+X 不 | 吗 的 个 本
+
+# Wörter, Lektion 3
+S 男 | 我 的 老师 是 男 的 。 | Mein Lehrer ist ein Mann.
+S 家人 | 星期天 我 和 家人 吃 饭 。 | Am Sonntag esse ich mit meiner Familie.
+S 女 | 我们 有 两 个 女 老师 。 | Wir haben zwei Lehrerinnen.
+S 听见 | 你 听见 了 吗 ？ | Hast du das gehört?
+S 男朋友 | 这 是 我 男朋友 。 | Das ist mein fester Freund.
+
+G 3 | Mit wem, zu wem: 和 und 对
+rule: 和 („mit“) und 对 („zu, gegenüber“) stehen mit der Person VOR dem Verb oder Eigenschaftswort: 和朋友看电影, 对我很好. 和 verbindet außerdem Wörter für Personen und Dinge im Sinn von „und“.
+pattern: [WER] + 和 / 对 + [PERSON] + [TUT/IST]  oder  [DING] + 和 + [DING]
+trap: Nicht 我看电影和朋友. Das „mit wem“ kommt vor die Tätigkeit. Und 和 verbindet keine ganzen Sätze.
+more: In 对我很好 sagt 对, zu wem jemand so ist: „nett zu mir“. Allein bedeutet 对 „richtig“. Du kannst also mit 对！ („Genau!“) zustimmen oder mit 不对 sagen: „Das stimmt nicht“.
+E 我 [和] 他 是 朋友 。 | Er und ich sind befreundet.
+E 我 [和] 朋友 看 电影 。 | Ich schaue mit Freunden einen Film.
+E 老师 [对] 我 很 好 。 | Der Lehrer ist sehr nett zu mir.
+E 他 [对] 小 猫 很 好 。 | Er ist sehr lieb zu den kleinen Katzen.
+E 我 [和] 家人 在 家 吃 饭 。 | Ich esse mit meiner Familie zu Hause.
+X 和 | 很 吗 太 本
+
+# Wörter, Lektion 4
+S 好玩儿 | 这儿 很 好玩儿 。 | Hier kann man richtig Spaß haben.
+S 女朋友 | 他 的 女朋友 很 喜欢 唱 歌 。 | Seine Freundin singt sehr gern.
+S 小朋友 | 小朋友 ， 你 几 岁 了 ？ | Na, Kleines, wie alt bist du denn?
+S 对 | 对 ， 他 是 我 哥哥 。 | Richtig, er ist mein großer Bruder.
+
+D Ein Abend im Kino
+A: 安娜 ， 明天 晚上 去 看 电影 ， 怎么样 ？ | Anna, wie wäre es morgen Abend mit Kino?
+B: 好 ， 王明 ！ 看 什么 电影 ？ | Gern, Wang Ming! Was für einen Film?
+A: 看 中国 电影 ， 好 不 好 ？ | Einen chinesischen Film, ja?
+B: 好 。 我 男朋友 也 想 去 ， 好 吗 ？ | Gut. Mein Freund möchte auch mitkommen, ist das okay?
+A: 好 ！ 看 了 电影 ， 我们 去 唱 歌 吧 。 | Na klar! Nach dem Film gehen wir singen.
+B: 太 好 了 ！ 唱 歌 很 好玩儿 。 | Super! Singen macht richtig Spaß.
+A: 七 点 半 在 电影院 ， 怎么样 ？ | Um halb acht am Kino, wie wäre das?
+B: 好 ， 明天 见 ！ | Gut, bis morgen!
+Q Was schlägt Wang Ming für morgen Abend vor? | ins Kino zu gehen | zu Hause zu kochen | in die Buchhandlung zu gehen
+Q Wer möchte auch mitkommen? | Annas Freund | Wang Mings Freundin | Annas Familie
+Q Was wollen sie nach dem Film machen? | singen gehen | essen gehen | fernsehen

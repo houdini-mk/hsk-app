@@ -1,0 +1,79 @@
+N 王明{Wáng Míng} 安娜{Ānnà} 北京{Běijīng}
+
+# Lektion 1
+S 从 | 你 从 哪儿 来 ？ | Woher kommst du?
+S 车站 | 车站 离 这儿 远 吗 ？ | Ist die Haltestelle weit von hier?
+S 地铁 | 我 坐 地铁 去 学校 。 | Ich fahre mit der U-Bahn zur Schule.
+S 已经 | 他 已经 回 家 了 。 | Er ist schon nach Hause gegangen.
+S 快 | 坐 地铁 去 很 快 。 | Mit der U-Bahn ist man schnell dort.
+
+G 1 | Von wo und ab wann: 从
+rule: 从 nennt den Start, bei Ort oder Zeit. Start und 从 stehen vor dem Tun-Wort. Mit 到 nennst du das Ende: 从 … 到 …
+pattern: [WER] + 从 + [START] + (到 + [ENDE]) + [TUN / IST]
+trap: Im Deutschen steht „von dort“ oft nach dem Verb („Ich komme aus Peking“). Im Chinesischen steht 从 mit dem Ort davor: 我 从 北京 来.
+more: Auch den Weg beschreibt 从: 从 这儿 走 heißt „hier entlang gehen“. Wie weit zwei Orte voneinander entfernt sind, kannst du auch mit 离 sagen: 车站 离 这儿 很 近.
+E 你 [从] 哪儿 来 ？ | Woher kommst du?
+E 请 [从] 这儿 走 。 | Bitte hier entlang.
+E 我 [从] 九 点 [到] 五 点 上班 。 | Ich arbeite von neun bis fünf Uhr.
+E [从] 我 家 [到] 学校 很 近 。 | Von mir zu Hause bis zur Schule ist es nah.
+E [从] 这儿 [到] 车站 远 不 远 ？ | Ist es von hier bis zur Haltestelle weit?
+X 从 | 离 给 和 对
+
+# Lektion 2
+S 公交车 | 我们 坐 公交车 去 吧 。 | Lass uns mit dem Bus fahren.
+S 路 | 对不起 ，我 不 认识 路 。 | Entschuldigung, ich kenne den Weg nicht.
+S 慢 | 公交车 太 慢 了 。 | Der Bus ist zu langsam.
+S 过#351 | 你 去 过{guo} 中国 吗 ？ | Warst du schon einmal in China?
+S 次 | 我 坐 过{guo} 两 次 飞机 。 | Ich bin schon zweimal geflogen.
+
+G 2 | Schon einmal gemacht: Verb + 过 und 次
+rule: Setze 过 (ohne Betonung) direkt hinter das Tun-Wort, wenn man etwas schon einmal erlebt hat. Verneinung: 没有 vor das Tun-Wort, 过 bleibt. Wie oft: Zahl + 次 hinter 过.
+pattern: [WER] + (没有) + [TUN] + 过 + (Zahl + 次) + [WAS]
+trap: „Ich war noch nie in China“ heißt 我 没有 去 过 中国. Verneine nicht mit 不, und lass 过 nicht weg.
+more: 过 sagt nur, dass du die Erfahrung hast, nicht wann es war. 次 ist das Zählwort für „Mal“: 一 次 ist einmal, 两 次 ist zweimal. Beim Sprechen sagt man statt 没有 oft kurz 没.
+E 我 去 [过{guo}] 中国 。 | Ich war schon einmal in China.
+E 你 坐 [过{guo}] 地铁 吗 ？ | Bist du schon einmal U-Bahn gefahren?
+E 我 没有 坐 [过{guo}] 火车 。 | Ich bin noch nie Zug gefahren.
+E 这个 菜 我 吃 [过{guo}] 两 [次] 。 | Dieses Gericht habe ich schon zweimal gegessen.
+E 你 去 [过{guo}] 几 [次] 北京 ？ | Wie oft warst du schon in Peking?
+X 过 | 很 吗 再 别
+
+# Lektion 3
+S 走路 | 我 走路 去 上班 。 | Ich gehe zu Fuß zur Arbeit.
+S 打车 | 太 晚 了 ，我们 打车 吧 。 | Es ist zu spät, lass uns ein Taxi nehmen.
+S 机场 | 机场 离 这儿 很 远 。 | Der Flughafen ist weit von hier.
+S 飞 | 我 明天 飞 北京 。 | Ich fliege morgen nach Peking.
+S 酒店 | 这 家 酒店 离 车站 很 近 。 | Dieses Hotel liegt ganz nah am Bahnhof.
+
+G 3 | Wann, wo, wie? 是 … 的
+rule: Etwas ist schon passiert und du betonst, wann, wo, wie oder mit wem: Setze 是 vor diese Angabe und 的 ans Satzende.
+pattern: [WER] + 是 + [WANN / WO / WIE] + [TUN] + 的
+trap: Geht es um das Wie oder Wann von etwas Vergangenem, nimm nicht 了, sondern 是 … 的: 我 是 坐 地铁 来 的.
+more: Beim Sprechen lässt man 是 oft weg, aber 的 bleibt. Verneint wird mit 不 是 … 的: 我 不 是 坐 地铁 来 的 („Ich bin nicht mit der U-Bahn gekommen“). Dass die Sache passiert ist, wissen beide schon. Neu ist nur die Einzelheit.
+E 我 [是] 坐 地铁 来 [的] 。 | Ich bin mit der U-Bahn gekommen.
+E 他 [是] 昨天 到 [的] 。 | Er ist gestern angekommen.
+E 你 [是] 什么 时候 来 [的] ？ | Wann bist du gekommen?
+E 你们 [是] 怎么 去 机场 [的] ？ | Wie seid ihr zum Flughafen gekommen?
+E 我 [是] 在 中国 认识 他 [的] 。 | Ich habe ihn in China kennengelernt.
+X 是 | 很 有 吗 了
+
+# Lektion 4
+S 路上 | 路上 车 很 多 。 | Unterwegs gibt es viel Verkehr.
+S 机票 | 去 北京 的 机票 贵 不 贵 ？ | Ist ein Flugticket nach Peking teuer?
+S 旅游 | 我 爸爸 妈妈 很 喜欢 旅游 。 | Meine Eltern reisen sehr gern.
+S 站#486 | 下 一 站 是 哪儿 ？ | Was ist die nächste Station?
+
+D Gut angekommen
+A: 安娜 ，路上 怎么样 ？ | Anna, wie war die Reise?
+B: 很 好{hǎo} ，飞机 很 快 。 | Sehr gut, das Flugzeug war schnell.
+A: 你 是 怎么 从 机场 来 的 ？ | Wie bist du vom Flughafen hergekommen?
+B: 我 是 坐 地铁 来 的 。 | Ich bin mit der U-Bahn gekommen.
+A: 为什么 不 打车 ？ | Warum hast du kein Taxi genommen?
+B: 打车 太 贵 了 ，地铁 也 很 快 。 | Ein Taxi ist zu teuer, und die U-Bahn ist auch schnell.
+A: 你 来 过{guo} 北京 吗 ？ | Warst du schon einmal in Peking?
+B: 没有 ，这 是 第 一 次 。 | Nein, das ist das erste Mal.
+A: 你 的 酒店 在 哪儿 ？ | Wo ist dein Hotel?
+B: 在 地铁 站{zhàn} 旁边 。 | Neben der U-Bahn-Station.
+Q Wie ist Anna vom Flughafen gekommen? | mit der U-Bahn | mit dem Taxi | mit dem Bus
+Q Warum hat sie kein Taxi genommen? | weil es zu teuer ist | weil es kein Taxi gab | weil sie lieber läuft
+Q War Anna schon einmal in Peking? | Nein, es ist das erste Mal | Ja, schon zweimal | Ja, im letzten Jahr

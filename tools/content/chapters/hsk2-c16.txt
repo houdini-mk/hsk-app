@@ -1,0 +1,28 @@
+# HSK 2, Kapitel 16: Rund um die Arbeit
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 事情 | 我 今天 有 很 多 事情 。 | Ich habe heute viel zu erledigen.
+S 周 | 我 一 周 工作 五 天 。 | Ich arbeite fünf Tage in der Woche.
+S 经常 | 他 经常 很 晚 下班 。 | Er macht oft sehr spät Feierabend.
+S 网上 | 这 本 书 可以 在 网上 买 。 | Dieses Buch kann man online kaufen.
+
+# Lektion 2
+S 打开 | 请 打开 电脑 。 | Bitte mach den Computer an.
+S 上网 | 我 的 手机 不 能 上网 了{le} 。 | Mein Handy kommt nicht mehr ins Internet.
+S 过来 | 你 能 过来 帮 我 一下 吗 ？ | Kannst du herüberkommen und mir kurz helfen?
+S 下去 | 我 下去 买 一些 水果 。 | Ich gehe kurz runter und kaufe etwas Obst.
+
+D Viel zu tun im Büro
+A: 王明 ， 你 这 周 忙 吗 ？ | Wang Ming, hast du diese Woche viel zu tun?
+B: 很 忙 ， 事情 非常 多 。 | Ja, sehr. Es gibt unheimlich viel zu erledigen.
+A: 你 能 过来 一下 吗 ？ | Kannst du kurz herüberkommen?
+B: 怎么 了{le} ？ | Was ist los?
+A: 我 的 电脑 不 能 上网 了{le} 。 | Mein Computer kommt nicht mehr ins Internet.
+B: 我 看 一下 。 好 了{le} ！ | Lass mich mal sehen. So, fertig!
+A: 谢谢 ！ 你 经常 帮 我 。 | Danke! Du hilfst mir so oft.
+B: 没事 。 我 下去 买 咖啡 ， 你 要 吗 ？ | Kein Problem. Ich gehe runter Kaffee holen, möchtest du auch einen?
+A: 要 ， 谢谢 ！ | Ja, gern, danke!
+Q Wie ist Wang Mings Woche? | Er hat sehr viel zu tun. | Er hat kaum etwas zu tun. | Er hat Urlaub.
+Q Was ist das Problem mit Annas Computer? | Er kommt nicht ins Internet. | Er lässt sich nicht einschalten. | Er ist nicht mehr da.
+Q Was möchte Wang Ming holen? | Kaffee | Tee | Obst

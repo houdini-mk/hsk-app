@@ -1,0 +1,78 @@
+# HSK 4, Kapitel 24: Umweltschutz im Alltag
+N 小雨{Xiǎoyǔ} 大伟{Dàwěi}
+
+# Lektion 1
+S 环保 | 骑 自行车 上班 很 环保 。 | Mit dem Fahrrad zur Arbeit zu fahren ist sehr umweltfreundlich.
+S 保护 | 保护 环境 是 大家 的 事 。 | Die Umwelt zu schützen geht alle an.
+S 污染 | 汽车 太 多 会 污染 空气 。 | Zu viele Autos verschmutzen die Luft.
+S 垃圾 | 请 不要 乱 扔 垃圾 。 | Bitte wirf den Müll nicht einfach irgendwohin.
+S 无法 | 现在 很 多 人 没有 手机 就 无法 生活 。 | Heute können viele Menschen ohne Handy nicht leben.
+
+# Lektion 2
+S 塑料 | 我 买 东西 的 时候 很 少 用 塑料 袋子 。 | Beim Einkaufen benutze ich selten Plastiktüten.
+S 节约 | 我们 应该 节约 用 水 。 | Wir sollten sparsam mit Wasser umgehen.
+S 引起 | 污染 问题 引起 了{le} 大家 的 关注 。 | Das Problem der Verschmutzung hat die Aufmerksamkeit aller geweckt.
+S 重视 | 现在 很 多 国家 都 很 重视 环保 。 | Heute legen viele Länder großen Wert auf Umweltschutz.
+S 任何 | 请 不要 在 山 上 留下 任何 垃圾 。 | Bitte lass auf dem Berg keinerlei Müll zurück.
+
+G 1 | Nicht nur … sondern auch: 不仅, 不光, 不但
+rule: Mit 不仅, 不光 oder 不但 nennst du das Erste („nicht nur“). Im zweiten Satzteil folgt 还, 也 oder 而且 („sondern auch“). 不光 klingt umgangssprachlich, 不仅 etwas schriftlicher.
+pattern: [WER] + 不仅 / 不光 / 不但 + [ERSTES] ， 还 / 也 / 而且 + [ZWEITES]
+trap: 还 und 也 stehen nie vor der Person: Es heißt 我也, nicht 也我. Nur 而且 darf vor einer neuen Person stehen.
+more: Bleibt die Person gleich, steht sie vor 不仅: 他不仅会唱歌，还会弹钢琴. Wechselt die Person, steht 不仅 ganz vorn: 不仅他会，我也会. Weitere Verbinder dieser Art sind 另外 („außerdem“) und 因此 („deshalb“).
+E 他 [不但] 会 唱歌 ， [而且] 会 弹 钢琴 。 | Er kann nicht nur singen, sondern auch Klavier spielen.
+E 骑 自行车 [不光] 环保 ， [还] 对 身体 好 。 | Radfahren ist nicht nur umweltfreundlich, sondern auch gesund.
+E 塑料 垃圾 [不仅] 污染 河 ， [还] 污染 海洋 。 | Plastikmüll verschmutzt nicht nur Flüsse, sondern auch die Meere.
+E [不仅] 大人 要 重视 环保 ， 孩子 [也] 要 重视 。 | Nicht nur Erwachsene, auch Kinder sollten auf Umweltschutz achten.
+E 节约 用 水 [不仅] 是 为了 自己 ， [也] 是 为了 别人 。 | Wasser zu sparen tut man nicht nur für sich selbst, sondern auch für andere.
+X 不仅 | 把 被 吗 比
+
+# Lektion 3
+S 卫生 | 这 家 饭店 又 干净 又 卫生 。 | Dieses Restaurant ist sehr sauber und hygienisch.
+S 浪费 | 吃 多少 拿 多少 ， 不要 浪费 。 | Nimm nur so viel, wie du isst, und verschwende nichts.
+S 全球 | 环境 污染 是 一 个 全球 问题 。 | Umweltverschmutzung ist ein weltweites Problem.
+S 一切 | 为了 保护 地球 ， 我们 应该 做 能 做 的 一切 。 | Um die Erde zu schützen, sollten wir alles tun, was wir können.
+S 不光 | 不光 我 ， 我 的 家人 也 开始 注意 环保 了{le} 。 | Nicht nur ich, auch meine Familie achtet jetzt auf Umweltschutz.
+
+# Lektion 4
+S 减少 | 少 开车 可以 减少 空气 污染 。 | Weniger Auto zu fahren kann die Luftverschmutzung verringern.
+S 远离 | 医生 让 他 远离 烟 和 酒 。 | Der Arzt hat ihm gesagt, er solle sich von Zigaretten und Alkohol fernhalten.
+S 烟 | 爸爸 已经 很 久 不 吸 烟 了{le} 。 | Papa raucht schon lange nicht mehr.
+S 缺 | 这个 地方 很 缺 水 。 | In dieser Gegend herrscht großer Wassermangel.
+
+G 2 | Doppelte Verneinung zur Betonung
+rule: Zwei Verneinungen ergeben zusammen ein starkes Ja. 不能不 heißt „man muss unbedingt“, 无法不 „man kann gar nicht anders als“. 没有 … 不 … heißt, dass es keine Ausnahme gibt.
+pattern: [WER] + 不能不 / 无法不 + [TUN]  /  没有 + [PERSON/DING] + 不 + [TUT/IST]
+trap: Die zwei Verneinungen heben sich auf. 不能不去 heißt nicht „darf nicht gehen“, sondern „muss hingehen“.
+more: Diese Form klingt nachdrücklicher als ein einfaches 要 oder 都. Statt 大家都知道 kann man sagen 没有人不知道 („es gibt niemanden, der das nicht weiß“). Verwandt ist 不得不: Man muss etwas tun, obwohl man vielleicht nicht möchte.
+E 这 件 事 [没有] 人 [不] 知道 。 | Das weiß wirklich jeder.
+E 我们 [不] 能 [不] 重视 环保 。 | Wir müssen den Umweltschutz unbedingt ernst nehmen.
+E 污染 这么 严重 ， 我们 [不] 能 [不] 关心 。 | Die Verschmutzung ist so schlimm, dass sie uns einfach kümmern muss.
+E 看到 这么 多 垃圾 ， 我 [无法] [不] 生气 。 | Bei so viel Müll kann ich gar nicht anders, als mich zu ärgern.
+E 她 上班 [没有] 一 天 [不] 骑 自行车 。 | Es gibt keinen Tag, an dem sie nicht mit dem Rad zur Arbeit fährt.
+X 不 | 把 被 吗 比
+
+# Lektion 5
+S 不仅 | 走路 不仅 环保 ， 而且 对 身体 很 好 。 | Zu Fuß zu gehen ist nicht nur umweltfreundlich, sondern auch sehr gesund.
+S 禁止 | 公园 里 禁止 开车 。 | Im Park ist Autofahren verboten.
+S 加强 | 城市 应该 加强 垃圾 管理 。 | Die Städte sollten die Müllverwaltung verstärken.
+S 破 | 这个 袋子 破 了{le} ， 不 能 用 了{le} 。 | Diese Tüte ist kaputt, man kann sie nicht mehr benutzen.
+
+# Lektion 6
+S 不够 | 只有 几 个 人 注意 环保 是 不够 的 。 | Es reicht nicht, wenn nur ein paar Leute auf die Umwelt achten.
+S 所有 | 请 把 所有 的 瓶子 放 在 这儿 。 | Bitte stell alle Flaschen hierhin.
+S 缺少 | 我们 小区 缺少 垃圾 桶 。 | In unserer Wohnanlage fehlen Mülleimer.
+S 再次 | 老师 再次 提醒 我们 不要 浪费 纸 。 | Der Lehrer hat uns erneut daran erinnert, kein Papier zu verschwenden.
+
+D Zu viel Müll im Park
+A: 小雨 ， 你 看 ， 公园 里 到处 都 是 垃圾 。 | Xiaoyu, schau, überall im Park liegt Müll.
+B: 是 啊 ， 很 多 是 塑料 瓶子 和 袋子 。 | Stimmt, vieles davon sind Plastikflaschen und Tüten.
+A: 这儿 缺少 垃圾 桶 吧 ？ | Hier fehlen wohl Mülleimer?
+B: 垃圾 桶 不够 是 一 个 问题 ， 可是 有 的 人 也 不 重视 环保 。 | Zu wenige Mülleimer sind ein Problem, aber manche Leute legen auch keinen Wert auf Umweltschutz.
+A: 我们 能 做 什么 呢 ？ | Was können wir tun?
+B: 不光 自己 不 乱 扔 ， 还 可以 提醒 别人 。 | Nicht nur selbst nichts wegwerfen, wir können auch andere daran erinnern.
+A: 对 ， 平时 也 应该 减少 使用 塑料 。 | Genau, und im Alltag sollten wir weniger Plastik verwenden.
+B: 那 我们 现在 就 开始 保护 这个 公园 吧 ！ | Dann fangen wir gleich an, diesen Park zu schützen!
+Q Was liegt im Park herum? | viel Plastikmüll | alte Zeitungen | Essensreste
+Q Was fehlt laut A wohl? | Mülleimer | Bänke | Bäume
+Q Was schlägt B vor? | selbst nichts wegwerfen und andere erinnern | den Park nicht mehr besuchen | die Polizei rufen

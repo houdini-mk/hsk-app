@@ -1,0 +1,147 @@
+# HSK 5, Kapitel 2: Essen und Restaurant
+
+# Lektion 1
+S 餐饮 | 他 在 大学 学 餐饮 管理 。 | Er studiert an der Uni Gastronomiemanagement.
+S 口味 | 这个 菜 很 适合 我 的 口味 。 | Dieses Gericht trifft genau meinen Geschmack.
+S 淡 | 汤 有点儿 淡 ， 再 加 一点儿 盐 吧 。 | Die Suppe ist etwas fad, gib noch ein bisschen Salz dazu.
+S 炒 | 我 最 喜欢 吃 西红柿 炒 鸡蛋 。 | Am liebsten esse ich Rührei mit Tomaten.
+S 锅 | 锅 里 还 有 米饭 。 | Im Topf ist noch Reis.
+
+# Lektion 2
+S 切 | 请 帮 我 把 肉 切 一下 。 | Schneide mir bitte kurz das Fleisch.
+S 煮 | 妈妈 在 厨房 煮 面条 。 | Mama kocht in der Küche Nudeln.
+S 开水 | 小心 ， 这 是 开水 ， 很 热 。 | Vorsicht, das ist kochendes Wasser, sehr heiß.
+S 加热 | 菜 凉 了{le} ， 加热 一下 再 吃 吧 。 | Das Essen ist kalt geworden, wärm es vor dem Essen auf.
+S 美味 | 这 道 菜 真 是 太 美味 了{le} ！ | Dieses Gericht ist wirklich köstlich!
+
+# Lektion 3
+S 豆腐 | 这 家 饭馆 的 豆腐 做 得{de} 很 好吃 。 | Der Tofu in diesem Restaurant ist sehr gut zubereitet.
+S 土豆 | 土豆 可以 炒 着{zhe} 吃 ， 也 可以 煮 着{zhe} 吃 。 | Kartoffeln kann man gebraten oder gekocht essen.
+S 番茄 | 番茄 就是 西红柿 。 | „番茄“ ist dasselbe wie „西红柿“, nämlich Tomate.
+S 黄瓜 | 我 买 了{le} 两 根 黄瓜 。 | Ich habe zwei Gurken gekauft.
+S 蔬菜 | 多 吃 蔬菜 对 身体 好 。 | Viel Gemüse zu essen ist gut für den Körper.
+
+# Lektion 4
+S 饼 | 奶奶 做 的 饼 特别 香 。 | Omas Fladen duften und schmecken besonders gut.
+S 油条 | 很 多 中国 人 早饭 喜欢 吃 油条 。 | Viele Chinesen essen zum Frühstück gern frittierte Teigstangen.
+S 豆浆 | 我 早上 常常 喝 一 杯 豆浆 。 | Morgens trinke ich oft ein Glas Sojamilch.
+S 点心 | 喝 茶 的 时候 吃 一点儿 点心 吧 。 | Iss doch ein bisschen Gebäck zum Tee.
+S 主食 | 很 多 南方 人 的 主食 是 米饭 。 | Für viele Menschen im Süden ist Reis das Grundnahrungsmittel.
+
+G 1 | Etwas stark betonen: 格外, 极其 und andere
+rule: Diese Wörter stehen vor einer Eigenschaft: 相当 (ziemlich), 较 (vergleichsweise), 格外 (besonders), 极其 (äußerst), 过于 (allzu, zu sehr). 可 … 了 ist ein begeisterter Ausruf: „und wie!“.
+pattern: [WAS] + 相当 / 较 / 格外 / 极其 / 过于 + [EIGENSCHAFT]  /  [WAS] + 可 + [EIGENSCHAFT] + 了 ！
+trap: Zwischen diesen Wörtern und der Eigenschaft steht kein 是. „Das Essen ist äußerst gut“ heißt 菜极其好, nicht 菜是极其好.
+more: 格外 heißt oft „mehr als sonst“. 过于 klingt kritisch: Es ist zu viel des Guten. 较 und 过于 hört man eher in gehobener oder geschriebener Sprache. Im Alltag sagt man dafür 比较 und 太. 可 in diesem Sinn ist dagegen sehr umgangssprachlich.
+E 这个 菜 [相当] 好吃 。 | Dieses Gericht ist ziemlich lecker.
+E 今天 的 汤 [格外] 香 。 | Die Suppe duftet heute besonders gut.
+E 妈妈 做 的 饼 [可] 香 了{le} ！ | Mamas Fladen sind vielleicht lecker!
+E 这 道 菜 [过于] 咸 了{le} ， 对 身体 不 好 。 | Dieses Gericht ist allzu salzig, das ist nicht gesund.
+E 这 家 饭馆 价钱 [较] 高 ， 不过 味道 [极其] 好 。 | Dieses Restaurant ist vergleichsweise teuer, aber das Essen schmeckt äußerst gut.
+X 格外 | 吗 呢 的 吧
+
+D Frühstück machen
+A: 今天 早饭 你 想 吃 什么 ？ | Was möchtest du heute frühstücken?
+B: 我 想 喝 豆浆 ， 吃 油条 。 | Ich hätte gern Sojamilch und frittierte Teigstangen.
+A: 家里 没有 油条 ， 我 给 你 做 饼 ， 怎么样 ？ | Teigstangen haben wir nicht da. Wie wär's, wenn ich dir Fladen mache?
+B: 好 啊{a} 。 要 我 帮忙 吗 ？ | Gern. Soll ich helfen?
+A: 你 帮 我 切 一下 黄瓜 和 番茄 吧 。 | Schneide mir bitte die Gurke und die Tomaten.
+B: 好 的 。 豆浆 凉 了{le} ， 要 不要 加热 一下 ？ | Okay. Die Sojamilch ist kalt, soll ich sie aufwärmen?
+A: 要 ， 用 那个 小 锅 吧 。 | Ja, nimm den kleinen Topf.
+B: 真 香 ！ 你 做 的 早饭 太 美味 了{le} 。 | Wie das duftet! Dein Frühstück ist köstlich.
+Q Was möchte B ursprünglich zum Frühstück? | Sojamilch und Teigstangen | Reis und Tofu | Nudeln und Tee
+Q Was soll B schneiden? | Gurke und Tomaten | Kartoffeln und Fleisch | die Fladen
+Q Was ist mit der Sojamilch? | Sie ist kalt geworden. | Sie ist ausgegangen. | Sie ist zu süß.
+
+# Lektion 5
+S 火锅 | 天气 冷 的 时候 ， 吃 火锅 最 舒服 。 | Wenn es kalt ist, ist ein Feuertopf am schönsten.
+S 海鲜 | 这儿 的 海鲜 又 新鲜 又 便宜 。 | Die Meeresfrüchte hier sind frisch und günstig.
+S 鸭子 | 河 里 有 几 只 鸭子 。 | Im Fluss sind ein paar Enten.
+S 浓 | 这 杯 茶 太 浓 了{le} 。 | Dieser Tee ist zu stark.
+S 格外 | 今天 的 菜 格外 香 。 | Das Essen duftet heute besonders gut.
+
+# Lektion 6
+S 叉子 | 请 给 我 一 把 叉子 ， 我 不 会 用 筷子 。 | Bitte geben Sie mir eine Gabel, ich kann nicht mit Stäbchen essen.
+S 吸管 | 您 的 果汁 要 不要 吸管 ？ | Möchten Sie einen Strohhalm zu Ihrem Saft?
+S 盆 | 他们 点 了{le} 一 大 盆 汤 。 | Sie haben eine große Schüssel Suppe bestellt.
+S 盒饭 | 中午 太 忙 ， 我 只好 吃 盒饭 。 | Mittags war so viel zu tun, dass mir nur eine Lunchbox blieb.
+S 打包 | 吃 不 完 的 菜 可以 打包 带 走 。 | Was man nicht aufisst, kann man sich einpacken lassen und mitnehmen.
+
+# Lektion 7
+S 大米 | 超市 里 的 大米 多少 钱 一 斤 ？ | Was kostet im Supermarkt ein Pfund Reis?
+S 玉米 | 我 早饭 吃 了{le} 一 根 玉米 。 | Ich habe zum Frühstück einen Maiskolben gegessen.
+S 营养 | 牛奶 很 有 营养 。 | Milch ist sehr nahrhaft.
+S 饮食 | 健康 的 饮食 很 重要 。 | Eine gesunde Ernährung ist wichtig.
+S 热量 | 这 种 蛋糕 热量 很 高 。 | Diese Art Kuchen hat viele Kalorien.
+
+# Lektion 8
+S 橙子 | 这些 橙子 又 大 又 甜 。 | Diese Orangen sind groß und süß.
+S 梨 | 这 种 梨 很 甜 ， 你 吃 一 个 吧 。 | Diese Birnensorte ist sehr süß, iss doch eine.
+S 桃 | 这个 桃 又 大 又 红 。 | Dieser Pfirsich ist groß und rot.
+S 橘子 | 冬天 我 常常 吃 橘子 。 | Im Winter esse ich oft Mandarinen.
+S 甜品 | 吃 完 饭 要 不要 来 一点儿 甜品 ？ | Wie wär's nach dem Essen mit etwas Dessert?
+
+G 2 | Die einen so, die anderen so: A的A, B的B
+rule: Um eine gemischte Gruppe zu beschreiben, wiederholst du eine Eigenschaft oder Handlung mit 的 dazwischen und stellst eine zweite daneben: „die einen so, die anderen so“.
+pattern: [GRUPPE] + A 的 A ， B 的 B
+trap: Es geht nicht um eine Sache, die beides zugleich ist. 大的大，小的小 heißt: Einige sind groß, andere klein.
+more: A und B sind oft Gegensätze wie 大 und 小, oder zwei Handlungen wie 唱歌 und 聊天儿. Bei Eigenschaften klingt es häufig nach leichter Kritik: Nichts ist einheitlich oder genau richtig.
+E 这些 桃 大 [的] 大 ， 小 [的] 小 。 | Von diesen Pfirsichen sind manche groß, manche klein.
+E 今天 的 菜 咸 [的] 咸 ， 淡 [的] 淡 。 | Beim Essen heute ist das eine zu salzig, das andere zu fad.
+E 这些 橘子 酸 [的] 酸 ， 甜 [的] 甜 。 | Von diesen Mandarinen sind manche sauer, manche süß.
+E 他们 走 [的] 走 ， 睡觉 [的] 睡觉 ， 没有 人 吃 甜品 了{le} 。 | Die einen sind gegangen, die anderen schlafen, niemand isst mehr Dessert.
+E 聚会 的 时候 ， 大家 唱 歌 [的] 唱 歌 ， 聊天儿 [的] 聊天儿 ， 很 热闹 。 | Auf der Feier singen die einen, die anderen plaudern, es ist richtig lebhaft.
+X 的 | 了 吗 很 呢
+
+D Im Feuertopf-Restaurant
+A: 这 家 火锅 店 很 有名 。 你 想 吃 什么 ？ | Dieses Feuertopf-Lokal ist bekannt. Was möchtest du essen?
+B: 我 想 吃 海鲜 ， 再 来 一点儿 蔬菜 和 豆腐 。 | Ich hätte gern Meeresfrüchte, dazu etwas Gemüse und Tofu.
+A: 好 。 你 喜欢 什么 口味 的 汤 ？ | Gut. Welche Geschmacksrichtung soll die Brühe haben?
+B: 淡 一点儿 的 吧 ， 我 不 能 吃 太 辣 的 。 | Lieber eine milde, ich vertrage nichts zu Scharfes.
+A: 再 来 一 份 土豆 和 一 份 玉米 ， 怎么样 ？ | Wie wäre es noch mit Kartoffeln und Mais?
+B: 点 得{de} 太 多 了{le} 吧 ？ | Ist das nicht zu viel?
+A: 不要紧 ， 吃 不 完 可以 打包 。 | Macht nichts, die Reste können wir einpacken lassen.
+B: 好 吧 。 不过 我 还 要 吃 甜品 呢 ！ | Na gut. Aber ein Dessert möchte ich trotzdem noch!
+Q Welche Brühe möchte B? | eine milde | eine sehr scharfe | eine süße
+Q Was machen sie mit den Resten? | einpacken lassen | stehen lassen | verschenken
+Q Was möchte B außerdem noch essen? | ein Dessert | eine Ente | Nudeln
+
+# Lektion 9
+S 雪糕 | 天 太 热 了{le} ， 我们 去 买 雪糕 吧 。 | Es ist so heiß, lass uns Eis am Stiel kaufen.
+S 西餐 | 吃 西餐 一般 用 刀 和 叉子 。 | Westliches Essen isst man normalerweise mit Messer und Gabel.
+S 烧烤 | 周末 我们 一起 去 吃 烧烤 吧 。 | Lass uns am Wochenende zusammen Gegrilltes essen gehen.
+S 光临 | 欢迎 光临 ！ 请问 几 位 ？ | Herzlich willkommen! Wie viele Personen sind Sie?
+S 预订 | 我 想 预订 一 张 四 个 人 的 桌子 。 | Ich möchte einen Tisch für vier Personen reservieren.
+
+# Lektion 10
+S 炸#3460 | 孩子 们 都 喜欢 吃 炸{zhá} 鸡 。 | Alle Kinder essen gern frittiertes Hähnchen.
+S 臭 | 臭 豆腐 闻 起来 臭 ， 吃 起来 香 。 | Stinketofu riecht übel, schmeckt aber gut.
+S 硬 | 这个 面包 放 了{le} 三 天 ， 已经 很 硬 了{le} 。 | Dieses Brot liegt seit drei Tagen herum und ist schon ganz hart.
+S 软 | 奶奶 喜欢 吃 软 一点儿 的 米饭 。 | Oma mag den Reis lieber etwas weicher.
+S 食用 | 打开 以后 请 尽快 食用 。 | Nach dem Öffnen bitte rasch verzehren.
+
+# Lektion 11
+S 保质期 | 买 牛奶 的 时候 要 看 一下 保质期 。 | Beim Milchkaufen sollte man auf das Haltbarkeitsdatum schauen.
+S 酒吧 | 周末 他们 常常 去 酒吧 聊天儿 。 | Am Wochenende gehen sie oft in eine Bar, um zu plaudern.
+S 营业 | 这 家 饭馆 晚上 十 点 以后 不 营业 。 | Dieses Restaurant hat nach 22 Uhr nicht mehr geöffnet.
+S 通常 | 我 通常 七 点 吃 早饭 。 | Ich frühstücke normalerweise um sieben.
+S 加工 | 这些 食品 都 是 在 这个 工厂 加工 的 。 | Diese Lebensmittel werden alle in dieser Fabrik verarbeitet.
+
+# Lektion 12
+S 简直 | 这 道 菜 简直 太 好吃 了{le} ！ | Dieses Gericht ist einfach unglaublich lecker!
+S 调#3130 | 请 把 空调 调{tiáo} 低 一点儿 。 | Stell die Klimaanlage bitte etwas niedriger.
+S 极其 | 这 家 饭馆 的 菜 极其 好吃 。 | Das Essen in diesem Restaurant ist äußerst lecker.
+S 碎 | 对不起 ， 我 把 盘子 打 碎 了{le} 。 | Entschuldigung, ich habe den Teller zerbrochen.
+
+D Wie war das Restaurant?
+A: 昨天 的 西餐 怎么样 ？ | Wie war das westliche Essen gestern?
+B: 很 不错 。 我们 一 进 门 ， 服务员 就 说 “ 欢迎 光临 ” 。 | Richtig gut. Kaum waren wir drin, hat uns die Bedienung herzlich begrüßt.
+A: 菜 的 味道 呢 ？ | Und wie hat das Essen geschmeckt?
+B: 炸{zhá} 鸡 极其 好吃 ， 可是 面包 有点儿 硬 。 | Das frittierte Hähnchen war äußerst lecker, aber das Brot war etwas hart.
+A: 那儿 通常 人 多 吗 ？ | Ist es dort normalerweise voll?
+B: 很 多 ， 最好 提前 预订 。 | Sehr voll, man reserviert am besten vorher.
+A: 你 还 想 再 去 吗 ？ | Möchtest du noch einmal hin?
+B: 当然 ， 他们 的 甜品 简直 太 美味 了{le} 。 | Natürlich, deren Desserts sind einfach zu köstlich.
+Q Was war nicht ganz so gut? | das Brot | das Hähnchen | das Dessert
+Q Was empfiehlt B? | vorher zu reservieren | spät hinzugehen | eine Gabel mitzubringen
+Q Möchte B wieder hingehen? | ja, wegen der Desserts | nein, es war zu teuer | nein, es war zu voll

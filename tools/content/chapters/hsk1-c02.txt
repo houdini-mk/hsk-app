@@ -1,0 +1,138 @@
+# HSK 1, Kapitel 2: Ich und meine Familie
+# Reihenfolge der Personen = Sprecher A, B in den Dialogen
+N 安娜{Ānnà} 李明{Lǐ Míng} 王{Wáng} 德国{Déguó}
+
+# Lektion 1
+S 叫 | 我 叫 安娜 。 | Ich heiße Anna.
+S 什么 | 你 叫 什么 ？ | Wie heißt du?
+S 名字 | 你 叫 什么 名字 ？ | Wie ist dein Name?
+S 是 | 我 是 老师 。 | Ich bin Lehrerin.
+S 他 | 他 是 王 老师 。 | Er ist Herr Wang, der Lehrer.
+
+# Lektion 2
+S 的 | 我 的 名字 叫 安娜 。 | Mein Name ist Anna.
+S 谁 | 他 是 谁{shéi} ？ | Wer ist er?
+S 人 | 他 是 好 人 。 | Er ist ein guter Mensch.
+S 哪 | 你 是 哪 国 人 ？ | Aus welchem Land kommst du?
+S 国 | 您 是 哪 国 人 ？ | Aus welchem Land kommen Sie?
+
+# Lektion 3
+S 中国 | 他 是 中国 人 。 | Er ist Chinese.
+S 家 | 你 家 很 好 。 | Du hast ein sehr schönes Zuhause.
+S 有 | 你 有 中国 名字 吗 ？ | Hast du einen chinesischen Namen?
+S 几 | 你 家 有 几 口 人 ？ | Wie viele seid ihr in deiner Familie?
+S 口 | 我 家 有 三 口 人 。 | In meiner Familie sind wir zu dritt.
+
+# Lektion 4
+S 个 | 我 有 一 个 中国 名字 。 | Ich habe einen chinesischen Namen.
+S 爸爸 | 我 爸爸 是 老师 。 | Mein Papa ist Lehrer.
+S 妈妈 | 我 妈妈 很 高兴 。 | Meine Mama freut sich sehr.
+S 和 | 我 家 有 爸爸 、 妈妈 和 我 。 | Zu meiner Familie gehören Papa, Mama und ich.
+S 她 | 她 是 我 妈妈 。 | Sie ist meine Mama.
+
+# Lektion 5
+S 哥哥 | 他 是 我 哥哥 。 | Er ist mein älterer Bruder.
+S 姐姐 | 我 姐姐 认识 他 。 | Meine ältere Schwester kennt ihn.
+S 弟弟 | 我 有 一 个 弟弟 。 | Ich habe einen jüngeren Bruder.
+S 妹妹 | 你 妹妹 叫 什么 名字 ？ | Wie heißt deine jüngere Schwester?
+
+# Lektion 6
+S 一 | 我 有 一 个 哥哥 。 | Ich habe einen älteren Bruder.
+S 二 | 一 、 二 、 三 ！ | Eins, zwei, drei!
+S 三 | 她 有 三 个 哥哥 。 | Sie hat drei ältere Brüder.
+S 四 | 我 家 有 四 口 人 。 | In meiner Familie sind wir zu viert.
+
+# Lektion 7
+S 五 | 他 家 有 五 口 人 。 | In seiner Familie sind sie zu fünft.
+S 六 | 她 有 六 个 中国 老师 。 | Sie hat sechs chinesische Lehrer.
+S 七 | 我 认识 七 个 中国 人 。 | Ich kenne sieben Chinesen.
+S 八 | 他 家 有 八 口 人 ！ | In seiner Familie sind sie zu acht!
+
+# Lektion 8
+S 九 | 我 弟弟 九 岁 。 | Mein jüngerer Bruder ist neun Jahre alt.
+S 十 | 我 妹妹 十 岁 。 | Meine jüngere Schwester ist zehn Jahre alt.
+S 岁 | 你 弟弟 几 岁 ？ | Wie alt ist dein kleiner Bruder?
+S 两#111 | 我 有 两 个 姐姐 。 | Ich habe zwei ältere Schwestern.
+
+G 1 | „Ich bin …“: Sätze mit 是
+rule: 是 verbindet eine Person oder Sache mit Name, Beruf oder Herkunft: A ist B. Zum Verneinen setzt du 不 davor: 不是.
+pattern: [A] + 是 + [B] / [A] + 不是 + [B]
+trap: Benutze 是 nicht vor Eigenschaften: „Ich bin froh“ heißt 我很高兴, ohne 是. Ein Wort für „ein“ oder „eine“ brauchst du bei Berufen oft nicht.
+more: 是 ändert sich nie: Es steht für „bin“, „bist“, „ist“ und „sind“. Auf eine Frage mit 是 antwortest du mit 是 (ja) oder 不是 (nein). In 不是 wird 不 als „bú“ gesprochen. Deinen Namen nennst du meistens mit 叫: 我叫安娜.
+E 我 [是] 安娜 。 | Ich bin Anna.
+E 他 [是] 老师 。 | Er ist Lehrer.
+E 我 不 [是] 老师 。 | Ich bin keine Lehrerin.
+E 您 [是] 王 先生 吗 ？ | Sind Sie Herr Wang?
+E 王 先生 不 [是] 我 的 老师 。 | Herr Wang ist nicht mein Lehrer.
+X 是 | 很 吗 也 呢
+
+G 2 | Fragen mit Fragewörtern: 什么, 谁, 哪, 几
+rule: Stell das Fragewort genau dorthin, wo in der Antwort die Information steht. Die Reihenfolge bleibt wie in einer Aussage. 吗 brauchst du dann nicht.
+pattern: [WER] + [TUT/IST] + [什么 / 谁 / 哪国人 / 几口人]？
+trap: Im Deutschen steht das Fragewort vorne („Wie heißt du?“). Im Chinesischen bleibt es an seinem Platz: 你叫什么？ heißt wörtlich „Du heißt was?“.
+more: 什么 heißt „was“ oder „welche“, 谁 „wer“, 哪 „welche(r, s)“ und 几 „wie viele“. Nach 几 und 哪 folgt noch ein Wort: 几口人 (wie viele Personen in der Familie), 哪国人 (aus welchem Land). 几 nimmt man, wenn man eine kleine Zahl erwartet.
+E 他 是 [谁{shéi}] ？ | Wer ist er?
+E 你 叫 [什么] ？ | Wie heißt du?
+E 你 是 [哪] 国 人 ？ | Aus welchem Land kommst du?
+E 你 家 有 [几] 口 人 ？ | Wie viele seid ihr in deiner Familie?
+E [谁{shéi}] 是 你 的 老师 ？ | Wer ist dein Lehrer?
+X 什么 | 吗 很 们 呢
+
+G 3 | Besitz und Zugehörigkeit mit 的
+rule: 的 verbindet Besitzer und Sache: erst der Besitzer, dann 的, dann die Sache. Bei Familie und Zuhause lässt man 的 nach 我, 你, 他 oder 她 meistens weg: 我妈妈.
+pattern: [BESITZER] + 的 + [SACHE]
+trap: Der Besitzer steht immer vorne. „Das Zuhause der Lehrerin“ heißt 老师的家, wörtlich „Lehrerin 的 Zuhause“. Dreh die Reihenfolge nicht wie im Deutschen um.
+more: 我的 bedeutet „mein“, 你的 „dein“, 他的 „sein“ und 她的 „ihr“. Auch eine Beschreibung kann mit 的 vor einem Wort stehen: 很好的老师 (ein sehr guter Lehrer). Nach Namen bleibt 的 stehen: 安娜的妈妈 (Annas Mama).
+E 我 [的] 名字 叫 安娜 。 | Mein Name ist Anna.
+E 老师 [的] 家 很 好 。 | Das Zuhause der Lehrerin ist sehr schön.
+E 她 是 安娜 [的] 妈妈 。 | Sie ist Annas Mama.
+E 你 爸爸 [的] 名字 是 什么 ？ | Wie lautet der Name deines Vaters?
+E 他 是 一 个 很 好 [的] 老师 。 | Er ist ein sehr guter Lehrer.
+X 的 | 吗 很 不 是
+
+G 4 | Zählen von 1 bis 99
+rule: Erst die Zehner, dann die Einer: 十一 ist 11, 二十 ist 20, 二十三 ist 23. Willst du „zwei Stück“ von etwas sagen, nimmst du vor Wörtern wie 个 oder 口 statt 二 das Wort 两.
+pattern: [ZEHNERZAHL] + 十 + [EINERZAHL] / 两 + 个 + [WAS]
+trap: Im Deutschen sagst du „drei-und-zwanzig“, im Chinesischen drehst du nichts um: 二十三. Und es heißt 两个人, nicht 二个人.
+more: Die Zahlen von 1 bis 10 sind 一, 二, 三, 四, 五 (wǔ), 六 (liù), 七 (qī), 八 (bā), 九 (jiǔ), 十 (shí). Von 11 bis 19 steht nichts vor 十. 二 benutzt du beim reinen Zählen und in größeren Zahlen: 十二 (12), 二十二 (22), auch wenn danach 个 folgt.
+E 一 、 [二] 、 三 、 四 ！ | Eins, zwei, drei, vier!
+E 二十 、 二十一 、 二十二 。 | Zwanzig, einundzwanzig, zweiundzwanzig.
+E 我 有 [两] 个 哥哥 。 | Ich habe zwei ältere Brüder.
+E 我 家 有 [两] 口 人 。 | In meiner Familie sind wir zu zweit.
+E 他 认识 [两] 个 中国 老师 。 | Er kennt zwei chinesische Lehrer.
+X 两 | 二 很 的 吗
+
+G 5 | Alter ohne Verb: 我二十岁
+rule: Beim Alter brauchst du kein Verb. Sag einfach die Person, die Zahl und 岁. Nach dem Alter eines Kindes fragst du mit 几岁.
+pattern: [WER] + [ZAHL] + 岁 / [WER] + 几 + 岁？
+trap: Übersetze „ist“ nicht mit: „Ich bin 20“ heißt 我二十岁, ohne 是.
+more: 几岁 passt vor allem bei Kindern. Gleichaltrige und Erwachsene fragt man meistens 你多大？ (nǐ duō dà). Zwei Jahre alt heißt 两岁. Beim Verneinen brauchst du aber 不是: 他不是八岁 (Er ist nicht acht).
+E 我 二十 [岁] 。 | Ich bin 20 Jahre alt.
+E 他 八 [岁] 。 | Er ist acht Jahre alt.
+E 你 几 [岁] ？ | Wie alt bist du? (Frage an ein Kind)
+E 我 妹妹 五 [岁] 。 | Meine jüngere Schwester ist fünf Jahre alt.
+E 你 弟弟 也 七 [岁] 吗 ？ | Ist dein jüngerer Bruder auch sieben?
+X 岁 | 个 口 是 的
+
+D Wie heißt du?
+A: 你 好 ！ 你 叫 什么 名字 ？ | Hallo! Wie heißt du?
+B: 我 叫 李明 。 你 呢 ？ | Ich heiße Li Ming. Und du?
+A: 我 叫 安娜 。 认识 你 很 高兴 。 | Ich heiße Anna. Schön, dich kennenzulernen.
+B: 认识 你 我 也 很 高兴 。 你 是 哪 国 人 ？ | Ich freue mich auch. Aus welchem Land kommst du?
+A: 我 是 德国 人 。 你 是 中国 人 吗 ？ | Ich bin Deutsche. Bist du Chinese?
+B: 是 ， 我 是 中国 人 。 你 家 有 几 口 人 ？ | Ja, ich bin Chinese. Wie viele seid ihr in deiner Familie?
+A: 三 口 人 ： 爸爸 、 妈妈 和 我 。 | Drei: Papa, Mama und ich.
+Q Woher kommt Anna? | aus Deutschland | aus China | Das sagt sie nicht.
+Q Wer gehört zu Annas Familie? | ihr Vater, ihre Mutter und sie | ihre Mutter, ihr Bruder und sie | nur ihr Vater und sie
+
+D Familie und Alter
+A: 李明 ， 你 家 有 几 口 人 ？ | Li Ming, wie viele seid ihr in deiner Familie?
+B: 五 口 人 ： 爸爸 、 妈妈 、 两 个 妹妹 和 我 。 | Fünf: Papa, Mama, zwei jüngere Schwestern und ich.
+A: 你 两 个 妹妹 几 岁 ？ | Wie alt sind deine beiden Schwestern?
+B: 一 个 八 岁 ， 一 个 十 岁 。 我 二十 岁 ， 你 呢 ？ | Eine ist acht, eine ist zehn. Ich bin zwanzig, und du?
+A: 我 二十一 岁 。 | Ich bin einundzwanzig.
+B: 你 爸爸 是 老师 吗 ？ | Ist dein Papa Lehrer?
+A: 不 是 ， 我 妈妈 是 老师 。 | Nein, meine Mama ist Lehrerin.
+Q Wie viele jüngere Schwestern hat Li Ming? | zwei | eine | drei
+Q Wie alt ist Anna? | 21 | 20 | 25
+Q Wer in Annas Familie unterrichtet? | ihre Mutter | ihr Vater | beide Eltern

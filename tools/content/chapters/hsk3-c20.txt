@@ -1,0 +1,85 @@
+# HSK 3, Kapitel 20: Erziehung in der Familie
+N 李红{Lǐ Hóng} 张伟{Zhāng Wěi} 小美{Xiǎoměi}
+
+# Lektion 1
+S 要求 | 妈妈 对 我 的 要求 很 高 。 | Mama stellt hohe Anforderungen an mich.
+S 认为 | 我 认为 小孩儿 应该 多 运动 。 | Ich finde, Kinder sollten sich viel bewegen.
+S 哭 | 那个 小孩儿 为什么 哭 了{le} ？ | Warum weint das Kind da?
+S 大人 | 他 才 十 岁 ， 说话 像 个 大人 。 | Er ist erst zehn, redet aber wie ein Erwachsener.
+S 生气 | 我 没 做 作业 ， 爸爸 很 生气 。 | Ich habe die Hausaufgaben nicht gemacht, und Papa ist sehr wütend.
+
+# Lektion 2
+S 害怕 | 小时候 我 很 害怕 一 个 人 睡觉 。 | Als Kind hatte ich große Angst, allein zu schlafen.
+S 聪明 | 这个 孩子 又 聪明 又 可爱 。 | Dieses Kind ist klug und niedlich.
+S 相信 | 爸爸 妈妈 应该 相信 自己 的 孩子 。 | Eltern sollten an ihre eigenen Kinder glauben.
+S 决定 | 这 是 你 的 事情 ， 你 自己 决定 吧 。 | Das ist deine Sache, entscheide das selbst.
+S 只要 | 只要 你 开心 ， 我 就 开心 。 | Solange du glücklich bist, bin ich es auch.
+
+G 1 | Aus meiner Sicht: 对……来说, 在……看来
+rule: Für wen etwas gilt, sagst du mit 对 + Person + 来说. Wessen Meinung etwas ist, sagst du mit 在 + Person + 看来. 一般来说 heißt „im Allgemeinen“. Alle drei stehen meist am Satzanfang.
+pattern: 对 + [FÜR WEN] + 来说 ， [AUSSAGE]  /  在 + [WESSEN MEINUNG] + 看来 ， [AUSSAGE]  /  一般来说 ， [AUSSAGE]
+trap: „Meiner Meinung nach“ heißt 在我看来, nicht 对我看来. Die beiden Hälften gehören fest zusammen: 对 mit 来说, 在 mit 看来.
+more: 对……来说 beschreibt, wie etwas für jemanden ist: leicht, schwer, neu oder wichtig. 在……看来 gibt eine Ansicht wieder, ähnlich wie 我认为 („ich meine“). 一般来说 zeigt, dass etwas meistens so ist, aber nicht immer.
+E [对] 我 [来说] ， 汉语 很 难 。 | Für mich ist Chinesisch schwer.
+E [在] 妈妈 [看来] ， 我 还是{háishi} 个 小孩儿 。 | In Mamas Augen bin ich noch ein Kind.
+E [对] 小孩儿 [来说] ， 玩 也 是 学习 。 | Für Kinder ist auch Spielen eine Art zu lernen.
+E [一般来说{yìbānláishuō}] ， 大人 比 小孩儿 睡 得{de} 少 。 | Im Allgemeinen schlafen Erwachsene weniger als Kinder.
+E [在] 他 [看来] ， 只要 孩子 开心 就 好 。 | Seiner Meinung nach ist alles gut, solange das Kind glücklich ist.
+X 对…来说 | 对…看来 向…来说 被…来说 把…看来
+
+# Lektion 3
+S 讲 | 老师 讲 得{de} 很 清楚 ， 我们 都 懂 了{le} 。 | Die Lehrerin erklärt sehr deutlich, wir haben es alle verstanden.
+S 故事 | 睡觉 以前 ， 爸爸 常常 给 我 讲 故事 。 | Vor dem Schlafengehen erzählt Papa mir oft Geschichten.
+S 懂得 | 这个 孩子 很 懂得 关心 别人 。 | Dieses Kind versteht es sehr gut, sich um andere zu kümmern.
+S 其实 | 其实 妈妈 很 关心 你 。 | In Wirklichkeit liegst du Mama sehr am Herzen.
+S 以为 | 我 以为 爸爸 会 生气 ， 可是 他 笑 了{le} 。 | Ich dachte, Papa würde wütend werden, aber er hat gelacht.
+
+G 2 | Nur wenn und solange: 只有……才, 只要……就
+rule: 只要 A ， 就 B heißt: A reicht schon, damit B passiert („solange“, „wenn nur“). 只有 A ， 才 B heißt: Ohne A kein B („nur wenn“). Lerne die Paare fest: 只要 mit 就, 只有 mit 才.
+pattern: 只要 + [BEDINGUNG] ， [WER] + 就 + [FOLGE]  /  只有 + [BEDINGUNG] ， [WER] + 才 + [FOLGE]
+trap: 就 und 才 stehen hinter der Person, direkt vor dem Tun: 你才能看电视, nicht 才你能看电视. Am deutschen „dann“ darfst du dich hier nicht orientieren.
+more: 只要你努力，就能学好: Fleiß genügt. 只有你努力，才能学好: Ohne Fleiß geht es nicht. Der Unterschied ist also, ob die Bedingung schon ausreicht oder ob sie unbedingt nötig ist.
+E [只要] 你 喜欢 ， 我们 [就] 买 。 | Wenn es dir gefällt, kaufen wir es.
+E [只有] 星期天 ， 爸爸 [才] 有 时间 。 | Nur sonntags hat Papa Zeit.
+E [只要] 多 练习 ， 你 [就] 能 学 得{de} 很 好 。 | Wenn du nur viel übst, kannst du es sehr gut lernen.
+E [只有] 做 完 作业 ， 你 [才] 能 看 电视 。 | Nur wenn du mit den Hausaufgaben fertig bist, darfst du fernsehen.
+E [只有] 听 了{le} 故事 ， 孩子 [才] 愿意 睡觉 。 | Erst wenn es eine Geschichte gehört hat, will das Kind schlafen.
+X 只要…就 | 只要…才 只有…就 虽然…就 虽然…才
+
+# Lektion 4
+S 怕 | 这个 孩子 什么 都 不 怕 。 | Dieses Kind hat vor nichts Angst.
+S 努力 | 她 学习 很 努力 。 | Sie strengt sich beim Lernen sehr an.
+S 同意 | 我 想 一 个 人 去 旅游 ， 可是 妈妈 不 同意 。 | Ich möchte allein verreisen, aber Mama ist nicht einverstanden.
+S 怎么办 | 孩子 一直 哭 ， 怎么办 ？ | Das Kind weint die ganze Zeit, was sollen wir tun?
+S 只有 | 只有 多 说 ， 才 能 学 好 汉语 。 | Nur wenn man viel spricht, kann man gut Chinesisch lernen.
+
+G 3 | Eine Handlung als Subjekt
+rule: Auch ein Tun, eine Eigenschaft oder ein ganzer kleiner Satz kann das sein, worüber du etwas sagst. Stell es einfach an den Anfang und häng deine Aussage an. An den Wörtern ändert sich nichts.
+pattern: [TUN / EIGENSCHAFT / KLEINER SATZ] + [AUSSAGE]
+trap: Im Deutschen brauchst du „zu“ oder „dass“ („Chinesisch zu lernen …“, „Dass du kommst …“). Im Chinesischen kommt dafür kein Wort dazu, auch kein „es“.
+more: Die Aussage danach ist oft eine Bewertung: 很好, 很有意思, 很难, 比较好 oder 没关系. Ein kleiner Satz mit eigener Person geht auch: 孩子自己决定比较好 („Es ist besser, wenn das Kind selbst entscheidet“). Verneint wird dort, wo es gemeint ist: 学汉语不难.
+E [学] 汉语 很 有意思 。 | Chinesisch zu lernen ist sehr interessant.
+E [哭] 没有 用 。 | Weinen bringt nichts.
+E [生气] 对 身体 不 好 。 | Sich zu ärgern ist nicht gut für die Gesundheit.
+E [认真] 是 一 个 好 习惯 。 | Gewissenhaft zu sein ist eine gute Angewohnheit.
+E 孩子 自己 [决定] 比较 好 。 | Es ist besser, wenn das Kind selbst entscheidet.
+X 学 | 吗 呢 们 吧
+
+# Lektion 5
+S 不行 | 现在 看 电视 可 不行 ， 先 做 作业 。 | Jetzt fernsehen geht nicht, erst die Hausaufgaben.
+S 有用 | 老师 说 的 办法 很 有用 。 | Die Methode, die der Lehrer genannt hat, ist sehr nützlich.
+S 一般 | 我 的 孩子 一般 九 点 睡觉 。 | Mein Kind geht normalerweise um neun ins Bett.
+S 只是 | 我 没 生气 ， 只是 有点儿 担心 。 | Ich bin nicht böse, nur ein bisschen besorgt.
+
+D Muss Xiaomei schwimmen lernen?
+A: 小美 怎么 哭 了{le} ？ | Warum weint Xiaomei denn?
+B: 我 要求 她 每 天 去 学 游泳 ， 她 不 同意 。 | Ich verlange, dass sie jeden Tag zum Schwimmunterricht geht, und sie will nicht.
+A: 她 是 不 是 怕 水 ？ | Hat sie vielleicht Angst vor Wasser?
+B: 我 以为 她 只是 不 想 努力 。 | Ich dachte, sie will sich bloß nicht anstrengen.
+A: 其实 她 很 害怕 。 你 别 生气 ， 先 听 她 说 。 | In Wirklichkeit hat sie große Angst. Reg dich nicht auf, hör ihr erst einmal zu.
+B: 那 怎么办 呢 ？ | Und was machen wir dann?
+A: 在 我 看来{kànlai} ， 只要 大人 不 着急 ， 孩子 就 不 会 那么 怕 。 | Ich meine: Solange die Erwachsenen nicht drängen, hat das Kind auch nicht mehr so viel Angst.
+B: 好 吧 ， 星期天 我们 先 带 她 去 玩 水 。 | Na gut, am Sonntag gehen wir erst einmal mit ihr im Wasser spielen.
+Q Was verlangt B von Xiaomei? | Sie soll jeden Tag zum Schwimmunterricht gehen. | Sie soll jeden Tag früher ins Bett gehen. | Sie soll jeden Tag erst die Hausaufgaben machen.
+Q Was ist laut A der wahre Grund? | Xiaomei hat große Angst. | Xiaomei ist nur faul. | Xiaomei ist krank.
+Q Was rät A? | Die Erwachsenen sollen nicht drängen. | Xiaomei soll sich mehr anstrengen. | Xiaomei soll öfter zum Unterricht gehen.

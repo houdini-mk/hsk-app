@@ -1,0 +1,113 @@
+# HSK 5, Kapitel 25: Internationale Beziehungen
+N 中国{Zhōngguó} 德国{Déguó} 法国{Fǎguó} 北京{Běijīng} 上海{Shànghǎi}
+
+# Lektion 1
+S 访问 | 德国 总统 下 个 月 要 访问 中国 。 | Der deutsche Bundespräsident besucht nächsten Monat China.
+S 请求 | 他们 答应 了 我们 的 请求 。 | Sie haben unserer Bitte zugestimmt.
+S 总统 | 法国 总统 昨天 到达 了 北京 。 | Der französische Präsident ist gestern in Peking eingetroffen.
+S 主席 | 她 现在 是 这个 国际 组织 的 主席 。 | Sie ist jetzt Vorsitzende dieser internationalen Organisation.
+S 代表 | 他 代表 公司 参加 了 这 次 活动 。 | Er hat die Firma bei dieser Veranstaltung vertreten.
+
+# Lektion 2
+S 双方 | 双方 对 这 次 访问 都 很 满意 。 | Beide Seiten sind mit diesem Besuch sehr zufrieden.
+S 政府 | 政府 正在 采取 措施 保护 环境 。 | Die Regierung ergreift Maßnahmen zum Schutz der Umwelt.
+S 政治 | 他 对 政治 很 感兴趣 。 | Er interessiert sich sehr für Politik.
+S 大会 | 有 一百 多 个 国家 参加 了 这 次 大会 。 | Über hundert Länder haben an dieser Konferenz teilgenommen.
+S 召开 | 大会 下 个 月 在 上海 召开 。 | Die Konferenz findet nächsten Monat in Shanghai statt.
+
+# Lektion 3
+S 出席 | 很 多 国家 的 代表 出席 了 这 次 大会 。 | Vertreter vieler Länder nahmen an dieser Konferenz teil.
+S 嘉宾 | 今天 我们 请 到 了 几 位 特别 的 嘉宾 。 | Heute haben wir einige besondere Ehrengäste bei uns.
+S 接待 | 他们 热情 地{de} 接待 了 我们 。 | Sie haben uns herzlich empfangen.
+S 握手 | 见面 的 时候 ， 两 位 总统 热情 地{de} 握手 。 | Beim Treffen gaben sich die beiden Präsidenten herzlich die Hand.
+S 发言 | 下面 请 中国 代表 发言 。 | Als Nächstes bitten wir den Vertreter Chinas, zu sprechen.
+
+# Lektion 4
+S 宣布 | 政府 昨天 宣布 了 一 个 新 的 计划 。 | Die Regierung hat gestern einen neuen Plan verkündet.
+S 签 | 请 在 这儿 签 一下 您 的 名字 。 | Bitte unterschreiben Sie hier mit Ihrem Namen.
+S 协议 | 经过 几 天 的 讨论 ， 双方 终于 签 了 协议 。 | Nach mehrtägigen Gesprächen haben beide Seiten endlich das Abkommen unterzeichnet.
+S 合作 | 我们 很 希望 能 跟 你们 公司 合作 。 | Wir würden sehr gern mit Ihrer Firma zusammenarbeiten.
+S 达成 | 双方 在 很 多 问题 上 达成 了 一致 。 | Beide Seiten haben in vielen Fragen eine Einigung erzielt.
+
+# Lektion 5
+S 联合 | 这 两 个 大学 联合 举办 了 这 次 活动 。 | Die beiden Universitäten haben diese Veranstaltung gemeinsam organisiert.
+S 密切 | 这 两 个 国家 的 关系 很 密切 。 | Die Beziehungen zwischen diesen beiden Ländern sind sehr eng.
+S 交往 | 两 国 之间 的 交往 越来越 多 。 | Der Austausch zwischen den beiden Ländern nimmt immer mehr zu.
+S 增进 | 文化 交流 可以 增进 相互 了解 。 | Kulturaustausch kann das gegenseitige Verständnis fördern.
+S 海关 | 过{guò} 海关 的 时候 ， 请 拿 好 您 的 护照 。 | Halten Sie beim Zoll bitte Ihren Pass bereit.
+
+# Lektion 6
+S 紧密 | 经济 发展 和 教育 紧密 相关 。 | Wirtschaftliche Entwicklung und Bildung hängen eng zusammen.
+S 接触 | 上 大学 以前 ， 我 很 少 接触 中文 。 | Vor dem Studium bin ich kaum mit Chinesisch in Berührung gekommen.
+S 欧洲 | 她 打算 暑假 去 欧洲 旅行 。 | Sie will in den Sommerferien durch Europa reisen.
+S 非洲 | 他 在 非洲 工作 过{guo} 两 年 。 | Er hat zwei Jahre in Afrika gearbeitet.
+S 开放 | 这个 公园 每 天 早上 六 点 开放 。 | Dieser Park öffnet jeden Morgen um sechs Uhr.
+
+G 1 | Worauf man sich stützt: 凭, 据, 依据
+rule: Setze 凭, 据 oder 依据 vor das, worauf du dich stützt, meist am Satzanfang oder vor das, was man tut. 凭: gegen Vorlage von. 据: laut einer Quelle. 依据: gemäß einer Regel (förmlich).
+pattern: 凭 / 据 / 依据 + [GRUNDLAGE] + [WAS PASSIERT]
+trap: Deutsches „laut“ oder „nach“ übersetzt man hier nicht mit 在 oder 从. Bei einer Quelle nimmst du 据, bei Eintrittskarte oder Ausweis 凭.
+more: 据 steht oft vor 报道 (Bericht): 据报道 heißt „Berichten zufolge“. 据我了解 heißt „soweit ich weiß“. 依据 liest man vor allem bei Vorschriften und Gesetzen. 依据 kann auch „Grundlage, Beleg“ bedeuten, dann steht es wie ein normales Ding im Satz.
+E 请 [凭] 票 进 门 。 | Bitte nur mit Eintrittskarte eintreten.
+E [据] 天气 预报 说 ， 明天 有 大雨 。 | Laut Wettervorhersage gibt es morgen starken Regen.
+E [凭] 这 张 票 可以 免费 喝 一 杯 咖啡 。 | Gegen Vorlage dieses Coupons bekommt man einen Kaffee gratis.
+E [据] 报道 ， 两 国 总统 下 个 月 将 在 北京 见面 。 | Berichten zufolge treffen sich die beiden Präsidenten nächsten Monat in Peking.
+E [依据] 学校 的 规定 ， 考试 的 时候 不 能 看 手机 。 | Gemäß den Schulregeln darf man während der Prüfung nicht aufs Handy schauen.
+X 据 | 把 被 比 连
+
+D Nach der Konferenz
+A: 听说 你 昨天 出席 了 那个 大会 ？ | Ich habe gehört, du warst gestern auf der Konferenz?
+B: 对 ， 我 代表 我们 公司 去 的 。 | Ja, ich war als Vertreter unserer Firma dort.
+A: 怎么样 ？ | Und, wie war es?
+B: 很 多 欧洲 和 非洲 国家 的 代表 都 来 了 。 | Es kamen Vertreter vieler Länder aus Europa und Afrika.
+A: 你们 跟 他们 接触 了 吗 ？ | Seid ihr mit ihnen in Kontakt gekommen?
+B: 接触 了 。 有 一 家 公司 还 希望 跟 我们 合作 。 | Ja. Eine Firma möchte sogar mit uns zusammenarbeiten.
+A: 太 好 了 ！ 你们 签 协议 了 吗 ？ | Super! Habt ihr schon ein Abkommen unterschrieben?
+B: 还 没有 ， 下 个 月 双方 再 讨论 。 | Noch nicht, beide Seiten besprechen das nächsten Monat weiter.
+Q In wessen Auftrag war B auf der Konferenz? | für die eigene Firma | für die Regierung | für eine Universität
+Q Gibt es schon ein unterschriebenes Abkommen? | Nein, nächsten Monat wird weiter gesprochen. | Ja, seit gestern. | Nein, die andere Firma hat abgelehnt.
+
+# Lektion 7
+S 地位 | 英语 在 国际 交流 中 有 很 重要 的 地位 。 | Englisch hat im internationalen Austausch eine wichtige Stellung.
+S 推荐 | 老师 给 我 推荐 了 几 本 关于 国际 关系 的 书 。 | Der Lehrer hat mir einige Bücher über internationale Beziehungen empfohlen.
+S 重大 | 这 是 一 个 对 两 国 都 有 重大 意义 的 决定 。 | Diese Entscheidung ist für beide Länder von großer Bedeutung.
+S 形象 | 这 次 活动 提高 了 公司 的 形象 。 | Diese Veranstaltung hat das Image der Firma verbessert.
+S 赞成 | 大 部分 代表 都 赞成 这个 计划 。 | Die meisten Vertreter befürworten diesen Plan.
+
+# Lektion 8
+S 伟大 | 他 是 一 位 伟大 的 艺术 家 。 | Er ist ein großartiger Künstler.
+S 无效 | 没有 签字 的 协议 是 无效 的 。 | Ein Abkommen ohne Unterschrift ist ungültig.
+S 阻止 | 他 一定 要 去 ， 谁 也 阻止 不 了{liǎo} 他 。 | Er will unbedingt hin, niemand kann ihn davon abhalten.
+S 面向 | 这个 活动 面向 全体 学生 。 | Diese Veranstaltung richtet sich an alle Studierenden.
+S 依据 | 你 这样 说 有 什么 依据 ？ | Auf welcher Grundlage sagst du das?
+
+# Lektion 9
+S 针对 | 政府 针对 这个 问题 采取 了 新 的 措施 。 | Die Regierung hat gezielt gegen dieses Problem neue Maßnahmen ergriffen.
+S 面临 | 很 多 年轻 人 面临 找 工作 的 压力 。 | Viele junge Leute stehen unter dem Druck, eine Arbeit finden zu müssen.
+S 至今 | 那 次 访问 给 我 的 印象 很 深 ， 我 至今 还 记得 。 | Jener Besuch hat mich tief beeindruckt, ich erinnere mich bis heute daran.
+S 近年来 | 近年来 ， 两 国 的 合作 越来越 多 。 | In den letzten Jahren arbeiten die beiden Länder immer mehr zusammen.
+S 在场 | 当时 在场 的 人 都 鼓掌 了 。 | Alle, die damals anwesend waren, applaudierten.
+
+# Lektion 10
+S 据 | 据 报道 ， 这 次 大会 有 两千 多 人 参加 。 | Berichten zufolge nehmen über zweitausend Menschen an dieser Konferenz teil.
+S 以来 | 去年 以来 ， 来 这儿 旅行 的 外国 人 越来越 多 。 | Seit letztem Jahr kommen immer mehr Ausländer zum Reisen hierher.
+S 展开 | 双方 就 环保 问题 展开 了 讨论 。 | Beide Seiten haben eine Diskussion über Umweltfragen begonnen.
+S 近期 | 总统 近期 将 访问 欧洲 。 | Der Präsident wird in naher Zukunft Europa besuchen.
+
+# Lektion 11
+S 如此 | 大会 如此 成功 ， 大家 都 很 高兴 。 | Alle freuen sich, dass die Konferenz so erfolgreich war.
+S 据说 | 据说 这 位 嘉宾 会 说 五 种 语言 。 | Angeblich spricht dieser Ehrengast fünf Sprachen.
+S 至 | 大会 从 五 月 三 日 至 五 日 在 北京 举行 。 | Die Konferenz findet vom 3. bis 5. Mai in Peking statt.
+S 近日 | 近日 ， 政府 宣布 了 一 项 新 的 规定 。 | In den letzten Tagen hat die Regierung eine neue Vorschrift bekannt gegeben.
+
+D In den Nachrichten
+A: 你 看 今天 的 新闻 了 吗 ？ | Hast du heute die Nachrichten gesehen?
+B: 看 了 。 据 报道 ， 法国 总统 近日 正在 访问 中国 。 | Ja. Berichten zufolge ist der französische Präsident derzeit zu Besuch in China.
+A: 双方 谈 得 怎么样 ？ | Wie laufen die Gespräche?
+B: 据说 很 顺利 ， 达成 了 很 多 协议 。 | Angeblich sehr gut, es wurden viele Vereinbarungen erzielt.
+A: 都 是 关于 哪 方面 的 ？ | Worum geht es dabei?
+B: 主要 是 针对 环保 问题 的 。 近年来 这 方面 的 合作 越来越 多 。 | Vor allem um Umweltfragen. In den letzten Jahren wird auf diesem Gebiet immer mehr zusammengearbeitet.
+A: 这 对 两 国 都 有 重大 意义 。 | Das ist für beide Länder sehr bedeutsam.
+B: 是 啊 ， 所以 很 多 人 都 赞成 。 | Ja, deshalb befürworten das viele.
+Q Wer ist laut den Nachrichten in China zu Besuch? | der französische Präsident | der deutsche Bundespräsident | Vertreter aus Afrika
+Q Worauf zielen die Vereinbarungen vor allem ab? | auf Umweltfragen | auf den Zoll | auf den Kulturaustausch

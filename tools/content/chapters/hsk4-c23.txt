@@ -1,0 +1,81 @@
+# HSK 4, Kapitel 23: Neue Technik und Internet
+N 小林{Xiǎo Lín} 大伟{Dàwěi}
+
+# Lektion 1
+S 科技 | 现在 科技 发展 得{de} 很 快 。 | Wissenschaft und Technik entwickeln sich heute sehr schnell.
+S 互联网 | 互联网 让 我们 的 生活 更 方便 了{le} 。 | Das Internet hat unser Leben bequemer gemacht.
+S 使用 | 很 多 老人 也 在 学习 使用 手机 。 | Auch viele ältere Menschen lernen, das Handy zu benutzen.
+S 并 | 这个 网站 使用 起来 并 不 难 。 | Diese Website zu benutzen ist überhaupt nicht schwer.
+S 能够 | 有 了{le} 互联网 ， 很 多 人 在 家 里 就 能够 工作 。 | Dank des Internets kann man schon von zu Hause aus arbeiten.
+
+# Lektion 2
+S 科学 | 我 女儿 对 科学 很 感兴趣 。 | Meine Tochter interessiert sich sehr für Wissenschaft.
+S 网页 | 这个 网页 打 不 开 。 | Diese Webseite lässt sich nicht öffnen.
+S 线上 | 现在 我们 可以 在 线上 学习 汉语 。 | Heute können wir online Chinesisch lernen.
+S 用于 | 这些 钱 主要 用于 买 电脑 。 | Dieses Geld wird hauptsächlich für den Kauf von Computern verwendet.
+S 并且 | 这个 网站 很 有用 ， 并且 是 免费 的 。 | Diese Website ist sehr nützlich und außerdem kostenlos.
+
+# Lektion 3
+S 技术 | 这 种 新 技术 很 有用 。 | Diese neue Technik ist sehr nützlich.
+S 短信 | 到 了{le} 以后 给 我 发 个 短信 吧 。 | Schick mir eine SMS, wenn du angekommen bist.
+S 线下 | 除了 线上 课 ， 我们 还 有 线下 活动 。 | Neben dem Online-Unterricht haben wir auch Treffen vor Ort.
+S 发送 | 邮件 已经 发送 成功 了{le} 。 | Die E-Mail wurde erfolgreich gesendet.
+S 效果 | 我 觉得{de} 线下 上课 的 效果 更 好 。 | Ich finde, Präsenzunterricht bringt mehr.
+
+G 1 | Verbinden mit 并, 并且, 而 und 与
+rule: Diese vier klingen eher nach Schriftsprache. 与 verbindet zwei Dinge oder Personen. 并 verbindet zwei Handlungen derselben Person. 并且 fügt „und außerdem“ hinzu. 而 verbindet zwei Eigenschaften oder stellt etwas gegenüber.
+pattern: [DING] + 与 + [DING]  /  [TUN] + 并 + [TUN]  /  [SATZ] ， 并且 + [NOCH MEHR]  /  [EIGENSCHAFT] + 而 + [EIGENSCHAFT]
+trap: Das deutsche „und“ passt im Chinesischen nicht überall. 与 verbindet keine ganzen Sätze, dafür nimmst du 并且 oder gar kein Wort.
+more: Beim Sprechen sagst du statt 与 meist 和 oder 跟. 并 hat noch eine zweite Aufgabe: Vor 不 oder 没 verstärkt es die Verneinung („gar nicht“). 而 kann auch „aber“ oder „sondern“ bedeuten: 不是我，而是他 heißt „nicht ich, sondern er“.
+E 科学 [与] 技术 都 很 重要 。 | Wissenschaft und Technik sind beide wichtig.
+E 他 打开 电脑 [并] 开始 工作 。 | Er schaltete den Computer ein und begann zu arbeiten.
+E 这 种 手机 很 好看 ， [并且] 不 贵 。 | Dieses Handy sieht gut aus und ist außerdem nicht teuer.
+E 这个 网页 简单 [而] 清楚 。 | Diese Webseite ist einfach und übersichtlich.
+E 经理 同意 [并] 支持 使用 这 种 新 技术 。 | Der Chef stimmt dem Einsatz dieser neuen Technik zu und unterstützt ihn.
+X 与 | 把 被 吗 比
+
+D Eine neue Lern-Website
+A: 大伟 ， 你 在 看 什么 ？ | Dawei, was schaust du dir an?
+B: 一 个 学习 汉语 的 网页 ， 可以 在 线上 上课 。 | Eine Seite zum Chinesischlernen, man kann dort online Unterricht nehmen.
+A: 使用 起来 难 不 难 ？ | Ist sie schwer zu benutzen?
+B: 并 不 难 ， 并且 很 多 课 是 免费 的 。 | Gar nicht, und außerdem sind viele Kurse kostenlos.
+A: 效果 怎么样 ？ | Und bringt es etwas?
+B: 挺 好 的 。 可是 我 觉得{de} 线下 上课 也 很 重要 。 | Ziemlich viel. Aber ich finde, Unterricht vor Ort ist auch wichtig.
+A: 那 你 把 网页 发送 给 我 吧 。 | Dann schick mir doch die Seite.
+B: 好 ， 我 用 短信 发 给 你 。 | Gut, ich schicke sie dir per SMS.
+Q Was schaut sich B an? | eine Seite zum Chinesischlernen | eine Seite zum Einkaufen | eine E-Mail vom Chef
+Q Wie findet B die Seite? | nicht schwer zu benutzen und oft kostenlos | schwer zu benutzen | teuer, aber gut
+Q Wie schickt B die Seite an A? | per SMS | per Post | per E-Mail
+
+# Lektion 4
+S 研究 | 他 在 大学 研究 互联网 技术 。 | Er forscht an der Universität zur Internettechnik.
+S 网址 | 请 把 网址 发 给 我 。 | Schick mir bitte die Webadresse.
+S 信息 | 网上 的 信息 不 一定 都 正确 。 | Nicht alle Informationen im Netz sind unbedingt richtig.
+S 说明 | 请 你 说明 一下 怎么 使用 。 | Erklär bitte kurz, wie man es benutzt.
+S 推出 | 那 家 公司 最近 推出 了{le} 一 种 新 手机 。 | Die Firma hat kürzlich ein neues Handy herausgebracht.
+
+# Lektion 5
+S 材料 | 上课 的 材料 都 在 这个 网页 上 。 | Die Unterlagen zum Unterricht stehen alle auf dieser Webseite.
+S 网友 | 很 多 网友 都 喜欢 这个 视频 。 | Vielen Leuten im Netz gefällt dieses Video.
+S 转发 | 请 把 这 封 邮件 转发 给 经理 。 | Bitte leite diese E-Mail an den Chef weiter.
+S 专门 | 这 是 一 个 专门 学习 汉语 的 网站 。 | Das ist eine Website speziell zum Chinesischlernen.
+S 通 | 我 给 他 打 了{le} 三 次 电话 ， 都 没 打 通 。 | Ich habe ihn dreimal angerufen, bin aber nie durchgekommen.
+
+# Lektion 6
+S 信号 | 山 上 的 手机 信号 不 太 好 。 | Auf dem Berg ist der Handyempfang nicht besonders gut.
+S 电动车 | 很 多 人 每 天 骑 电动车 上班 。 | Viele Leute fahren täglich mit dem E-Roller zur Arbeit.
+S 而 | 这 种 车 不 用 油 ， 而 用 电 。 | Dieses Fahrzeug braucht kein Benzin, sondern Strom.
+S 产生 | 看 了{le} 这个 视频 ， 我 对 科学 产生 了{le} 兴趣 。 | Durch dieses Video ist mein Interesse an Wissenschaft erwacht.
+
+D Eine App für E-Roller
+A: 小林 ， 你 的 电动车 是 新 买 的 吗 ？ | Xiao Lin, hast du den E-Roller neu gekauft?
+B: 不 是 ， 是 用 手机 借 的 。 有 一 家 公司 推出 了{le} 这个 服务 。 | Nein, den habe ich mit dem Handy ausgeliehen. Eine Firma hat diesen Dienst eingeführt.
+A: 怎么 使用 ？ 你 能 说明 一下 吗 ？ | Wie benutzt man das? Kannst du es kurz erklären?
+B: 很 简单 ， 先 打开 他们 的 网页 ， 然后 写 你 的 信息 。 | Ganz einfach: Erst öffnest du ihre Webseite, dann gibst du deine Daten ein.
+A: 网址 是 什么 ？ | Wie lautet die Webadresse?
+B: 我 现在 转发 给 你 。 | Ich leite sie dir gleich weiter.
+A: 我 这儿 信号 不 好 ， 网页 打 不 开 。 | Hier habe ich schlechten Empfang, die Seite lädt nicht.
+B: 那 我们 去 外面 试 一下 吧 。 | Dann probieren wir es draußen.
+Q Woher hat B den E-Roller? | mit dem Handy ausgeliehen | neu gekauft | von einem Freund bekommen
+Q Was soll man zuerst tun? | die Webseite der Firma öffnen | die Firma anrufen | im Geschäft bezahlen
+Q Warum lädt die Seite bei A nicht? | wegen schlechten Empfangs | weil die Adresse falsch ist | weil das Handy aus ist

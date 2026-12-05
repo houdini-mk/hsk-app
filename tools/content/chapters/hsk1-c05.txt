@@ -1,0 +1,78 @@
+N 安娜{Ānnà}
+
+# Lektion 1
+S 去 | 我们 去 中国 。 | Wir fahren nach China.
+S 买 | 我 想 买 一 个 手机 。 | Ich möchte ein Handy kaufen.
+S 多少 | 你 有 多少 本 书 ？ | Wie viele Bücher hast du?
+S 钱 | 这个 多少 钱 ？ | Was kostet das?
+S 块 | 这 本 书 十 块 钱 。 | Dieses Buch kostet zehn Kuai.
+
+# Lektion 2
+S 要 | 我 要 两 个 面包 。 | Ich nehme zwei Brötchen.
+S 贵 | 这个 手机 太 贵 了 ！ | Dieses Handy ist zu teuer!
+S 商店 | 这个 商店 很 大 。 | Dieses Geschäft ist sehr groß.
+S 元 | 这 本 书 二十 元 。 | Dieses Buch kostet zwanzig Yuan.
+S 便宜 | 这些 苹果 很 便宜 。 | Diese Äpfel sind sehr günstig.
+
+# Lektion 3
+S 超市 | 我们 去 超市 买 东西 。 | Wir gehen im Supermarkt einkaufen.
+S 百 | 这个 手机 八 百 块 。 | Dieses Handy kostet achthundert Kuai.
+S 卖 | 这个 商店 卖 手机 吗 ？ | Verkauft dieses Geschäft Handys?
+S 给 | 请 给 我 两 个 苹果 。 | Geben Sie mir bitte zwei Äpfel.
+S 分 | 一 块 钱 是 一百 分 。 | Ein Kuai sind hundert Fen.
+
+# Lektion 4
+S 零 | 这些 东西 一百 零 八 块 。 | Diese Sachen kosten hundertacht Kuai.
+S 店 | 这 家 店 很 便宜 。 | Dieser Laden ist sehr günstig.
+S 千 | 这个 电视 三 千 块 。 | Dieser Fernseher kostet dreitausend Kuai.
+S 书店 | 我 想 去 书店 买 书 。 | Ich möchte in die Buchhandlung gehen und Bücher kaufen.
+S 一些 | 我 想 买 一些 水果 。 | Ich möchte etwas Obst kaufen.
+
+G 1 | Geldbeträge nennen und erfragen
+rule: Einen Preis nennst du mit Zahl + 块 (gesprochen) oder 元 (geschrieben, auf Schildern). Ein Wort für „kostet“ brauchst du nicht. Du fragst mit 多少钱？ („Wie viel Geld?“).
+pattern: [WAS] + 多少钱？ oder [WAS] + [ZAHL] + 块 / 元 (+ 钱)
+trap: 一百五 heißt 150, nicht 105. Für 105 sagst du 一百零五. Und beim Preis steht normalerweise kein 是: 这个十块.
+more: 百 (bǎi) ist hundert, 千 (qiān) ist tausend. Fehlt in der Mitte eine Stelle, sagst du 零 (líng): 一千零五十 = 1050. Vor 块 heißt „zwei“ 两: 两块. Unter einem Kuai gibt es 毛 (máo, ein Zehntel) und 分 (fēn, ein Hundertstel). 三块五 bedeutet 3,50 Yuan.
+E 这个 [多少] 钱 ？ | Was kostet das?
+E 这个 十 [块] 。 | Das kostet zehn Kuai.
+E 这 本 书 二十 [元] 。 | Dieses Buch kostet zwanzig Yuan.
+E 两 个 面包 五 [块] 钱 。 | Zwei Brötchen kosten fünf Kuai.
+E 这些 书 一百 零 五 [块] 。 | Diese Bücher kosten hundertfünf Kuai.
+X 块 | 很 不 们 太
+
+G 2 | Wünsche äußern: 想 oder 要?
+rule: Beide stehen vor dem Tun-Wort. 想 heißt „möchte gern“ und klingt nach Wunsch, 要 heißt „will“ und klingt entschlossen. Beim Bestellen oder Kaufen steht 要 auch direkt vor der Sache.
+pattern: [WER] + 想 / 要 + [TUN] + [WAS] oder [WER] + 要 + [SACHE]
+trap: 想 direkt vor einer Person heißt nicht „haben wollen“: 我想妈妈 bedeutet „Ich vermisse Mama“. Wenn du eine Sache haben möchtest, nimm 要: 我要这个.
+more: Wenn du etwas nicht möchtest, sagst du meist 不想: 我不想买. 不要 klingt deutlich direkter, vor einem Tun-Wort oft wie „Bitte nicht!“. Im Laden lehnst du freundlich mit 不要了，谢谢 ab. 我要这个 ist beim Einkaufen völlig normal und nicht unhöflich.
+E 我 [要] 这个 。 | Ich nehme das hier.
+E 我 [想] 去 中国 。 | Ich möchte gern nach China fahren.
+E 你 [想] 买 什么 ？ | Was möchtest du kaufen?
+E 我 [要] 两 杯 茶 。 | Ich hätte gern zwei Tassen Tee.
+E 太 贵 了 ，我 不 [想] 买 。 | Zu teuer, ich möchte es nicht kaufen.
+X 想 | 很 吗 个 岁
+
+G 3 | Jemandem etwas geben: 给
+rule: Hinter 给 („geben“) stehen zwei Dinge: zuerst, wer etwas bekommt, dann, was er bekommt. 我给你钱 heißt „Ich gebe dir Geld“.
+pattern: [WER] + 给 + [PERSON] + [SACHE]
+trap: Im Deutschen geht auch „Ich gebe das Geld dem Lehrer“. Im Chinesischen steht immer die Person direkt hinter 给: 我给老师钱, nicht 我给钱老师.
+more: Das Deutsche zeigt mit „dir“ oder „dem Lehrer“, wer etwas bekommt. Chinesische Wörter ändern ihre Form nicht, deshalb zeigt das nur die Reihenfolge. Die Sache steht oft mit Zahl und Zählwort: 我给他两个苹果. Höflich bitten kannst du mit 请给我: 请给我一杯水.
+E 我 [给] 你 钱 。 | Ich gebe dir Geld.
+E 请 [给] 我 两 个 面包 。 | Geben Sie mir bitte zwei Brötchen.
+E 妈妈 [给] 弟弟 一 个 苹果 。 | Mama gibt meinem kleinen Bruder einen Apfel.
+E 我 [给] 你 五十 块 。 | Ich gebe dir fünfzig Kuai.
+E 爸爸 想 [给] 妈妈 一 个 新 手机 。 | Papa möchte Mama ein neues Handy geben.
+X 给 | 很 是 吗 喝
+
+D Im Buchladen
+A: 你好 ！ 我 想 买 一 本 书 。 | Hallo! Ich möchte ein Buch kaufen.
+B: 好 。 您 要 哪 本 ？ | Gern. Welches möchten Sie?
+A: 这 本 多少 钱 ？ | Was kostet dieses hier?
+B: 八十 块 。 | Achtzig Kuai.
+A: 太 贵 了 ！ 有 便宜 一点儿 的 吗 ？ | Das ist zu teuer! Haben Sie ein günstigeres?
+B: 有 ，那 本 二十五 块 。 | Ja, das da drüben kostet fünfundzwanzig Kuai.
+A: 好 ，我 要 那 本 。 给 您 钱 。 | Gut, ich nehme das. Hier ist das Geld.
+B: 谢谢 ！ 再见 ！ | Danke! Auf Wiedersehen!
+Q Was möchte A kaufen? | ein Buch | ein Handy | Obst
+Q Warum nimmt A nicht das erste Buch? | Es ist zu teuer. | Es ist zu klein. | A hat es schon.
+Q Wie viel kostet das Buch, das A nimmt? | 25 Kuai | 80 Kuai | 52 Kuai

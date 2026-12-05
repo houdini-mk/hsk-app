@@ -1,0 +1,94 @@
+# HSK 3, Kapitel 6: Unterwegs
+N 北京{Běijīng}
+
+# Lektion 1
+S 东 | 我 家 在 学校 东 边 。 | Mein Zuhause liegt östlich der Schule.
+S 南 | 超市 在 医院 南 边 。 | Der Supermarkt liegt südlich vom Krankenhaus.
+S 西 | 西 边 有 一 个 很 大 的 商场 。 | Im Westen gibt es ein großes Einkaufszentrum.
+S 北 | 我们 学校 在 北京 北 边 。 | Unsere Schule liegt im Norden von Peking.
+S 向 | 你 向 前 走 ， 就 能 看见 银行 。 | Geh geradeaus, dann siehst du schon die Bank.
+
+# Lektion 2
+S 汽车 | 我 弟弟 很 喜欢 汽车 。 | Mein kleiner Bruder mag Autos sehr.
+S 辆 | 我 爸爸 买 了{le} 一 辆 新 车 。 | Mein Vater hat ein neues Auto gekauft.
+S 一直 | 你 一直 向 前 走 。 | Geh immer geradeaus.
+S 司机 | 那个 出租车 司机 很 热情 。 | Der Taxifahrer dort ist sehr herzlich.
+S 中间 | 书店 在 银行 和 超市 中间 。 | Die Buchhandlung liegt zwischen der Bank und dem Supermarkt.
+
+G 1 | Richtungen: 向东走
+rule: Die Himmelsrichtungen heißen 东 (Osten), 南 (Süden), 西 (Westen) und 北 (Norden). Mit 向 sagst du, wohin es geht: erst 向 und die Richtung, dann das Verb. Für die Lage hängst du 边 an: 东边.
+pattern: 向 + [RICHTUNG] + [VERB]  oder  [BEZUGSORT] + [RICHTUNG] + 边
+trap: Im Deutschen steht die Richtung nach dem Verb („Geh nach Osten“), im Chinesischen davor: 向东走. Sag nicht einfach 走东.
+more: Chinesen zählen die Richtungen meist in dieser Reihenfolge auf: 东南西北. Bei Zwischenrichtungen kommt 东 oder 西 zuerst: 东北 ist Nordosten, 西南 ist Südwesten. 北方 meint eine ganze Gegend, „den Norden“, zum Beispiel Nordchina. Statt 向 hörst du oft auch 往. 中间 (Mitte) steht hinter den Dingen: 银行和超市中间 heißt „zwischen Bank und Supermarkt“.
+E [向] 东 走 。 | Geh nach Osten.
+E [向] 前 看 。 | Schau nach vorn.
+E 请 [向] 左 走 。 | Bitte gehen Sie nach links.
+E 你 [向] 南 走 ， 超市 就 在 右边 。 | Geh nach Süden, der Supermarkt ist dann gleich rechts.
+E 你 一直 [向] 北 走 ， 就 能 看见 火车 站 。 | Geh immer nach Norden, dann siehst du den Bahnhof.
+X 向 | 吗 很 个 离
+
+# Lektion 3
+S 骑 | 他 每 天 骑 车 上班 。 | Er fährt jeden Tag mit dem Rad zur Arbeit.
+S 自行车 | 我 的 自行车 坏 了{le} 。 | Mein Fahrrad ist kaputt.
+S 路口 | 到 前面 的 路口 向 右 走 。 | Geh an der nächsten Kreuzung nach rechts.
+S 红绿灯 | 过 了{le} 红绿灯 就 到 了{le} 。 | Gleich hinter der Ampel bist du da.
+S 方向 | 对不起 ， 你 走 错 方向 了{le} 。 | Entschuldigung, du gehst in die falsche Richtung.
+
+D Nach dem Weg fragen
+A: 请问 ， 去 火车 站 怎么 走 ？ | Entschuldigung, wie komme ich zum Bahnhof?
+B: 你 一直 向 前 走 ， 到 路口 向 右 走 。 | Geh immer geradeaus und an der Kreuzung nach rechts.
+A: 是 有 红绿灯 的 那个 路口 吗 ？ | Die Kreuzung mit der Ampel?
+B: 对 。 向 右 走 ， 火车 站 就 在 左边 。 | Genau. Geh nach rechts, dann ist der Bahnhof gleich auf der linken Seite.
+A: 离 这儿 远 吗 ？ | Ist es weit von hier?
+B: 有点儿 远 。 你 可以 骑 自行车 去 。 | Ein bisschen. Du kannst mit dem Fahrrad hinfahren.
+A: 我 没有 自行车 ， 还是 打车 吧 。 | Ich habe kein Fahrrad, ich nehme lieber ein Taxi.
+B: 也 行{xíng} ， 司机 都 认识 路 。 | Geht auch, die Fahrer kennen alle den Weg.
+Q Wohin soll A an der Kreuzung gehen? | nach rechts | nach links | geradeaus
+Q Wie will A zum Bahnhof kommen? | mit dem Taxi | mit dem Fahrrad | zu Fuß
+Q Was ist an der Kreuzung? | eine Ampel | eine Bank | ein Supermarkt
+
+# Lektion 4
+S 地图 | 我们 看 一下 地图 吧 。 | Schauen wir kurz auf den Stadtplan.
+S 马路 | 过 马路 的 时候 别 看 手机 。 | Schau beim Überqueren der Straße nicht aufs Handy.
+S 经过 | 公交车 经过 我们 学校 门口 。 | Der Bus fährt am Eingang unserer Schule vorbei.
+S 大概 | 从 这儿 到 机场 大概 要 一 个 小时 。 | Von hier zum Flughafen braucht man ungefähr eine Stunde.
+S 高铁 | 坐 高铁 很 快 ， 也 很 舒服 。 | Mit dem Hochgeschwindigkeitszug reist man schnell und bequem.
+
+G 2 | Ungefähr: 大概, 差不多, 三四个
+rule: 大概 heißt „ungefähr“, 差不多 „ungefähr, fast“ und 几乎 „fast“. Sie stehen vor dem Verb oder vor der Zahl. Auch zwei Nachbarzahlen nacheinander bedeuten „ungefähr“: 三四个 sind drei bis vier Stück.
+pattern: [WER] + 大概 / 差不多 / 几乎 + [VERB]  oder  [ZAHL] + [NÄCHSTE ZAHL] + [ZÄHLWORT]
+trap: Zwischen den Nachbarzahlen steht kein „oder“: 两三天 heißt „zwei, drei Tage“. Für „zwei bis drei“ sagt man 两三, nicht 二三.
+more: 大概 heißt auch „wahrscheinlich“: 他大概不来了. 好像 bedeutet „anscheinend, es sieht so aus“: 他好像很累. Ganz ohne „vielleicht“ klingen dagegen 一定 („bestimmt“) und 必须 („unbedingt müssen“): 我一定来 (ich komme ganz sicher), 你必须带护照 (du musst unbedingt den Pass mitbringen). „Du musst nicht“ heißt dagegen 你不用.
+E 我 [大概] 八 点 到 。 | Ich komme ungefähr um acht an.
+E 他 [大概] 不 来 了{le} 。 | Er kommt wahrscheinlich nicht mehr.
+E 我 [差不多] 每 天 骑 自行车 。 | Ich fahre fast jeden Tag Rad.
+E 坐 高铁 [大概] 要 三 个 小时 。 | Mit dem Schnellzug dauert es etwa drei Stunden.
+E 从 我 家 到 车站 要 走 [两三] 分钟 。 | Von mir zum Bahnhof läuft man zwei, drei Minuten.
+X 大概 | 吗 很 个 地
+
+# Lektion 5
+S 出发 | 我们 明天 早上 七 点 出发 。 | Wir brechen morgen früh um sieben auf.
+S 行李 | 你 的 行李 多 吗 ？ | Hast du viel Gepäck?
+S 起飞 | 请问 ， 飞机 几 点 起飞 ？ | Entschuldigung, um wie viel Uhr hebt das Flugzeug ab?
+S 箱子 | 这个 黑色 的 箱子 是 我 的 。 | Dieser schwarze Koffer gehört mir.
+S 刚刚 | 他 刚刚 出去 了{le} 。 | Er ist gerade eben rausgegangen.
+
+# Lektion 6
+S 晚点 | 火车 晚点 了{le} ， 我们 得{děi} 等 一会儿 。 | Der Zug hat Verspätung, wir müssen ein bisschen warten.
+S 差不多 | 这 两 个 箱子 差不多 大 。 | Die beiden Koffer sind ungefähr gleich groß.
+S 检票 | 开始 检票 了{le} ， 我们 进去 吧 。 | Die Fahrkartenkontrolle hat begonnen, gehen wir rein.
+S 船 | 我们 坐 船 去 吧 。 | Lass uns mit dem Schiff hinfahren.
+S 几乎 | 他 几乎 每 个 星期 都 坐 高铁 回去 。 | Er fährt fast jede Woche mit dem Schnellzug zurück.
+
+D Am Bahnhof
+A: 我们 的 高铁 几 点 出发 ？ | Wann fährt unser Schnellzug ab?
+B: 十 点 ， 可是 今天 晚点 了{le} 。 | Um zehn, aber heute hat er Verspätung.
+A: 晚点 多 长{cháng} 时间 ？ | Wie viel Verspätung hat er?
+B: 大概 四十 分钟 。 | Ungefähr vierzig Minuten.
+A: 那 我们 先 去 喝 咖啡 吧 。 | Dann trinken wir erst mal einen Kaffee.
+B: 好 。 你 的 行李 呢 ？ | Gut. Und dein Gepäck?
+A: 在 这儿 ， 一 个 箱子 和 一 个 包 。 | Hier, ein Koffer und eine Tasche.
+B: 好 ， 走 吧 。 别 忘 了{le} 看 时间 ！ | Gut, gehen wir. Vergiss nicht, auf die Uhr zu schauen!
+Q Was ist mit dem Zug? | Er hat Verspätung. | Er fällt aus. | Er ist schon abgefahren.
+Q Wie groß ist die Verspätung ungefähr? | 40 Minuten | 10 Minuten | zwei Stunden
+Q Was hat A dabei? | einen Koffer und eine Tasche | zwei Koffer | nur eine Tasche

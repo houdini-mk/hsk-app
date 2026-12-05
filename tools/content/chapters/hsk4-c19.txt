@@ -1,0 +1,82 @@
+# HSK 4, Kapitel 19: Sehenswürdigkeiten besichtigen
+N 王明{Wáng Míng} 安娜{Ānnà} 故宫{Gùgōng} 长城{Chángchéng} 西湖{Xīhú} 午门{Wǔmén} 神武门{Shénwǔmén}
+
+# Lektion 1
+S 景点 | 北京 有 很 多 有名 的 景点 。 | Peking hat viele berühmte Sehenswürdigkeiten.
+S 城 | 这 是 一 个 很 美丽 的 老 城 。 | Das ist eine sehr schöne alte Stadt.
+S 座 | 那 座 山 很 高 。 | Der Berg dort ist sehr hoch.
+S 将 | 明天 的 活动 将 在 公园 进行 。 | Die morgige Veranstaltung wird im Park stattfinden.
+S 由 | 这次 活动 由 王明 负责 。 | Für diese Veranstaltung ist Wang Ming zuständig.
+
+# Lektion 2
+S 景区 | 这个 景区 每 天 都 有 很 多 游客 。 | In dieses Landschaftsgebiet kommen jeden Tag viele Touristen.
+S 桥 | 河 上 有 一 座 老 桥 。 | Über den Fluss führt eine alte Brücke.
+S 其中 | 这儿 有 三 座 桥 ， 其中 一 座 很 有名 。 | Hier gibt es drei Brücken, eine davon ist sehr berühmt.
+S 之间 | 两 座 山 之间 有 一 条 河 。 | Zwischen den beiden Bergen liegt ein Fluss.
+S 景色 | 秋天 这儿 的 景色 特别 好看 。 | Im Herbst ist die Landschaft hier besonders schön.
+
+# Lektion 3
+S 入口 | 请问 ， 景区 的 入口 在 哪儿 ？ | Entschuldigung, wo ist der Eingang zum Gelände?
+S 进入 | 进入 景区 以前 要 先 检票 。 | Vor dem Betreten des Geländes werden die Tickets kontrolliert.
+S 美 | 西湖 的 景色 真 美 ！ | Die Landschaft am Westsee ist wirklich schön!
+S 部分 | 这个 公园 有 一 部分 是 免费 的 。 | Ein Teil dieses Parks ist kostenlos.
+S 目的地 | 我们 今天 的 目的地 是 长城 。 | Unser Ziel heute ist die Große Mauer.
+
+# Lektion 4
+S 出口 | 请问 ， 出口 在 哪 边 ？ | Entschuldigung, in welcher Richtung ist der Ausgang?
+S 大厅 | 我们 在 大厅 等 你 。 | Wir warten in der Eingangshalle auf dich.
+S 之前 | 下午 五 点 之前 要 离开 公园 。 | Man muss den Park vor fünf Uhr nachmittags verlassen.
+S 乘#1078 | 我们 可以 乘 电梯 上去 。 | Wir können mit dem Aufzug hochfahren.
+S 牌 | 路边 的 牌 上 写 着{zhe} 景点 的 名字 。 | Auf dem Schild am Wegrand steht der Name der Sehenswürdigkeit.
+
+G 1 | Schriftsprache: 由 und 将
+rule: 由 nennt, wer für etwas zuständig ist: Sache + 由 + Person + Tun. 将 ist das förmliche 把: Es holt die Sache vor das Verb. Beides liest man oft auf Schildern und in Ansagen.
+pattern: [SACHE] + 由 + [WER] + [TUT]  /  [WER] + 将 + [SACHE] + [TUN + ERGEBNIS]
+trap: 由 ist kein „von“ wie im deutschen Passiv mit Schaden. Es sagt nur, wessen Aufgabe etwas ist.
+more: Im Alltag sagt man 请把手机关机, auf einem Schild steht eher 请将手机关机. Dasselbe 将 kann auch „werden“ in der Zukunft bedeuten: 活动将在公园进行. Ob 将 „werden“ heißt oder wie 把 wirkt, erkennst du daran, ob direkt danach eine Sache steht.
+E 今天 [由] 我 请客 。 | Heute lade ich ein.
+E 这个 问题 [由] 他 回答 。 | Diese Frage beantwortet er.
+E 请 [将] 手机 关机 。 | Bitte schalten Sie Ihr Handy aus.
+E 请 [将] 护照 交 给 工作 人员 。 | Bitte geben Sie Ihren Pass dem Personal.
+E 这次 活动 [由] 我们 学校 安排 。 | Diese Veranstaltung wird von unserer Schule organisiert.
+X 将 | 被 比 从 跟
+
+D Am Eingang
+A: 请问 ， 这个 景区 的 入口 在 哪儿 ？ | Entschuldigung, wo ist der Eingang zu diesem Gelände?
+B: 在 那 座 桥 的 前边 。 | Vor der Brücke dort.
+A: 进入 景区 要 买 票 吗 ？ | Braucht man ein Ticket, um hineinzugehen?
+B: 要 ， 您 可以 在 大厅 买 票 。 | Ja, Sie können es in der Halle kaufen.
+A: 里边 有 什么 有名 的 景点 ？ | Welche berühmten Sehenswürdigkeiten gibt es drinnen?
+B: 有 一 座 老 城 ， 景色 很 美 。 | Es gibt eine alte Stadt, die Aussicht ist sehr schön.
+A: 好 的 ， 谢谢 您 ！ | Gut, vielen Dank!
+Q Wo kann man die Tickets kaufen? | in der Halle | auf der Brücke | in der alten Stadt
+Q Was gibt es im Gelände zu sehen? | eine alte Stadt | einen großen See | einen Zoo
+
+# Lektion 5
+S 入 | 请 大家 排队 入 场 。 | Bitte stellen Sie sich zum Einlass an.
+S 排 | 买 票 要 排 很 长{cháng} 的 队 。 | Für Tickets muss man lange anstehen.
+S 之后 | 参观 之后 ， 我们 一起 去 吃饭 吧 。 | Lass uns nach der Besichtigung zusammen essen gehen.
+S 分为 | 故宫 分为 前后 两 部分 。 | Der Kaiserpalast ist in einen vorderen und einen hinteren Teil gegliedert.
+S 眼前 | 眼前 的 景色 太 美 了{le} ！ | Die Aussicht vor uns ist einfach zu schön!
+
+# Lektion 6
+S 以内 | 一 个 小时 以内 可以 走 完 。 | Man schafft den Weg zu Fuß in weniger als einer Stunde.
+S 底 | 河 水 很 干净 ， 可以 看到 底 。 | Das Flusswasser ist so sauber, dass man bis auf den Grund sehen kann.
+S 之中 | 那 座 房子 在 树林 之中 。 | Das Haus dort liegt mitten im Wald.
+S 整个 | 在 山 上 可以 看到 整个 城市 。 | Vom Berg aus kann man die ganze Stadt sehen.
+
+# Lektion 7
+S 多么 | 这儿 的 景色 多么 美 啊 ！ | Wie schön die Landschaft hier ist!
+S 前方 | 前方 五百 米 是 景区 入口 。 | In 500 Metern liegt der Eingang zum Gelände.
+S 整 | 我们 在 长城 玩 了{le} 一 整 天 。 | Wir haben einen ganzen Tag an der Großen Mauer verbracht.
+S 列 | 请 大家 站 成 两 列 。 | Bitte stellt euch alle in zwei Reihen auf.
+
+D Besuch im Kaiserpalast
+A: 王明 ， 故宫 从 哪儿 进入 ？ | Wang Ming, wo geht man in den Kaiserpalast hinein?
+B: 要 从 南 门 午门 进入 ， 从 北 门 神武门 出去 也 行 。 | Man geht durch das Südtor, das Mittagstor, hinein und kann durch das Nordtor, das Shenwu-Tor, hinaus.
+A: 整个 故宫 很 大 吧 ？ | Der ganze Palast ist sicher sehr groß, oder?
+B: 对 ， 分为 前后 两 部分 ， 一 整 天 也 看 不 完 。 | Ja, er hat einen vorderen und einen hinteren Teil. Selbst ein ganzer Tag reicht nicht, um alles zu sehen.
+A: 参观 之后 我们 去 哪儿 ？ | Wohin gehen wir nach der Besichtigung?
+B: 去 北边 的 公园 ， 在 山 上 可以 看到 整个 故宫 。 | In den Park im Norden. Vom Hügel dort sieht man den ganzen Palast.
+Q Durch welches Tor geht man hinein? | durch das Südtor | durch das Nordtor | durch das Westtor
+Q Was kann man vom Hügel im Park sehen? | den ganzen Kaiserpalast | die Große Mauer | den Westsee

@@ -1,0 +1,105 @@
+# HSK 3, Kapitel 1: Über mich und andere
+N 安娜{Ānnà} 王明{Wáng Míng} 德国{Déguó}
+
+# Lektion 1
+S 来自 | 我 来自 德国 ， 你 呢 ？ | Ich komme aus Deutschland, und du?
+S 国家 | 我们 班 的 同学 来自 很 多 国家 。 | Die Leute in unserer Klasse kommen aus vielen Ländern.
+S 比较 | 我 弟弟 个子 比较 高 。 | Mein jüngerer Bruder ist relativ groß.
+S 年轻 | 我们 的 老师 很 年轻 。 | Unsere Lehrkraft ist sehr jung.
+S 老 | 我 爷爷 已经 很 老 了 。 | Mein Opa ist schon sehr alt.
+
+# Lektion 2
+S 男人 | 那个 男人 是 我们 的 老师 。 | Der Mann dort ist unser Lehrer.
+S 女人 | 门口 的 那个 女人 是 谁 ？ | Wer ist die Frau am Eingang?
+S 挺 | 他 个子 挺 高 的 。 | Er ist ziemlich groß.
+S 胖 | 我 小时候 很 胖 。 | Als Kind war ich sehr dick.
+S 瘦 | 哥哥 很 高 ， 也 很 瘦 。 | Mein älterer Bruder ist groß und schlank.
+
+G 1 | Wie sehr? 比较, 挺, 特别
+rule: Wörter für „wie sehr“ stehen vor der Eigenschaft oder vor Verben wie 喜欢: 很 (sehr), 挺 (ziemlich), 比较 (eher), 特别 (besonders). Nach 挺 hängt man oft 的 an: 挺高的.
+pattern: [WER/WAS] + [很 / 比较 / 特别 / 有些] + [WIE]  oder  [WER/WAS] + 挺 + [WIE] + 的
+trap: Vor einer Eigenschaft steht normalerweise kein 是. „Er ist groß“ heißt 他很高, nicht 他是高.
+more: 更 heißt „noch (mehr)“, 还 oft „ganz“ oder „noch“ (还不错: gar nicht schlecht). 有些 und 有点儿 bedeuten „etwas“, meist bei Unangenehmem. 极 steht hinter der Eigenschaft: 好极了 (super). 越 benutzt man doppelt als 越来越 (immer mehr): 他越来越高了 (er wird immer größer).
+E 他 [挺] 高 的 。 | Er ist ziemlich groß.
+E 这个 房间 [比较] 小 。 | Dieses Zimmer ist eher klein.
+E 我 今天 [有些] 累 。 | Ich bin heute etwas müde.
+E 我 [特别] 喜欢 喝 奶茶 。 | Ich trinke besonders gern Milchtee.
+E 姐姐 很 瘦 ， 妹妹 [更] 瘦 。 | Meine ältere Schwester ist sehr schlank, die jüngere noch schlanker.
+X 挺 | 吗 和 张 回
+
+# Lektion 3
+S 身高 | 请问 ， 你 的 身高 是 多少 ？ | Darf ich fragen, wie groß du bist?
+S 更 | 哥哥 很 高 ， 弟弟 更 高 。 | Mein älterer Bruder ist groß, der jüngere noch größer.
+S 矮 | 我 比 姐姐 矮 一点儿 。 | Ich bin etwas kleiner als meine ältere Schwester.
+S 一样 | 我们 两 个 的 身高 一样 。 | Wir beide sind gleich groß.
+S 像 | 你 很 像 你 妈妈 。 | Du siehst deiner Mutter sehr ähnlich.
+
+G 2 | Mehr als und nicht mehr als: 比 und 不比
+rule: Zum Vergleichen steht 比 zwischen zwei Dingen: A 比 B 高 = A ist größer als B. Für „noch“ setzt du 更 oder 还 vor die Eigenschaft. A 不比 B 高 heißt: A ist nicht größer als B.
+pattern: [A] + 比 / 不比 + [B] + (更 / 还) + [WIE]
+trap: Bei 比 darf kein 很 vor der Eigenschaft stehen: nicht 他比我很高. „Viel größer“ kommt hinten dran: 他比我高很多.
+more: Wie groß der Unterschied ist, sagst du hinter der Eigenschaft: 高一点儿 (etwas größer), 大两岁 (zwei Jahre älter). Mit 不比 widerspricht man oft jemandem: 我不比你矮 („Ich bin doch nicht kleiner als du“). Das kann bedeuten, dass beide gleich groß sind oder dass ich sogar größer bin.
+E 哥哥 [比] 我 高 。 | Mein älterer Bruder ist größer als ich.
+E 他 [比] 我 大 两 岁 。 | Er ist zwei Jahre älter als ich.
+E 我 不 [比] 你 矮 ！ | Ich bin doch nicht kleiner als du!
+E 弟弟 [比] 爸爸 还{hái} 高 。 | Mein jüngerer Bruder ist sogar größer als Papa.
+E 妹妹 很 瘦 ， 可能 [比] 我 更 瘦 。 | Meine jüngere Schwester ist sehr schlank, vielleicht noch schlanker als ich.
+X 比 | 很 吗 也 在
+
+D Ein Foto von der Familie
+A: 王明 ， 这 是 你 妈妈 吗 ？ | Wang Ming, ist das deine Mutter?
+B: 不 是 ， 是 我 姐姐 。 | Nein, das ist meine ältere Schwester.
+A: 你们 两 个 很 像 ！ | Ihr zwei seht euch sehr ähnlich!
+B: 是 吗 ？ 她 比 我 矮 ， 也 比 我 瘦 。 | Wirklich? Sie ist kleiner als ich und auch schlanker.
+A: 旁边 那个 男人 是 谁 ？ | Wer ist der Mann daneben?
+B: 是 她 男朋友 。 他 跟 你 一样 ， 来自 德国 。 | Das ist ihr Freund. Er kommt aus Deutschland, genau wie du.
+A: 他 挺 年轻 的 。 | Er ist ziemlich jung.
+B: 他 跟 我 姐姐 一样 大 。 | Er ist genauso alt wie meine Schwester.
+Q Wer ist die Frau auf dem Foto? | Wang Mings ältere Schwester | Wang Mings Mutter | Annas ältere Schwester
+Q Woher kommt der Mann auf dem Foto? | aus Deutschland | aus China | Das wird nicht gesagt.
+Q Wie alt ist der Mann? | so alt wie die Schwester | älter als die Schwester | jünger als die Schwester
+
+# Lektion 4
+S 头发 | 她 的 头发 很 长{cháng} 。 | Sie hat sehr lange Haare.
+S 脸 | 快 去 洗 一下 脸 。 | Geh dir schnell das Gesicht waschen.
+S 嘴 | 弟弟 嘴 里 都 是 面包 。 | Mein kleiner Bruder hat den ganzen Mund voll Brot.
+S 耳朵 | 小 狗 的 耳朵 很 大 。 | Der kleine Hund hat große Ohren.
+S 可爱 | 你 的 女儿 太 可爱 了 ！ | Deine Tochter ist so süß!
+
+# Lektion 5
+S 出生 | 我 是 在 德国 出生 的 。 | Ich bin in Deutschland geboren.
+S 以前 | 我 以前 不 喜欢 喝 茶 。 | Früher habe ich nicht gern Tee getrunken.
+S 特别 | 她 的 眼睛 特别 好看 。 | Sie hat besonders schöne Augen.
+S 号码 | 你 的 手机 号码 是 多少 ？ | Wie ist deine Handynummer?
+S 爱人 | 我 介绍 一下 ， 这 是 我 爱人 。 | Darf ich vorstellen: Das ist meine Frau.
+
+G 3 | Genauso wie: 跟……一样
+rule: „A ist genauso wie B“ heißt A 跟 B 一样. Willst du sagen, worin sie gleich sind, setzt du die Eigenschaft ganz ans Ende: 一样高 (gleich groß). Verneint heißt es 不一样.
+pattern: [A] + 跟 + [B] + (不) 一样 + ([WIE])
+trap: Im Deutschen sagst du „genauso groß wie du“. Im Chinesischen kommt erst „mit dir gleich“ und dann „groß“: 跟你一样高.
+more: Statt 跟 hört man auch 和. Du kannst beide auch zusammen nennen: 我们一样大 (wir sind gleich alt). Vor die Eigenschaft nach 一样 kommt kein 很. Als Antwort passt oft 我跟你一样 (mir geht es wie dir).
+E 我 [跟] 你 [一样] 。 | Mir geht es genau wie dir.
+E 弟弟 [跟] 爸爸 [一样] 高 。 | Mein jüngerer Bruder ist so groß wie Papa.
+E 我 的 手机 [跟] 你 的 [一样] 。 | Mein Handy ist das gleiche wie deins.
+E 她 的 头发 [跟] 妈妈 的 [一样] 长{cháng} 。 | Ihre Haare sind genauso lang wie die ihrer Mutter.
+E 我 的 爱好 [跟] 我 爱人 的 不 [一样] 。 | Meine Hobbys sind anders als die meiner Frau.
+X 跟…一样 | 比…一样 把…一样 很…一样 跟…一下
+
+# Lektion 6
+S 兴趣 | 你 有 什么 兴趣 爱好 ？ | Welche Interessen und Hobbys hast du?
+S 语言 | 我 很 喜欢 学习 语言 。 | Ich lerne sehr gern Sprachen.
+S 留学 | 我 明年 想 去 中国 留学 。 | Nächstes Jahr möchte ich zum Studieren nach China gehen.
+S 感兴趣 | 我 对 中国 电影 很 感兴趣 。 | Ich interessiere mich sehr für chinesische Filme.
+
+D Neu im Kurs
+A: 你 好{hǎo} ！ 我 叫 安娜 ， 来自 德国 。 | Hallo! Ich heiße Anna und komme aus Deutschland.
+B: 你 好{hǎo} ！ 我 叫 王明 。 你 是 来 中国 留学 的 吗 ？ | Hallo! Ich heiße Wang Ming. Bist du zum Studieren nach China gekommen?
+A: 对 ， 我 对 语言 很 感兴趣 。 | Ja, ich interessiere mich sehr für Sprachen.
+B: 你 的 汉语 挺 好{hǎo} 的 ！ | Dein Chinesisch ist ziemlich gut!
+A: 哪里 哪里 。 以前 我 一 个 汉字 也 不 认识 。 | Ach was. Früher kannte ich kein einziges Schriftzeichen.
+B: 你 还{hái} 有 什么 兴趣 爱好 ？ | Was für Interessen und Hobbys hast du noch?
+A: 我 特别 喜欢 游泳 。 | Ich schwimme besonders gern.
+B: 我 也 是 ！ 你 的 手机 号码 是 多少 ？ 我们 一起 去 吧 。 | Ich auch! Wie ist deine Handynummer? Lass uns zusammen hingehen.
+Q Warum ist Anna in China? | Sie studiert dort. | Sie arbeitet dort. | Sie besucht ihre Familie.
+Q Wie war Annas Chinesisch früher? | Sie kannte kein einziges Schriftzeichen. | Sie konnte schon gut sprechen. | Sie konnte nur Zeichen lesen.
+Q Was macht Anna besonders gern? | schwimmen | tanzen | Fußball spielen

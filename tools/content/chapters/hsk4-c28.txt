@@ -1,0 +1,49 @@
+# HSK 4, Kapitel 28: Provinzen und Volksgruppen Chinas
+N 云南{Yúnnán} 昆明{Kūnmíng} 北京{Běijīng}
+
+# Lektion 1
+S 省#1650 | 中国 有 很 多 省{shěng} ， 每 个 省{shěng} 都 不 一样 。 | China hat viele Provinzen, und jede ist anders.
+S 首都 | 北京 是 中国 的 首都 。 | Peking ist die Hauptstadt Chinas.
+S 民族 | 中国 一共 有 五十六 个 民族 。 | In China gibt es insgesamt 56 Volksgruppen.
+S 气候 | 昆明 的 气候 很 好 ， 夏天 不 热 ， 冬天 不 冷 。 | Kunming hat ein angenehmes Klima: im Sommer nicht heiß, im Winter nicht kalt.
+S 农村 | 我 的 爷爷 奶奶 住 在 农村 。 | Meine Großeltern leben auf dem Land.
+
+# Lektion 2
+S 村 | 我们 村 不 大 ， 只{zhǐ} 有 两百 多 人 。 | Unser Dorf ist nicht groß, es hat nur gut zweihundert Einwohner.
+S 多样 | 云南 的 气候 和 文化 都 很 多样 。 | Klima und Kultur in Yunnan sind sehr vielfältig.
+S 家乡 | 我 的 家乡 在 中国 南方 。 | Meine Heimat liegt in Südchina.
+S 热闹 | 过节 的 时候 ， 村 里 特别 热闹 。 | An Festtagen ist im Dorf besonders viel los.
+S 普通话 | 他 的 普通话 说 得{de} 很 好 。 | Er spricht sehr gut Hochchinesisch.
+
+# Lektion 3
+S 北部 | 中国 北部 的 冬天 很 冷 。 | Die Winter im Norden Chinas sind sehr kalt.
+S 南部 | 这个 省{shěng} 的 南部 天气 很 热 。 | Im Süden dieser Provinz ist es sehr heiß.
+S 者 | 他 是 一 个 音乐 爱好 者 。 | Er ist ein Musikliebhaber.
+S 东部 | 中国 的 很 多 大 城市 都 在 东部 。 | Viele Großstädte Chinas liegen im Osten.
+S 西部 | 中国 西部 有 很 多 高 山 。 | Im Westen Chinas gibt es viele hohe Berge.
+
+# Lektion 4
+S 江 | 我 家 前面 有 一 条 江 。 | Vor unserem Haus fließt ein Fluss.
+S 各地 | 每 年 都 有 来自 世界 各地 的 游客 。 | Jedes Jahr kommen Touristen aus aller Welt.
+S 之 | 云南 是 我 最 喜欢 的 地方 之 一 。 | Yunnan ist einer meiner Lieblingsorte.
+S 国籍 | 请 在 表 上 填写 你 的 国籍 。 | Bitte tragen Sie Ihre Staatsangehörigkeit in das Formular ein.
+S 亚洲 | 中国 在 亚洲 的 东部 。 | China liegt im Osten Asiens.
+
+# Lektion 5
+S 老家 | 放假 的 时候 ， 我 常常 回 老家 看 爷爷 奶奶 。 | In den Ferien fahre ich oft in meinen Heimatort, um meine Großeltern zu besuchen.
+S 少见 | 在 南方 ， 这么 大 的 雪 很 少见 。 | So starker Schnee ist im Süden selten.
+S 距离 | 我们 学校 和 车站 之间 的 距离 不 远 。 | Die Entfernung zwischen unserer Schule und dem Bahnhof ist nicht groß.
+S 公里 | 从 我 家 到 公司 有 五 公里 。 | Von mir zu Hause bis zur Firma sind es fünf Kilometer.
+
+D Woher kommst du?
+A: 你 的 老家 在 哪儿 ？ | Wo ist deine Heimat?
+B: 在 云南 ， 中国 的 西南 部 。 | In Yunnan, im Südwesten Chinas.
+A: 那儿 的 气候 怎么样 ？ | Wie ist das Klima dort?
+B: 很 多样 。 我 住 在 昆明 ， 那儿 四季 都 像 春天 。 | Sehr vielfältig. Ich wohne in Kunming, dort ist das ganze Jahr wie Frühling.
+A: 听说 云南 有 很 多 民族 ， 是 吗 ？ | Ich habe gehört, in Yunnan gibt es viele Volksgruppen, stimmt das?
+B: 是 啊 ， 有 二十 多 个 ， 节日 也 特别 热闹 。 | Ja, mehr als zwanzig, und die Feste sind besonders lebhaft.
+A: 昆明 离 北京 远 吗 ？ | Ist Kunming weit von Peking entfernt?
+B: 很 远 ， 距离 有 两千 多 公里 。 | Sehr weit, die Entfernung beträgt über zweitausend Kilometer.
+Q Wo liegt Yunnan? | im Südwesten Chinas | im Nordosten Chinas | im Osten Chinas
+Q Wie ist das Wetter in Kunming laut B? | das ganze Jahr wie Frühling | das ganze Jahr sehr heiß | im Winter sehr kalt
+Q Wie weit ist Kunming von Peking entfernt? | über 2000 Kilometer | etwa 200 Kilometer | über 20000 Kilometer

@@ -1,0 +1,27 @@
+# HSK 2, Kapitel 17: Neujahr feiern und essen
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 过年 | 今年 过年 你 回 家 吗 ？ | Fährst du dieses Jahr zum Neujahrsfest nach Hause?
+S 快乐 | 新 年 快乐 ！ | Frohes neues Jahr!
+S 鱼 | 过年 的 时候 ， 我们 吃 鱼 。 | Zum Neujahrsfest essen wir Fisch.
+S 送 | 爸爸 送 了{le} 我 一 个 手机 。 | Papa hat mir ein Handy geschenkt.
+
+# Lektion 2
+S 回去 | 过年 我 要 回去 看 爸爸 妈妈 。 | Zum Neujahrsfest fahre ich zurück, um meine Eltern zu besuchen.
+S 过#347 | 今年 你 想 在 哪儿 过{guò} 生日 ？ | Wo möchtest du dieses Jahr deinen Geburtstag feiern?
+S 希望 | 希望 你 每 天 都 快乐 。 | Ich hoffe, du bist jeden Tag glücklich.
+
+D Pläne für das Neujahrsfest
+A: 王明 ， 过年 你 回去 吗 ？ | Wang Ming, fährst du zum Neujahrsfest zurück?
+B: 回去 ， 我 跟 家人 一起 过年 。 | Ja, ich feiere mit meiner Familie.
+A: 过年 你们 吃 什么 ？ | Was esst ihr zum Neujahrsfest?
+B: 吃 饺子 ， 也 吃 鱼 。 你 呢 ？ 你 回 国 吗 ？ | Teigtaschen und auch Fisch. Und du? Fliegst du in dein Heimatland?
+A: 不 回 ， 机票 太 贵 了{le} 。 | Nein, die Flugtickets sind zu teuer.
+B: 那 来 我 家 过年 吧 ！ | Dann komm doch zum Feiern zu uns!
+A: 太 好 了{le} ！ 我 送 你们 什么 好 呢 ？ | Super! Was könnte ich euch denn schenken?
+B: 你 来 ， 我们 就 很 高兴 了{le} 。 | Wenn du kommst, freuen wir uns schon.
+A: 谢谢 ！ 希望 你们 新 年 快乐 ！ | Danke! Ich wünsche euch ein frohes neues Jahr!
+Q Mit wem feiert Wang Ming das Neujahrsfest? | mit seiner Familie | mit seinen Kollegen | allein
+Q Was wird bei Wang Ming zum Neujahr gegessen? | Teigtaschen und Fisch | Nudeln und Eier | Reis und Obst
+Q Warum fliegt Anna nicht in ihr Heimatland? | Die Flugtickets sind zu teuer. | Sie muss arbeiten. | Sie ist krank.

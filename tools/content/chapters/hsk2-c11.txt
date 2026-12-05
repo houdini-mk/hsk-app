@@ -1,0 +1,90 @@
+# HSK 2, Kapitel 11: Sport und Freizeit
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 运动 | 我 很 喜欢 运动 。 | Ich treibe sehr gern Sport.
+S 打 | 我 哥哥 每 天 打 篮球 。 | Mein älterer Bruder spielt jeden Tag Basketball.
+S 篮球 | 你 会 打 篮球 吗 ？ | Kannst du Basketball spielen?
+S 踢 | 别 踢 我 的 椅子 ！ | Tritt nicht gegen meinen Stuhl!
+S 有意思 | 这 本 书 很 有意思 。 | Dieses Buch ist sehr interessant.
+
+G 1 | Trennbare Verben: erst die Handlung, hinten der Rest
+rule: Wörter wie 帮忙, 游泳, 跳舞 und 跑步 bestehen aus zwei Teilen. Angaben wie „einmal“, „eine Weile“ oder „mir“ kommen dazwischen: 帮个忙, 跳一会儿舞.
+pattern: [TEIL 1] + (了) + (WIE OFT / WIE LANGE / 个) + [TEIL 2]
+trap: Hänge nichts einfach hinten an: Es heißt nicht 帮忙我, sondern 帮我的忙 oder kurz 帮我. Die Angabe gehört in die Mitte.
+more: Der erste Teil ist meist die Handlung, der zweite eine Art Ding dazu: 打电话 ist „anrufen“, 打个电话 „kurz anrufen“. Auch 睡觉, 上课 und 唱歌 kannst du so trennen: 上两节课 (zwei Stunden Unterricht haben), 唱个歌 (mal ein Lied singen). Ohne Angabe bleiben beide Teile zusammen: 我们去游泳.
+E 请 帮 个 [忙] 。 | Hilf mir bitte mal.
+E 我们 去 游 个 [泳] 吧 。 | Lass uns eine Runde schwimmen gehen.
+E 她 想 跳 一会儿 [舞] 。 | Sie möchte ein bisschen tanzen.
+E 我 每 天 跑 一会儿 [步] 。 | Ich jogge jeden Tag eine Weile.
+E 他 帮 了 我 很 大 的 [忙] 。 | Er hat mir sehr geholfen.
+X 忙 | 泳 舞 步 很
+
+# Lektion 2
+S 足球 | 我 爸爸 喜欢 看{kàn} 足球 。 | Mein Papa schaut gern Fußball.
+S 跑步 | 我 每 天 早上 跑步 。 | Ich jogge jeden Morgen.
+S 游泳 | 你 会 游泳 吗 ？ | Kannst du schwimmen?
+S 累 | 我 今天 太 累 了 。 | Ich bin heute total müde.
+
+G 2 | Wie gut? Tun-Wort + 得 + Beschreibung
+rule: Willst du bewerten, wie jemand etwas macht, setze 得 (de) direkt hinter das Tun-Wort und danach die Beschreibung: 他跑得很快. Kommt ein Ding dazu, wiederhole das Tun-Wort: 说汉语说得很好.
+pattern: [WER] + (TUN + DING) + [TUN] + 得 + 很 + [WIE]
+trap: 地 und 得 klingen beide „de“: 地 steht vor dem Tun-Wort, 得 danach. Zwischen Tun-Wort und 得 passt kein Ding, also nicht 说汉语得很好.
+more: Die Verneinung steht hinter 得: 他说得不好 (Er spricht nicht gut). So fragst du: 你睡得好吗？ (Hast du gut geschlafen?) oder 他踢得怎么样？ (Wie gut spielt er Fußball?). Vor der Beschreibung steht meist 很, wie bei 他很高.
+E 他 跑 [得{de}] 很 快 。 | Er läuft sehr schnell.
+E 你 说 [得{de}] 很 好{hǎo} 。 | Du sprichst sehr gut.
+E 我 昨天 睡 [得{de}] 很 好{hǎo} 。 | Ich habe gestern sehr gut geschlafen.
+E 她 唱 [得{de}] 很 好听 。 | Sie singt sehr schön.
+E 他 踢 足球 踢 [得{de}] 很 好{hǎo} 。 | Er spielt sehr gut Fußball.
+X 得 | 地 吗 很 个
+
+# Lektion 3
+S 跳舞 | 她 很 喜欢 跳舞 。 | Sie tanzt sehr gern.
+S 球 | 那个 球 是 谁 的 ？ | Wem gehört der Ball da?
+S 得#332 | 他 汉语 说 得{de} 很 好{hǎo} 。 | Er spricht sehr gut Chinesisch.
+S 没意思 | 这个 电影 真 没意思 。 | Dieser Film ist wirklich langweilig.
+
+G 3 | Wer macht es besser? 比 mit 得
+rule: Vergleichst du, wie gut zwei etwas machen, nimm 比 (als). 比 und die zweite Person stehen vor dem Tun-Wort oder hinter 得: 他比我跑得快 = 他跑得比我快.
+pattern: A + 比 + B + [TUN] + 得 + [WIE]  oder  A + [TUN] + 得 + 比 + B + [WIE]
+trap: Vor das Eigenschaftswort kommt beim Vergleich kein 很: nicht 他跑得比我很快.
+more: Den Abstand hängst du hinten an: 他跑得比我快一点儿 (ein bisschen schneller), 他跑得比我快多了 (viel schneller). Kommt ein Ding dazu, wiederholst du das Tun-Wort: 他踢足球踢得比我好.
+E 他 跑 得{de} [比] 我 快 。 | Er läuft schneller als ich.
+E 她 [比] 我 跳 得{de} 好{hǎo} 。 | Sie tanzt besser als ich.
+E 姐姐 唱 得{de} [比] 我 好听 。 | Meine Schwester singt schöner als ich.
+E 弟弟 游泳 游 得{de} [比] 我 快 。 | Mein kleiner Bruder schwimmt schneller als ich.
+E 他 踢 得{de} [比] 我 好{hǎo} 多 了 。 | Er spielt viel besser Fußball als ich.
+X 比 | 很 吗 个 本
+
+# Lektion 4
+S 跑 | 别 跑 ， 慢 一点儿 ！ | Renn nicht, etwas langsamer!
+S 门票 | 请问 ， 门票 多少 钱 ？ | Entschuldigung, was kostet der Eintritt?
+S 游 | 他 游 得{de} 很 快 。 | Er schwimmt sehr schnell.
+S 票 | 你 买 票 了 吗 ？ | Hast du schon eine Karte gekauft?
+
+G 4 | Wie lange (schon)? Dauer und 都 … 了
+rule: Wie lange du etwas tust, sagst du nach dem Tun-Wort: 睡八个小时. Ein Ding steht hinter der Dauer: 打两个小时篮球. Mit 都 … 了 betonst du, dass es schon spät oder lange ist: 都十点了.
+pattern: [WER] + [TUN] + (了) + [DAUER] + (DING)  oder  (WER) + 都 + (TUN) + [UHRZEIT / DAUER] + 了
+trap: Im Deutschen steht die Dauer oft vor dem Tun-Wort („zwei Stunden schlafen“). Im Chinesischen kommt sie danach: 睡两个小时, nicht 两个小时睡.
+more: Mit zweimal 了 dauert es bis jetzt an: 我学了两年了 (Ich lerne schon seit zwei Jahren). Mit nur einem 了 nach dem Tun-Wort ist der Zeitraum abgeschlossen: 我学了两年 (Ich habe zwei Jahre gelernt). 小时 steht meist mit 个, 年 und 天 ohne.
+E 他 睡 [了] 十 个 小时 。 | Er hat zehn Stunden geschlafen.
+E 我们 打 [了] 两 个 小时 篮球 。 | Wir haben zwei Stunden Basketball gespielt.
+E 我 学 汉语 学 [了] 一 年 了 。 | Ich lerne seit einem Jahr Chinesisch.
+E [都] 十 点 了 ， 快 起床 吧 ！ | Es ist schon zehn, steh schnell auf!
+E 你 [都] 跑 一 个 小时 了 ！ | Du läufst schon eine ganze Stunde!
+X 了 | 吗 很 本 个
+
+D Welchen Sport magst du?
+A: 安娜 ， 你 喜欢 什么 运动 ？ | Anna, welchen Sport magst du?
+B: 我 喜欢 游泳 ， 也 喜欢 跳舞 。 | Ich schwimme gern, und ich tanze auch gern.
+A: 你 游 得{de} 怎么样 ？ | Und wie gut schwimmst du?
+B: 游 得{de} 不错 。 你 呢 ？ | Ganz gut. Und du?
+A: 我 每 个 星期 打 两 次 篮球 。 | Ich spiele zweimal pro Woche Basketball.
+B: 王明 ， 打 篮球 累 不 累 ？ | Wang Ming, ist Basketball anstrengend?
+A: 有点儿 累 ， 但是 很 有意思 。 | Ein bisschen, aber es macht viel Spaß.
+A: 星期天 我们 一起 去 看{kàn} 足球 吧 ？ | Wollen wir am Sonntag zusammen Fußball schauen gehen?
+B: 好{hǎo} 啊{a} ！ 门票 贵 吗 ？ | Gern! Sind die Karten teuer?
+A: 不 贵 ， 我 已经 买 票 了 。 | Nein, ich habe sie schon gekauft.
+Q Welchen Sport mag Anna? | Schwimmen und Tanzen | Basketball und Fußball | Joggen und Schwimmen
+Q Wie oft spielt Wang Ming Basketball? | zweimal pro Woche | jeden Tag | einmal pro Woche
+Q Was wollen die beiden am Sonntag tun? | zusammen Fußball schauen | zusammen schwimmen gehen | zusammen tanzen gehen

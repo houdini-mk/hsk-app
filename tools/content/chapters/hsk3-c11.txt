@@ -1,0 +1,71 @@
+# HSK 3, Kapitel 11: Wetter und Natur
+N 北京{Běijīng}
+
+# Lektion 1
+S 春天 | 春天 来 了{le} ， 天气 不 冷 了{le} 。 | Der Frühling ist da, es ist nicht mehr kalt.
+S 夏天 | 北京 的 夏天 很 热 。 | Der Sommer in Peking ist sehr heiß.
+S 秋天 | 秋天 的 天气 很 舒服 。 | Im Herbst ist das Wetter sehr angenehm.
+S 冬天 | 这里 的 冬天 很 冷 ， 常常 下 雪 。 | Der Winter hier ist sehr kalt, und es schneit oft.
+S 季节 | 你 最 喜欢 哪 个 季节 ？ | Welche Jahreszeit magst du am liebsten?
+
+# Lektion 2
+S 风 | 今天 的 风 很 大 。 | Heute ist es sehr windig.
+S 刮 | 外面 刮 风 了{le} ， 多 穿 一点儿 衣服 吧 。 | Draußen ist Wind aufgekommen, zieh dir lieber etwas mehr an.
+S 凉快 | 今天 比 昨天 凉快 。 | Heute ist es angenehm kühl, kühler als gestern.
+S 太阳 | 今天 太阳 很 好 ， 我们 出去 走 走 吧 。 | Heute scheint die Sonne so schön, lass uns spazieren gehen.
+S 越 | 雨 越 下 越 大 。 | Der Regen wird immer stärker.
+
+G 1 | Immer mehr: 越来越 und 越……越……
+rule: 越来越 vor einem Eigenschaftswort heißt „immer …-er“. 越 A 越 B heißt „je A, desto B“: Setze jedes 越 direkt vor das, was zunimmt.
+pattern: [WER] + 越来越 + [EIGENSCHAFT] + 了  oder  [WER] + 越 + [A] + 越 + [B]
+trap: Nach 越来越 kommt kein 很 und kein 更. Es heißt 越来越热, nicht 越来越很热.
+more: 越来越 passt auch zu Gefühlen: 我越来越喜欢这里. Das 了 am Ende zeigt, dass sich etwas verändert hat. Bei 越……越…… können beide Teile eine eigene Person oder Sache haben: 天气越热，我越不想出门. Nützlich ist die feste Wendung 越快越好: „so schnell wie möglich“.
+E 天气 [越来越] 热 了{le} 。 | Es wird immer heißer.
+E 我 [越来越] 喜欢 秋天 了{le} 。 | Ich mag den Herbst immer mehr.
+E [越] 快 [越] 好 。 | Je schneller, desto besser.
+E 风 [越] 刮 [越] 大 。 | Der Wind wird immer stärker.
+E 天气 [越] 热 ， 我 [越] 不 想 出门 。 | Je heißer es ist, desto weniger möchte ich aus dem Haus.
+X 越来越 | 比 把 吗 一边
+
+# Lektion 3
+S 树 | 我们 家 门口 的 树 很 高 。 | Der Baum vor unserer Haustür ist sehr hoch.
+S 草 | 公园 里 的 草 很 高 。 | Das Gras im Park steht sehr hoch.
+S 开花 | 春天 到 了{le} ， 很 多 树 都 开花 了{le} 。 | Es ist Frühling geworden, viele Bäume blühen schon.
+S 看来 | 天 阴 了{le} ， 看来 要 下雨 了{le} 。 | Der Himmel zieht sich zu, anscheinend wird es gleich regnen.
+S 伞 | 我 把 伞 忘 在 地铁 上 了{le} 。 | Ich habe meinen Regenschirm in der U-Bahn vergessen.
+
+# Lektion 4
+S 河 | 我们 家 后面 有 一 条 河 。 | Hinter unserem Haus ist ein Fluss.
+S 雨衣 | 下雨 天 骑 自行车 要 穿 雨衣 。 | Wenn man bei Regen Rad fährt, muss man einen Regenmantel anziehen.
+S 变 | 天气 变 冷 了{le} 。 | Das Wetter ist kälter geworden.
+S 四季 | 这里 一 年 四季 都 很 漂亮 。 | Hier ist es das ganze Jahr über, in allen vier Jahreszeiten, sehr schön.
+
+G 2 | Es sieht so aus: 看起来, 看上去, 看来
+rule: 看起来 und 看上去 heißen „sieht … aus“. Sie stehen nach der Person oder Sache und vor der Beschreibung. 看来 heißt „anscheinend“ und leitet eine Schlussfolgerung ein.
+pattern: [WER / WAS] + 看起来 / 看上去 + [WIE]  oder  [BEOBACHTUNG] ， 看来 + [SCHLUSS]
+trap: Im Deutschen steht „aus“ am Satzende: „Du siehst müde aus.“ Im Chinesischen bleibt 看起来 zusammen und steht vor 很累.
+more: 看起来 und 看上去 kannst du beim äußeren Eindruck meist austauschen. 看来 ist eher ein Gedanke: Du siehst einen Hinweis und ziehst daraus einen Schluss, zum Beispiel: Er ist noch nicht da, anscheinend hat er es vergessen. Auch 看起来 wird manchmal so verwendet.
+E 你 [看起来] 很 累 。 | Du siehst müde aus.
+E 这个 菜 [看起来] 很 好吃 。 | Dieses Gericht sieht lecker aus.
+E 他 [看上去] 很 年轻 。 | Er sieht sehr jung aus.
+E 这 条 河 [看上去] 很 干净 。 | Dieser Fluss sieht sehr sauber aus.
+E 他 还{hái} 没 来 ， [看来] 是 忘 了{le} 。 | Er ist noch nicht da, anscheinend hat er es vergessen.
+X 看起来 | 比 把 吗 从
+
+# Lektion 5
+S 照 | 太阳 照 在 河 上 ， 很 漂亮 。 | Die Sonne scheint auf den Fluss, das sieht sehr schön aus.
+S 草地 | 孩子 们 在 草地 上 玩 。 | Die Kinder spielen auf der Wiese.
+S 长#968 | 春天 的 草 长{zhǎng} 得{de} 很 快 。 | Im Frühling wächst das Gras sehr schnell.
+S 季 | 现在 是 雨 季 ， 出门 别 忘 了{le} 带 伞 。 | Jetzt ist Regenzeit, vergiss nicht, einen Schirm mitzunehmen, wenn du rausgehst.
+
+D Ein Tag im Frühling
+A: 今天 天气 真 好 ， 太阳 出来 了{le} ！ | Was für ein schönes Wetter heute, die Sonne ist da!
+B: 是 啊{a} ， 公园 里 的 树 都 开花 了{le} 。 | Ja, die Bäume im Park blühen alle schon.
+A: 那 我们 去 公园 走 走 吧 。 | Dann lass uns doch im Park spazieren gehen.
+B: 好 啊{a} 。 看起来 不 会 下雨 ， 不用 带 伞 吧 ？ | Gern. Es sieht nicht nach Regen aus, wir brauchen wohl keinen Schirm, oder?
+A: 还是 带 上 吧 ， 春天 的 天气 变 得{de} 很 快 。 | Nimm ihn lieber mit, im Frühling ändert sich das Wetter schnell.
+B: 你 最 喜欢 哪 个 季节 ？ | Welche Jahreszeit magst du am liebsten?
+A: 我 最 喜欢 秋天 ， 不 冷 也 不 热 。 你 呢 ？ | Am liebsten den Herbst, da ist es weder kalt noch heiß. Und du?
+B: 我 喜欢 夏天 ， 因为 可以 去 游泳 。 | Ich mag den Sommer, weil man dann schwimmen gehen kann.
+Q Wohin wollen die beiden gehen? | in den Park | ans Meer | in den Zoo
+Q Welche Jahreszeit mag A am liebsten? | den Herbst | den Sommer | den Frühling

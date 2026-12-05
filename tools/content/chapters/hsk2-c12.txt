@@ -1,0 +1,66 @@
+# HSK 2, Kapitel 12: In der Schule
+N 安娜{Ānnà} 王明{Wáng Míng} 李{Lǐ}
+
+# Lektion 1
+S 班 | 我们 班 有 二十 个 学生 。 | In unserer Klasse sind zwanzig Schüler.
+S 教室 | 教室 里 没有 人 。 | Im Klassenzimmer ist niemand.
+S 开始 | 我们 八 点 开始 上课 。 | Unser Unterricht fängt um acht Uhr an.
+S 懂 | 老师 ， 我 不 懂 。 | Ich verstehe das nicht, Frau Lehrerin.
+S 书包 | 你 的 书包 在 椅子 上 。 | Deine Schultasche liegt auf dem Stuhl.
+
+G 1 | Der Wievielte? Nummern ohne 第
+rule: Ist eine Zahl eine Nummer in einer Reihe, steht sie oft ohne 第 direkt vor dem Wort: 二班 (Klasse 2), 三楼 (bei uns: 2. Stock), 八号 (Nummer 8 oder der Achte).
+pattern: [ZAHL] + 班 / 楼 / 号  (aber Menge: [ZAHL] + [ZÄHLWORT] + [DING])
+trap: 二班 ist „Klasse 2“, 两个班 sind „zwei Klassen“. Und 一楼 ist bei uns das Erdgeschoss, 三楼 ist also unser zweiter Stock.
+more: Bei Nummern sagt man 二, beim Zählen einer Menge 两. 第 brauchst du, wenn du die Reihenfolge ausdrücklich nennst: 第一次 (das erste Mal), 第二个 (das zweite). 号 steht für den Tag im Monat, aber auch für Nummern: 八号房间 ist Zimmer 8.
+E 我 在 二 [班] 。 | Ich bin in Klasse 2.
+E 今天 是 八 [号] 。 | Heute ist der Achte.
+E 我 家 住 三 [楼] 。 | Wir wohnen im zweiten Stock.
+E 我们 的 教室 在 四 [楼] 。 | Unser Klassenzimmer ist im dritten Stock.
+E 三 班 的 学生 在 五 [楼] 上课 。 | Die Klasse 3 hat im vierten Stock Unterricht.
+X 楼 | 吗 很 得 着
+
+G 2 | Sobald …, dann …: 一 … 就
+rule: Folgt etwas sofort auf etwas anderes, setze 一 vor die erste und 就 vor die zweite Handlung: 我一到家就睡觉. 再 heißt „erst danach“ bei etwas, das noch kommen soll: 吃了饭再走.
+pattern: [WER] + 一 + [HANDLUNG 1] + (，WER) + 就 + [HANDLUNG 2]
+trap: 一 heißt hier nicht „eins“, sondern „sobald“. 一 und 就 stehen vor dem jeweiligen Tun-Wort, also hinter der Person.
+more: Die beiden Teile dürfen verschiedene Personen haben: 老师一说，我就懂了. Auch ohne 一 zeigt 就, dass etwas gleich passiert: 我就来 (Ich komme gleich). 再 benutzt du für Pläne und Bitten: 明天再说 (Reden wir morgen darüber).
+E 他 一 看{kàn} [就] 懂 了 。 | Er versteht es auf einen Blick.
+E 我们 一 下课 [就] 回 家 。 | Sobald der Unterricht aus ist, gehen wir heim.
+E 老师 一 说 ， 我 [就] 懂 了 。 | Sobald der Lehrer es sagt, verstehe ich es.
+E 他 一 回 家 [就] 看{kàn} 电视 。 | Kaum ist er zu Hause, sieht er schon fern.
+E 吃 了 饭 [再] 走 吧 。 | Geh erst nach dem Essen.
+X 就 | 吗 很 本 个
+
+# Lektion 2
+S 教 | 老师 教{jiāo} 我们 汉字 。 | Der Lehrer bringt uns Schriftzeichen bei.
+S 开学 | 我们 九 月 一 号 开学 。 | Bei uns beginnt die Schule am 1. September.
+S 记得 | 你 还{hái} 记得 我 吗 ？ | Erinnerst du dich noch an mich?
+S 上来 | 你 快 上来 吧 ！ | Komm schnell rauf!
+
+G 3 | Jemandem etwas geben oder tun: 给
+rule: 给 zeigt, an wen etwas geht. Es steht nach dem Tun-Wort (买给你: für dich kaufen) oder mit der Person davor (给你打电话: dich anrufen). Allein heißt 给 „geben“.
+pattern: [WER] + [TUN] + 给 + [PERSON] + (SACHE)  oder  [WER] + 给 + [PERSON] + [TUN]
+trap: „Ich rufe dich an“ heißt 我给你打电话, nicht 我打电话你. Die Person steht mit 给 vor dem Anrufen.
+more: Vor dem Tun-Wort heißt 给 oft „für“: 妈妈给我们做饭. Bei 教 (jiāo, beibringen) brauchst du kein 给: 老师教我们汉语. Erst kommt die Person, dann die Sache.
+E 请 [给] 我 一 本 书 。 | Gib mir bitte ein Buch.
+E 我 [给] 你 打电话 。 | Ich rufe dich an.
+E 妈妈 [给] 我们 做饭 。 | Mama kocht für uns.
+E 这 是 我 买 [给] 你 的 。 | Das habe ich für dich gekauft.
+E 她 唱 [给] 孩子 们 听 。 | Sie singt es den Kindern vor.
+X 给 | 很 吗 太 个
+
+D Neu in der Klasse
+A: 请问 ， 二 班 的 教室 在 哪儿 ？ | Entschuldigung, wo ist das Klassenzimmer der Klasse 2?
+B: 在 三 楼 。 你 是 新 同学 吗 ？ | Im zweiten Stock. Bist du neu hier?
+A: 是 ， 我 叫 安娜 。 你 呢 ？ | Ja, ich heiße Anna. Und du?
+B: 我 叫 王明 ， 也 在 二 班 。 | Ich heiße Wang Ming und bin auch in Klasse 2.
+A: 太 好{hǎo} 了 ！ 几 点 开始 上课 ？ | Super! Wann fängt der Unterricht an?
+B: 八 点 。 我们 快 走 吧 。 | Um acht. Komm, wir beeilen uns.
+A: 谁 教{jiāo} 我们 汉语 ？ | Wer unterrichtet uns in Chinesisch?
+B: 李 老师 。 | Frau Li.
+A: 她 的 课 有意思 吗 ？ | Ist ihr Unterricht interessant?
+B: 很 有意思 ， 我们 一 听 就 懂 。 | Sehr. Man versteht alles sofort.
+Q In welcher Klasse ist Wang Ming? | in Klasse 2 | in Klasse 3 | in Klasse 8
+Q Wann fängt der Unterricht an? | um acht Uhr | um neun Uhr | um zwei Uhr
+Q Wie ist der Unterricht bei Frau Li? | interessant | langweilig | anstrengend

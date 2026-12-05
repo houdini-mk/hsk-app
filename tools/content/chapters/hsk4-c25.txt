@@ -1,0 +1,77 @@
+# HSK 4, Kapitel 25: Bildung und Erziehung
+N 北京{Běijīng}
+
+# Lektion 1
+S 教育 | 很 多 父母 都 很 重视 孩子 的 教育 。 | Viele Eltern legen großen Wert auf die Bildung ihrer Kinder.
+S 家长 | 明天 学校 要 开 家长 会 。 | Morgen ist an der Schule Elternabend.
+S 教学 | 这个 学校 的 教学 质量 很 好 。 | Die Unterrichtsqualität an dieser Schule ist sehr gut.
+S 方面 | 在 学习 方面 ， 她 很 少 让 父母 担心 。 | Beim Lernen macht sie ihren Eltern selten Sorgen.
+S 鼓励 | 老师 常常 鼓励 我们 多 说 汉语 。 | Der Lehrer ermutigt uns oft, viel Chinesisch zu sprechen.
+
+# Lektion 2
+S 高考 | 他 今年 六 月 参加 高考 。 | Er legt dieses Jahr im Juni die Gaokao ab.
+S 考生 | 考生 必须 带 身份证 。 | Die Prüflinge müssen ihren Ausweis mitbringen.
+S 标准 | 她 汉语 说 得{de} 很 标准 。 | Sie spricht sehr korrektes Standardchinesisch.
+S 严格 | 我 爸爸 对 我 要求 很 严格 。 | Mein Vater stellt strenge Anforderungen an mich.
+S 数字 | 很 多 中国 人 喜欢 八 这个 数字 。 | Viele Chinesen mögen die Zahl Acht.
+
+G 1 | Aspekte abwägen: 方面 und 拿……来说
+rule: 在…方面 heißt „was … angeht“. 一方面…另一方面 heißt „einerseits … andererseits“ und nennt zwei Seiten einer Sache. 拿…来说 heißt „nehmen wir zum Beispiel …“ und führt ein Beispiel ein.
+pattern: 在 + [BEREICH] + 方面 ， …  /  一方面 + [SEITE 1] ， 另一方面 + [SEITE 2]  /  拿 + [BEISPIEL] + 来说 ， …
+trap: „Beim Lernen“ braucht im Chinesischen zwei Teile: 在 vorne und 方面 hinten. Und 拿 heißt hier nicht „in die Hand nehmen“.
+more: 一方面…另一方面 kann zwei Gründe aufzählen oder zwei Seiten gegeneinander abwägen. Im zweiten Teil steht oft zusätzlich 也. Mit 拿我来说 beginnst du höflich deine eigene Meinung: „Was mich betrifft …“. So begründest du etwas Schritt für Schritt.
+E 在 学习 [方面] ， 他 很 认真 。 | Was das Lernen angeht, ist er sehr gewissenhaft.
+E 在 教学 [方面] ， 这个 学校 很 有名 。 | Für seinen Unterricht ist diese Schule sehr bekannt.
+E [拿] 我 [来说] ， 我 不 喜欢 考试 。 | Nehmen wir mich: Ich mag keine Prüfungen.
+E 我 学 汉语 ， 一 [方面] 是 为了 工作 ， 另 一 [方面] 是 因为 感兴趣 。 | Ich lerne Chinesisch einerseits für die Arbeit und andererseits aus Interesse.
+E 家长 一 [方面] 要 鼓励 孩子 ， 另 一 [方面] 也 要 对 他们 严格 一点儿 。 | Eltern sollten ihre Kinder einerseits ermutigen, andererseits aber auch etwas streng mit ihnen sein.
+X 方面 | 把 被 吗 很
+
+# Lektion 3
+S 报考 | 他 打算 报考 北京 大学 。 | Er will sich für die Aufnahmeprüfung der Universität Peking bewerben.
+S 试题 | 今年 的 数学 试题 特别 难 。 | Die Matheaufgaben der Prüfung sind dieses Jahr besonders schwer.
+S 想法 | 你 的 想法 很 有意思 。 | Deine Idee ist sehr interessant.
+S 自学 | 他 自学 了{le} 两 年 汉语 。 | Er hat zwei Jahre lang selbst Chinesisch gelernt.
+S 合格 | 这 次 考试 ， 我们 班 的 同学 全部 合格 。 | Bei dieser Prüfung haben alle aus unserer Klasse bestanden.
+
+# Lektion 4
+S 分数 | 分数 不 是 最 重要 的 。 | Die Note ist nicht das Wichtigste.
+S 判断 | 只{zhǐ} 看 分数 很 难 判断 一 个 学生 的 能力 。 | Allein nach den Noten lassen sich die Fähigkeiten eines Schülers schwer beurteilen.
+S 区别 | 这 两 个 学校 有 什么 区别 ？ | Was ist der Unterschied zwischen diesen beiden Schulen?
+S 理想 | 她 的 理想 是 当 老师 。 | Ihr Ideal ist es, Lehrerin zu werden.
+
+G 2 | Auf jeden Fall müssen: X也得X
+rule: 去也得去，不去也得去 heißt: Ob du willst oder nicht, du musst gehen. 说什么也得 oder 怎么也得 vor einem Verb heißt: „auf jeden Fall, komme, was wolle“. 得 spricht man hier děi.
+pattern: [TUN] + 也得 + [TUN] ， 不 + [TUN] + 也得 + [TUN]  /  说什么 / 怎么 + 也得 + [TUN]
+trap: Hier ist 得 nicht das kleine de nach einem Verb. Es heißt děi und bedeutet „müssen“.
+more: Die lange Form mit zweimal 也得 zeigt, dass es keine Wahl gibt. Oft schwingt etwas Unlust mit. 说什么也得 drückt eher deinen festen Willen aus oder drängt jemanden freundlich: 你说什么也得来 („Du musst unbedingt kommen“).
+E 明天 的 考试 ， 你 去 也 [得{děi}] 去 ， 不 去 也 [得{děi}] 去 。 | Zur Prüfung morgen musst du gehen, ob du willst oder nicht.
+E 作业 很 多 ， 可是 做 也 [得{děi}] 做 ， 不 做 也 [得{děi}] 做 。 | Es sind viele Hausaufgaben, aber sie müssen so oder so gemacht werden.
+E 今天 说什么 也 [得{děi}] 复习 完 。 | Heute muss ich auf jeden Fall mit dem Wiederholen fertig werden.
+E 老师 的 生日 ， 我们 怎么 也 [得{děi}] 去 看看 她 。 | Am Geburtstag unserer Lehrerin müssen wir sie auf jeden Fall besuchen.
+E 这 本 书 很 重要 ， 你 说什么 也 [得{děi}] 看 一 遍 。 | Dieses Buch ist wichtig, du musst es unbedingt einmal lesen.
+X 得 | 把 被 吗 很
+
+# Lektion 5
+S 基本 | 听 和 说 是 学 语言 的 基本 能力 。 | Hören und Sprechen sind grundlegende Fähigkeiten beim Sprachenlernen.
+S 压 | 那 张 纸 被 书 压 住 了{le} 。 | Das Blatt Papier liegt unter einem Buch eingeklemmt.
+S 重#1086 | 这个 字 写 错 了{le} ， 请 重{chóng} 写 一 遍 。 | Dieses Zeichen ist falsch geschrieben, bitte schreib es noch einmal.
+S 养成 | 家长 应该 帮助 孩子 养成 好 习惯 。 | Eltern sollten ihren Kindern helfen, gute Gewohnheiten zu entwickeln.
+
+# Lektion 6
+S 组 | 老师 把 我们 分为 四 个 组 。 | Der Lehrer hat uns in vier Gruppen eingeteilt.
+S 顺序 | 请 按照 顺序 回答 问题 。 | Bitte beantwortet die Fragen der Reihe nach.
+S 数#1691 | 这 两 个 数{shù} 加 起来 是 多少 ？ | Was ergeben diese beiden Zahlen zusammen?
+S 基本上 | 老师 讲 的 内容 ， 我 基本上 都 听 懂 了{le} 。 | Was der Lehrer erklärt hat, habe ich im Grunde alles verstanden.
+
+D Wie wichtig sind Noten?
+A: 儿子 这 次 考试 的 分数 不 高 ， 我 很 担心 。 | Unser Sohn hat in dieser Prüfung keine hohe Punktzahl, ich mache mir Sorgen.
+B: 他 不 是 合格 了{le} 吗 ？ | Er hat doch bestanden, oder?
+A: 合格 是 合格 了{le} ， 可是 以后 还 要 参加 高考 呢 。 | Bestanden schon, aber später muss er noch die Gaokao ablegen.
+B: 我 的 想法 是 ， 不 能 只{zhǐ} 看 分数 。 | Meine Meinung ist: Man darf nicht nur auf die Noten schauen.
+A: 那 你 说 应该 怎么 办 ？ | Und was sollten wir deiner Meinung nach tun?
+B: 一 方面 要 鼓励 他 ， 另 一 方面 要 帮助 他 养成 好 的 学习 习惯 。 | Einerseits sollten wir ihn ermutigen, andererseits ihm helfen, gute Lerngewohnheiten zu entwickeln.
+A: 你 说 得{de} 对 。 家长 的 教育 方法 也 很 重要 。 | Du hast recht. Wie Eltern erziehen, ist auch sehr wichtig.
+Q Warum macht sich A Sorgen? | Der Sohn hat keine hohe Punktzahl. | Der Sohn ist durchgefallen. | Der Sohn will nicht studieren.
+Q Was meint B? | Man darf nicht nur auf die Noten schauen. | Die Noten sind das Wichtigste. | Der Sohn braucht eine neue Schule.
+Q Wobei sollen die Eltern dem Sohn helfen? | gute Lerngewohnheiten zu entwickeln | eine Universität auszusuchen | mehr Sport zu treiben

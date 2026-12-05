@@ -1,0 +1,62 @@
+# HSK 3, Kapitel 18: Kunst und Veranstaltungen
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 节目 | 这个 电视 节目 很 有意思 。 | Diese Fernsehsendung ist sehr interessant.
+S 表演 | 今天 晚上 学校 里 有 表演 。 | Heute Abend gibt es eine Aufführung in der Schule.
+S 音乐 | 我 喜欢 一边 走路 一边 听 音乐 。 | Ich höre gern beim Spazierengehen Musik.
+S 声音 | 你 听 ， 这 是 什么 声音 ？ | Hör mal, was ist das für ein Geräusch?
+
+# Lektion 2
+S 晚会 | 新年 晚会 几 点 开始 ？ | Wann beginnt die Neujahrsfeier?
+S 耳机 | 图书馆 里 听 音乐 要 用 耳机 。 | Wenn man in der Bibliothek Musik hört, muss man Kopfhörer benutzen.
+S 难听 | 这 首 歌 太 难听 了 。 | Dieses Lied klingt furchtbar.
+S 名人 | 晚会 上 来 了 很 多 名人 。 | Zu der Abendveranstaltung sind viele Berühmtheiten gekommen.
+
+G 1 | So sehe ich das: 是……的
+rule: Mit 是……的 sagst du betont, wie du etwas siehst oder wie du dazu stehst. 是 steht vor deiner Einschätzung, 的 am Satzende. Es klingt nachdrücklich, etwa wie „das ist schon so“ oder „durchaus“.
+pattern: [WER/WAS] + 是 + [EINSCHÄTZUNG / HALTUNG] + 的
+trap: Lass 的 am Ende nicht weg. Hier geht es nicht um die Vergangenheit, sondern um deine Meinung. Verneint wird innen: 是不……的.
+more: Ohne 是 und 的 bleibt der Satz richtig, klingt aber nüchterner. Typisch ist das beim Trösten, Zustimmen oder Widersprechen: 我是愿意的 (ich bin durchaus dazu bereit), 这样做是不对的 (so etwas tut man wirklich nicht).
+E 我 [是] 愿意 去 [的] 。 | Ich bin durchaus bereit hinzugehen.
+E 这样 做 [是] 不 对 [的] 。 | So etwas zu tun ist wirklich nicht richtig.
+E 学 中文 [是] 很 有意思 [的] 。 | Chinesisch zu lernen ist wirklich sehr interessant.
+E 那 天 的 晚会 ， 我 [是] 不 会 忘记 [的] 。 | Die Feier an jenem Tag werde ich ganz sicher nicht vergessen.
+E 我 觉得{de} 在 图书馆 里 用 耳机 [是] 应该 [的] 。 | Ich finde, es gehört sich einfach, in der Bibliothek Kopfhörer zu benutzen.
+X 是…的 | 在…了 把…吗 被…了
+
+# Lektion 3
+S 开心 | 今天 我们 玩儿 得{de} 很 开心 。 | Wir hatten heute viel Spaß.
+S 奇怪 | 真 奇怪 ， 他 今天 为什么 没 来 ？ | Seltsam, warum ist er heute nicht gekommen?
+S 声 | 老师 ， 请 大 点儿 声 。 | Bitte sprechen Sie etwas lauter.
+S 难看 | 这 件 衣服 的 颜色 很 难看 。 | Die Farbe dieses Kleidungsstücks ist sehr hässlich.
+
+G 2 | Zwar, aber: 虽然……可是
+rule: 虽然 heißt „zwar, obwohl“, 可是 heißt „aber“. Anders als im Deutschen bei „obwohl“ steht im Chinesischen im zweiten Teil trotzdem ein „aber“.
+pattern: 虽然 + [TATSACHE]，可是 + [GEGENSATZ]
+trap: Lass 可是 nicht weg, nur weil man auf Deutsch nach „obwohl“ kein „aber“ sagt. Im Chinesischen gehören beide Wörter zusammen.
+more: 虽然 kann vor oder nach der Person stehen: 虽然我很累 oder 我虽然很累. 可是 steht dagegen am Anfang des zweiten Teils. Statt 可是 hört man auch 但是, etwas förmlicher. In diesem Teil kann zusätzlich 还是 („trotzdem“) stehen.
+E [虽然] 很 累 ， [可是] 很 开心 。 | Zwar müde, aber sehr glücklich.
+E [虽然] 下雨 了 ， [可是] 我们 还是 去 了 。 | Obwohl es geregnet hat, sind wir trotzdem hingegangen.
+E 这个 手机 [虽然] 很 好看 ， [可是] 太 贵 了 。 | Dieses Handy ist zwar schön, aber zu teuer.
+E [虽然] 他 的 声音 不 大 ， [可是] 很 好听 。 | Seine Stimme ist zwar nicht laut, aber sie klingt sehr schön.
+E 我 [虽然] 很 喜欢 音乐 ， [可是] 没有 时间 去 学 。 | Ich liebe zwar Musik, habe aber keine Zeit, sie zu lernen.
+X 虽然…可是 | 因为…可是 虽然…所以 不但…可是
+
+# Lektion 4
+S 喜爱 | 他 是 大家 都 很 喜爱 的 名人 。 | Er ist eine Berühmtheit, die alle sehr mögen.
+S 对话 | 请 听 下面 的 对话 。 | Hört euch bitte den folgenden Dialog an.
+S 直到 | 昨天 的 晚会 直到 十一点 才 结束 。 | Die Veranstaltung gestern ging erst um elf Uhr zu Ende.
+S 可 | 我 很 想 去 看 表演 ， 可 没有 票 。 | Ich würde gern die Aufführung sehen, aber ich habe keine Karte.
+
+D Nach der Abendveranstaltung
+A: 安娜 ， 昨天 的 晚会 怎么样 ？ | Anna, wie war die Veranstaltung gestern Abend?
+B: 很 好 ！ 节目 很 多 ， 大家 都 很 开心 。 | Sehr gut! Es gab viele Programmpunkte, und alle hatten gute Laune.
+A: 你 最 喜欢 什么 节目 ？ | Welcher Beitrag hat dir am besten gefallen?
+B: 我 最 喜欢 音乐 表演 。 那个 女孩儿 的 声音 太 好听 了 。 | Am besten gefiel mir der Musikauftritt. Die Stimme des Mädchens war wunderschön.
+A: 我 也 很 想 去 ， 可 要 上班 。 | Ich wäre auch gern hingegangen, aber ich musste arbeiten.
+B: 太 可惜 了 ！ 晚会 直到 十点 才 结束 。 | Wie schade! Die Veranstaltung ging erst um zehn Uhr zu Ende.
+A: 下 次 有 表演 ， 我 一定 去 。 | Wenn es das nächste Mal eine Aufführung gibt, gehe ich auf jeden Fall hin.
+Q Was hat Anna am besten gefallen? | der Musikauftritt | der Tanz | das Essen
+Q Warum war die andere Person nicht dabei? | weil sie arbeiten musste | weil sie keine Karte hatte | weil sie krank war
+Q Wann war die Veranstaltung zu Ende? | um zehn Uhr | um elf Uhr | um neun Uhr

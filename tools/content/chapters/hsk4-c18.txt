@@ -1,0 +1,93 @@
+# HSK 4, Kapitel 18: Kunst, Theater und Musik
+N 王明{Wáng Míng} 安娜{Ānnà} 小美{Xiǎoměi}
+
+# Lektion 1
+S 艺术 | 她 从 小 就 对 艺术 很 感兴趣 。 | Sie interessiert sich seit ihrer Kindheit sehr für Kunst.
+S 演员 | 这个 演员 在 中国 很 有名 。 | Dieser Schauspieler ist in China sehr bekannt.
+S 甚至 | 他 太 忙 了{le} ， 甚至 周末 也 不 休息 。 | Er hat so viel zu tun, dass er sogar am Wochenende nicht ausruht.
+S 精彩 | 昨天 晚上 的 比赛 非常 精彩 。 | Das Spiel gestern Abend war richtig großartig.
+S 首 | 这 首 歌 真 好听 ！ | Dieses Lied ist wirklich schön!
+
+# Lektion 2
+S 演出 | 今天 的 演出 晚上 七 点 开始 。 | Die Aufführung beginnt heute um sieben Uhr abends.
+S 作品 | 这 是 他 最 有名 的 作品 。 | Das ist sein berühmtestes Werk.
+S 观众 | 今天 的 观众 很 热情 。 | Das Publikum ist heute sehr begeistert.
+S 吸引 | 这个 故事 很 吸引 人 。 | Diese Geschichte ist sehr fesselnd.
+S 部 | 这 部 电影 我 看 了{le} 两 遍 。 | Diesen Film habe ich zweimal gesehen.
+
+# Lektion 3
+S 京剧 | 我 爷爷 很 喜欢 听 京剧 。 | Mein Opa hört sehr gern Peking-Oper.
+S 演 | 他 在 这 部 电影 里 演 一 个 老师 。 | In diesem Film spielt er einen Lehrer.
+S 歌手 | 她 是 我 最 喜欢 的 歌手 。 | Sie ist meine Lieblingssängerin.
+S 内容 | 这 本 书 的 内容 很 有趣 。 | Der Inhalt dieses Buches ist sehr interessant.
+S 幅 | 朋友 送 了{le} 我 一 幅 画 。 | Ein Freund hat mir ein Bild geschenkt.
+
+G 1 | Nicht A, sondern B – oder: entweder A oder B
+rule: 不是 A，而是 B heißt „nicht A, sondern B“: A ist falsch, B stimmt. 不是 A，就是 B heißt „entweder A oder B“: Eines von beiden trifft zu, etwas anderes kommt kaum vor.
+pattern: 不是 + [A] + ， + 而是 + [B]  /  不是 + [A] + ， + 就是 + [B]
+trap: Die beiden Muster beginnen gleich. Erst das zweite Wort entscheidet: 而是 bedeutet „sondern“, 就是 bedeutet hier „oder eben“.
+more: Mit 不是……而是…… korrigierst du eine falsche Vorstellung. Mit 不是……就是…… beschreibst du oft eine Gewohnheit: Am Wochenende macht jemand immer dasselbe, entweder dies oder das. Hier verneint 不是 also nichts.
+E 他 [不是] 歌手 ， [而是] 演员 。 | Er ist kein Sänger, sondern Schauspieler.
+E 我 想 看 的 [不是] 电影 ， [而是] 京剧 。 | Ich möchte keinen Film sehen, sondern eine Peking-Oper.
+E 周末 他 [不是] 看 书 ， [就是] 听 音乐 。 | Am Wochenende liest er entweder oder er hört Musik.
+E 我 [不是] 不 想 去 ， [而是] 没有 时间 。 | Es ist nicht so, dass ich nicht hingehen will, ich habe bloß keine Zeit.
+E 这个 演员 演 的 [不是] 老师 ， [就是] 医生 。 | Dieser Schauspieler spielt immer entweder Lehrer oder Ärzte.
+X 而是 | 所以 虽然 如果 因为
+
+# Lektion 4
+S 话剧 | 周末 我们 去 看 话剧 吧 。 | Lass uns am Wochenende ins Theater gehen und ein Stück ansehen.
+S 作家 | 这个 作家 写 了{le} 很 多 有名 的 作品 。 | Dieser Schriftsteller hat viele bekannte Werke geschrieben.
+S 歌声 | 她 的 歌声 很 好听 。 | Ihr Gesang klingt sehr schön.
+S 感人 | 这个 故事 很 感人 ， 我 都 哭 了{le} 。 | Die Geschichte ist so rührend, dass ich sogar geweint habe.
+
+D Nach dem Theaterabend
+A: 昨天 的 话剧 怎么样 ？ | Wie war das Theaterstück gestern?
+B: 非常 精彩 ！ 演员 演 得{de} 很 好 。 | Großartig! Die Schauspieler haben sehr gut gespielt.
+A: 内容 是 什么 ？ | Worum ging es?
+B: 是 一 个 老 歌手 的 故事 ， 很 感人 。 | Um die Geschichte eines alten Sängers, sehr rührend.
+A: 观众 多 不 多 ？ | Waren viele Zuschauer da?
+B: 很 多 ， 甚至 有 人 站 着{zhe} 看 。 | Sehr viele, manche haben sogar im Stehen zugesehen.
+A: 下 次 演出 我 也 想 去 。 | Zur nächsten Aufführung will ich auch.
+Q Was hat B gestern gesehen? | ein Theaterstück | eine Peking-Oper | einen Film
+Q Wovon handelte die Geschichte? | von einem alten Sänger | von einem jungen Lehrer | von einem Schriftsteller
+
+# Lektion 5
+S 篇 | 这 篇 作文 写 得{de} 很 好 。 | Dieser Aufsatz ist sehr gut geschrieben.
+S 剧院 | 我们 七 点 在 剧院 门口 见面 吧 。 | Treffen wir uns um sieben vor dem Theater.
+S 电视剧 | 我 妈妈 每 天 晚上 都 看 电视剧 。 | Meine Mama sieht jeden Abend Fernsehserien.
+S 演唱 | 下面 请 听 小美 演唱 的 歌 。 | Hören Sie nun ein Lied, gesungen von Xiaomei.
+
+G 2 | Abwinken: 有什么好…的, 还…呢, 就是了
+rule: 有什么好 + Verb + 的 heißt „Was gibt’s da zu …?“. 还 + Wort + 呢 spottet: „Von wegen …!“. 就是了 am Satzende heißt „dann mach eben …, und gut ist“.
+pattern: 有什么好 + [TUN] + 的  /  还 + [BEZEICHNUNG] + 呢  /  [LÖSUNG] + 就是了
+trap: 有什么好看的 ist keine echte Frage, sondern meint „das ist nicht sehenswert“. 还…呢 heißt hier nicht „noch“.
+more: Man kann auch 没有什么好…的 sagen: 没有什么好怕的 („Da gibt es nichts zu fürchten“). 还…呢 greift ein Wort auf, das nicht zur Wirklichkeit passt, und klingt spöttisch, also nur unter Freunden verwenden. 就是了 klingt gelassen: Die Sache ist ganz einfach.
+E 这 [有 什么 好] 笑 [的] ？ | Was gibt es da zu lachen?
+E 你 喜欢 的话 ， 买 [就是了] 。 | Wenn es dir gefällt, dann kauf es doch einfach.
+E 这 部 电视剧 [有 什么 好] 看 [的] ？ | Was soll an dieser Serie sehenswert sein?
+E [还{hái}] 作家 [呢] ， 这个 字 都 不 认得 ！ | Von wegen Schriftsteller, der kennt nicht mal dieses Zeichen!
+E 他 不 想 去 ， 我们 自己 去 [就是了] 。 | Wenn er nicht will, gehen wir eben allein.
+X 就是了 | 的话 因为 虽然 如果
+
+# Lektion 6
+S 举办 | 我们 学校 每 年 都 举办 音乐 比赛 。 | Unsere Schule veranstaltet jedes Jahr einen Musikwettbewerb.
+S 真正 | 他 是 我 真正 的 朋友 。 | Er ist mir ein echter Freund.
+S 图 | 请 看 这 张 图 。 | Sieh dir bitte dieses Bild an.
+S 作者 | 你 知道 这 本 书 的 作者 是 谁 吗 ？ | Weißt du, wer der Autor dieses Buches ist?
+
+# Lektion 7
+S 文章 | 我 在 报纸 上 看 到 了{le} 一 篇 文章 。 | Ich habe in der Zeitung einen Artikel gelesen.
+S 举行 | 运动会 下 个 星期 举行 。 | Das Sportfest findet nächste Woche statt.
+S 功夫 | 这个 演员 会 中国 功夫 。 | Dieser Schauspieler kann chinesisches Kungfu.
+S 感 | 他 很 有 幽默 感 。 | Er hat viel Sinn für Humor.
+
+D Karten fürs Theater
+A: 小美 ， 你 在 看 什么 ？ | Xiaomei, was liest du da?
+B: 一 篇 文章 。 这个 星期 六 剧院 举行 京剧 演出 。 | Einen Artikel. Am Samstag gibt es im Theater eine Peking-Oper.
+A: 京剧 有 什么 好 看 的 ？ | Was soll an Peking-Oper sehenswert sein?
+B: 很 精彩 啊 ！ 演员 还{hái} 会 功夫 呢 。 | Sie ist großartig! Die Darsteller können sogar Kungfu.
+A: 真 的{de} 吗 ？ 那 我 有点儿 感兴趣 了{le} 。 | Wirklich? Dann interessiert mich das doch ein bisschen.
+B: 观众 很 多 ， 我们 早 一点儿 买 票 吧 。 | Es kommen viele Zuschauer, lass uns die Karten früh kaufen.
+A: 好 ， 我 在 网上 订 就是了 。 | Gut, ich bestelle sie einfach online.
+Q Was wird am Samstag aufgeführt? | eine Peking-Oper | ein Theaterstück ohne Musik | ein Konzert
+Q Wie will A die Karten besorgen? | online bestellen | an der Theaterkasse kaufen | Xiaomei darum bitten

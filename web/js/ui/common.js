@@ -69,21 +69,53 @@ function switchRow(label, desc, checked, onchange) {
     h('input', { type: 'checkbox', checked, onchange: (e) => onchange(e.target.checked), class: 'switch' }));
 }
 
+const LICENCES = 'Aufnahmen: audio-cmn (hugolpz), Silben gesprochen von Chen Wang, Wörter von Yue Tan, CC BY-SA.\n\nSchriftzeichen, Zerlegung, Strichfolge: Make Me a Hanzi (LGPL) und hanzi-writer-data (Arphic Public License).\n\nWiederholungsplan: FSRS-6 (open-spaced-repetition, MIT).\n\nWortschatz und Kapitel: HSK-Prüfungslehrplan 11/2025 (Rechte bei CLEC/CTI); englische Bedeutungen CC-CEDICT über bezlant/hsk-3-vocabulary (CC BY-SA 4.0).\n\nBeispielsätze, Dialoge, Erklärungen und deutsche Übersetzungen: für diese App von einer KI geschrieben und automatisch sowie durch eine zweite KI geprüft – nicht von Muttersprachlern. Fehler sind möglich.';
+
+/** Auswahlleiste: Werte mit Beschriftung */
+function segment(label, options, value, onPick, desc) {
+  return h('div', { class: 'seg-row' }, h('span', { class: 'sw-title' }, label), desc ? h('span', { class: 'sw-desc' }, desc) : null,
+    h('div', { class: 'seg' }, options.map(([v, text]) => h('button', { class: 'seg-btn' + (value === v ? ' on' : ''), onclick: () => onPick(v) }, text))));
+}
+
 export function settingsDialog() {
   const S = ctx.S;
+  const reopen = () => { m.close(); settingsDialog(); };
+  const set = (k, v) => { store.set(k, v); reopen(); };
+  const st = store.settings;
   const body = h('div', { class: 'settings' },
-    h('div', { class: 'seg-row' }, h('span', { class: 'sw-title' }, S.language),
-      h('div', { class: 'seg' }, ['de', 'en'].map((l) => h('button', { class: 'seg-btn' + (ctx.lang === l ? ' on' : ''), onclick: () => { store.set('lang', l); m.close(); settingsDialog(); } }, l === 'de' ? '🇩🇪 Deutsch' : '🇬🇧 English')))),
+    segment('Tagesziel (Minuten)', [5, 10, 15, 20, 30, 45].map((v) => [v, String(v)]), st.minutes, (v) => set('minutes', v), 'Danach richten sich neue Wörter und Wiederholungen.'),
+    segment('Pinyin über den Zeichen', [['all', 'immer'], ['new', 'nur Neues'], ['off', 'aus']], st.pinyinMode, (v) => set('pinyinMode', v)),
+    switchRow('Mikrofon benutzen', 'Zum Nachsprechen und für die Tonkurve. Aufnahmen bleiben auf dem Gerät.', st.mic, (v) => store.set('mic', v)),
+    switchRow('Auch alle Prüfungszeichen schreiben', 'Sonst nur Grundzeichen und Bausteine.', st.writeAll, (v) => store.set('writeAll', v)),
+    ctx.reminderUi ? ctx.reminderUi(reopen) : calendarReminder(),
     switchRow(S.darkModeLabel, null, ctx.dark, (v) => store.set('dark', v)),
-    switchRow(S.hardLabel, S.hardDesc, ctx.hard, () => { m.close(); toggleHard(); }),
-    switchRow(S.showPinyin, S.showPinyinDesc, ctx.showPinyin, (v) => store.set('showPinyin', v)),
     switchRow(S.showTrad, S.showTradDesc, ctx.showTrad, (v) => store.set('showTrad', v)),
     Speaker.available() ? h('div', { class: 'seg-row' }, h('span', { class: 'sw-title' }, S.speed),
       h('input', { type: 'range', min: 0.5, max: 1.2, step: 0.05, value: Speaker.rate, oninput: (e) => { Speaker.rate = parseFloat(e.target.value); } })) : null,
     ctx.syncUi ? ctx.syncUi() : null,
-    h('button', { class: 'btn text', onclick: () => infoDialog(S.about, S.aboutText) }, S.about));
+    h('div', { class: 'sheet-label' }, 'Freie Trainer'),
+    switchRow(S.hardLabel, S.hardDesc, ctx.hard, () => { m.close(); toggleHard(); }),
+    segment(S.language + ' (Freie Trainer, Bedeutungen)', [['de', '🇩🇪 Deutsch'], ['en', '🇬🇧 English']], ctx.lang, (v) => set('lang', v)),
+    h('button', { class: 'btn text', onclick: () => infoDialog('Quellen und Lizenzen', LICENCES) }, 'Quellen und Lizenzen'));
   const m = modal({ title: S.settings, body, buttons: [{ label: S.ok, kind: 'primary' }] });
   return m;
+}
+
+/** Web: kein zuverlässiges Erinnern möglich – Kalendereintrag zum Herunterladen */
+function calendarReminder() {
+  const time = h('input', { type: 'time', class: 'select', value: store.settings.reminderTime, onchange: (e) => store.set('reminderTime', e.target.value) });
+  return h('div', { class: 'seg-row' }, h('span', { class: 'sw-title' }, 'Erinnerung'), h('span', { class: 'sw-desc' }, 'Die Android-App kann dich selbst erinnern. Am Computer: täglichen Kalendereintrag speichern.'),
+    h('div', { class: 'row-gap' }, time, h('button', { class: 'btn outline', onclick: () => downloadIcs(time.value || '19:00') }, 'Kalendereintrag')));
+}
+
+function downloadIcs(hhmm) {
+  const [h2, min] = hhmm.split(':');
+  const d = new Date();
+  const day = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//HSK Mandarin//DE', 'BEGIN:VEVENT', 'UID:hsk-mandarin-daily@local',
+    `DTSTART:${day}T${h2}${min}00`, 'DURATION:PT15M', 'RRULE:FREQ=DAILY', 'SUMMARY:Chinesisch lernen', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Chinesisch lernen', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  const a = h('a', { href: URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })), download: 'chinesisch-lernen.ics' });
+  document.body.appendChild(a); a.click(); a.remove();
 }
 
 // ---------------------------------------------------------------- Rahmen

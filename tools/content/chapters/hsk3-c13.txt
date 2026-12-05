@@ -1,0 +1,76 @@
+# HSK 3, Kapitel 13: Leben an der Schule
+N 王{Wáng}
+
+# Lektion 1
+S 班级 | 我们 班级 有 三十 个 学生 。 | In unserer Klasse sind dreißig Schüler.
+S 校园 | 我们 学校 的 校园 很 大 ， 也 很 漂亮 。 | Der Campus unserer Schule ist groß und auch sehr schön.
+S 节 | 今天 上午 我 有 四 节 课 。 | Heute Vormittag habe ich vier Unterrichtsstunden.
+S 数学 | 我 最 喜欢 上 数学 课 。 | Am liebsten habe ich Matheunterricht.
+S 迟到 | 快 走 吧 ， 要 迟到 了{le} ！ | Los, schnell, wir kommen sonst zu spät!
+
+# Lektion 2
+S 年级 | 我 弟弟 上 三 年级 。 | Mein kleiner Bruder geht in die dritte Klasse.
+S 图书馆 | 我们 去 图书馆 看 书 吧 。 | Lass uns in die Bibliothek gehen und lesen.
+S 历史 | 王 老师 教{jiāo} 我们 历史 。 | Lehrer Wang unterrichtet uns in Geschichte.
+S 才#544 | 他 今天 九 点 才 到 学校 。 | Er ist heute erst um neun in der Schule angekommen.
+S 放学 | 你们 每 天 几 点 放学 ？ | Um wie viel Uhr habt ihr jeden Tag Schulschluss?
+
+G 1 | Erst oder schon: 才, 就, 终于
+rule: 才 „erst“ (später als gedacht), 就 „schon“ (früher als gedacht) und 终于 „endlich“ stehen vor dem Tun-Wort. Tun 1 + 了 + 就 + Tun 2 heißt: Sobald das erste erledigt ist, folgt das zweite.
+pattern: [ZEIT] + 才 / 就 + [TUN]  oder  [TUN 1] + 了 + 就 + [TUN 2]
+trap: Nach 才 steht am Satzende kein 了, auch wenn es um Vergangenes geht: 他十点才起床. Bei 就 ist 了 dagegen normal: 他六点就起床了.
+more: In dieser Bedeutung steht die Uhrzeit vor 才 und 就. Bei 终于 steht oft ein 了 am Satzende, weil sich etwas geändert hat: 我终于明白了. In 我吃了饭就去 geht es nur um die Reihenfolge: Ich esse und gehe dann gleich.
+E 他 十 点 [才] 起床 。 | Er ist erst um zehn aufgestanden.
+E 他 六 点 [就] 起床 了{le} 。 | Er ist schon um sechs aufgestanden.
+E 我 [终于] 明白 了{le} 。 | Jetzt habe ich es endlich verstanden.
+E 我们 放学 了{le} [就] 回 家 。 | Sobald die Schule aus ist, gehen wir nach Hause.
+E 这 课 的 课文 ， 我 看 了{le} 三 遍 [才] 看 懂 。 | Den Text dieser Lektion habe ich erst beim dritten Lesen verstanden.
+X 才 | 吗 个 本 张
+
+# Lektion 3
+S 学期 | 这个 学期 我 有 六 门 课 。 | In diesem Semester habe ich sechs Fächer.
+S 作业 | 我 的 作业 还{hái} 没有 做 完 。 | Ich bin mit meinen Hausaufgaben noch nicht fertig.
+S 铅笔 | 我 能 借 一下 你 的 铅笔 吗 ？ | Kann ich mir kurz deinen Bleistift leihen?
+S 终于 | 考试 终于 考 完 了{le} ！ | Die Prüfungen sind endlich vorbei!
+
+# Lektion 4
+S 参加 | 你 想 参加 汉语 考试 吗 ？ | Möchtest du an der Chinesischprüfung teilnehmen?
+S 纸 | 请 给 我 一 张 纸 。 | Gib mir bitte ein Blatt Papier.
+S 放假 | 学校 什么 时候 放假 ？ | Wann gibt es an der Schule Ferien?
+S 刻 | 现在 八 点 一 刻 。 | Es ist jetzt Viertel nach acht.
+
+G 2 | Vorher, nachher, ab dann: 以前, 以后, 从……起
+rule: 以前 (vor) und 以后 (nach) stehen hinter der Zeit oder Handlung: 上课以前 „vor dem Unterricht“. Allein heißen sie „früher“ und „später“. 从 + Zeitpunkt + 起 heißt „ab …“.
+pattern: [ZEIT / HANDLUNG] + 以前 / 以后  oder  从 + [ZEITPUNKT] + 起
+trap: Im Deutschen stehen „vor“ und „nach“ am Anfang: „nach der Schule“. Im Chinesischen kommen sie ans Ende: 放学以后, nicht 以后放学.
+more: Kurz sagt man auch nur 前 und 后: 睡觉前, 下课后. Davor darf 在 stehen: 在放假以前 („vor den Ferien“). Mit 从……起 beginnt man gern gute Vorsätze: 从明天起，我要早睡早起 („Ab morgen will ich früh ins Bett und früh aufstehen“).
+E 我 [以前] 不 喜欢 数学 。 | Früher mochte ich Mathe nicht.
+E 上课 [以前] ， 请 关 手机 。 | Bitte schaltet vor dem Unterricht das Handy aus.
+E 放学 [以后] 我们 去 打 篮球 吧 。 | Lass uns nach der Schule Basketball spielen.
+E 睡觉 [前] 我 看 一会儿 书 。 | Vor dem Schlafen lese ich ein bisschen.
+E [从] 明天 [起] ， 我 每 天 去 图书馆 学习 。 | Ab morgen gehe ich jeden Tag zum Lernen in die Bibliothek.
+X 以前 | 吗 个 地 本
+
+# Lektion 5
+S 结束 | 考试 十一 点 结束 。 | Die Prüfung endet um elf Uhr.
+S 以后 | 以后 我 想 去 中国 学习 。 | Später möchte ich in China studieren.
+S 初中 | 我 妹妹 今年 上 初中 了{le} 。 | Meine kleine Schwester geht seit diesem Jahr auf die untere Mittelschule.
+S 黑板 | 老师 在 黑板 上 写 了{le} 几 个 汉字 。 | Der Lehrer hat ein paar Schriftzeichen an die Tafel geschrieben.
+
+# Lektion 6
+S 校长 | 我们 校长 很 关心 学生 。 | Unser Schulleiter kümmert sich sehr um die Schüler.
+S 男生 | 我们 班 男生 比 女生 多 。 | In unserer Klasse gibt es mehr Jungen als Mädchen.
+S 女生 | 那个 穿 白色 衣服 的 女生 是 谁 ？ | Wer ist das Mädchen in der weißen Kleidung?
+S 运动会 | 明天 学校 开 运动会 。 | Morgen ist an der Schule Sportfest.
+
+D Nach der Schule
+A: 你 今天 怎么 这么 晚 才 回 家 ？ | Wieso kommst du heute erst so spät nach Hause?
+B: 放学 以后 我 去 图书馆 做 作业 了{le} 。 | Nach der Schule war ich in der Bibliothek und habe Hausaufgaben gemacht.
+A: 今天 的 作业 多 吗 ？ | Habt ihr heute viel auf?
+B: 很 多 ！ 数学 作业 我 做 了{le} 一 个 小时 才 做 完 。 | Sehr viel! Für Mathe habe ich eine ganze Stunde gebraucht.
+A: 你们 学校 什么 时候 开 运动会 ？ | Wann ist bei euch an der Schule Sportfest?
+B: 下 个 星期 。 我 要 参加 跑步 比赛 。 | Nächste Woche. Ich mache beim Wettlauf mit.
+A: 太 好 了{le} ！ 那 你 要 早 睡 早 起 ， 多 锻炼 。 | Super! Dann solltest du früh schlafen gehen, früh aufstehen und viel trainieren.
+B: 好 。 运动会 结束 以后 就 放假 了{le} ， 我 太 高兴 了{le} ！ | Mach ich. Und nach dem Sportfest fangen gleich die Ferien an, ich freue mich so!
+Q Wo war B nach der Schule? | in der Bibliothek | auf dem Sportplatz | bei einer Freundin
+Q Was kommt nach dem Sportfest? | die Ferien | eine Prüfung | ein neues Semester

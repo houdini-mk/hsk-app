@@ -1,9 +1,9 @@
 <resources>
-    <style name="Theme.HskMandarin" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Theme.HskMandarin" parent="android:Theme.Material.NoActionBar">
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowBackground">@color/bg</item>
     </style>
-    <color name="bg">#FFFBF7</color>
+    <color name="bg">#15100F</color>
     <color name="icon_bg">#B4232A</color>
 </resources>

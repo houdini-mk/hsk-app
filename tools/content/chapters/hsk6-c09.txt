@@ -1,0 +1,151 @@
+# HSK 6, Kapitel 9: Kunst, Literatur und Medien
+N 王{Wáng} 李{Lǐ} 张{Zhāng} 小林{Xiǎo Lín} 小雨{Xiǎoyǔ}
+
+# Lektion 1
+S 番 | 老师 的 一 番 话 让 我 很 感动 。 | Die Worte des Lehrers haben mich sehr berührt.
+S 文艺 | 学校 今天 晚上 有 一 个 文艺 演出 。 | Heute Abend gibt es an der Schule eine Aufführung mit Musik, Tanz und Theater.
+S 动听 | 这 首 歌 的 声音 很 动听 。 | Dieses Lied klingt sehr schön.
+S 歌唱 | 他们 用 音乐 歌唱 自己 的 家乡 。 | Mit ihrer Musik besingen sie ihre Heimat.
+S 扮演 | 她 在 这 部 电影 里 扮演 一 位 医生 。 | Sie spielt in diesem Film eine Ärztin.
+
+# Lektion 2
+S 主角 | 这个 故事 的 主角 是 一 个 小 女孩儿 。 | Die Hauptfigur dieser Geschichte ist ein kleines Mädchen.
+S 艺人 | 这 位 艺人 很 受 年轻人 欢迎 。 | Dieser Künstler ist bei jungen Leuten sehr beliebt.
+S 剧本 | 导演 看 了{le} 剧本 以后 很 满意 。 | Der Regisseur war nach dem Lesen des Drehbuchs sehr zufrieden.
+S 题材 | 这 部 电影 的 题材 很 特别 。 | Das Thema dieses Films ist sehr ungewöhnlich.
+S 情节 | 这 本 小说 的 情节 很 简单 ， 但是 很 感动 人 。 | Die Handlung dieses Romans ist einfach, aber sehr bewegend.
+
+# Lektion 3
+S 主演 | 这 部 电影 是 谁 主演 的 ？ | Wer spielt in diesem Film die Hauptrolle?
+S 结尾 | 这个 故事 的 结尾 让 我 很 意外 。 | Der Schluss dieser Geschichte hat mich sehr überrascht.
+S 开头 | 这 本 书 开头 有点儿 慢 ， 后来 越 来 越 好看 。 | Der Anfang dieses Buches ist etwas langsam, später wird es immer besser.
+S 不禁 | 看 到 这里 ， 我 不禁 笑 了{le} 起来 。 | Als ich bis hierher gekommen war, musste ich unwillkürlich lachen.
+S 悲剧 | 这个 爱情 故事 最后 是 一 个 悲剧 。 | Diese Liebesgeschichte endet als Tragödie.
+
+# Lektion 4
+S 科幻 | 我 弟弟 最 喜欢 看 科幻 电影 。 | Mein jüngerer Bruder sieht am liebsten Science-Fiction-Filme.
+S 著作 | 这 位 学者 的 著作 很 有 影响 。 | Die Werke dieses Gelehrten sind sehr einflussreich.
+S 改编 | 这 部 电视剧 是 根据 一 本 小说 改编 的 。 | Diese Fernsehserie ist die Adaption eines Romans.
+S 发行 | 他 的 新书 下 个 月 发行 。 | Sein neues Buch erscheint nächsten Monat.
+S 喜剧 | 心情 不好 的 时候 ， 我 喜欢 看 喜剧 。 | Wenn ich schlecht gelaunt bin, sehe ich gern Komödien.
+
+# Lektion 5
+S 报社 | 她 在 一 家 报社 工作 。 | Sie arbeitet bei einem Zeitungsverlag.
+S 镜头 | 电影 的 最后 一 个 镜头 特别 美 。 | Die letzte Einstellung des Films ist besonders schön.
+S 编辑 | 她 是 一 家 出版社 的 编辑 。 | Sie ist Redakteurin in einem Verlag.
+S 播 | 电视 上 正在 播 新闻 呢 。 | Im Fernsehen laufen gerade die Nachrichten.
+S 频道 | 这个 节目 在 哪个 频道 播 ？ | Auf welchem Kanal läuft diese Sendung?
+
+D Welcher Film?
+A: 小雨 ， 昨天 的 电影 好看 吗 ？ | Xiaoyu, war der Film gestern gut?
+B: 很 好看 ！ 是 一 部 科幻 喜剧 ， 根据 小说 改编 的 。 | Sehr gut! Eine Science-Fiction-Komödie nach einem Roman.
+A: 谁 主演 的 ？ | Wer spielt die Hauptrolle?
+B: 一 位 年轻 艺人 ， 他 扮演 一 个 机器人 。 | Ein junger Künstler, er spielt einen Roboter.
+A: 情节 怎么样 ？ | Und wie ist die Handlung?
+B: 开头 一般 ， 可是 结尾 让 人 很 感动 。 | Der Anfang ist mittelmäßig, aber der Schluss geht einem sehr nahe.
+A: 电视 上 能 看 到 吗 ？ | Kann man ihn im Fernsehen sehen?
+B: 能 ， 周末 电影 频道 会 播 。 | Ja, am Wochenende läuft er auf dem Filmkanal.
+Q Was für ein Film war es? | eine Science-Fiction-Komödie | eine Tragödie | ein Dokumentarfilm
+Q Wie fand B den Schluss? | sehr bewegend | langweilig | zu kurz
+Q Wann läuft der Film im Fernsehen? | am Wochenende | heute Abend | nächsten Monat
+
+# Lektion 6
+S 报刊 | 图书馆 里 有 很多 报刊 可以 看 。 | In der Bibliothek kann man viele Zeitungen und Zeitschriften lesen.
+S 出名 | 他 因为 这 首 歌 一下子 出名 了{le} 。 | Durch dieses Lied wurde er auf einen Schlag berühmt.
+S 新媒体 | 现在 大家 常常 通过 新媒体 看 新闻 。 | Heute verfolgt man die Nachrichten oft über neue Medien.
+S 主播 | 这个 主播 说话 很 有意思 。 | Dieser Streamer redet sehr unterhaltsam.
+S 解说 | 他 为 这 场 足球 比赛 做 解说 。 | Er kommentiert dieses Fußballspiel.
+
+# Lektion 7
+S 排练 | 我们 每 天 下午 排练 两 个 小时 。 | Wir proben jeden Nachmittag zwei Stunden.
+S 出场 | 下 一 个 就 该 你 出场 了{le} 。 | Als Nächstes bist du mit deinem Auftritt dran.
+S 多媒体 | 这 间 教室 里 有 多媒体 设备 。 | In diesem Klassenzimmer gibt es Multimedia-Geräte.
+S 上台 | 第一 次{cì} 上台 表演 ， 我 特别 紧张 。 | Als ich zum ersten Mal auf der Bühne stand, war ich besonders aufgeregt.
+S 氛围 | 这 家 书店 的 氛围 很 舒适 。 | Die Atmosphäre in dieser Buchhandlung ist sehr angenehm.
+
+# Lektion 8
+S 激情 | 他 唱歌 的 时候 充满 激情 。 | Wenn er singt, ist er voller Leidenschaft.
+S 场次 | 周末 这 部 电影 的 场次 比较 多 。 | Am Wochenende gibt es von diesem Film mehr Vorstellungen.
+S 公认 | 这 是 大家 公认 的 好 作品 。 | Dieses Werk gilt allgemein als gut.
+S 节奏 | 这 首 歌 的 节奏 很 快 。 | Dieses Lied hat einen schnellen Rhythmus.
+S 气氛 | 演出 现场 的 气氛 非常 热烈 。 | Die Stimmung bei der Aufführung war begeistert.
+
+G 1 | Wie etwas getan wird: 不禁, 赶忙, 特地, 特意, 偷偷
+rule: Setze das Wort direkt vor das Verb. 不禁: man kann nicht anders. 赶忙: sofort und eilig. 特地 und 特意: extra, eigens dafür. 偷偷: heimlich, ohne dass andere es merken.
+pattern: [WER] + 不禁/赶忙/特地/特意/偷偷 + [TUT]
+trap: Im Deutschen kann „extra“ oder „heimlich“ an vielen Stellen stehen. Im Chinesischen steht das Wort vor der Handlung, nie am Satzende.
+more: 不禁 benutzt man für Reaktionen, die von selbst kommen, etwa lachen, weinen oder an etwas denken. Es klingt eher schriftlich. 特地 und 特意 sind meist austauschbar. Nach 偷偷 steht oft 地: 偷偷地笑 bedeutet „heimlich lachen“.
+E 他 [偷偷] 笑 了{le} 。 | Er hat heimlich gelacht.
+E 听 到 电话 响 ， 她 [赶忙] 去 接 。 | Als sie das Telefon klingeln hörte, ging sie schnell ran.
+E 我 [特地] 买 了{le} 两 张 演出 票 。 | Ich habe extra zwei Karten für die Aufführung gekauft.
+E 这 首 歌 是 他 [特意] 为 妈妈 写 的 。 | Dieses Lied hat er eigens für seine Mutter geschrieben.
+E 听 着 这么 动听 的 音乐 ， 我 [不禁] 想起 了{le} 家乡 。 | Bei dieser schönen Musik musste ich unwillkürlich an meine Heimat denken.
+X 偷偷 | 往往 渐渐 刚刚 常常
+
+# Lektion 9
+S 模特儿 | 她 以前 当 过{guo} 模特儿 。 | Sie hat früher als Model gearbeitet.
+S 场景 | 电影 里 有 很多 下雨 的 场景 。 | Im Film gibt es viele Szenen im Regen.
+S 造型 | 这个 灯 的 造型 很 特别 。 | Diese Lampe hat eine sehr ungewöhnliche Form.
+S 图像 | 这 台 电视 的 图像 很 清楚 。 | Das Bild dieses Fernsehers ist sehr klar.
+S 手法 | 作者 用 的 写作 手法 很 新 。 | Die Schreibtechnik, die der Autor verwendet, ist sehr neu.
+
+# Lektion 10
+S 趣味 | 这 本 儿童 书 很 有 趣味 。 | Dieses Kinderbuch ist sehr reizvoll und unterhaltsam.
+S 场面 | 比赛 结束 时 的 场面 很 让 人 感动 。 | Die Szene am Ende des Wettkampfs war sehr bewegend.
+S 塑造 | 作者 塑造 了{le} 一 个 勇敢 的 女孩儿 形象 。 | Der Autor hat die Figur eines mutigen Mädchens geschaffen.
+S 图案 | 这 件 衣服 上 的 图案 很 漂亮 。 | Das Muster auf diesem Kleidungsstück ist sehr hübsch.
+S 技巧 | 画画儿 不但 需要 技巧 ， 而且 需要 想象 。 | Zum Malen braucht man nicht nur Technik, sondern auch Fantasie.
+
+D Vor dem Auftritt
+A: 小林 ， 马上 就 要 上台 了{le} ， 你 紧张 吗 ？ | Xiao Lin, gleich geht es auf die Bühne. Bist du nervös?
+B: 有点儿 。 虽然 我们 排练 了{le} 很多 次{cì} ， 可是 我 还是 怕 出 错 。 | Ein bisschen. Wir haben zwar oft geprobt, aber ich habe trotzdem Angst, Fehler zu machen.
+A: 别 担心 。 你 看 ， 现场 的 气氛 多 好 ！ | Keine Sorge. Schau, was für eine tolle Stimmung im Saal ist!
+B: 你 第 几 个 出场 ？ | Als Wievielte trittst du auf?
+A: 我 第 一 个 。 我 特意 换 了{le} 一 个 新 造型 。 | Als Erste. Ich habe mir extra ein neues Styling zugelegt.
+B: 很 漂亮 ， 像 模特儿 一样 ！ 衣服 上 的 图案 也 很 特别 。 | Sehr hübsch, wie ein Model! Auch das Muster auf deiner Kleidung ist besonders.
+Q Warum ist B nervös? | Aus Angst vor Fehlern. | Weil es keine Proben gab. | Weil der Saal leer ist.
+Q Wann tritt A auf? | als Erste | als Letzte | nach B
+Q Was hat A extra gemacht? | sich ein neues Styling zugelegt | ein neues Lied geschrieben | Blumen gekauft
+
+# Lektion 11
+S 典型 | 这 是 一 个 典型 的 爱情 故事 。 | Das ist eine typische Liebesgeschichte.
+S 评论 | 观众 对 这 部 电影 的 评论 很 好 。 | Die Kommentare der Zuschauer zu diesem Film sind sehr gut.
+S 打动 | 她 的 歌声 打动 了{le} 在场 的 每 一 个 人 。 | Ihr Gesang hat jeden Anwesenden berührt.
+S 鼓舞 | 这个 故事 给 了{le} 我 很 大 的 鼓舞 。 | Diese Geschichte hat mir großen Mut gemacht.
+S 名气 | 这 位 画家 现在 很 有 名气 。 | Dieser Maler ist heute sehr bekannt.
+
+# Lektion 12
+S 妙 | 这个 结尾 写 得 真 妙 ！ | Dieser Schluss ist wirklich raffiniert geschrieben!
+S 夸张 | 他 的 表演 有点儿 夸张 。 | Sein Spiel ist ein bisschen übertrieben.
+S 明亮 | 这 幅 画儿 的 颜色 很 明亮 。 | Die Farben dieses Bildes sind sehr hell.
+S 呈现 | 这 部 纪录片 向 观众 呈现 了{le} 海 里 的 世界 。 | Dieser Dokumentarfilm zeigt den Zuschauern die Welt im Meer.
+S 浓厚 | 他 从小 就 对 文学 有 浓厚 的 兴趣 。 | Schon als Kind hatte er großes Interesse an Literatur.
+
+# Lektion 13
+S 神奇 | 书 里 讲 的 是 一 个 神奇 的 世界 。 | Das Buch erzählt von einer zauberhaften Welt.
+S 朴素 | 他 的 语言 很 朴素 ， 但是 很 打动 人 。 | Seine Sprache ist schlicht, aber sehr berührend.
+S 天真 | 这个 孩子 的 笑 很 天真 。 | Das Lachen dieses Kindes ist ganz unschuldig.
+S 单纯 | 主角 是 一 个 单纯 善良 的 人 。 | Die Hauptfigur ist ein argloser, gutherziger Mensch.
+
+# Lektion 14
+S 充实 | 参加 文艺 活动 让 我 的 生活 很 充实 。 | Die Teilnahme an Kunst- und Kulturaktivitäten macht mein Leben sehr ausgefüllt.
+S 笑容 | 观众 的 脸 上 都 带 着 笑容 。 | Alle Zuschauer hatten ein Lächeln im Gesicht.
+S 模样 | 我 还 记得 他 小时候 的 模样 。 | Ich weiß noch, wie er als Kind aussah.
+S 外表 | 他 外表 很 严肃 ， 其实 很 热心 。 | Äußerlich wirkt er sehr ernst, in Wirklichkeit ist er sehr herzlich.
+
+# Lektion 15
+S 单调 | 这 段 音乐 太 单调 了{le} ， 听 一会儿 就 想 睡觉 。 | Diese Musik ist zu eintönig, nach kurzem Zuhören möchte man schlafen.
+S 影子 | 孩子们 喜欢 用 手 做 出 各种 动物 的 影子 。 | Die Kinder formen gern mit den Händen Schatten von allen möglichen Tieren.
+S 幻想 | 她 小时候 常常 幻想 自己 是 故事 的 主角 。 | Als Kind träumte sie oft davon, die Heldin einer Geschichte zu sein.
+S 一模一样 | 这 两 张 图画 看 起来 一模一样 。 | Diese beiden Bilder sehen völlig gleich aus.
+
+D Eindrücke von der Aufführung
+A: 昨天 的 话剧 你 觉得{juéde} 怎么样 ？ | Wie fandest du das Theaterstück gestern?
+B: 太 打动 人 了{le} ！ 看 到 结尾 的 时候 ， 我 不禁 哭 了{le} 。 | Unglaublich bewegend! Beim Schluss musste ich einfach weinen.
+A: 我 也 是 。 主角 那么 天真 单纯 ， 演员 演 得 一点儿 也 不 夸张 。 | Ich auch. Die Hauptfigur ist so naiv und unschuldig, und gespielt war das überhaupt nicht übertrieben.
+B: 舞台 虽然 很 朴素 ， 可是 一点儿 也 不 单调 。 | Die Bühne war zwar schlicht, aber kein bisschen eintönig.
+A: 对 ， 用 影子 表现 回忆 的 手法 真 妙 。 | Ja, die Idee, Erinnerungen mit Schatten darzustellen, war wirklich raffiniert.
+B: 听说 这个 剧场 很 有 名气 ， 下 次{cì} 我们 再 去 吧 。 | Dieses Theater soll sehr bekannt sein, lass uns wieder hingehen.
+Q Wie reagierte B auf den Schluss? | B musste weinen. | B musste lachen. | B ist eingeschlafen.
+Q Wie war die Bühne? | schlicht, aber nicht eintönig | sehr bunt und hell | übertrieben aufwendig
+Q Was gefiel A besonders? | die Technik mit den Schatten | die Musik | die Kostüme

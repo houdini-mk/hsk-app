@@ -4,33 +4,20 @@ import { ctx } from '../ctx.js';
 import { store } from '../store.js';
 import { stagesOf, MODES, meaning, pinyinOf, componentsOf, loadStrokes } from '../data.js';
 import { Speaker } from '../tts.js';
-import { scaffold, settingsDialog, progress, btn, itemRow, infoDialog, confirmDialog, pinyinText, speakBtn } from './common.js';
-import { courseHomeCard, startGrammarMix } from './course.js';
+import { scaffold, progress, btn, itemRow, infoDialog, confirmDialog, pinyinText, speakBtn } from './common.js';
 import { learnedItems } from '../learned.js';
 import { StrokeCanvas } from './strokecanvas.js';
 
 const MODE_CLASS = { WORDS: 'lang', TONES: 'lang', CHARS: 'script', RADICALS: 'script', WRITE: 'script' };
 
-// ---------------------------------------------------------------- Start
-export function home() {
+// ---------------------------------------------------------------- Freie Trainer (Stufenlisten, bisheriger Fortschritt)
+export function trainers() {
   const S = ctx.S;
   const L = ctx.learned();
   const areaHeader = (glyph, title, desc) => h('div', { class: 'area-head' }, h('span', { class: 'area-glyph' }, glyph), h('div', null, h('div', { class: 'area-title' }, title), h('div', { class: 'muted small' }, desc)));
-  const grammarNum = L.grammar.size;
-  return scaffold({ title: S.appName, left: h('button', { class: 'icon-btn', 'aria-label': S.settings, onclick: settingsDialog }, '⚙') },
+  return scaffold({ title: 'Freie Trainer' },
     h('div', { class: 'stack' },
-      h('p', { class: 'muted' }, S.subtitle),
-      courseHomeCard(),
-      h('button', { class: 'mode-card collect', onclick: () => ctx.nav.push({ id: 'collection' }) },
-        h('div', { class: 'mode-icon' }, '集'),
-        h('div', { class: 'grow' }, h('div', { class: 'mode-title' }, S.collection),
-          h('div', { class: 'small dim' }, `${L.words.size} ${S.tabWords} · ${L.chars.size} ${S.tabChars} · ${L.radicals.size} ${S.tabComponents} · ${grammarNum} ${S.tabGrammar}`)),
-        h('span', { class: 'ico' }, '→')),
-      h('div', { class: 'section-label' }, S.trainers + ' – ' + S.collectionDesc),
-      h('button', { class: 'mode-card lang', onclick: () => startGrammarMix() },
-        h('div', { class: 'mode-icon' }, '法'),
-        h('div', { class: 'grow' }, h('div', { class: 'mode-title' }, S.grammarTrainer), h('div', { class: 'small dim' }, grammarNum ? S.grammarMixDesc(grammarNum) : S.nothingLearned)),
-        h('span', { class: 'ico' }, '→')),
+      h('p', { class: 'muted' }, 'Stufenlisten, Marathon und Fehlerlisten wie bisher, mit deinem bisherigen Fortschritt. Für den Lernweg brauchst du sie nicht.'),
       areaHeader('说', S.areaLanguage, S.areaLanguageDesc),
       h('div', { class: 'grid2' }, modeCard('WORDS', L), modeCard('TONES', L)),
       areaHeader('写', S.areaScript, S.areaScriptDesc),
@@ -39,15 +26,15 @@ export function home() {
 
 function modeCard(mode, L) {
   const S = ctx.S, r = ctx.repo;
-  const total = r.itemsOf(mode).length;
-  const n = learnedItems(r, mode, L).length;
+  const total = stagesOf(mode).reduce((n, st) => n + r.levelCount(mode, st), 0);
+  const passed = stagesOf(mode).reduce((n, st) => n + ctx.passedCount(mode, st), 0);
   return h('button', { class: 'mode-card ' + MODE_CLASS[mode], onclick: () => openMode(mode) },
     h('div', { class: 'mode-icon' }, S.modeIcon(mode)),
     h('div', { class: 'grow' },
       h('div', { class: 'mode-title' }, S.modeTitle(mode)),
       h('div', { class: 'small dim' }, S.modeDesc(mode)),
-      total ? progress(n / total, 'thin') : null,
-      total ? h('div', { class: 'tiny dim' }, S.learnedCount(n, total)) : null),
+      total ? progress(passed / total, 'thin') : null,
+      total ? h('div', { class: 'tiny dim' }, S.levelsPassed(passed, total)) : null),
     h('span', { class: 'ico' }, '→'));
 }
 

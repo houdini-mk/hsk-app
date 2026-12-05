@@ -88,11 +88,8 @@ export const slotKey = (mode, hard) => MODES[mode].key + (hard ? '_d' : '_l');
 const PUNCT = '。，、？！：；“”‘’（）—…《》,.?!:;"\'()-';
 export const isPunct = (s) => [...s].every((c) => PUNCT.includes(c));
 
-/** Gemeinsame Sicht auf Wörter, Zeichen und Bausteine */
-function decorate(it, kind, lang) { return it; }
-
 export class Repository {
-  constructor(words, chars, radicals, course) {
+  constructor(words, chars, radicals) {
     this.words = words.slice().sort((a, b) => a.id - b.id).map((w) => ({ ...w, kind: 'word' }));
     this.chars = chars.slice().sort((a, b) => a.id - b.id).map((c) => ({ ...c, kind: 'char', hz: c.c }));
     this.radicals = radicals.map((r, i) => ({
@@ -112,8 +109,6 @@ export class Repository {
     // Töne: nur Wörter mit sauberer Silbenzerlegung
     this.tonesWords = this.words.filter((w) => w.syl && w.syl.length && w.syl.length === [...w.hz].filter((c) => c.codePointAt(0) > 0x2e80).length);
     this._levels = {};
-    // Kurs
-    this.course = buildCourse(course);
   }
 
   item(id) { return this.wordById.get(id) || this.charById.get(id) || this.radicalById.get(id) || null; }
@@ -205,43 +200,6 @@ export const posText = (w, lang) => (lang === 'de' ? w.pos : w.posEn) || '';
 const IDS = new Set('⿰⿱⿲⿳⿴⿵⿶⿷⿸⿹⿺⿻？'.split(''));
 export const componentsOf = (ch) => [...(ch.dec || '')].filter((c) => c.trim() && !IDS.has(c));
 
-// ---------------------------------------------------------------- Kurs
-function sentence(t, de = '', focus = -1) {
-  const toks = t.map(([hz, py]) => ({ hz, py: py || '', punct: isPunct(hz) }));
-  return { toks, de, focus, text: toks.map((x) => x.hz).join(''), words: toks.filter((x) => !x.punct),
-    get pinyin() {
-      let s = '';
-      for (const t of toks) {
-        if (t.punct) s += t.hz.replace('。', '.').replace('，', ',').replace('？', '?').replace('！', '!').replace('、', ',').replace('：', ':');
-        else { if (s && !s.endsWith(' ')) s += ' '; s += t.py || t.hz; }
-      }
-      return s.trim();
-    } };
-}
-
-function buildCourse(raw) {
-  const grammar = raw.grammar.map((g) => ({ id: g.id, hsk: g.hsk, title: g.title, pattern: g.pattern, text: g.text, dist: g.dist,
-    examples: g.ex.map((e) => sentence(e.t, e.de, e.f)) }));
-  const chapters = raw.chapters.map((c) => ({
-    id: c.id, hsk: c.hsk, title: c.title, desc: c.desc,
-    lessons: c.lessons.map((l, i) => ({
-      id: l.id, chapterId: c.id, index: i + 1, title: l.title, hsk: c.hsk, wordIds: l.words, grammarIds: l.grammar, tip: l.tip,
-      dialog: l.dialog.map((d) => ({ speaker: d.s, name: l.names[d.s] ? { hz: l.names[d.s][0], py: l.names[d.s][1] || '' } : null, sentence: sentence(d.t, d.de) })),
-      questions: l.qs.map((q) => ({ q: q.q, answers: q.a })),
-    })),
-  }));
-  const lessons = chapters.flatMap((c) => c.lessons);
-  return {
-    grammar, chapters, lessons,
-    grammarById: new Map(grammar.map((g) => [g.id, g])),
-    lessonById: new Map(lessons.map((l) => [l.id, l])),
-    chapterById: new Map(chapters.map((c) => [c.id, c])),
-    nextLesson: (done) => lessons.find((l) => !done.has(l.id)) || null,
-    lessonAfter: (id) => lessons[lessons.findIndex((l) => l.id === id) + 1] || null,
-    lessonForGrammar: (gid) => lessons.find((l) => l.grammarIds.includes(gid)) || null,
-  };
-}
-
 // ---------------------------------------------------------------- Laden
 export async function loadRepository(base = 'data/') {
   // bis zu 3 Versuche: kurze Netzfehler (z. B. beim Start über WLAN) sollen das Laden nicht abbrechen
@@ -253,8 +211,8 @@ export async function loadRepository(base = 'data/') {
     }
     throw err;
   };
-  const [w, c, r, course] = await Promise.all([get('words.json'), get('chars.json'), get('radicals.json'), get('course.json')]);
-  return new Repository(w, c, r, course);
+  const [w, c, r] = await Promise.all([get('words.json'), get('chars.json'), get('radicals.json')]);
+  return new Repository(w, c, r);
 }
 
 const strokeCache = new Map();

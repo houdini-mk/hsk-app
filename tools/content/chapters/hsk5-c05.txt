@@ -1,0 +1,177 @@
+# HSK 5, Kapitel 5: Unterwegs mit Auto, Zug und Flugzeug
+N 西安{Xī'ān} 北京{Běijīng} 上海{Shànghǎi} 德国{Déguó} 长城{Chángchéng}
+
+# Lektion 1
+S 步行 | 从 我 家 步行 到 学校 只要 十 分钟 。 | Von mir zu Hause bis zur Schule sind es zu Fuß nur zehn Minuten.
+S 沿 | 沿 着{zhe} 这 条 路 一直 走 ， 就 能 看 到 超市 。 | Geh immer diese Straße entlang, dann siehst du den Supermarkt.
+S 朝 | 他 朝 我 走 过来 了{le} 。 | Er kam auf mich zu.
+S 距 | 我 家 距 机场 大约 三十 公里 。 | Meine Wohnung ist etwa dreißig Kilometer vom Flughafen entfernt.
+S 到达 | 飞机 将 在 下午 三 点 到达 北京 。 | Das Flugzeug wird um drei Uhr nachmittags in Peking ankommen.
+
+# Lektion 2
+S 驾驶 | 他 驾驶 汽车 已经 二十 年 了{le} 。 | Er fährt schon seit zwanzig Jahren Auto.
+S 驾照 | 我 去年 拿 到 了{le} 驾照 。 | Ich habe letztes Jahr den Führerschein bekommen.
+S 车辆 | 节假日 的 时候 ， 路 上 的 车辆 特别 多 。 | An Feiertagen sind besonders viele Fahrzeuge auf den Straßen.
+S 车主 | 警察 正在 给 车主 打 电话 。 | Die Polizei ruft gerade den Fahrzeughalter an.
+S 车库 | 晚上 爸爸 把 车 停 在 车库 里 。 | Abends stellt Papa das Auto in der Garage ab.
+
+# Lektion 3
+S 列车 | 去 北京 的 列车 马上 就要 出发 了{le} 。 | Der Zug nach Peking fährt gleich ab.
+S 铁路 | 这 条 铁路 是 去年 开始 使用 的 。 | Diese Bahnstrecke ist seit letztem Jahr in Betrieb.
+S 站台 | 朋友 在 站台 上 等 我 。 | Mein Freund wartet auf dem Bahnsteig auf mich.
+S 车厢 | 我们 的 座位 在 五 号 车厢 。 | Unsere Plätze sind in Wagen fünf.
+S 乘务员 | 乘务员 提醒 乘客 带 好 自己 的 行李 。 | Die Zugbegleiterin erinnert die Fahrgäste daran, ihr Gepäck mitzunehmen.
+
+# Lektion 4
+S 路线 | 出发 以前 ， 我们 先 查 一下 路线 吧 。 | Lass uns vor der Abfahrt erst die Route nachsehen.
+S 返回 | 因为 天气 不 好 ， 飞机 只好 返回 北京 。 | Wegen des schlechten Wetters musste das Flugzeug nach Peking zurückkehren.
+S 前往 | 他 明天 将 前往 上海 参加 会议 。 | Er begibt sich morgen zu einer Konferenz nach Shanghai.
+S 堵 | 前面 的 路 堵 住 了{le} ， 车 都 开 不 了{liǎo} 了{le} 。 | Die Straße vor uns ist verstopft, kein Auto kommt mehr weiter.
+S 挤 | 早上 的 地铁 太 挤 了{le} 。 | Morgens ist die U-Bahn viel zu voll.
+
+G 1 | Richtung und Weg: 朝 und 沿着
+rule: Mit 朝 sagst du, in welche Richtung etwas geht, mit 沿着, woran entlang. Beides steht mit seiner Ortsangabe vor dem Verb. Das 着 nach 沿 kann auch wegfallen.
+pattern: [WER] + 朝 + [RICHTUNG / PERSON] + [VERB]  /  [WER] + 沿(着) + [STRECKE] + [VERB]
+trap: Im Deutschen kommt das Verb oft zuerst („Geh nach vorne“). Im Chinesischen steht erst die Richtung oder Strecke, dann das Verb: 朝前走.
+more: 朝 nennt nur die Richtung, nicht, ob man dort ankommt. Es passt auch zu Gesten und Blicken: 朝我点头 (mir zunicken), 朝窗外看 (aus dem Fenster schauen). Nach 沿着 steht etwas Langes wie eine Straße, ein Fluss oder eine Bahnlinie.
+E [朝] 前 走 。 | Geh nach vorne.
+E 请 [朝] 左边 看 。 | Schauen Sie bitte nach links.
+E 他 [朝] 我 点 了{le} 点 头 。 | Er nickte mir zu.
+E [沿 着{zhe}] 这 条 路 一直 走 ， 就 到 地铁站 了{le} 。 | Geh immer diese Straße entlang, dann bist du an der U-Bahn-Station.
+E 我们 [沿 着{zhe}] 铁路 [朝] 北 走 。 | Wir gehen an der Bahnlinie entlang nach Norden.
+X 朝 | 距 离 把 被
+
+# Lektion 5
+S 行程 | 这 次 旅行 的 行程 安排 得{de} 很 满 。 | Das Programm dieser Reise ist sehr voll.
+S 往返 | 我 买 了{le} 往返 机票 ， 比较 便宜 。 | Ich habe ein Hin- und Rückflugticket gekauft, das ist günstiger.
+S 绕 | 前面 在 修 路 ， 我们 只好 绕{rào} 过去 。 | Vorne wird die Straße repariert, wir müssen außen herum fahren.
+S 靠 | 我 喜欢 坐 靠 窗 的 座位 。 | Ich sitze gern auf einem Platz am Fenster.
+S 行驶 | 列车 正在 高速 行驶 。 | Der Zug fährt gerade mit hoher Geschwindigkeit.
+
+D Reisepläne für Shanghai
+A: 去 上海 的 行程 安排 好 了{le} 吗 ？ | Ist die Reise nach Shanghai schon geplant?
+B: 安排 好 了{le} 。 我们 坐 动车 去 ， 往返 的 票 都 买 好 了{le} 。 | Alles geplant. Wir fahren mit dem Schnellzug, die Karten für hin und zurück sind schon gekauft.
+A: 旅馆 离 车站 远 吗 ？ | Ist das Hotel weit vom Bahnhof?
+B: 不 远 ， 旅馆 距 车站 只有 一 公里 ， 可以 步行 过去 。 | Nein, das Hotel ist nur einen Kilometer vom Bahnhof entfernt, wir können zu Fuß hingehen.
+A: 路线 你 查 过{guo} 吗 ？ | Hast du den Weg nachgesehen?
+B: 查 过{guo} 了{le} 。 出 了{le} 车站 ， 沿 着{zhe} 前面 的 街道 朝 东 走 就 到 了{le} 。 | Ja. Aus dem Bahnhof raus, dann die Straße davor entlang nach Osten, und schon sind wir da.
+A: 星期五 的 车 一定 很 挤 吧 ？ | Der Zug am Freitag ist bestimmt sehr voll, oder?
+B: 没 事 ， 我们 有 座位 ， 还{hái} 是 靠 窗 的 。 | Kein Problem, wir haben Sitzplätze, und sogar am Fenster.
+Q Wie fahren die beiden nach Shanghai? | mit dem Schnellzug | mit dem Flugzeug | mit dem Auto
+Q Wie kommen sie vom Bahnhof zum Hotel? | zu Fuß | mit der U-Bahn | mit dem Taxi
+Q Wo sind ihre Plätze? | am Fenster | an der Tür | Sie haben keine Sitzplätze.
+
+# Lektion 6
+S 超速 | 开车 超速 非常 危险 。 | Zu schnell zu fahren ist sehr gefährlich.
+S 车祸 | 昨天 高速 公路 上 发生 了{le} 一 起 车祸 。 | Gestern ist auf der Autobahn ein Verkehrsunfall passiert.
+S 安全带 | 上 车 以后 请 系{jì} 好 安全带 。 | Bitte schnallen Sie sich nach dem Einsteigen an.
+S 汽油 | 车 快 没有 汽油 了{le} ， 我们 去 加油站 吧 。 | Das Benzin ist fast alle, lass uns zur Tankstelle fahren.
+S 靠近 | 外面 车 很 多 ， 别 让 孩子 靠近 马路 。 | Draußen sind viele Autos, lass das Kind nicht in die Nähe der Straße.
+
+# Lektion 7
+S 行人 | 开车 的 时候 要 注意 行人 。 | Beim Autofahren muss man auf Fußgänger achten.
+S 迷路 | 我 第 一 次 来 这里 的 时候 迷路 了{le} 。 | Als ich zum ersten Mal hier war, habe ich mich verlaufen.
+S 通行 | 这 条 路 正在 修 ， 车辆 暂时 不 能 通行 。 | Diese Straße wird gerade repariert, Fahrzeuge können vorübergehend nicht durch.
+S 立刻 | 看 到 红 灯 ， 他 立刻 停 下 了{le} 车 。 | Als er die rote Ampel sah, hielt er sofort an.
+S 登 | 这个 周末 我们 去 登 长城 吧 。 | Lass uns dieses Wochenende auf die Große Mauer steigen.
+
+G 2 | Sofort, hastig, schließlich: Zeitadverbien
+rule: Wörter wie 立刻 (sofort), 连忙 (eilig), 即将 (gleich, bald), 渐渐 (nach und nach) und 始终 (die ganze Zeit) stehen vor dem Verb. Wer etwas tut, kommt meist noch davor.
+pattern: [WER] + [立刻 / 连忙 / 即将 / 渐渐 / 始终] + [TUT / IST]
+trap: Im Deutschen kann „sofort“ am Satzende stehen („Ruf mich an, sofort“). Im Chinesischen gehört 立刻 vor das Verb, nie ans Ende.
+more: 连忙 und das ähnliche 急忙 beschreiben, wie jemand hastig reagiert. Man nutzt sie beim Erzählen, nicht für Befehle. 即将 klingt förmlich, etwa in Durchsagen. 早已 bedeutet „längst“: 车早已开走了 (der Zug war längst weg). 始终 steht oft vor 没 oder 不: „bis zuletzt nicht“.
+E 我 [立刻] 就 来 。 | Ich komme sofort.
+E 看 到 老人 上 车 ， 他 [连忙] 站 了{le} 起来 。 | Als er sah, dass ein alter Mensch einstieg, stand er schnell auf.
+E 列车 [即将] 到达 北京 ， 请 大家 准备 下 车 。 | Der Zug erreicht in Kürze Peking, bitte machen Sie sich zum Aussteigen bereit.
+E 路 上 的 车辆 [渐渐] 多 了{le} 起来 。 | Auf der Straße wurden es nach und nach mehr Fahrzeuge.
+E 他 找 了{le} 很 长 时间 ， 可是 [始终] 没 找 到 那 家 旅馆 。 | Er suchte lange, fand das Hotel aber einfach nicht.
+X 立刻 | 曾经 始终 早已 毕竟
+
+# Lektion 8
+S 飞行 | 从 北京 到 德国 大约 要 飞行 十 个 小时 。 | Von Peking nach Deutschland fliegt man ungefähr zehn Stunden.
+S 飞行员 | 我 哥哥 的 梦想 是 当 一 名 飞行员 。 | Der Traum meines älteren Bruders ist es, Pilot zu werden.
+S 时差 | 我 刚 从 德国 回来 ， 还{hái} 在 倒{dǎo} 时差 。 | Ich bin gerade aus Deutschland zurück und habe noch Jetlag.
+S 架 | 一 架 飞机 从 我们 头 上 飞 了{le} 过去 。 | Ein Flugzeug flog über unsere Köpfe hinweg.
+S 路人 | 我 迷路 了{le} ， 只好 向 路人 问 路 。 | Ich hatte mich verlaufen und musste Passanten nach dem Weg fragen.
+
+# Lektion 9
+S 旅行社 | 我们 是 在 旅行社 订 的 机票 。 | Wir haben die Flugtickets im Reisebüro gebucht.
+S 住宿 | 这 次 旅行 的 住宿 条件 很 不错 。 | Die Unterkunft auf dieser Reise ist wirklich gut.
+S 一路 | 一路 上 的 风景 美 极 了{le} 。 | Die Landschaft unterwegs war die ganze Strecke über wunderschön.
+S 前来 | 每 年 都 有 很 多 人 前来 参观 。 | Jedes Jahr kommen viele Menschen zur Besichtigung her.
+S 急忙 | 听说 车 要 开 了{le} ， 他 急忙 跑 向 站台 。 | Als er hörte, dass der Zug gleich abfährt, rannte er hastig zum Bahnsteig.
+
+# Lektion 10
+S 线路 | 去 机场 的 地铁 线路 是 哪 一 条 ？ | Welche U-Bahn-Linie fährt zum Flughafen?
+S 停留 | 我们 打算 在 西安 停留 两 天 。 | Wir wollen uns zwei Tage in Xi'an aufhalten.
+S 一路顺风 | 路 上 小心 ， 祝 你 一路顺风 ！ | Pass unterwegs auf dich auf, gute Reise!
+S 悄悄 | 他 悄悄 地{de} 走 了{le} ， 没 告诉 任何 人 。 | Er ging heimlich fort, ohne jemandem etwas zu sagen.
+S 撞 | 他 的 车 撞 到 了{le} 一 棵 树 。 | Sein Auto ist gegen einen Baum gefahren.
+
+D Warum so spät?
+A: 你 怎么 现在 才 到 ？ | Warum kommst du erst jetzt?
+B: 别 提 了{le} ， 前面 发生 了{le} 车祸 ， 路 都 堵 住 了{le} 。 | Frag nicht, vor uns gab es einen Unfall, und die Straße war völlig dicht.
+A: 车祸 严重 吗 ？ | War der Unfall schlimm?
+B: 不 太 严重 。 一 辆 车 超速 ， 撞 到 了{le} 另 一 辆 车 。 | Nicht sehr. Ein Auto war zu schnell und ist in ein anderes gefahren.
+A: 有 人 受伤 吗 ？ | Wurde jemand verletzt?
+B: 没有 ， 两 个 司机 都 系{jì} 着{zhe} 安全带 。 | Nein, beide Fahrer waren angeschnallt.
+A: 那 就 好 。 警察 去 了{le} 吗 ？ | Dann ist es ja gut. War die Polizei da?
+B: 去 了{le} ， 路人 一 打 电话 ， 他们 立刻 就 到 了{le} 。 | Ja, kaum hatte ein Passant angerufen, waren sie sofort da.
+Q Warum kommt B zu spät? | Wegen eines Unfalls war die Straße verstopft. | B hat sich verlaufen. | Bs Auto hatte kein Benzin mehr.
+Q Was war die Ursache des Unfalls? | Ein Auto fuhr zu schnell. | Ein Fußgänger lief auf die Straße. | Die Straße war zu schmal.
+Q Wurde jemand verletzt? | Nein, beide Fahrer waren angeschnallt. | Ja, ein Fahrer. | Ja, ein Passant.
+
+# Lektion 11
+S 连忙 | 听 到 有 人 敲 门 ， 她 连忙 去 开 门 。 | Als sie es klopfen hörte, ging sie schnell die Tür öffnen.
+S 躲 | 下雨 了{le} ， 我们 进 商店 躲 一下 雨 吧 。 | Es regnet, lass uns im Laden Schutz vor dem Regen suchen.
+S 滑 | 下 雪 以后 路 很 滑 ， 走路 要 小心 。 | Nach dem Schneefall sind die Wege sehr glatt, pass beim Gehen auf.
+S 缓慢 | 因为 堵车 ， 车辆 行驶 得{de} 很 缓慢 。 | Wegen des Staus kommen die Fahrzeuge nur sehr langsam voran.
+S 迅速 | 接 到 电话 以后 ， 交警 迅速 赶 来 了{le} 。 | Nach dem Anruf war die Verkehrspolizei rasch zur Stelle.
+
+G 3 | Passiv mit 给: 车让人给撞了
+rule: Nenne zuerst, wem etwas passiert, dann 被, 叫 oder 让, dann den Täter. Direkt vor das Verb kannst du noch 给 setzen. Nach dem Verb steht das Ergebnis oder mindestens 了.
+pattern: [WEM ES PASSIERT] + 被 / 叫 / 让 + [TÄTER] + 给 + [VERB] + [ERGEBNIS / 了]
+trap: 给 heißt hier nicht „geben“ und 让 nicht „lassen“. 车让人给撞了 bedeutet: Das Auto wurde von jemandem angefahren.
+more: 叫 und 让 mit 给 klingen locker und sind typisch fürs Sprechen, beim Schreiben nimmt man eher 被. Nach 叫 und 让 muss ein Täter stehen, notfalls einfach 人 (jemand). Nach 被 darf er fehlen. Oft geht es um etwas Ärgerliches. 给 kann man auch weglassen, der Sinn bleibt gleich.
+E 我 的 车 [让] 人 [给] 撞 了{le} 。 | Mein Auto wurde von jemandem angefahren.
+E 我 的 自行车 [叫] 弟弟 [给] 弄 坏 了{le} 。 | Mein Fahrrad wurde von meinem kleinen Bruder kaputt gemacht.
+E 车 票 [让] 我 [给] 忘 在 家 里 了{le} 。 | Die Fahrkarte habe ich doch glatt zu Hause vergessen.
+E 路口 [叫] 一 辆 大 车 [给] 堵 住 了{le} 。 | Die Kreuzung wurde von einem großen Wagen blockiert.
+E 门口 的 小 树 [被] 一 辆 超速 的 车 [给] 撞 倒{dǎo} 了{le} 。 | Der kleine Baum vor der Tür wurde von einem zu schnellen Auto umgefahren.
+X 让 | 对 从 向 为
+
+# Lektion 12
+S 窄 | 这 条 路 太 窄 了{le} ， 两 辆 车 过 不 去 。 | Diese Straße ist zu schmal, zwei Autos kommen nicht aneinander vorbei.
+S 宽 | 新 修 的 马路 又 宽 又 平 。 | Die neu gebaute Straße ist breit und eben.
+S 弯 | 山 里 的 路 弯 很 多 ， 要 开 慢 一点儿 。 | Die Straßen in den Bergen haben viele Kurven, man muss langsamer fahren.
+S 斜 | 你 的 车 停 斜 了{le} 。 | Du hast dein Auto schief geparkt.
+S 事故 | 下雨 天 路 很 滑 ， 容易 发生 事故 。 | An Regentagen sind die Straßen glatt, da passieren leicht Unfälle.
+
+# Lektion 13
+S 长途 | 开 长途 很 累 ， 中间 应该 休息 一下 。 | Lange Strecken zu fahren ist anstrengend, zwischendurch sollte man eine Pause machen.
+S 地下 | 商场 的 地下 有 一 个 很 大 的 停车场 。 | Unter dem Einkaufszentrum liegt ein großer Parkplatz.
+S 直 | 这 条 公路 又 宽 又 直 。 | Diese Landstraße ist breit und gerade.
+S 顺 | 顺 着{zhe} 这 条 街道 往 前 走 ， 就 是 车站 。 | Geh diese Straße entlang weiter, dann kommst du zum Bahnhof.
+S 接近 | 我们 的 车 已经 接近 市区 了{le} 。 | Unser Wagen nähert sich schon dem Stadtgebiet.
+
+# Lektion 14
+S 挡 | 一 辆 大 车 挡 住 了{le} 出口 。 | Ein großer Wagen versperrt die Ausfahrt.
+S 碰 | 他 停车 的 时候 碰 了{le} 一下 后面 的 车 。 | Beim Einparken ist er leicht an das Auto hinter ihm gestoßen.
+S 毛病 | 这 辆 旧 车 又 出 毛病 了{le} 。 | Dieses alte Auto spinnt schon wieder.
+S 等候 | 乘客 们 正在 大厅 里 等候 登机 。 | Die Fluggäste warten in der Halle auf das Boarding.
+S 整整 | 因为 下 大 雪 ， 我们 在 机场 整整 等 了{le} 一 天 。 | Wegen des starken Schneefalls haben wir einen ganzen Tag am Flughafen gewartet.
+
+D Ein kleiner Unfall
+A: 喂{wéi} ， 你 怎么 还{hái} 没 到 ？ | Hallo, warum bist du noch nicht da?
+B: 我 在 路 上 出 了{le} 个 小 事故 。 | Ich hatte unterwegs einen kleinen Unfall.
+A: 啊 ？ 你 没 事 吧 ？ | Was? Ist dir etwas passiert?
+B: 人 没 事 ， 可是 车 让 一 辆 大 车 给 碰 了{le} 。 | Mir geht es gut, aber ein großer Wagen hat mein Auto gestreift.
+A: 怎么 会 这样 ？ | Wie konnte das passieren?
+B: 那 条 路 又 窄 又 滑 ， 那 辆 车 开 过来 的 时候 ， 我 没 地方 躲 。 | Die Straße ist schmal und glatt. Als der Wagen auf mich zukam, konnte ich nirgends ausweichen.
+A: 车 还{hái} 能 开 吗 ？ | Fährt das Auto noch?
+B: 能 开 ， 没有 什么 大 毛病 。 | Ja, es hat keinen größeren Schaden.
+B: 不好意思 ， 让 你 整整 等 了{le} 一 个 小时 。 | Entschuldige, dass du eine ganze Stunde warten musstest.
+A: 没 关系 ， 慢慢 开 ， 别 着急 。 | Macht nichts, fahr langsam und lass dir Zeit.
+Q Was ist B passiert? | Ein großer Wagen hat Bs Auto gestreift. | B ist gegen einen Baum gefahren. | B hat sich verlaufen.
+Q Wie war die Straße? | schmal und glatt | breit und gerade | wegen Bauarbeiten gesperrt
+Q Wie lange hat A schon gewartet? | eine ganze Stunde | zehn Minuten | einen halben Tag

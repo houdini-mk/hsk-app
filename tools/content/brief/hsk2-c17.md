@@ -1,0 +1,13 @@
+# HSK 2, chapter 17: Neujahr feiern und essen
+Can-do: Du kannst erzählen, wie man das chinesische Neujahr feiert, was man isst, und gute Wünsche aussprechen.
+Write the file tools/content/chapters/hsk2-c17.txt
+
+## Lessons in order (a sentence may only use words taught up to its lesson)
+words lesson 1: 过年 (guònián, Neujahr feiern)  快乐 (kuàilè, glücklich, fröhlich)  鱼 (yú, Fisch)  送 (sòng, schenken; bringen)
+   -> one 'S <key> | sentence | German' line for each of these words
+words lesson 2: 回去 (huíqù, zurückgehen)  过#347 (guò, überqueren; (Zeit) verbringen)  希望 (xīwàng, hoffen; Hoffnung)
+   -> one 'S <key> | sentence | German' line for each of these words
+dialog 1: uses words taught up to here
+
+## Words known from earlier chapters (491)
+爱 八 爸爸 吧 白天 百 半 包子 杯子 本 边 病 不 不客气 不要 菜 茶 唱 超市 车 吃 出租车 穿 打电话 大 大家 大学 大学生 到 的 第 弟弟 点 店 电话 电脑 电视 电影 电影院 东西 都 读 读书 对 对不起 多 多少 儿子 二 饭 饭店 房间 非常 飞机 分 分钟 高兴 歌 哥哥 个 给 公司 工作 狗 贵 国 还 孩子 汉语 汉字 好 好吃 好看 好听 好玩儿 号 喝 和 很 后 回 会 火车 鸡蛋 几 家 家人 见 件 饺子 叫 姐姐 今年 今天 九 觉得 开 开车 看 看病 看见 可以 课 口 块 来 老师 了 冷 里 两 零 六 妈妈 吗 买 卖 忙 猫 没关系 没事 没有 妹妹 们 米饭 面包 面条儿 明年 明天 名字 哪 哪个 哪里 哪儿 哪些 那 那边 那个 那里 那儿 那些 男 男朋友 呢 能 你 你好 你们 年 您 牛奶 女 女儿 女朋友 女士 朋友 便宜 漂亮 苹果 七 起床 千 前 钱 请 请问 去 去年 热 人 认识 日 三 商店 上 上班 上课 上午 上学 少 谁 什么 生病 十 时候 时间 事 是 手机 书 书店 水 水果 睡 睡觉 说 说话 四 岁 他 它 她 他们 它们 她们 太 天 天气 听 听见 同学 外 外边 玩 晚 晚饭 晚上 喂 问 问题 我 我们 五 午饭 喜欢 下 下雨 下班 下课 下午 先生 现在 想 小 小朋友 小时 小学 小学生 些 写 谢谢 新 星期 星期日 星期天 休息 学 学生 学习 学校 雪 要 也 一 衣服 医生 医院 一半 一下 椅子 一点儿 一些 有 有的 有点儿 有些 雨 元 月 再 在 再见 早 早饭 早上 怎么 怎么样 找 这 这边 这个 这里 这儿 这些 真 正在 只 知道 中国 中文 中午 中学 中学生 住 桌子 字 昨天 坐 做 做饭 啊 爱好 白色 班 帮 帮忙 包 本子 比 笔 别 不错 不好意思 长 车站 出 出国 出来 出门 出去 床 词 次 从 从小 错 打 打车 打开 但 但是 得 地 等 地铁 懂 动 饭馆 飞 高 高中 告诉 个子 跟 公交车 过 过来 过去 还是 黑色 红茶 红色 后面 花 画 坏 回来 机场 机票 记得 间 教 教室 介绍 进 近 进来 进去 经常 酒店 就 咖啡 开始 开学 考 考试 可能 裤子 快 快要 篮球 累 离 里面 楼 路 路上 旅游 绿茶 绿色 慢 没意思 每 门 门口 门票 面 名 拿 那么 那样 奶茶 奶奶 男孩儿 鸟 女孩儿 旁边 跑 跑步 票 妻子 起来 前面 晴 球 让 肉 商场 上来 上面 上去 上网 身体 生日 时 事情 手 手表 书包 舒服 虽然 所以 疼 踢 题 条 跳舞 头 外国 外面 完 万 往 网上 忘 位 为什么 洗 洗手间 下来 下面 下去 小孩儿 小时候 笑 姓 姓名 颜色 眼睛 药 药店 爷爷 一会儿 已经 一起 意思 阴 因为 游 游泳 有意思 有时 右 右边 远 运动 站 丈夫 这么 这样 着 正 周 准备 自己 走 走路 足球 最 左 左边

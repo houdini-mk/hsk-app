@@ -1,0 +1,69 @@
+# HSK 3, Kapitel 10: Freizeit und Ausflüge
+N 成都{Chéngdū}
+
+# Lektion 1
+S 公园 | 我们 去 公园 走 走 吧 。 | Lass uns ein bisschen im Park spazieren gehen.
+S 动物 | 你 最 喜欢 什么 动物 ？ | Welches Tier magst du am liebsten?
+S 照片 | 这 张 照片 很 好看 。 | Dieses Foto ist sehr schön.
+S 休假 | 爸爸 这 个 星期 休假 。 | Papa hat diese Woche Urlaub.
+S 游客 | 周末 公园 里 游客 很 多 。 | Am Wochenende sind viele Touristen im Park.
+
+# Lektion 2
+S 动物园 | 周末 我 带 孩子 去 动物园 。 | Am Wochenende gehe ich mit dem Kind in den Zoo.
+S 拍照 | 这里 可以 拍照 吗 ？ | Darf man hier fotografieren?
+S 爬 | 我们 明天 去 爬 山 吧 。 | Lass uns morgen auf einen Berg steigen.
+S 山 | 那里 的 山 很 漂亮 。 | Die Berge dort sind sehr schön.
+
+G 1 | Fragewörter, die nicht fragen
+rule: Ein Fragewort vor 都 heißt „alles, jeder, überall“. Verneint, mit 都 oder 也, heißt es „nichts, niemand, nirgends“. Steht dasselbe Fragewort zweimal, heißt es „wer … der“ oder „wohin … dahin“. Es kann auch „irgendwas“ bedeuten.
+pattern: [FRAGEWORT] + 都 / 也 + [TUN]  oder  [FRAGEWORT] + [TUN 1] + [GLEICHES FRAGEWORT] + [TUN 2]
+trap: Hier fragt das Fragewort nicht. Übersetze 什么 also nicht mit „was?“, sondern mit „alles“, „nichts“ oder „irgendwas“.
+more: 谁都喜欢他 heißt „Jeder mag ihn“. Mit 都 oder 也 steht das Fragewort immer vor dem Tun-Wort. Verneinte Sätze nehmen gern 也: 我什么也不知道. Auch 什么时候都可以 („jederzeit“) ist so gebaut. Beim doppelten Fragewort meinen beide dieselbe Person, Sache oder denselben Ort.
+E 我 [什么] 都 吃 。 | Ich esse alles.
+E 周末 我 [哪儿] 也 不 想 去 。 | Am Wochenende möchte ich nirgendwohin gehen.
+E 我 想 吃 点儿 [什么] 。 | Ich möchte irgendetwas essen.
+E [谁] 有 时间 [谁] 去 。 | Wer Zeit hat, der geht.
+E 你 想 去 [哪儿] ， 我们 就 去 [哪儿] 。 | Wir gehen, wohin du willst.
+X 什么 | 很 个 太 比
+
+# Lektion 3
+S 除了 | 除了 他 ， 我们 都 去 过{guo} 中国 。 | Außer ihm waren wir alle schon in China.
+S 大熊猫 | 我 最 想 看 大熊猫 。 | Am liebsten möchte ich die Großen Pandas sehen.
+S 相机 | 我 忘 了{le} 带 相机 。 | Ich habe vergessen, die Kamera mitzunehmen.
+S 海 | 我们 家 离 海 很 近 。 | Wir wohnen ganz nah am Meer.
+
+# Lektion 4
+S 宾馆 | 这 家 宾馆 又 便宜 又 干净 。 | Dieses Hotel ist günstig und sauber.
+S 以外 | 除了 周末 以外 ， 我 每 天 都 上班 。 | Außer am Wochenende arbeite ich jeden Tag.
+S 游戏 | 孩子 们 在 外边 玩 游戏 。 | Die Kinder spielen draußen ein Spiel.
+S 假期 | 假期 你 想 去 哪儿 ？ | Wohin möchtest du in den Ferien fahren?
+
+G 2 | Außer und neben: 除了 … 以外
+rule: Nenne zuerst 除了 A (以外). Folgt dann 都, ist A die Ausnahme: „alle außer A“. Folgt 还 oder 也, kommt etwas zu A dazu: „neben A auch“.
+pattern: 除了 + [A] + (以外) ， [WER] + 都 / 还 / 也 + [TUT / IST]
+trap: Das deutsche „außer“ reicht nicht zum Verstehen. Erst das Wort im zweiten Satzteil entscheidet: Mit 都 zählt A nicht mit, mit 还 oder 也 zählt A dazu.
+more: 以外 darf wegfallen. Es wirkt wie eine schließende Klammer um den Teil mit A. In der Klammer kann eine Person, eine Sache oder eine ganze Handlung stehen, zum Beispiel 爬山. 还 und 也 stehen nach der Person: 我还喜欢, nicht 还我喜欢.
+E [除了] 他 ， 大家 [都] 来 了{le} 。 | Außer ihm sind alle gekommen.
+E [除了] 周末 [以外] ， 我 [都] 很 忙 。 | Außer am Wochenende bin ich immer beschäftigt.
+E [除了] 大熊猫 [以外] ， 我 [还{hái}] 喜欢 猫 。 | Außer Pandas mag ich auch Katzen.
+E [除了] 爬 山 [以外] ， 他 [也] 喜欢 游泳 。 | Er geht nicht nur gern wandern, sondern schwimmt auch gern.
+E [除了] 看 动物 ， 我们 [还{hái}] 可以 在 动物园 拍照 。 | Wir können im Zoo nicht nur Tiere anschauen, sondern auch fotografieren.
+X 除了 | 比 对 从 离
+
+# Lektion 5
+S 照相 | 很 多 游客 在 这里 照相 。 | Viele Touristen machen hier Fotos.
+S 到处 | 公园 里 到处 都 是 人 。 | Im Park sind überall Menschen.
+S 外地 | 我 哥哥 在 外地 工作 。 | Mein älterer Bruder arbeitet in einer anderen Stadt.
+S 站#966 | 别 站 在 门口 ， 进来 坐 吧 。 | Bleib nicht an der Tür stehen, komm rein und setz dich.
+
+D Pläne für die Ferien
+A: 假期 你 想 去 哪儿 玩 ？ | Wohin möchtest du in den Ferien fahren?
+B: 哪儿 都 可以 。 你 呢 ？ | Mir ist jeder Ort recht. Und du?
+A: 我 想 去 成都 看 大熊猫 。 | Ich möchte nach Chengdu, um Pandas zu sehen.
+B: 太 好 了{le} ！ 除了 看 大熊猫 以外 ， 我们 还{hái} 可以 去 爬 山 。 | Super! Außer Pandas anzuschauen, können wir auch noch wandern gehen.
+A: 好 啊{a} 。 你 有 相机 吗 ？ | Gern. Hast du eine Kamera?
+B: 有 ， 我 可以 给 你 和 大熊猫 拍照 。 | Ja, ich kann Fotos von dir und den Pandas machen.
+A: 假期 游客 很 多 ， 我们 要 早 一点儿 找 宾馆 。 | In den Ferien sind viele Touristen unterwegs, wir sollten uns früh ein Hotel suchen.
+B: 好 ， 我 晚上 就 上网 查 一下 。 | Gut, ich schaue gleich heute Abend im Internet nach.
+Q Warum möchte A nach Chengdu? | um Große Pandas zu sehen | um ans Meer zu fahren | um den Bruder zu besuchen
+Q Was will B am Abend tun? | im Internet nach einem Hotel schauen | eine Kamera kaufen | wandern gehen

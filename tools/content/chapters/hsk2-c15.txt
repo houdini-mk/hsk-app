@@ -1,0 +1,64 @@
+# HSK 2, Kapitel 15: Erzählen, was passiert ist
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 时 | 上课 时 别 看 手机 。 | Schau während des Unterrichts nicht aufs Handy.
+S 鸟 | 外面 有 很 多 鸟 。 | Draußen sind viele Vögel.
+S 出 | 出 了{le} 车站 往 左 走 。 | Wenn du aus dem Bahnhof kommst, geh nach links.
+S 过去#350 | 请 让 一下 ， 我 要 过去 。 | Lass mich bitte durch, ich möchte vorbei.
+
+G 1 | Her oder hin: Verb + 来 / 去
+rule: Hänge 来 oder 去 an ein Bewegungsverb. 来 heißt „zum Sprecher hin“ (her), 去 heißt „vom Sprecher weg“ (hin). Wer 进来 sagt, ist drinnen. Wer 进去 sagt, ist draußen.
+pattern: [VERB] + 来 / 去
+trap: Nennst du einen Ort, steht er vor 来 oder 去, nicht dahinter: Sag 回家去, nicht 回去家.
+more: Im Deutschen machen „her“ und „hin“ etwas Ähnliches: herein und hinein, herunter und hinunter. Auch Dinge können so bewegt werden: 拿来 heißt „herbringen“, 拿去 „hinbringen“. Entscheidend ist immer, wo der Sprecher gerade ist oder wohin er in Gedanken schaut.
+E 请 进 [来] 。 | Bitte komm herein.
+E 你 快 下 [来] 吧 ！ | Komm schnell herunter!
+E 我们 上 [去] 吧 。 | Gehen wir hinauf.
+E 妈妈 回 家 [去] 了{le} 。 | Mama ist nach Hause gegangen.
+E 他 拿 [来] 了{le} 一些 水果 。 | Er hat etwas Obst mitgebracht.
+X 来 | 很 在 都 个
+
+G 2 | Hinauf, hinein, zurück: Verb + Richtung
+rule: Setze 上, 下, 进, 出, 过 oder 回 direkt hinter ein Verb, um die Richtung der Bewegung zu zeigen: 走进 (hineingehen), 跑回 (zurückrennen), 拿出 (herausnehmen).
+pattern: [VERB] + 上 / 下 / 进 / 出 / 过 / 回 + ([ORT / DING])
+trap: Das Richtungswort klebt direkt am Verb und wandert nicht ans Satzende wie bei „Er ging ins Zimmer hinein“. Sag 走进教室, nicht 走教室进.
+more: 上 heißt hinauf, 下 hinunter, 进 hinein, 出 hinaus, 回 zurück und 过 vorbei oder hinüber: 飞过 bedeutet „vorbeifliegen“ oder „über etwas fliegen“. 坐下 heißt „sich hinsetzen“. Der Ort oder Gegenstand kommt gleich nach dem Richtungswort.
+E 请 坐 [下] 。 | Bitte setz dich.
+E 他 走 [进] 了{le} 教室 。 | Er ist ins Klassenzimmer gegangen.
+E 孩子 跑 [回] 了{le} 家 。 | Das Kind ist nach Hause zurückgerannt.
+E 她 从 书包 里 拿 [出] 一 本 书 。 | Sie holt ein Buch aus der Schultasche.
+E 一 只{zhī} 鸟 飞 [过] 了{le} 我们 的 学校 。 | Ein Vogel ist über unsere Schule geflogen.
+X 下 | 很 都 个 吗
+
+# Lektion 2
+S 下来 | 爸爸 在 楼 上 ， 一会儿 就 下来 。 | Papa ist oben und kommt gleich herunter.
+S 出来 | 请 你 出来 一下 。 | Komm bitte kurz heraus.
+S 进去 | 电影 开始 了{le} ， 我们 进去 吧 。 | Der Film fängt an, gehen wir hinein.
+S 上去 | 你 上去 吧 ， 我 在 这儿 等 你 。 | Geh ruhig hinauf, ich warte hier auf dich.
+
+G 3 | Richtung doppelt: 走出来, 跑上去
+rule: Du kannst zwei Richtungen verbinden: erst 上, 下, 进, 出, 过 oder 回, dann 来 (her) oder 去 (hin). Beides steht hinter dem Verb: 走出来 (herauskommen), 跑上去 (hinaufrennen). 起来 bedeutet „auf, hoch“.
+pattern: [VERB] + 上 / 下 / 进 / 出 / 过 / 回 + 来 / 去
+trap: Nennst du den Ort, rutscht er vor 来 oder 去: Sag 走进教室来, nicht 走进来教室.
+more: 站起来 bedeutet „aufstehen“, zum Beispiel von einem Stuhl. Morgens aus dem Bett aufstehen heißt dagegen 起床. Zu 起 passt nur 来, 起去 sagt man hier nicht. Ob 来 oder 去 richtig ist, hängt vom Sprecher ab: Steht er oben, kommt jemand zu ihm 上来. Steht er unten, geht jemand 上去.
+E 他 站 [起来] 了{le} 。 | Er ist aufgestanden.
+E 小 猫 跑 [上去] 了{le} 。 | Das Kätzchen ist hinaufgerannt.
+E 她 从 教室 里 走 [出来] 了{le} 。 | Sie ist aus dem Klassenzimmer herausgekommen.
+E 他 从 楼 上 跑 [下来] 了{le} 。 | Er ist von oben heruntergerannt.
+E 老师 走 进 教室 [来] 了{le} 。 | Der Lehrer ist ins Klassenzimmer hereingekommen.
+X 起来 | 很 吗 都 个
+
+D Ein Vogel in der Wohnung
+A: 昨天 有 一 只{zhī} 鸟 飞 进来 了{le} ！ | Gestern ist ein Vogel hereingeflogen!
+B: 真 的 吗 ？ 那 时 你 在 做 什么 ？ | Wirklich? Was hast du da gerade gemacht?
+A: 我 正在 做饭 。 | Ich war gerade beim Kochen.
+B: 你 的 猫 呢 ？ | Und deine Katze?
+A: 猫 看见 了{le} 鸟 ， 就 跑 过去 了{le} 。 | Die Katze hat den Vogel gesehen und ist hingerannt.
+B: 鸟 呢 ？ | Und der Vogel?
+A: 鸟 飞 上去 了{le} ， 猫 在 下面 看 着{zhe} 。 | Der Vogel ist hochgeflogen, und die Katze hat von unten zugeschaut.
+B: 它 出去 了{le} 吗 ？ | Ist er wieder hinausgeflogen?
+A: 我 开 了{le} 门 ， 它 就 飞 出去 了{le} 。 | Ich habe die Tür aufgemacht, und schon ist er hinausgeflogen.
+Q Wer ist hereingekommen? | ein Vogel | eine Katze | ein Hund
+Q Was hat Anna gerade gemacht, als es passierte? | Sie hat gekocht. | Sie hat gelesen. | Sie hat geschlafen.
+Q Wie ist der Vogel wieder hinausgekommen? | Er ist hinausgeflogen, nachdem Anna die Tür geöffnet hatte. | Die Katze hat ihn hinausgetragen. | Er ist noch in der Wohnung.

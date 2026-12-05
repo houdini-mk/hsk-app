@@ -1,0 +1,65 @@
+# HSK 1, Kapitel 10: Schulalltag und nach dem Unterricht
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Wörter 1
+S 上课 | 我们 上午 八 点 上课 。 | Wir haben vormittags um acht Uhr Unterricht.
+S 大学 | 我 哥哥 在 大学 学习 中文 。 | Mein älterer Bruder studiert an der Uni Chinesisch.
+S 可以 | 我 可以 看 一下 吗 ？ | Darf ich mal schauen?
+S 正在 | 老师 正在 上课 。 | Die Lehrerin hält gerade Unterricht.
+S 有的 | 有的 人 喝 茶 ， 有的 人 不 喝 。 | Manche Leute trinken Tee, manche nicht.
+
+# Wörter 2
+S 下课 | 你们 几 点 下课 ？ | Um wie viel Uhr ist euer Unterricht aus?
+S 大学生 | 我 姐姐 是 大学生 。 | Meine ältere Schwester ist Studentin.
+S 说话 | 他 正在 和 老师 说话 。 | Er redet gerade mit dem Lehrer.
+S 中学 | 我 妈妈 是 中学 老师 。 | Meine Mutter ist Lehrerin an einer Mittelschule.
+
+G 1 | Gerade dabei: 在, 正在 und 呢
+rule: Für „gerade dabei sein“ setzt du 在 oder 正在 vor das Tunwort. Am Satzende darf zusätzlich 呢 stehen. Manchmal zeigt auch 呢 allein, dass etwas gerade läuft.
+pattern: [WER] + 在 / 正在 + [TUT] + (呢)
+trap: Im Deutschen kann „gerade“ an verschiedenen Stellen stehen. Im Chinesischen gehört 在 oder 正在 direkt vor die Handlung. Das Tunwort selbst ändert sich nicht.
+more: 在 kennst du schon als „in, an“: Folgt ein Ort, ist das gemeint; folgt ein Tunwort, heißt es „gerade“. 正在 betont den Moment etwas stärker. Zum Verneinen sagst du 没有 vor 在: 他没有在上课 – Er hat gerade keinen Unterricht.
+E 他 [在] 说话 。 | Er redet gerade.
+E 你 做 什么 [呢] ？ | Was machst du gerade?
+E 妈妈 [在] 做 饭 呢 。 | Mama kocht gerade.
+E 我们 [正在] 上课 。 | Wir haben gerade Unterricht.
+E 她 [正在] 和 同学 说话 呢 。 | Sie redet gerade mit einem Mitschüler.
+X 在 | 很 个 吗 太
+
+# Wörter 3
+S 小学 | 我 妹妹 在 小学 学习 汉字 。 | Meine kleine Schwester lernt in der Grundschule Schriftzeichen.
+S 上学 | 他 今天 没有 去 上学 。 | Er ist heute nicht zur Schule gegangen.
+S 她们 | 她们 正在 说话 。 | Die Frauen unterhalten sich gerade.
+S 中学生 | 她们 都 是 中学生 。 | Sie sind alle Mittelschülerinnen.
+
+G 2 | „Darf ich?“: 可以
+rule: Mit 可以 fragst du um Erlaubnis oder gibst sie. 可以 steht vor dem Tunwort. Auf die Frage antwortest du kurz mit 可以 (ja) oder 不可以 (nein).
+pattern: [WER] + 可以 + [TUT] + 吗？
+trap: Auf eine Frage mit 可以 antwortet man nicht mit 是. Wiederhole einfach 可以 oder sag 不可以.
+more: Du kannst die Frage auch hinten anhängen: 我看一下，可以吗？ – Ich schau mal kurz, geht das? Ein bloßes 不可以 klingt recht streng. Freundlicher ist es, erst 对不起 zu sagen.
+E [可以] 吗 ？ | Darf ich?
+E 我 [可以] 问 一下 吗 ？ | Darf ich kurz etwas fragen?
+E 你 [可以] 看 我 的 书 。 | Du darfst meine Bücher lesen.
+E 上课 不 [可以] 说话 。 | Im Unterricht darf man nicht reden.
+E 妈妈 ， 我 [可以] 看 电视 吗 ？ | Mama, darf ich fernsehen?
+X 可以 | 很 个 的 吗
+
+# Wörter 4
+S 小学生 | 这些 小学生 很 高兴 。 | Diese Grundschüler sind sehr fröhlich.
+S 读书 | 他 很 喜欢 读书 。 | Er liest sehr gern.
+S 有些 | 有些 书 很 好看 。 | Einige Bücher sind richtig lesenswert.
+S 孩子 | 他们 有 两 个 孩子 。 | Sie haben zwei Kinder.
+
+D Nach dem Unterricht
+A: 安娜 ， 你们 下课 了 吗 ？ | Anna, ist euer Unterricht schon aus?
+B: 下课 了 。 你 呢 ？ | Ja, ist aus. Und bei dir?
+A: 我 下午 还 有 课 。 | Ich habe am Nachmittag noch Unterricht.
+B: 王明 ， 你 弟弟 呢 ？ 他 也 是 大学生 吗 ？ | Und dein jüngerer Bruder, Wang Ming? Studiert er auch?
+A: 不 是 ， 他 是 中学生 。 | Nein, er geht auf die Mittelschule.
+B: 他 现在 在 做 什么 ？ | Was macht er jetzt gerade?
+A: 他 正在 上课 呢 。 | Er hat gerade Unterricht.
+B: 我 可以 看 一下 你 的 书 吗 ？ | Darf ich mal in dein Buch schauen?
+A: 可以 ， 这 本 书 很 好看 。 | Klar, das Buch ist sehr gut.
+Q Was ist Wang Mings jüngerer Bruder? | Mittelschüler | Student | Grundschüler
+Q Was möchte Anna sich ansehen? | Wang Mings Buch | Wang Mings Handy | ein Foto seines Bruders
+Q Wann hat Wang Ming noch Unterricht? | am Nachmittag | am Abend | erst morgen früh

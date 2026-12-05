@@ -1,0 +1,71 @@
+# HSK 3, Kapitel 9: Beim Arzt und gesund bleiben
+N 北京{Běijīng}
+
+# Lektion 1
+S 感冒 | 我 感冒 了{le} 。 | Ich bin erkältet.
+S 发烧 | 孩子 发烧 了{le} ， 我们 去 医院 吧 。 | Das Kind hat Fieber, lass uns ins Krankenhaus fahren.
+S 健康 | 我 爷爷 身体 很 健康 。 | Mein Opa ist sehr gesund.
+S 检查 | 医生 给 我 检查 了{le} 身体 。 | Der Arzt hat mich untersucht.
+S 最好 | 你 最好 去 看 医生 。 | Du gehst am besten zum Arzt.
+
+# Lektion 2
+S 病人 | 今天 医院 里 病人 很 多 。 | Heute sind viele Patienten im Krankenhaus.
+S 脚 | 我 的 脚 很 疼 。 | Mein Fuß tut sehr weh.
+S 必须 | 你 必须 休息 几 天 。 | Du musst dich ein paar Tage ausruhen.
+S 注意 | 天气 冷 了{le} ， 注意 身体 。 | Es ist kalt geworden, pass auf deine Gesundheit auf.
+S 担心 | 别 担心 ， 不 是 什么 大 问题 。 | Mach dir keine Sorgen, es ist nichts Ernstes.
+
+G 1 | Sehr stark: 得很, 极了, 坏了
+rule: Für „total“ oder „äußerst“ hängst du etwas hinter das Eigenschaftswort: 得很 (wirklich sehr), 极了 (äußerst) oder 坏了 (bis zum Gehtnichtmehr).
+pattern: [EIGENSCHAFT] + 得很 / 极了 / 坏了
+trap: Setze dann nicht zusätzlich 很 oder 太 davor. Es heißt 高兴极了, nicht 很高兴极了.
+more: 极了 passt zu Gutem und Schlechtem: 好极了, 冷极了. 坏了 steht oft bei unangenehmen Zuständen wie 累坏了, 饿坏了 und 渴坏了, aber auch 高兴坏了 („ganz aus dem Häuschen“). Hier heißt 坏 also nicht „kaputt“ oder „böse“. 得很 hörst du oft im Gespräch: 好得很, 忙得很.
+E 我 饿 [坏] 了{le} 。 | Ich sterbe vor Hunger.
+E 今天 热 [极] 了{le} 。 | Heute ist es unglaublich heiß.
+E 我 爷爷 身体 好 得{de} [很] 。 | Mein Opa ist kerngesund.
+E 知道 你 没事 ， 我们 高兴 [极] 了{le} 。 | Wir sind überglücklich, dass dir nichts passiert ist.
+E 他 工作 了{le} 一 天 ， 累 [坏] 了{le} 。 | Er hat den ganzen Tag gearbeitet und ist völlig erschöpft.
+X 极 | 吗 太 都 呢
+
+# Lektion 3
+S 腿 | 走 了{le} 一 天 路 ， 我 的 腿 很 疼 。 | Nach einem ganzen Tag zu Fuß tun mir die Beine weh.
+S 请假 | 我 生病 了{le} ， 今天 想 请假 。 | Ich bin krank und möchte mich für heute abmelden.
+S 住院 | 爷爷 住院 了{le} 。 | Opa ist ins Krankenhaus gekommen.
+S 极 | 今天 的 天气 好 极 了{le} 。 | Das Wetter ist heute herrlich.
+S 放心 | 你 放心 吧 ， 我 没事 。 | Sei ganz beruhigt, mir geht es gut.
+
+# Lektion 4
+S 感到 | 这 几 天 我 总是 感到 很 累 。 | In den letzten Tagen fühle ich mich ständig sehr müde.
+S 锻炼 | 我 每 天 早上 锻炼 身体 。 | Ich treibe jeden Morgen Sport.
+S 心里 | 我 心里 很 不 舒服 。 | Mir ist gar nicht wohl zumute.
+S 久 | 你 等 了{le} 很 久 了{le} 吗 ？ | Wartest du schon lange?
+
+G 2 | Wie lange ist es her? 出院三天了
+rule: Willst du sagen, wie lange etwas her ist: erst das Tun-Wort, dann die Dauer, am Ende 了. Gezählt wird von dem Moment, in dem es passiert ist, bis jetzt.
+pattern: [WER] + [TUN] + (ORT) + [DAUER] + 了
+trap: „Seit drei Tagen“ steht im Deutschen oft vor dem Rest. Im Chinesischen kommt 三天 hinter das Tun-Wort, und ein Wort für „seit“ brauchst du nicht.
+more: 他出院三天了 heißt: Seine Entlassung ist drei Tage her. Sie hat nicht drei Tage gedauert. Genauso funktionieren 来, 到, 离开 und 结婚. Bei 住院 zählst du, wie lange der Zustand schon anhält. Nach der Dauer fragst du mit 多久了: 你来多久了？
+E 他 出院 三 天 [了{le}] 。 | Er ist vor drei Tagen aus dem Krankenhaus entlassen worden.
+E 我们 结婚 十 年 [了{le}] 。 | Wir sind seit zehn Jahren verheiratet.
+E 我 来 中国 一 年 [了{le}] 。 | Ich bin seit einem Jahr in China.
+E 爷爷 住院 两 个 星期 [了{le}] 。 | Opa liegt seit zwei Wochen im Krankenhaus.
+E 他 离开 北京 很 久 [了{le}] 。 | Es ist schon lange her, dass er Peking verlassen hat.
+X 了 | 很 都 个 着
+
+# Lektion 5
+S 难过 | 知道 他 生病 了{le} ， 我 很 难过 。 | Als ich erfuhr, dass er krank ist, war ich sehr traurig.
+S 出院 | 他 下 个 星期 可以 出院 。 | Er kann nächste Woche aus dem Krankenhaus entlassen werden.
+S 一定 | 别 担心 ， 你 的 病 一定 会 好 的 。 | Keine Sorge, du wirst bestimmt wieder gesund.
+S 不久 | 他 出院 不久 就 开始 工作 了{le} 。 | Kurz nach seiner Entlassung hat er wieder angefangen zu arbeiten.
+
+D Beim Arzt
+A: 你 哪里 不 舒服 ？ | Was fehlt Ihnen denn?
+B: 我 头 很 疼 ， 昨天 晚上 开始 发烧 。 | Ich habe starke Kopfschmerzen, und seit gestern Abend habe ich Fieber.
+A: 我 给 你 检查 一下 。 你 感冒 了{le} 。 | Ich untersuche Sie kurz. Sie haben eine Erkältung.
+B: 我 必须 住院 吗 ？ | Muss ich ins Krankenhaus?
+A: 不用 担心 。 你 最好 在 家 休息 两 天 ， 多 喝 水 。 | Keine Sorge. Am besten ruhen Sie sich zwei Tage zu Hause aus und trinken viel Wasser.
+B: 那 我 要 跟 公司 请假 。 | Dann muss ich mich bei meiner Firma krankmelden.
+A: 吃 了{le} 药 ， 不久 就 会 好 的 。 | Mit dem Medikament geht es Ihnen bald wieder gut.
+B: 好 ， 那 我 就 放心 了{le} 。 谢谢 医生 ！ | Gut, dann bin ich beruhigt. Vielen Dank!
+Q Was hat der Patient? | eine Erkältung mit Fieber | ein verletztes Bein | Zahnschmerzen
+Q Wozu rät der Arzt? | zwei Tage zu Hause ausruhen und viel trinken | sofort ins Krankenhaus gehen | jeden Tag Sport treiben

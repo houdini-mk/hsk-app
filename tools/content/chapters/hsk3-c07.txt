@@ -1,0 +1,77 @@
+# HSK 3, Kapitel 7: Wohnen
+N 王{Wáng}
+
+# Lektion 1
+S 房子 | 你们 的 房子 真 漂亮 ！ | Eure Wohnung ist wirklich schön!
+S 干净 | 他 的 房间 很 干净 。 | Sein Zimmer ist sehr sauber.
+S 灯 | 请 开 一下 灯 。 | Mach bitte kurz das Licht an.
+S 放 | 你 可以 把 书 放 在 这儿 。 | Du kannst die Bücher hier hinlegen.
+S 层 | 我 家 在 五 层 。 | Ich wohne im fünften Stock.
+
+# Lektion 2
+S 电梯 | 我们 坐 电梯 上去 吧 。 | Fahren wir mit dem Aufzug hoch.
+S 沙发 | 爸爸 在 沙发 上 看 电视 。 | Papa sieht auf dem Sofa fern.
+S 搬 | 你 能 帮 我 搬 一下 桌子 吗 ？ | Kannst du mir kurz helfen, den Tisch zu tragen?
+S 空调 | 太 热 了{le} ， 开 空调 吧 。 | Es ist so heiß, mach die Klimaanlage an.
+S 脏 | 你 的 衣服 脏{zāng} 了{le} 。 | Deine Kleidung ist schmutzig geworden.
+
+G 1 | Etwas wohin tun: der 把-Satz
+rule: Soll eine Sache an einen Ort, nimm 把: erst wer, dann 把 und die Sache, dann das Verb mit 在 oder 到 und dem Ort. Bekommt jemand die Sache, folgen nach dem Verb 给 und die Person.
+pattern: [WER] + 把 + [SACHE] + [VERB] + 在 / 到 + [ORT]  oder  [WER] + 把 + [SACHE] + [VERB] + 给 + [PERSON]
+trap: Nach deutschem Muster sagt man schnell 我放书在桌子上. Üblich und richtig ist 我把书放在桌子上: Die Sache kommt mit 把 vor das Verb.
+more: Die Sache nach 把 ist eine bestimmte, die man schon kennt: „das Buch“, nicht „irgendein Buch“. Das Verb steht nie allein am Ende. Danach muss noch etwas kommen, zum Beispiel der Ort, die Person oder 了. Wörter wie 别, 可以 oder 想 stehen vor 把, nicht vor dem Verb: 别把包放在这儿. Ist 给 selbst das Verb, folgt die Person direkt: 把书给我.
+E [把] 书 给 我 。 | Gib mir das Buch.
+E [把] 包 放 在 这儿 吧 。 | Stell die Tasche hier ab.
+E 别 [把] 衣服 放 在 沙发 上 。 | Leg die Kleidung nicht aufs Sofa.
+E 他 [把] 车 卖 给 朋友 了{le} 。 | Er hat das Auto an einen Freund verkauft.
+E 我 [把] 椅子 搬 到 房间 里 了{le} 。 | Ich habe den Stuhl ins Zimmer getragen.
+X 把 | 吗 很 个 呢
+
+# Lektion 3
+S 冰箱 | 冰箱 里 有 牛奶 和 鸡蛋 。 | Im Kühlschrank sind Milch und Eier.
+S 卫生间 | 请问 ， 卫生间 在 哪儿 ？ | Entschuldigung, wo ist die Toilette?
+S 关 | 出门 的 时候 别 忘 了{le} 关 灯 。 | Vergiss beim Weggehen nicht, das Licht auszumachen.
+S 安静 | 这儿 晚上 很 安静 。 | Abends ist es hier sehr ruhig.
+
+# Lektion 4
+S 旧 | 这个 沙发 太 旧 了{le} 。 | Dieses Sofa ist wirklich zu alt.
+S 洗衣机 | 我们 的 洗衣机 坏 了{le} 。 | Unsere Waschmaschine ist kaputt.
+S 打扫 | 我 每 个 星期天 打扫 房间 。 | Ich putze jeden Sonntag mein Zimmer.
+S 小区 | 我们 小区 很 安静 ， 也 很 干净 。 | Unsere Wohnanlage ist sehr ruhig und auch sehr sauber.
+
+G 2 | Mit Ergebnis: 关上, 拿走, 搬到
+rule: Hinter das Verb kannst du setzen, was dabei herauskommt: 上 (zu), 走 (weg), 到 (ans Ziel oder gefunden), 住 (fest). So heißt 关上 „zumachen“ und 拿走 „wegnehmen“. Oft steht dabei auch 把.
+pattern: [VERB] + 上 / 走 / 到 / 住  oder  [WER] + 把 + [SACHE] + [VERB] + [ERGEBNIS] + (了)
+trap: 找 heißt nur „suchen“. Erst 找到 heißt „finden“. Das Ergebnis gehört direkt hinter das Verb, nichts steht dazwischen.
+more: Hat etwas nicht geklappt, setzt du 没 („nicht“, für Vergangenes) vor das Verb: 我没找到 (ich habe es nicht gefunden). 住 zeigt, dass etwas festsitzt: 记住 (sich etwas merken), 拿住 (festhalten). Auch eine Richtung kann hinter dem Verb stehen: 把箱子搬上去 (den Koffer hochtragen), 把衣服拿出来 (die Kleidung herausnehmen).
+E 请 把 门 关 [上] 。 | Mach bitte die Tür zu.
+E 他 把 我 的 书 拿 [走] 了{le} 。 | Er hat mein Buch mitgenommen.
+E 你 找 [到] 你 的 手机 了{le} 吗 ？ | Hast du dein Handy gefunden?
+E 我 记 [住] 你 的 名字 了{le} 。 | Ich habe mir deinen Namen gemerkt.
+E 我们 把 沙发 搬 [到] 房间 里 吧 。 | Tragen wir das Sofa ins Zimmer.
+X 上 | 吗 很 个 呢
+
+# Lektion 5
+S 方便 | 住 在 这儿 很 方便 。 | Hier zu wohnen ist sehr praktisch.
+S 电 | 我 的 手机 没有 电 了{le} 。 | Mein Handy-Akku ist leer.
+S 搬家 | 我们 下 个 星期 搬家 。 | Wir ziehen nächste Woche um.
+S 屋子 | 这 间{jiān} 屋子 不 大 ， 可是 很 舒服 。 | Dieses Zimmer ist nicht groß, aber gemütlich.
+
+# Lektion 6
+S 楼梯 | 电梯 坏 了{le} ， 我们 走 楼梯 吧 。 | Der Aufzug ist kaputt, nehmen wir die Treppe.
+S 花园 | 房子 后面 有 一 个 小 花园 。 | Hinter dem Haus gibt es einen kleinen Garten.
+S 扫 | 你 洗 衣服 ， 我 扫 地{dì} 。 | Du wäschst die Wäsche, ich fege den Boden.
+S 室 | 王 老师 住 在 三零二 室 。 | Lehrer Wang wohnt in Zimmer 302.
+
+D Nach dem Umzug
+A: 你 搬家 了{le} 吗 ？ 新 房子 怎么样 ？ | Bist du umgezogen? Wie ist die neue Wohnung?
+B: 很 好 ！ 小区 很 安静 ， 房子 也 很 干净 。 | Sehr gut! Die Wohnanlage ist ruhig und die Wohnung sauber.
+A: 在 几 层 ？ 有 电梯 吗 ？ | In welchem Stock? Gibt es einen Aufzug?
+B: 在 六 层 ， 没有 电梯 ， 得{děi} 走 楼梯 。 | Im sechsten, ohne Aufzug, man muss die Treppe nehmen.
+A: 那 搬 东西 很 累 吧 ？ | Dann war das Tragen sicher anstrengend, oder?
+B: 对 ， 两 个 朋友 帮 我 把 沙发 和 冰箱 搬 上去 了{le} 。 | Ja, zwei Freunde haben mir geholfen, Sofa und Kühlschrank hochzutragen.
+A: 我 什么 时候 可以 去 你 家 做客 ？ | Wann kann ich dich besuchen kommen?
+B: 下 个 星期天 吧 ， 欢迎 你 ！ | Nächsten Sonntag, du bist herzlich willkommen!
+Q Wie ist die Wohnanlage? | ruhig | laut | sehr alt
+Q Wie kommt man zur neuen Wohnung hoch? | über die Treppe | mit dem Aufzug | durch den Garten
+Q Was haben die Freunde hochgetragen? | Sofa und Kühlschrank | Bett und Tisch | die Waschmaschine

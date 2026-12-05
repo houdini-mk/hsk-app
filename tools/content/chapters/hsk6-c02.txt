@@ -1,0 +1,168 @@
+# HSK 6, Kapitel 2: Über Essen und Trinken sprechen
+
+# Lektion 1
+S 盛 | 我 帮 你 盛{chéng} 一 碗 米饭 吧 。 | Ich fülle dir eine Schale Reis auf.
+S 特 | 今天 的 菜 特 好吃 。 | Das Essen ist heute besonders lecker.
+S 酱油 | 这个 菜 酱油 放 得{de} 太 多 了 。 | An diesem Gericht ist zu viel Sojasoße.
+S 可口 | 妈妈 做 的 饭菜 非常 可口 。 | Das Essen, das Mama kocht, ist sehr schmackhaft.
+S 要么 | 要么 吃 米饭 ， 要么 吃 面条 ， 你 选 吧 。 | Entweder Reis oder Nudeln, such es dir aus.
+
+# Lektion 2
+S 端 | 服务员 端 来 了 两 碗 热 汤 。 | Die Bedienung brachte zwei Schalen heiße Suppe herbei.
+S 醋 | 我 吃 饺子 喜欢 放 一点儿 醋 。 | Zu Teigtaschen nehme ich gern ein bisschen Essig.
+S 盘 | 这 盘 菜 特 好吃 ， 你 尝尝 。 | Dieser Teller hier schmeckt besonders gut, probier mal.
+S 品尝 | 欢迎 大家 品尝 我们 的 特色 菜 。 | Wir laden alle ein, unsere Spezialitäten zu probieren.
+S 脆 | 这个 苹果 又 脆 又 甜 。 | Dieser Apfel ist knackig und süß.
+
+# Lektion 3
+S 辣椒 | 我 不 能 吃 辣 ， 请 别 放 辣椒 。 | Ich vertrage nichts Scharfes, bitte geben Sie kein Chili dazu.
+S 酱 | 这 种{zhǒng} 酱 又 香 又 辣 ， 配 面条 特 好吃 。 | Diese Soße ist aromatisch und scharf, zu Nudeln schmeckt sie besonders gut.
+S 烫 | 汤 很 烫 ， 小心 一点儿 。 | Die Suppe ist sehr heiß, sei vorsichtig.
+S 胃口 | 天气 太 热 了 ， 我 一点儿 胃口 也 没有 。 | Es ist so heiß, ich habe überhaupt keinen Appetit.
+S 冲#3779 | 这 瓶 醋 的 味道 很 冲{chòng} 。 | Dieser Essig riecht und schmeckt sehr stechend.
+
+# Lektion 4
+S 罐 | 冰箱 里 还{hái} 有 两 罐 啤酒 。 | Im Kühlschrank sind noch zwei Dosen Bier.
+S 壶 | 请 给 我们 来 一 壶 茶 。 | Bringen Sie uns bitte eine Kanne Tee.
+S 用餐 | 祝 您 用餐 愉快 ！ | Ich wünsche Ihnen einen guten Appetit!
+S 粥 | 我 早上 喜欢 喝 一 碗 热 粥 。 | Morgens esse ich gern eine Schale heißen Reisbrei.
+S 清淡 | 你 感冒 了 ， 最好 吃 得{de} 清淡 一点儿 。 | Du bist erkältet, iss am besten etwas Leichtes.
+
+# Lektion 5
+S 添 | 要不要 再 给 你 添 一 碗 饭 ？ | Soll ich dir noch eine Schale Reis nachfüllen?
+S 花生 | 我 对 花生 过敏 ， 菜 里 请 别 放 。 | Ich bin gegen Erdnüsse allergisch, bitte geben Sie keine ins Essen.
+S 面粉 | 做 饺子 要 用 面粉 和 水 。 | Für Teigtaschen braucht man Mehl und Wasser.
+S 香肠 | 早饭 我 吃 了 一 根 香肠 和 一 个 鸡蛋 。 | Zum Frühstück habe ich ein Würstchen und ein Ei gegessen.
+S 料#4450 | 这 家 店 的 面 ， 料 特别 多 。 | Die Nudeln in diesem Laden haben besonders viele Zutaten drin.
+
+G 1 | Entweder … oder: 要么……要么……
+rule: Stelle 要么 vor jede der beiden Möglichkeiten: „entweder das eine oder das andere“. Es passt, wenn man zwischen zwei Wegen wählen muss, oft bei Vorschlägen und Plänen.
+pattern: 要么 + [MÖGLICHKEIT 1] ， 要么 + [MÖGLICHKEIT 2]
+trap: Im Deutschen reicht „oder“ in der Mitte. Im Chinesischen steht 要么 normalerweise zweimal, auch vor der ersten Möglichkeit.
+more: Wer die Handlung ausführt, kann vor oder nach 要么 stehen: 要么你来 (entweder kommst du), 我们要么看电影 (wir sehen entweder einen Film). Für eine echte Frage „A oder B?“ nimmt man dagegen 还是: 你喝茶还是喝水？
+E [要么] 你 来 ， [要么] 我 去 。 | Entweder du kommst, oder ich gehe zu dir.
+E [要么] 喝 茶 ， [要么] 喝 粥 ， 你 选 吧 。 | Entweder Tee oder Reisbrei, du hast die Wahl.
+E 周末 我们 [要么] 看 电影 ， [要么] 去 公园 。 | Am Wochenende gehen wir entweder ins Kino oder in den Park.
+E 晚饭 [要么] 在 家 做 ， [要么] 去 饭馆 吃 。 | Das Abendessen kochen wir entweder zu Hause, oder wir essen im Restaurant.
+E [要么] 少 放 点儿 辣椒 ， [要么] 我 就 不 吃 了 。 | Entweder kommt weniger Chili rein, oder ich esse es nicht.
+X 要么 | 虽然 因为 如果 不但
+
+D Im Restaurant
+A: 服务员 ， 你们 这儿 有 什么 特色 菜 ？ | Entschuldigung, welche Spezialitäten gibt es bei Ihnen?
+B: 您 可以 品尝 一下 我们 的 辣椒 鱼 ， 特 香 。 | Sie können unseren Chilifisch probieren, der ist besonders aromatisch.
+C: 我 不 能 吃 辣 ， 有 清淡 一点儿 的 吗 ？ | Ich vertrage nichts Scharfes. Gibt es auch etwas Milderes?
+B: 有 。 要么 来 一 盘 豆腐 ， 要么 来 一 碗 粥 。 | Ja. Entweder einen Teller Tofu oder eine Schale Reisbrei.
+C: 那 我 要 豆腐 吧 。 请 别 放 花生 ， 我 过敏 。 | Dann nehme ich den Tofu. Bitte ohne Erdnüsse, ich bin allergisch.
+B: 好的 。 两 位 喝 点儿 什么 ？ | In Ordnung. Was möchten Sie beide trinken?
+A: 来 一 壶 茶 吧 。 | Eine Kanne Tee, bitte.
+B: 好的 ， 祝 两 位 用餐 愉快 ！ | Gern. Ich wünsche Ihnen beiden einen guten Appetit!
+Q Warum möchte C nicht den Chilifisch? | Weil C nichts Scharfes verträgt | Weil C keinen Fisch mag | Weil der Fisch zu teuer ist
+Q Was darf nicht ins Essen von C? | Erdnüsse | Sojasoße | Essig
+Q Was bestellt A zu trinken? | eine Kanne Tee | zwei Dosen Bier | eine Schale Suppe
+
+# Lektion 6
+S 撒 | 汤 做 好 以后 ， 再 撒{sǎ} 一点儿 盐 。 | Wenn die Suppe fertig ist, streust du noch ein wenig Salz hinein.
+S 薯片 | 我 一 看 电视 就 想 吃 薯片 。 | Sobald ich fernsehe, habe ich Lust auf Kartoffelchips.
+S 糖果 | 过年 的 时候 ， 家 里 总是 准备 很 多 糖果 。 | Zum Neujahrsfest haben wir zu Hause immer viele Bonbons da.
+S 套餐 | 我 要 一 个 套餐 ， 饮料 换 成 茶 。 | Ich nehme ein Menü, aber mit Tee als Getränk.
+S 嫌 | 他 嫌 这个 菜 太 淡 ， 又 加 了 点儿 酱油 。 | Ihm war das Gericht zu fad, deshalb gab er noch etwas Sojasoße dazu.
+
+# Lektion 7
+S 酒水 | 这个 套餐 不 包括 酒水 。 | Bei diesem Menü sind die Getränke nicht inbegriffen.
+S 家常 | 这 家 饭馆 的 家常 菜 很 好吃 。 | Die Hausmannskost in diesem Lokal ist sehr lecker.
+S 口感 | 这 种{zhǒng} 面包 口感 很 软 。 | Dieses Brot fühlt sich beim Essen sehr weich an.
+S 舌头 | 我 喝 汤 的 时候 烫 到 了 舌头 。 | Ich habe mir beim Suppeessen die Zunge verbrannt.
+S 吞 | 慢慢 吃 ， 不要 一 口 吞 下去 。 | Iss langsam und schluck es nicht in einem Bissen hinunter.
+
+# Lektion 8
+S 滴 | 在 汤 里 滴 几 滴 醋 ， 味道 更 好 。 | Träufle ein paar Tropfen Essig in die Suppe, dann schmeckt sie noch besser.
+S 串 | 我们 点 了 二十 串 羊肉 。 | Wir haben zwanzig Lammfleischspieße bestellt.
+S 粒 | 他 吃 得{de} 很 干净 ， 碗 里 一 粒 米 也 没 剩 。 | Er hat alles aufgegessen, kein einziges Reiskorn ist in der Schale geblieben.
+S 夹 | 妈妈 给 我 夹{jiā} 了 一 块 鱼 。 | Mama hat mir mit den Stäbchen ein Stück Fisch gereicht.
+S 吐#4933 | 他 尝 了 一 口 ， 马上 就 吐{tǔ} 了 出来 。 | Er probierte einen Bissen und spuckte ihn sofort wieder aus.
+
+# Lektion 9
+S 食欲 | 红色 的 辣椒 让 人 很 有 食欲 。 | Die roten Chilis machen richtig Appetit.
+S 常温 | 这 种{zhǒng} 牛奶 可以 常温 保存 。 | Diese Milch kann man bei Raumtemperatur aufbewahren.
+S 毫升 | 这 瓶 水 是 五百 毫升 的 。 | In dieser Flasche sind 500 Milliliter Wasser.
+S 皮 | 香蕉 皮 别 随便 扔 。 | Wirf die Bananenschale nicht einfach irgendwohin.
+S 变质 | 天气 热 的 时候 ， 饭菜 很 容易 变质 。 | Bei heißem Wetter verdirbt Essen sehr leicht.
+
+# Lektion 10
+S 纯 | 这 是 纯 果汁 ， 没有 加 糖 。 | Das ist reiner Fruchtsaft ohne Zuckerzusatz.
+S 泡 | 做 饭 以前 ， 先 把 大米 泡{pào} 一会儿 。 | Weiche den Reis vor dem Kochen erst eine Weile ein.
+S 升#4769 | 超市 里 一 升 牛奶 多少 钱 ？ | Was kostet ein Liter Milch im Supermarkt?
+S 自来水 | 这里 的 自来水 不 能 直接 喝 。 | Das Leitungswasser hier kann man nicht direkt trinken.
+S 天然 | 这 种{zhǒng} 果汁 的 颜色 是 天然 的 。 | Die Farbe dieses Saftes ist natürlich.
+
+G 2 | Abwechselnd und verstreut: 你一口我一口, 东一A西一A
+rule: „A 一 + Zählwort, B 一 + Zählwort“ heißt: zwei oder mehr wechseln sich ab. „东一 …, 西一 …“ heißt: etwas liegt oder passiert ungeordnet, mal hier, mal dort.
+pattern: 你 + 一 + [ZÄHLWORT] + 我 + 一 + [ZÄHLWORT]  oder  东 + 一 + [ZÄHLWORT] + (DING) + 西 + 一 + [ZÄHLWORT] + (DING)
+trap: 你 und 我 meinen hier nicht nur „du“ und „ich“, sondern „der eine … der andere“. 东 und 西 meinen nicht wirklich Osten und Westen.
+more: Ein Zählwort ist das kleine Wort zwischen Zahl und Ding, zum Beispiel 个, 口 (Bissen), 句 (Satz) oder 串 (Spieß). Danach folgt oft, was dabei passiert: 大家你一句我一句地聊了起来 (alle redeten durcheinander los).
+E 你 [一] 口 我 [一] 口 ， 蛋糕 很 快 就 吃 完 了 。 | Abwechselnd nahm jeder einen Bissen, und der Kuchen war schnell weg.
+E 大家 你 [一] 串 我 [一] 串 ， 吃 得{de} 很 开心 。 | Alle griffen sich Spieß um Spieß und aßen vergnügt.
+E 朋友们 你 [一] 句 我 [一] 句 地{de} 聊 了 起来 。 | Die Freunde fingen an zu plaudern, ein Wort gab das andere.
+E 桌子 上 东 [一] 个 盘子 ， 西 [一] 个 碗 。 | Auf dem Tisch stehen kreuz und quer Teller und Schalen herum.
+E 薯片 和 糖果 东 [一] 包 西 [一] 包 ， 放 得{de} 到处 都 是 。 | Chips und Bonbons liegen tütenweise überall verstreut.
+X 一 | 很 也 太 都
+
+D Vor dem Abendessen
+A: 你 怎么 又 在 吃 薯片 ？ 马上 就 吃饭 了 。 | Warum isst du schon wieder Chips? Gleich gibt es Essen.
+B: 我 太 饿 了 。 今天 吃 什么 ？ | Ich habe solchen Hunger. Was gibt es heute?
+A: 都 是 家常 菜 ， 还{hái} 有 鱼 汤 。 | Lauter Hausmannskost, und dazu Fischsuppe.
+B: 真 香 ！ 我 先 尝 一 口 汤 。 | Das duftet! Ich probiere erst mal einen Schluck Suppe.
+A: 小心 烫 ， 别 烫 到 舌头 。 | Vorsicht, heiß! Verbrenn dir nicht die Zunge.
+B: 很 好喝 ， 不过 我 嫌 它 有点儿 淡 。 | Schmeckt gut, aber mir ist sie ein bisschen zu fad.
+A: 那 你 滴 几 滴 醋 ， 再 撒{sǎ} 一点儿 盐 。 | Dann träufle ein paar Tropfen Essig hinein und streu noch etwas Salz dazu.
+B: 有 果汁 吗 ？ 我 想 喝 常温 的 。 | Gibt es Saft? Ich hätte gern welchen mit Raumtemperatur.
+A: 有 ， 桌子 上 那 瓶 是 纯 果汁 。 | Ja, die Flasche auf dem Tisch ist reiner Fruchtsaft.
+Q Was macht B vor dem Essen? | Chips essen | Saft einkaufen | die Suppe kochen
+Q Was stört B an der Suppe? | Sie ist etwas fad. | Sie ist zu sauer. | Sie ist zu fett.
+Q Wie möchte B den Saft trinken? | mit Raumtemperatur | eiskalt | heiß
+
+# Lektion 11
+S 混合 | 把 面粉 和 鸡蛋 混合 在 一起 。 | Vermische das Mehl mit den Eiern.
+S 搭配 | 米饭 、 鱼 和 蔬菜 搭配 在 一起 ， 又 好吃 又 健康 。 | Reis, Fisch und Gemüse zusammen sind eine leckere und gesunde Kombination.
+S 蛋白质 | 鸡蛋 含有 丰富 的 蛋白质 。 | Eier enthalten viel Protein.
+S 饮用水 | 这 是 饮用水 ， 可以 放心 喝 。 | Das ist Trinkwasser, das kannst du unbesorgt trinken.
+S 脂肪 | 这 种{zhǒng} 肉 脂肪 很 少 。 | Dieses Fleisch hat sehr wenig Fett.
+
+# Lektion 12
+S 维生素 | 水果 和 蔬菜 含有 很 多 维生素 。 | Obst und Gemüse enthalten viele Vitamine.
+S 肥胖 | 经常 喝 甜 饮料 容易 导致 肥胖 。 | Häufig süße Getränke zu trinken führt leicht zu Fettleibigkeit.
+S 味觉 | 感冒 的 时候 ， 味觉 会 变 差 。 | Wenn man erkältet ist, wird der Geschmackssinn schwächer.
+S 电饭锅 | 我 每 天 用 电饭锅 做 米饭 。 | Ich koche jeden Tag Reis mit dem Reiskocher.
+S 自助 | 这 家 酒店 的 早餐 是 自助 的 。 | Das Frühstück in diesem Hotel gibt es als Selbstbedienungsbuffet.
+
+# Lektion 13
+S 添加 | 这 种{zhǒng} 果汁 没有 添加 糖 。 | Diesem Saft wurde kein Zucker zugesetzt.
+S 原料 | 做 面包 的 主要 原料 是 面粉 。 | Der wichtigste Rohstoff für Brot ist Mehl.
+S 奶粉 | 孩子 的 奶粉 快 喝 完 了 。 | Das Milchpulver für das Kind ist fast aufgebraucht.
+S 肥 | 这 块 肉 太 肥 了 ， 我 不 想 吃 。 | Dieses Stück Fleisch ist mir zu fett, ich möchte es nicht essen.
+
+# Lektion 14
+S 有机 | 超市 里 的 有机 蔬菜 比较 贵 。 | Das Biogemüse im Supermarkt ist ziemlich teuer.
+S 适宜 | 香蕉 不 适宜 放 在 冰箱 里 。 | Bananen sind nicht dafür geeignet, im Kühlschrank zu liegen.
+S 气味 | 冰箱 里 有 一 种{zhǒng} 奇怪 的 气味 。 | Im Kühlschrank riecht es irgendwie seltsam.
+S 粉 | 菜 里 放 点儿 辣椒 粉 ， 味道 更 香 。 | Mit etwas Chilipulver schmeckt das Gericht noch aromatischer.
+
+# Lektion 15
+S 昂贵 | 这 家 饭馆 环境 很 好 ， 但是 价格 昂贵 。 | Dieses Restaurant hat ein schönes Ambiente, ist aber kostspielig.
+S 实惠 | 学校 附近 的 小 饭馆 又 好吃 又 实惠 。 | Die kleinen Lokale in der Nähe der Schule sind lecker und preiswert.
+S 不宜 | 睡觉 前 不宜 吃 得{de} 太 饱 。 | Vor dem Schlafengehen sollte man sich nicht zu satt essen.
+S 均匀 | 把 面粉 和 水 混合 均匀 。 | Vermische Mehl und Wasser gleichmäßig.
+
+D Gesund kochen
+A: 你 最近 怎么 天天 自己 做饭 ？ | Warum kochst du in letzter Zeit jeden Tag selbst?
+B: 外面 的 菜 脂肪 太 多 ， 吃 多 了 容易 肥胖 。 | Das Essen auswärts hat zu viel Fett, davon wird man leicht dick.
+A: 那 你 一般 怎么 搭配 ？ | Und wie stellst du dein Essen normalerweise zusammen?
+B: 米饭 、 蔬菜 和 鸡蛋 ， 维生素 和 蛋白质 都 有 了 。 | Reis, Gemüse und Ei, damit habe ich Vitamine und Protein.
+A: 你 买 有机 蔬菜 吗 ？ 听说 价格 很 昂贵 。 | Kaufst du Biogemüse? Ich habe gehört, es ist sehr teuer.
+B: 有时候 买 ， 不过 普通 的 蔬菜 更 实惠 。 | Manchmal, aber normales Gemüse ist preiswerter.
+A: 我 工作 太 忙 ， 没有 时间 做饭 。 | Ich habe bei der Arbeit zu viel zu tun und keine Zeit zum Kochen.
+B: 用 电饭锅 很 方便 ， 晚上 放 好 米 和 水 ， 早上 就 能 喝 粥 了 。 | Mit dem Reiskocher ist es ganz bequem: Abends Reis und Wasser hinein, und morgens gibt es Reisbrei.
+A: 听 起来 不错 ， 我 也 试试 。 | Klingt gut, das probiere ich auch.
+Q Warum kocht B selbst? | Das Essen auswärts hat zu viel Fett. | B hat gerade Urlaub. | Die Restaurants sind zu weit weg.
+Q Was findet B preiswerter? | normales Gemüse | Biogemüse | Essen im Restaurant
+Q Welches Gerät empfiehlt B? | den Reiskocher | den Kühlschrank | den Wasserkocher

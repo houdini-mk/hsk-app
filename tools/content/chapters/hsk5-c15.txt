@@ -1,0 +1,128 @@
+# Lektion 1
+S 训练 | 我们 球队 每天 下午 训练 两 个 小时 。 | Unsere Mannschaft trainiert jeden Nachmittag zwei Stunden.
+S 选手 | 这次 比赛 一共 有 两百 多 名 选手 。 | An diesem Wettkampf nehmen insgesamt über zweihundert Sportler teil.
+S 对手 | 这次 的 对手 很 强 ， 我们 要 认真 准备 。 | Der Gegner ist diesmal sehr stark, wir müssen uns gründlich vorbereiten.
+S 裁判 | 裁判 说 这个 球 不 算 。 | Der Schiedsrichter sagt, dieser Ball zählt nicht.
+S 比分 | 现在 比分 是 二 比 一 。 | Es steht jetzt zwei zu eins.
+
+# Lektion 2
+S 赛场 | 选手 们 已经 进入 赛场 了{le} 。 | Die Teilnehmer haben die Wettkampfstätte schon betreten.
+S 跑道 | 他 每天 早上 在 学校 的 跑道 上 跑步 。 | Er läuft jeden Morgen auf der Laufbahn der Schule.
+S 决赛 | 我们 队 终于 进入 决赛 了{le} ！ | Unser Team steht endlich im Finale!
+S 胜 | 昨天 的 比赛 ， 我们 队 三 比 一 胜 了{le} 对方 。 | Im gestrigen Spiel hat unser Team den Gegner mit drei zu eins besiegt.
+S 冠军 | 她 获得 了{le} 这次 比赛 的 冠军 。 | Sie hat diesen Wettkampf gewonnen und ist Meisterin geworden.
+
+# Lektion 3
+S 纪录 | 这个 项目 的 世界 纪录 是 多少 ？ | Wie hoch ist der Weltrekord in dieser Disziplin?
+S 打破 | 她 在 决赛 中{zhōng} 打破 了{le} 全国 纪录 。 | Sie hat im Finale den Landesrekord gebrochen.
+S 追 | 他 跑 得{de} 太 快 了{le} ， 后面 的 选手 都{dōu} 追 不 上 。 | Er läuft so schnell, dass die anderen hinter ihm nicht herankommen.
+S 跳高 | 我 弟弟 个子 很 高 ， 很 适合 学 跳高 。 | Mein jüngerer Bruder ist sehr groß, Hochsprung wäre genau das Richtige für ihn.
+S 跳远 | 这次 运动会 我 报名 参加 了{le} 跳远 。 | Beim diesjährigen Sportfest habe ich mich für den Weitsprung angemeldet.
+
+# Lektion 4
+S 力 | 他 用 的 力 太 大 了{le} ， 球 飞 到 场 外 去 了{le} 。 | Er hat mit zu viel Kraft geschossen, der Ball ist aus dem Feld geflogen.
+S 争取 | 我们 要 争取 进入 决赛 。 | Wir wollen alles dafür tun, ins Finale zu kommen.
+S 优势 | 他 个子 高 ， 打 排球 很 有 优势 。 | Er ist groß, das ist beim Volleyball ein klarer Vorteil.
+S 抢 | 两 个 队员 同时 去 抢 球 。 | Zwei Spieler gehen gleichzeitig auf den Ball.
+S 投 | 他 投 球 投 得{de} 很 准 。 | Er wirft den Ball sehr zielsicher.
+
+D Das Spiel von gestern
+A: 昨天 的 比赛 你 看 了{le} 吗 ？ | Hast du gestern das Spiel gesehen?
+B: 没有 ， 我 在 加班 。 比分 是 多少 ？ | Nein, ich habe Überstunden gemacht. Wie ist es ausgegangen?
+A: 二 比 一 ， 我们 队 胜 了{le} ！ | Zwei zu eins, unser Team hat gewonnen!
+B: 太 好 了{le} ！ 对手 不 是 很 强 吗 ？ | Toll! War der Gegner nicht sehr stark?
+A: 是 啊 ， 可是 我们 的 选手 个子 高 ， 很 有 优势 。 | Doch, aber unsere Spieler sind groß und waren dadurch im Vorteil.
+B: 那 下 一 场 就 是 决赛 了{le} 吧 ？ | Dann ist das nächste Spiel schon das Finale, oder?
+A: 对 ， 星期六 晚上 ， 我们 一起 看 吧 。 | Genau, am Samstagabend. Lass es uns zusammen ansehen.
+B: 好 ， 希望 他们 能 拿 冠军 。 | Gern, hoffentlich holen sie den Titel.
+Q Wie ist das Spiel ausgegangen? | Das Team der beiden hat zwei zu eins gewonnen. | Das Team der beiden hat zwei zu eins verloren. | Es stand am Ende eins zu eins.
+Q Warum hat B das Spiel nicht gesehen? | wegen Überstunden | wegen eigenen Trainings | weil B es vergessen hat
+
+# Lektion 5
+S 体力 | 踢 足球 需要 很 好 的 体力 。 | Zum Fußballspielen braucht man eine gute körperliche Ausdauer.
+S 激烈 | 昨天 的 决赛 非常 激烈 。 | Das Finale gestern war sehr hart umkämpft.
+S 抓 | 他 跳 起来 ， 一下子 抓 住 了{le} 球 。 | Er sprang hoch und schnappte sich den Ball.
+S 挥 | 她 一边 跑 一边 向 观众 挥 手 。 | Sie winkt im Laufen den Zuschauern zu.
+S 摔 | 他 在 跑道 上 摔 了{le} 一下 ， 但是 马上 站 起来 继续 跑 。 | Er ist auf der Laufbahn hingefallen, aber sofort aufgestanden und weitergelaufen.
+
+# Lektion 6
+S 握 | 比赛 结束 以后 ， 两 个 队长 互相 握 手 。 | Nach dem Spiel geben sich die beiden Mannschaftskapitäne die Hand.
+S 用力 | 他 用力 一 踢 ， 球 进 了{le} ！ | Er trat kräftig zu, und der Ball war drin!
+S 冲#2158 | 最后 一百 米 ， 她 突然 冲{chōng} 到 了{le} 最 前面 。 | Auf den letzten hundert Metern stürmte sie plötzlich an die Spitze.
+S 汗水 | 他 的 衣服 都{dōu} 被 汗水 弄 湿 了{le} 。 | Seine Kleidung ist ganz nass vom Schweiß.
+S 发挥 | 今天 大家 发挥 得{de} 很 好 。 | Heute haben alle eine starke Leistung gezeigt.
+
+G 1 | Selbst wenn, trotzdem: 哪怕……也 und 再……也
+rule: 哪怕 …… 也 heißt „selbst wenn …, trotzdem …“. Kürzer geht es mit 再: 再 + Eigenschaft oder Tätigkeit, dann 也, also „auch wenn noch so …“. 也 steht immer im zweiten Teil.
+pattern: 哪怕 + [ANNAHME] ， [WER] + 也 + [TUT]  /  [WER] + 再 + [EIGENSCHAFT] ， 也 + [AUSSAGE]
+trap: Im Deutschen reicht „selbst wenn“ allein. Im Chinesischen darfst du 也 nicht weglassen. Es steht nach der Person und nie davor: 我们也要去.
+more: 哪怕 stellt sich etwas vor, oft einen schlimmen oder extremen Fall. Bei 再 …… 也 bedeutet 再 nicht „noch einmal“, sondern „noch so sehr“: 再忙也要吃饭 („auch wenn du noch so beschäftigt bist, iss etwas“).
+E [哪怕] 下雨 ， 我们 [也] 要 训练 。 | Selbst wenn es regnet, trainieren wir.
+E [再] 累 [也] 要 跑 完 。 | Auch wenn ich noch so müde bin, laufe ich zu Ende.
+E 对手 [再] 强 ， 我们 [也] 不 怕 。 | Der Gegner kann noch so stark sein, wir haben keine Angst.
+E [哪怕] 只{zhǐ} 有 一 分钟 ， 他 [也] 不 放弃 。 | Selbst wenn nur noch eine Minute bleibt, gibt er nicht auf.
+E [哪怕] 输 了{le} 比赛 ， 大家 [也] 还是 好 朋友 。 | Selbst wenn wir das Spiel verlieren, bleiben wir alle gute Freunde.
+X 也 | 把 被 吗 很
+
+# Lektion 7
+S 实力 | 这个 队 的 实力 很 强 。 | Diese Mannschaft ist sehr leistungsstark.
+S 把握 | 这次 比赛 ， 你 有 把握 赢 吗 ？ | Bist du sicher, dass du diesen Wettkampf gewinnst?
+S 失误 | 因为 一 个 小 失误 ， 他 失去 了{le} 机会 。 | Wegen eines kleinen Patzers hat er seine Chance verspielt.
+S 挑战 | 他 喜欢 挑战 自己 。 | Er fordert sich gern selbst heraus.
+S 规则 | 我 不 太 懂 排球 的 比赛 规则 。 | Ich kenne die Volleyballregeln nicht besonders gut.
+
+# Lektion 8
+S 遵守 | 每 个 选手 都{dōu} 必须 遵守 比赛 规则 。 | Jeder Teilnehmer muss die Wettkampfregeln einhalten.
+S 期间 | 比赛 期间 ， 请 不要 打 电话 。 | Bitte während des Wettkampfs nicht telefonieren.
+S 开幕 | 运动会 下 个 星期一 开幕 。 | Das Sportfest wird nächsten Montag eröffnet.
+S 直播 | 今天 晚上 电视 直播 足球 决赛 。 | Heute Abend überträgt das Fernsehen das Fußballfinale live.
+S 现场 | 能 在 现场 看 比赛 ， 我 太 兴奋 了{le} 。 | Ich bin total aufgeregt, dass ich das Spiel vor Ort sehen kann.
+
+D Vor dem Finale
+A: 今天 晚上 有 足球 决赛 ， 你 看 直播 吗 ？ | Heute Abend ist das Fußballfinale. Schaust du die Live-Übertragung?
+B: 我 要 去 现场 看 ！ | Ich schaue es mir im Stadion an!
+A: 真的 ？ 太 让 人 羡慕 了{le} 。 你 觉得 谁 能 赢 ？ | Echt? Da kann man nur neidisch sein. Wer wird deiner Meinung nach gewinnen?
+B: 红 队 的 实力 很 强 ， 可是 最近 失误 比较 多 。 | Das rote Team ist sehr stark, hat sich aber zuletzt ziemlich viele Fehler geleistet.
+A: 那 蓝 队 呢 ？ | Und das blaue Team?
+B: 蓝 队 的 队员 年轻 ， 体力 好 ， 也 喜欢 挑战 。 | Die Blauen sind jung, haben Ausdauer und lieben Herausforderungen.
+A: 看来 比赛 会 很 激烈 。 | Das wird wohl ein heißes Spiel.
+B: 是 啊 ， 再 晚 我 也 要 看 完 。 | Ja, und egal wie spät es wird, ich sehe es bis zum Ende.
+Q Wie will B das Finale sehen? | direkt vor Ort | im Fernsehen | später als Aufzeichnung
+Q Was sagt B über das rote Team? | Es ist stark, macht aber zurzeit viele Fehler. | Es ist jung, aber schwach. | Es hat noch nie ein Spiel verloren.
+
+# Lektion 9
+S 有力 | 她 的 动作 又 快 又 有力 。 | Ihre Bewegungen sind schnell und kraftvoll.
+S 违反 | 他 违反 了{le} 比赛 规则 ， 被 裁判 罚 下 场 了{le} 。 | Er hat gegen die Regeln verstoßen und wurde vom Schiedsrichter vom Platz gestellt.
+S 守 | 玩 游戏 也 要 守 规则 。 | Auch beim Spielen muss man sich an die Regeln halten.
+S 开幕式 | 昨天 的 开幕式 非常 精彩 。 | Die Eröffnungsfeier gestern war großartig.
+S 首次 | 这 是 他 首次 参加 国际 比赛 。 | Er nimmt zum ersten Mal an einem internationalen Wettkampf teil.
+
+# Lektion 10
+S 全力 | 我们 会 全力 争取 冠军 。 | Wir werden mit aller Kraft um den Titel kämpfen.
+S 届 | 这 是 我们 学校 第二十 届 运动会 。 | Das ist das zwanzigste Sportfest unserer Schule.
+S 疯狂 | 进 球 以后 ， 球迷 们 都{dōu} 疯狂 了{le} 。 | Nach dem Tor sind die Fans völlig ausgeflippt.
+S 刺激 | 最后 一 分钟 太 刺激 了{le} ！ | Die letzte Minute war unglaublich aufregend!
+
+# Lektion 11
+S 脚步 | 最后 一百 米 ， 他 加快 了{le} 脚步 。 | Auf den letzten hundert Metern beschleunigte er seine Schritte.
+S 闭幕式 | 运动会 的 闭幕式 在 星期天 晚上 举行 。 | Die Abschlussfeier des Sportfests findet am Sonntagabend statt.
+S 尽力 | 输 了{le} 没关系 ， 你 已经 尽力 了{le} 。 | Nicht schlimm, dass du verloren hast, du hast dein Bestes gegeben.
+S 连续 | 我们 队 连续 三 年 获得 冠军 。 | Unser Team ist drei Jahre hintereinander Meister geworden.
+
+# Lektion 12
+S 哪怕 | 哪怕 很 累 ， 我 也 要 跑 到 最后 。 | Selbst wenn ich sehr müde bin, laufe ich bis zum Schluss.
+S 姿势 | 跑步 的 姿势 不 对 ， 很 容易 受伤 。 | Bei falscher Laufhaltung verletzt man sich leicht.
+S 向上 | 跳高 的 时候 ， 要 用力 向上 跳 。 | Beim Hochsprung muss man sich kräftig nach oben abstoßen.
+S 迎 | 他 一 下 场 ， 教练 就 笑 着{zhe} 迎 了{le} 上去 。 | Kaum kam er vom Platz, ging ihm der Trainer lächelnd entgegen.
+
+D Der erste Wettkampf
+A: 昨天 的 开幕式 你 看 了{le} 吗 ？ | Hast du gestern die Eröffnungsfeier gesehen?
+B: 看 了{le} ， 非常 精彩 ！ 听说 你 今年 也 参加 比赛 ？ | Ja, sie war großartig! Ich habe gehört, du trittst dieses Jahr auch an?
+A: 对 ， 我 是 首次 参加 ， 项目 是 跳远 。 | Ja, zum ersten Mal, und zwar im Weitsprung.
+B: 你 紧张 不 紧张 ？ | Bist du nervös?
+A: 有点儿 ， 对手 的 实力 都{dōu} 很 强 。 | Ein bisschen, die Gegner sind alle sehr stark.
+B: 别 担心 ， 尽力 就 好 。 | Mach dir keine Sorgen, gib einfach dein Bestes.
+A: 嗯 ， 哪怕 拿 不 到 冠军 ， 我 也 要 全力 争取 好 成绩 。 | Ja. Selbst wenn ich nicht gewinne, will ich alles für ein gutes Ergebnis geben.
+B: 好 ， 到时候 我 去 现场 给 你 加油 ！ | Gut, dann komme ich hin und feuere dich an!
+Q In welcher Disziplin tritt A an? | Weitsprung | Hochsprung | Laufen
+Q Was will B tun? | vor Ort A anfeuern | selbst mitmachen | den Wettkampf im Livestream sehen

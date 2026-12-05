@@ -1,0 +1,57 @@
+# HSK 2, Kapitel 2: Sich genauer vorstellen
+N 王明{Wáng Míng} 安娜{Ānnà} 王{Wáng}
+
+# Lektion 1
+S 姓 | 我 姓 王 ， 叫 王明 。 | Mein Familienname ist Wang, ich heiße Wang Ming.
+S 介绍 | 我 来 介绍 一下 。 | Darf ich kurz vorstellen?
+S 自己 | 他 自己 做饭 。 | Er kocht selbst.
+S 个子 | 我 弟弟 个子 很 小 。 | Mein jüngerer Bruder ist klein.
+S 高 | 这个 椅子 太 高 了{le} 。 | Dieser Stuhl ist zu hoch.
+
+G 1 | Personen beschreiben ohne 是
+rule: Bei Alter, Datum und Wochentag lässt man 是 meist weg. Um jemanden zu beschreiben, nenne erst die Person, dann den Teil, dann die Eigenschaft: 他个子很高.
+pattern: [WER] + [ALTER / DATUM]  oder  [WER] + [TEIL] + 很 + [EIGENSCHAFT]
+trap: Übersetze „Er ist groß“ nicht mit 是. Vor Eigenschaften steht normalerweise 很, und das heißt dann oft gar nicht „sehr“.
+more: 他个子很高 heißt wörtlich: Er, Körpergröße, groß. Auf Deutsch sagst du einfach „Er ist groß“. Verneinst du eine Eigenschaft, ersetzt 不 das 很: 他个子不高. Willst du Alter, Datum oder Wochentag verneinen, brauchst du dagegen 不是: 今天不是星期天.
+E 他 个子 [很] 高 。 | Er ist groß.
+E 我 弟弟 今年 七 [岁] 。 | Mein jüngerer Bruder ist dieses Jahr sieben.
+E 今天 五 月 八 [号] 。 | Heute ist der 8. Mai.
+E 我 妹妹 个子 [不] 高 。 | Meine jüngere Schwester ist nicht groß.
+E 王明 个子 高 ， 人 也 [很] 好 。 | Wang Ming ist groß und auch sehr nett.
+X 很 | 的 在 个
+
+# Lektion 2
+S 最 | 我 最 喜欢 喝 茶 。 | Am liebsten trinke ich Tee.
+S 爱好 | 你 有 什么 爱好 ？ | Welche Hobbys hast du?
+S 画 | 她 喜欢 画 猫 。 | Sie malt gern Katzen.
+S 从小 | 他 从小 喜欢 唱 歌 。 | Er singt von klein auf gern.
+
+G 2 | Wie sehr? 最, 多 und 好 vor Adjektiven
+rule: Setze das Wörtchen direkt vor die Eigenschaft: 最 bedeutet „am meisten“, 多 fragt „wie …?“, und 好 ruft „so …!“, oft mit 啊 am Ende.
+pattern: 最 / 多 / 好 + [EIGENSCHAFT]
+trap: Hier heißt 好 nicht „gut“ und 多 nicht „viel“. 你多高 fragt „Wie groß bist du?“. Ein zusätzliches 很 ist dabei falsch.
+more: 多大 fragt nach dem Alter (wörtlich „wie groß“). 最 passt auch vor 喜欢: 我最喜欢 heißt „am liebsten mag ich“. 好 als Ausruf klingt locker und lebhaft, du hörst es oft im Gespräch.
+E [好] 高 啊{a} ！ | Ist das hoch!
+E 你 [多] 高 ？ | Wie groß bist du?
+E 我们 家 爸爸 [最] 高 。 | In unserer Familie ist Papa am größten.
+E 今天 [好] 热 啊{a} ！ | Heute ist es aber heiß!
+E 你 儿子 今年 [多] 大 了{le} ？ | Wie alt ist dein Sohn inzwischen?
+X 最 | 吗 在 和
+
+# Lektion 3
+S 生日 | 你 的 生日 是 几 月 几 号 ？ | Wann hast du Geburtstag?
+S 姓名 | 请 在 这儿 写 你 的 姓名 。 | Bitte schreib hier deinen vollständigen Namen.
+S 小时候 | 我 小时候 很 喜欢 看 书 。 | Als Kind habe ich sehr gern gelesen.
+S 外国 | 他 有 很 多 外国 朋友 。 | Er hat viele Freunde aus dem Ausland.
+
+D Neu kennengelernt
+A: 你 好 ！ 我 姓 王 ， 叫 王明 。 | Hallo! Mein Familienname ist Wang, ich heiße Wang Ming.
+B: 你 好 ！ 我 叫 安娜 ， 是 外国 学生 。 | Hallo! Ich heiße Anna und bin eine Studentin aus dem Ausland.
+A: 安娜 ， 你 有 什么 爱好 ？ | Anna, was für Hobbys hast du?
+B: 我 从小 喜欢 画 画 。 你 呢 ？ | Ich male von klein auf gern. Und du?
+A: 我 最 喜欢 唱 歌 。 | Am liebsten singe ich.
+B: 你 的 生日 是 几 月 几 号 ？ | Wann hast du Geburtstag?
+A: 六 月 一 号 。 你 呢 ？ | Am 1. Juni. Und du?
+B: 真 的 吗 ？ 我 的 生日 也 是 六 月 一 号 ！ | Wirklich? Ich habe auch am 1. Juni Geburtstag!
+Q Was macht Anna von klein auf gern? | malen | singen | lesen
+Q Was haben die beiden gemeinsam? | den Geburtstag | den Familiennamen | das Hobby

@@ -1,0 +1,65 @@
+# HSK 4, Kapitel 22: Geschichten über Freundschaft
+N 大卫{Dàwèi} 小雨{Xiǎoyǔ} 安娜{Ānnà} 德国{Déguó} 北京{Běijīng}
+
+# Lektion 1
+S 友好 | 这儿 的 人 对 我们 很 友好 。 | Die Leute hier sind sehr freundlich zu uns.
+S 于是 | 天气 很 好 ， 于是 我们 决定 去 公园 。 | Das Wetter war schön, also beschlossen wir, in den Park zu gehen.
+S 却 | 他 工作 很 忙 ， 却 每 个 星期 都 给 我 打电话 。 | Er hat viel Arbeit, ruft mich aber trotzdem jede Woche an.
+S 原来 | 原来 你们 两 个 认识 啊 ！ | Ach so, ihr zwei kennt euch!
+S 国际 | 我们 学校 有 很 多 国际 学生 。 | An unserer Schule gibt es viele internationale Studierende.
+
+# Lektion 2
+S 友谊 | 我们 的 友谊 已经 有 十 年 了{le} 。 | Unsere Freundschaft besteht schon seit zehn Jahren.
+S 留 | 走 以前 ， 他 给 我 留 了{le} 一 个 电话 号码 。 | Bevor er ging, hat er mir eine Telefonnummer dagelassen.
+S 支持 | 不管 我 做 什么 ， 朋友 都 支持 我 。 | Egal, was ich mache, meine Freunde unterstützen mich.
+S 态度 | 她 对 工作 的 态度 很 认真 。 | Sie hat eine sehr gewissenhafte Einstellung zur Arbeit.
+S 熟悉 | 在 这儿 住 了{le} 一 年 ， 我 对 这个 城市 很 熟悉 了{le} 。 | Nach einem Jahr hier kenne ich mich in dieser Stadt gut aus.
+
+# Lektion 3
+S 留下 | 离开 以前 ， 她 给 我 留下 了{le} 一 本 书 。 | Vor ihrer Abreise hat sie mir ein Buch dagelassen.
+S 友情 | 友情 比 钱 更 重要 。 | Freundschaft ist wichtiger als Geld.
+S 表示 | 他 点头 表示 同意 。 | Er nickte, um seine Zustimmung zu zeigen.
+S 爱心 | 她 很 有 爱心 ， 常常 帮助 别人 。 | Sie hat ein großes Herz und hilft oft anderen.
+
+G 1 | Daraufhin und jedoch: 于是 und 却
+rule: 于是 heißt „also, daraufhin“: Etwas passiert, und deshalb tut man dann etwas. 却 heißt „aber, jedoch“ und zeigt eine überraschende Wendung. 于是 steht am Anfang des zweiten Satzteils, 却 erst nach der Person.
+pattern: [SITUATION] ， 于是 + [WER] + [TUT]  /  [SITUATION] ， [WER] + 却 + [TUT/IST]
+trap: Deutsches „aber“ steht oft vor der Person. 却 darf das nicht: Es heißt 他却不知道, niemals 却他不知道.
+more: 于是 erzählt, was tatsächlich als Nächstes geschah. Für Bitten oder Pläne in der Zukunft nimmt man es nicht. 却 klingt etwas schriftlicher als 可是. Beide kann man verbinden: 可是他却没来. Gibt es keine neue Person, steht 却 direkt vor dem Tun.
+E 下雨 了{le} ， [于是] 我们 回 家 了{le} 。 | Es fing an zu regnen, also gingen wir nach Hause.
+E 天气 很 冷 ， 他 [却] 只{zhǐ} 穿 了{le} 一 件 衬衫 。 | Es ist sehr kalt, er trägt aber nur ein Hemd.
+E 我 找 不 到 路 ， [于是] 问 了{le} 一 位 老人 。 | Ich fand den Weg nicht, also fragte ich einen älteren Menschen.
+E 我们 来自 不同 的 国家 ， [却] 很 快 就 变成 了{le} 好 朋友 。 | Wir kommen aus verschiedenen Ländern, sind aber schnell gute Freunde geworden.
+E 她 想 帮助 我 ， [于是] 给 我 留 了{le} 电话 号码 ， 我 [却] 忘记 了{le} 打电话 。 | Sie wollte mir helfen und ließ mir deshalb ihre Nummer da, ich aber vergaß anzurufen.
+X 于是 | 把 被 比 吗
+
+# Lektion 4
+S 回信 | 收到 你 的 信 以后 ， 我 马上 就 给 你 回信 了{le} 。 | Nachdem ich deinen Brief bekommen hatte, habe ich dir sofort zurückgeschrieben.
+S 面对 | 面对 困难 的 时候 ， 我们 应该 互相 帮助 。 | Wenn wir vor Schwierigkeiten stehen, sollten wir einander helfen.
+S 实在 | 这个 故事 实在 太 感人 了{le} 。 | Diese Geschichte ist wirklich sehr rührend.
+S 共同 | 音乐 是 我们 的 共同 爱好 。 | Musik ist unser gemeinsames Hobby.
+
+# Lektion 5
+S 心 | 虽然 离 得{de} 很 远 ， 可是 我们 的 心 很 近 。 | Auch wenn wir weit voneinander entfernt sind, sind unsere Herzen einander nah.
+S 获得 | 这个 故事 获得 了{le} 很 多 读者 的 喜爱 。 | Diese Geschichte hat die Zuneigung vieler Leser gewonnen.
+S 相同 | 我们 的 语言 不同 ， 兴趣 却 相同 。 | Unsere Sprachen sind verschieden, unsere Interessen aber gleich.
+S 结果#1382 | 我们 等 了{le} 他 很 久 ， 结果 他 没有 来 。 | Wir haben lange auf ihn gewartet, und am Ende kam er nicht.
+
+# Lektion 6
+S 不得不 | 因为 工作 的 关系 ， 他 不得不 离开 北京 。 | Aus beruflichen Gründen muss er Peking verlassen.
+S 仍然 | 毕业 很 多 年 了{le} ， 我们 仍然 常常 联系 。 | Der Abschluss ist viele Jahre her, und wir haben immer noch oft Kontakt.
+S 理解 | 好 朋友 应该 互相 理解 。 | Gute Freunde sollten einander verstehen.
+S 关键 | 交 朋友 ， 关键 是 要 互相 尊重 。 | Beim Freundefinden ist gegenseitiger Respekt entscheidend.
+
+D Eine Freundschaft zwischen zwei Ländern
+A: 小雨 ， 照片 上 的 这个 人 是 谁 ？ | Xiaoyu, wer ist die Person auf dem Foto?
+B: 她 叫 安娜 ， 是 我 的 德国 朋友 。 | Sie heißt Anna und ist meine Freundin aus Deutschland.
+A: 你们 是 怎么 认识 的 ？ | Wie habt ihr euch kennengelernt?
+B: 有 一 天 她 找 不 到 路 ， 于是 我 带 她 去 学校 。 原来 我们 在 一 个 班 。 | Eines Tages fand sie den Weg nicht, also brachte ich sie zur Schule. Und siehe da, wir waren in derselben Klasse.
+A: 她 回 德国 以后 ， 你们 还 联系 吗 ？ | Habt ihr noch Kontakt, seit sie wieder in Deutschland ist?
+B: 当然 。 我们 离 得{de} 很 远 ， 友谊 却 仍然 很 深 。 | Natürlich. Wir sind weit voneinander entfernt, aber unsere Freundschaft ist immer noch sehr tief.
+A: 语言 不同 ， 不 难 吗 ？ | Ist es nicht schwierig mit den verschiedenen Sprachen?
+B: 开始 的 时候 有点儿 难 ， 可是 关键 是 互相 理解 。 | Am Anfang war es ein bisschen schwierig, aber entscheidend ist, dass man einander versteht.
+Q Wie haben sich die beiden kennengelernt? | Anna fand den Weg nicht und Xiaoyu half ihr. | Sie haben sich beim Sport getroffen. | Anna hat Xiaoyu einen Brief geschrieben.
+Q Woher kommt Anna? | aus Deutschland | aus China | aus Japan
+Q Was ist laut B entscheidend? | dass man einander versteht | dass man nah beieinander wohnt | dass man dieselbe Sprache spricht

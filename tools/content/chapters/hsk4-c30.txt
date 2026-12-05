@@ -1,0 +1,60 @@
+# HSK 4, Kapitel 30: Menschen und Ereignisse der Geschichte
+N 李时珍{Lǐ Shízhēn} 北京{Běijīng}
+
+# Lektion 1
+S 本来 | 他 本来 想 当{dāng} 医生 ， 后来 当{dāng} 了{le} 作家 。 | Eigentlich wollte er Arzt werden, später wurde er Schriftsteller.
+S 当时 | 当时 我 还{hái} 小 ， 很 多 事情 不 懂 。 | Damals war ich noch klein und verstand vieles nicht.
+S 世纪 | 现在 是 二十一 世纪 。 | Wir leben jetzt im 21. Jahrhundert.
+S 著名 | 北京 有 很 多 著名 的 大学 。 | In Peking gibt es viele berühmte Universitäten.
+S 成为 | 她 希望 将来 能 成为 一 位 老师 。 | Sie hofft, eines Tages Lehrerin zu werden.
+
+# Lektion 2
+S 死 | 她 养 的 那 条 鱼 死 了{le} ， 她 很 难过 。 | Ihr Fisch ist gestorben, und sie ist sehr traurig.
+S 一生 | 他 一生 都 住 在 这个 小 城市 。 | Er hat sein ganzes Leben in dieser kleinen Stadt gewohnt.
+S 过程 | 学习 的 过程 比 结果 更 重要 。 | Der Lernprozess ist wichtiger als das Ergebnis.
+S 经历 | 这 次 旅行 是 一 次 很 特别 的 经历 。 | Diese Reise war eine ganz besondere Erfahrung.
+S 改变 | 这 件 事 改变 了{le} 他 的 一生 。 | Dieses Ereignis hat sein ganzes Leben verändert.
+
+# Lektion 3
+S 达到 | 他 的 汉语 水平 已经 达到 了{le} 四 级 。 | Sein Chinesisch hat schon die Stufe 4 erreicht.
+S 打败 | 我们 队 打败 了{le} 对方 ， 得{dé} 了{le} 第 一 。 | Unsere Mannschaft hat die Gegner besiegt und den ersten Platz geholt.
+S 发出 | 手机 突然 发出 很 大 的 声音 。 | Plötzlich gab das Handy ein lautes Geräusch von sich.
+S 人生 | 上 大学 是 人生 中 很 重要 的 经历 。 | Das Studium ist eine wichtige Erfahrung im Leben.
+S 勇敢 | 别 怕 ， 你 应该 勇敢 一点儿 。 | Hab keine Angst, du solltest etwas mutiger sein.
+
+G 1 | Zweck ausdrücken: 好 und 为了……而……
+rule: 好 vor dem zweiten Tun heißt „damit man gut … kann“. 为了 plus Ziel plus 而 plus Tun heißt „um eines Zieles willen etwas tun“.
+pattern: [TUN] ， [WER] + 好 + [TUN]  /  [WER] + 为了 + [ZIEL] + 而 + [TUT]
+trap: 好 heißt hier nicht „gut“, sondern „damit“. Es steht nach der Person: 我好给你寄书. Im Deutschen braucht „damit“ dagegen einen Nebensatz mit Verb am Ende.
+more: 好 ist umgangssprachlich: Man tut zuerst etwas, damit danach etwas leichter geht. 为了……而…… klingt feierlicher und passt zu großen Zielen, Träumen und Lebensgeschichten. 而 verbindet hier nur das Ziel mit dem Tun und wird nicht übersetzt.
+E 你 早 一点儿 睡 ， 明天 [好] 早 起 。 | Geh früher ins Bett, damit du morgen früh aufstehen kannst.
+E 请 把 地址 告诉 我 ， 我 [好] 给 你 寄 书 。 | Sag mir bitte deine Adresse, damit ich dir das Buch schicken kann.
+E 他 [为了] 理想 [而] 努力 。 | Er arbeitet hart für seinen Traum.
+E 运动员 们 [为了] 赢得 比赛 [而] 每 天 锻炼 。 | Die Sportler trainieren täglich, um den Wettkampf zu gewinnen.
+E 很 多 人 [为了] 更 好 的 生活 [而] 来 到 大 城市 。 | Viele Menschen kommen für ein besseres Leben in die Großstadt.
+X 为了 | 把 被 吗 呢
+
+# Lektion 4
+S 将要 | 我们 将要 离开 学校 ， 开始 新 的 生活 。 | Wir werden bald die Schule verlassen und ein neues Leben beginnen.
+S 从此 | 他们 在 大学 认识 ， 从此 成为 了{le} 好 朋友 。 | Sie lernten sich an der Uni kennen und waren von da an gute Freunde.
+S 取得 | 她 在 比赛 中 取得 了{le} 很 好 的 成绩 。 | Sie hat beim Wettkampf ein sehr gutes Ergebnis erzielt.
+S 失败 | 失败 了{le} 没关系 ， 可以 再 试 一 次 。 | Wenn es schiefgeht, macht das nichts, man kann es noch einmal versuchen.
+
+# Lektion 5
+S 生命 | 水 对 生命 很 重要 。 | Wasser ist sehr wichtig für das Leben.
+S 最终 | 经过 很 多 次 失败 ， 他 最终 成功 了{le} 。 | Nach vielen Fehlschlägen hatte er schließlich Erfolg.
+S 回忆 | 这些 照片 让 我 回忆 起 了{le} 童年 。 | Diese Fotos haben mich an meine Kindheit erinnert.
+S 永远 | 我们 永远 是 好 朋友 。 | Wir bleiben für immer gute Freunde.
+
+D Ein berühmter Arzt
+A: 你 在 看 什么 书 ？ | Was für ein Buch liest du?
+B: 一 本 关于 李时珍 的 书 。 他 是 十六 世纪 著名 的 医生 。 | Eines über Li Shizhen. Er war ein berühmter Arzt im 16. Jahrhundert.
+A: 他 为什么 这么 有名 ？ | Warum ist er so bekannt?
+B: 当时 很 多 关于 药 的 书 有 错误 ， 他 想 写 一 本 更 准确 的 。 | Damals enthielten viele Bücher über Arzneien Fehler, und er wollte ein genaueres schreiben.
+A: 写 这 本 书 难 吗 ？ | War es schwer, dieses Buch zu schreiben?
+B: 很 难 。 他 去 了{le} 很 多 地方 ， 花 了{le} 二十 多 年 才 写 完 。 | Sehr schwer. Er reiste an viele Orte und brauchte über zwanzig Jahre, bis er fertig war.
+A: 他 真 有 耐心 ！ | Was für eine Geduld!
+B: 是 啊 ， 这 本 书 最终 成为 了{le} 中国 历史 上 很 重要 的 书 。 | Ja, und das Buch wurde schließlich zu einem der wichtigen Werke der chinesischen Geschichte.
+Q Was war Li Shizhen? | Arzt | Maler | Kaufmann
+Q Warum wollte er ein Buch schreiben? | Viele Bücher über Arzneien enthielten Fehler. | Er wollte viel Geld verdienen. | Er wollte von seiner Kindheit erzählen.
+Q Wie lange brauchte er dafür? | über zwanzig Jahre | etwa zwei Jahre | sechzehn Monate

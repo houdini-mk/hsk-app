@@ -1,0 +1,35 @@
+N 安娜{Ānnà}
+S 饺子 | 我 很 喜欢 吃 饺子 。 | Ich esse sehr gern Jiaozi.
+S 米饭 | 你 想 吃 米饭 吗 ？ | Möchtest du Reis essen?
+S 做饭 | 今天 晚上 爸爸 做饭 。 | Heute Abend kocht Papa.
+S 包子 | 今天 早上 我 吃 了 两 个 包子 。 | Heute früh habe ich zwei gefüllte Dampfbrötchen gegessen.
+S 知道 | 你 知道 他 住 在 哪儿 吗 ？ | Weißt du, wo er wohnt?
+S 饭店 | 这 家 饭店 的 饺子 很 好吃 。 | Die Jiaozi in diesem Restaurant sind sehr lecker.
+S 面条儿 | 中午 我们 吃 面条儿 吧 。 | Lass uns heute Mittag Nudeln essen.
+S 再 | 请 再 说 一下 ，好{hǎo} 吗 ？ | Sag das bitte noch einmal, ja?
+S 菜 | 妈妈 做 的 菜 很 好吃 。 | Das Essen, das Mama kocht, ist sehr lecker.
+S 哪些 | 你 喜欢 吃 哪些 菜 ？ | Welche Gerichte isst du gern?
+S 一半 | 这个 包子 我们 一 人 一半 吧 。 | Lass uns dieses Dampfbrötchen teilen, jeder bekommt die Hälfte.
+G 1 | „Noch einmal“ und „noch etwas“ mit 再
+rule: Setze 再 direkt vor das Tun-Wort, wenn etwas noch einmal passieren oder weitergehen soll. Wie viel (z. B. 一点儿 oder 一 个) kommt hinter das Tun-Wort.
+pattern: [WER] + 再 + [TUN] + [WIE VIEL]
+trap: Im Deutschen steht „noch einmal“ oft weit hinten im Satz. 再 steht immer vor dem Tun-Wort: 再 说, nicht 说 再.
+more: Mit 再 geht es um etwas, das erst noch passieren soll, etwa bei Bitten, Einladungen und Plänen. Wörter wie 想 („möchten“) stehen vor 再: 我 想 再 吃 一点儿 。 Beim Essen sagen Gastgeber gern 再 吃 一点儿 („Iss noch etwas“). Auch in 再见 („Auf Wiedersehen“) steckt dieses 再: wörtlich „wieder sehen“.
+E [再] 吃 一点儿 吧 ！ | Iss doch noch ein bisschen!
+E 请 你 [再] 说 一下 。 | Sag das bitte noch einmal.
+E 你 明天 [再] 来 吧 。 | Komm doch morgen wieder.
+E 我 想 [再] 吃 一 个 包子 。 | Ich möchte noch ein gefülltes Dampfbrötchen essen.
+E 那个 饭店 很 好{hǎo} ，我们 [再] 去 吧 。 | Das Restaurant ist sehr gut, lass uns noch einmal hingehen.
+X 再 | 很 吗 的 呢
+D Zu Gast beim Essen
+A: 安娜 ，来 ，吃 饺子 ！ | Anna, komm, iss Jiaozi!
+B: 谢谢 ！ 这些 菜 都 是 你 做 的 吗 ？ | Danke! Hast du all diese Gerichte selbst gekocht?
+A: 不 是 ，我 不 会 做饭 。 都 是 我 爸爸 做 的 。 | Nein, ich kann nicht kochen. Das hat alles mein Papa gemacht.
+B: 你 爸爸 做 的 饺子 太 好吃 了 ！ | Die Jiaozi von deinem Papa sind unglaublich lecker!
+A: 那 你 再 吃 一点儿 吧 。 | Dann iss doch noch ein bisschen.
+B: 好{hǎo} ，我 再 吃 两 个 。 | Gut, ich esse noch zwei.
+A: 还{hái} 有 米饭 和 面条儿 呢 。 | Es gibt auch noch Reis und Nudeln.
+B: 不 吃 了 ，谢谢 ！ | Nein danke, ich esse nichts mehr!
+Q Wer hat das Essen gekocht? | der Vater des Gastgebers | Anna | Annas Vater
+Q Was findet Anna sehr lecker? | die Jiaozi | den Reis | die Nudeln
+Q Was gibt es außerdem noch? | Reis und Nudeln | gefüllte Dampfbrötchen und Tee | Eier und Obst

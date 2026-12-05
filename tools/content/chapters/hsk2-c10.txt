@@ -1,0 +1,77 @@
+# HSK 2, Kapitel 10: Alltag zu Hause
+N 小明{Xiǎomíng}
+
+# Lektion 1
+S 每 | 我 每 天 七 点 起床 。 | Ich stehe jeden Tag um sieben Uhr auf.
+S 起来 | 快 起来 ， 八 点 了 ！ | Steh schnell auf, es ist schon acht!
+S 床 | 猫 在 我 的 床 上 。 | Die Katze ist auf meinem Bett.
+S 洗 | 吃 饭 前 要 洗 手 。 | Vor dem Essen muss man sich die Hände waschen.
+S 正 | 我 正 吃 饭 呢 。 | Ich bin gerade beim Essen.
+
+G 1 | Jeder, jedes Mal: 每 … 都
+rule: 每 heißt „jede(r/s)“. Setze es vor ein Zählwort oder Zeitwort: 每个人 (jeder Mensch), 每天 (jeden Tag). Danach folgt meist 都, direkt vor dem, was getan wird oder wie etwas ist.
+pattern: 每 + [ZÄHLWORT] + [DING] + 都 + [TUT/IST]  oder  [WER] + 每 + 天 / 年 + 都 + [TUT]
+trap: Im Deutschen reicht „jeder“. Im Chinesischen fehlt ohne 都 oft etwas. Außerdem brauchen 天 und 年 kein 个: Es heißt 每天, nicht 每个天.
+more: 天 und 年 zählen sich selbst, deshalb stehen sie direkt nach 每. Bei der Woche sagt man 每个星期. 都 steht dabei hinter dem, was es zusammenfasst: 每个人都喜欢他 (Jeder mag ihn).
+E 我 每 天 [都] 喝 牛奶 。 | Ich trinke jeden Tag Milch.
+E 每 个 人 [都] 很 高兴 。 | Alle freuen sich.
+E 每 件 衣服 [都] 很 漂亮 。 | Jedes Kleidungsstück ist hübsch.
+E 她 每 个 星期 [都] 洗 衣服 。 | Sie wäscht jede Woche Wäsche.
+E 他 每 次 来 [都] 买 水果 。 | Jedes Mal, wenn er kommt, kauft er Obst.
+X 都 | 吗 的 个 本
+
+G 2 | Gerade dabei: 正 (在) … 呢
+rule: Passiert etwas genau jetzt, setze 正在, 在 oder 正 vor das Wort für die Handlung. Am Satzende kann 呢 stehen: 他正在看书呢 (Er liest gerade). Nach 正 allein steht meist 呢.
+pattern: [WER] + 正在 / 在 / 正 + [TUT] + 呢
+trap: Im Deutschen sagt man oft einfach „Er liest“. Meinst du „gerade jetzt“, zeigst du das im Chinesischen mit 正, 在, 正在 oder 呢.
+more: Kleine Wörter am Satzende ändern den Ton. 呢 klingt erklärend: 我正忙着呢. 吧 macht einen Vorschlag: 走吧. 啊 klingt lebhaft: 好啊. 的 klingt bestimmt und sicher: 我会去的.
+E 他 [正在] 看{kàn} 书 呢 。 | Er liest gerade.
+E 我 [正在] 洗 衣服 呢 。 | Ich wasche gerade Wäsche.
+E 妈妈 [正在] 做饭 呢 。 | Mama kocht gerade.
+E 外面 [正在] 下雨 呢 。 | Draußen regnet es gerade.
+E 我 [正] 忙 着{zhe} 呢 。 | Ich bin gerade beschäftigt.
+X 正在 | 很 个 吗 太
+
+# Lektion 2
+S 出门 | 我 每 天 八 点 出门 。 | Ich gehe jeden Tag um acht Uhr aus dem Haus.
+S 回来 | 爸爸 什么 时候 回来 ？ | Wann kommt Papa zurück?
+S 准备 | 妈妈 正在 准备 晚饭 。 | Mama bereitet gerade das Abendessen vor.
+S 地#333 | 孩子 高兴 地{de} 笑 了 。 | Das Kind lachte fröhlich.
+
+G 3 | Zwei Handlungen in einem Satz
+rule: Zwei Handlungen stellst du einfach hintereinander: 我去超市买东西. Zeigt die erste, in welcher Haltung oder wie die zweite passiert, hängst du 着 an das erste Wort: 笑着说 (lächelnd sagen).
+pattern: [WER] + [HANDLUNG 1] + 着 + [HANDLUNG 2]  oder  [WER] + 去 + [ORT] + [WOZU]
+trap: Im Deutschen verbindet man mit „und“ oder „um … zu“. Im Chinesischen brauchst du dafür kein eigenes Wort, die Handlungen stehen in der richtigen Reihenfolge.
+more: 着 heißt nicht „und“. Es zeigt, dass etwas andauert: 他坐着看书 (Er liest im Sitzen). Auch mit nur einer Handlung beschreibt 着 einen Zustand: 门开着 (Die Tür steht offen).
+E 他 坐 [着{zhe}] 看{kàn} 书 。 | Er liest im Sitzen.
+E 她 笑 [着{zhe}] 说 ： 没关系 。 | Sie sagte lächelnd: Macht nichts.
+E 妈妈 听 [着{zhe}] 歌 做饭 。 | Mama hört beim Kochen Musik.
+E 爸爸 喜欢 站 [着{zhe}] 打电话 。 | Papa telefoniert gern im Stehen.
+E 他 穿 [着{zhe}] 新 衣服 出门 了 。 | Er ist in neuen Kleidern aus dem Haus gegangen.
+X 着 | 吗 很 都 本
+
+G 4 | Wie man etwas tut: 地 vor der Handlung
+rule: Wie jemand etwas tut, sagst du mit Eigenschaftswort + 地 (de) vor der Handlung: 高兴地说. Kurze Wörter verdoppelt man gern: 慢慢地走. Bei zwei Silben verdoppelt man jede einzeln: 高高兴兴.
+pattern: [WER] + [WIE (oft verdoppelt)] + 地 + [TUT]
+trap: 地 spricht man hier „de“, nicht „dì“. Anders als oft im Deutschen steht das „Wie“ vor der Handlung, nicht dahinter.
+more: Verdoppelte Wörter wie 慢慢, 好好 oder 高高兴兴 klingen lebhaft und brauchen kein 很. Bei 很 + Eigenschaftswort bleibt 地 stehen: 很高兴地说. In kurzen Wendungen fällt 地 oft weg: 慢慢吃 (Iss in Ruhe).
+E 她 高兴 [地{de}] 笑 了 。 | Sie lachte fröhlich.
+E 他 慢 慢 [地{de}] 说 。 | Er sagt es ganz langsam.
+E 爷爷 慢 慢 [地{de}] 走 回来 了 。 | Opa kam gemächlich zurückgelaufen.
+E 我 想 好{hǎo} 好{hǎo} [地{de}] 休息 一下 。 | Ich möchte mich mal richtig ausruhen.
+E 孩子 们 高高兴兴 [地{de}] 回来 了 。 | Die Kinder kamen fröhlich zurück.
+X 地 | 吗 很 本 个
+
+D Am Morgen
+A: 小明 ， 起来 吧 ， 七 点 了 ！ | Steh auf, Xiaoming, es ist schon sieben!
+B: 今天 是 星期天 啊{a} ！ | Heute ist doch Sonntag!
+A: 不 是 ， 今天 星期 五 。 | Nein, heute ist Freitag.
+B: 对 了 ， 我 的 衣服 呢 ？ | Ach ja, und wo sind meine Sachen?
+A: 在 床 上 。 快 去 洗 手 吧 。 | Auf dem Bett. Geh dir schnell die Hände waschen.
+B: 爸爸 呢 ？ | Und Papa?
+A: 他 正在 准备 早饭 呢 。 | Er macht gerade das Frühstück.
+B: 妈妈 ， 我们 几 点 出门 ？ | Mama, wann gehen wir los?
+A: 八 点 。 你 慢 慢 吃 吧 。 | Um acht. Iss ganz in Ruhe.
+Q Welcher Tag ist heute? | Freitag | Sonntag | Montag
+Q Wo sind die Kleider? | auf dem Bett | auf dem Stuhl | an der Tür
+Q Was macht Papa gerade? | Er bereitet das Frühstück vor. | Er schläft noch. | Er wäscht Wäsche.

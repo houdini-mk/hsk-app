@@ -1,0 +1,96 @@
+# HSK 1, Kapitel 6: Wann passiert was?
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Wörter, Lektion 1
+S 现在 | 请问 ， 现在 几 点 ？ | Entschuldigung, wie spät ist es jetzt?
+S 点#33 | 我们 七 点 吃 晚饭 。 | Wir essen um sieben Uhr zu Abend.
+S 半 | 现在 两 点 半 。 | Es ist jetzt halb drei.
+S 今天 | 今天 我 很 高兴 。 | Heute bin ich richtig froh.
+S 做 | 你 今天 想 做 什么 ？ | Was möchtest du heute machen?
+
+G 1 | Die Uhrzeit: 点, 分 und 半
+rule: Nenne zuerst die Stunde mit 点, dann die Minuten mit 分. 半 hinter 点 bedeutet „30 Minuten danach“. Nach der Uhrzeit fragst du mit 现在几点？
+pattern: [STUNDE] + 点 + [MINUTEN] + 分 / 半
+trap: 两点半 ist 2:30 Uhr, auf Deutsch also „halb drei“. 半 zählt die halbe Stunde NACH der genannten Stunde. Und für „2 Uhr“ sagt man 两点, nicht 二点.
+more: Ein „es ist“ brauchst du nicht: 现在三点 heißt schon „Es ist jetzt drei Uhr“. Bei Minuten unter zehn schiebt man meist eine Null ein: 三点零五分. Die Reihenfolge geht immer vom Großen zum Kleinen: erst Stunde, dann Minute.
+E 现在 几 [点] ？ | Wie spät ist es jetzt?
+E 现在 三 [点] 。 | Es ist jetzt drei Uhr.
+E 现在 两 [点] 半 。 | Es ist jetzt halb drei.
+E 现在 八 [点] 十 分 。 | Es ist jetzt zehn nach acht.
+E 我们 七 [点] 半 吃 早饭 。 | Wir frühstücken um halb acht.
+X 点 | 本 口 吗 的
+
+# Wörter, Lektion 2
+S 明天 | 你 明天 做 什么 ？ | Was machst du morgen?
+S 上午 | 我 明天 上午 去 超市 。 | Ich gehe morgen Vormittag in den Supermarkt.
+S 下午 | 下午 你 想 做 什么 ？ | Was möchtest du am Nachmittag machen?
+S 事 | 对不起 ， 我 明天 有 事 。 | Tut mir leid, ich habe morgen schon etwas vor.
+S 昨天 | 昨天 的 晚饭 很 好吃 。 | Das Abendessen gestern war sehr lecker.
+
+G 2 | Datum und Wochentage
+rule: Geh vom Großen zum Kleinen: Jahr 年, Monat 月, Tag 号, dann der Wochentag mit 星期. Monate sind einfach durchnummeriert: 三月 ist März. 星期一 bis 星期六 sind Montag bis Samstag. 是 darfst du beim Datum weglassen.
+pattern: [JAHR] + 年 + [MONAT] + 月 + [TAG] + 号 + 星期 + [ZAHL]
+trap: Im Deutschen kommt der Tag vor dem Monat („3. Mai“). Im Chinesischen steht der Monat zuerst: 五月三号.
+more: 号 sagt man beim Sprechen, 日 liest man eher in geschriebenen Texten. Beide meinen den Tag im Monat. Sonntag heißt 星期天 oder 星期日, nicht „星期七“. Jahreszahlen liest man Ziffer für Ziffer: 二零二六年 ist das Jahr 2026.
+E 今天 几 [号] ？ | Den Wievielten haben wir heute?
+E 今天 五 月 八 [号] 。 | Heute ist der 8. Mai.
+E 明天 九 月 十 [号] 。 | Morgen ist der 10. September.
+E 今天 [星期] 几 ？ | Welcher Wochentag ist heute?
+E 昨天 是 三 月 二 [号] ， [星期] 一 。 | Gestern war Montag, der 2. März.
+X 号 | 吗 的 很 本
+
+# Wörter, Lektion 3
+S 星期 | 你 这个 星期 有 事 吗 ？ | Hast du diese Woche etwas vor?
+S 号 | 今天 是 八 号 。 | Heute ist der Achte.
+S 月 | 我们 五 月 去 中国 。 | Wir reisen im Mai nach China.
+S 中午 | 你 中午 想 吃 什么 ？ | Was möchtest du mittags essen?
+S 星期天 | 星期天 我 想 去 书店 。 | Am Sonntag möchte ich in die Buchhandlung gehen.
+
+G 3 | Wann? Die Zeit steht vor dem Verb
+rule: Wann etwas passiert, steht vor dem Verb: direkt nach der Person oder ganz am Satzanfang. Ans Satzende kommt sie nie. Bei mehreren Angaben gilt: erst die große, dann die kleine, z. B. 明天上午九点.
+pattern: [WER] + [WANN] + [TUT]  oder  [WANN] + [WER] + [TUT]
+trap: „Ich gehe morgen“ verführt zu 我去明天. Richtig ist 我明天去 oder 明天我去.
+more: Auch die Frage nach der Zeit steht an derselben Stelle: 你几点吃早饭？ („Um wie viel Uhr frühstückst du?“). Du fragst also genau dort, wo später in der Antwort die Zeit steht.
+E 我 [明天] 去 。 | Ich gehe morgen.
+E [今天] 我 有 事 。 | Heute habe ich schon etwas vor.
+E 你 [中午] 吃 什么 ？ | Was isst du mittags?
+E 我们 [星期天] 去 书店 。 | Wir gehen am Sonntag in die Buchhandlung.
+E 我 [明天] 上午 九 点 去 商店 。 | Ich gehe morgen Vormittag um neun ins Geschäft.
+X 明天 | 很 吗 的 个
+
+# Wörter, Lektion 4
+S 早上 | 你 早上 几 点 吃 早饭 ？ | Um wie viel Uhr frühstückst du morgens?
+S 晚上 | 晚上 我 想 看 电视 。 | Am Abend möchte ich fernsehen.
+S 年 | 一 年 有 十二 个 月 。 | Ein Jahr hat zwölf Monate.
+S 今年 | 我 今年 二十 岁 。 | Ich bin dieses Jahr zwanzig.
+
+G 4 | Erledigtes ausdrücken mit 了
+rule: Hänge 了 an das Verb, wenn eine Handlung abgeschlossen ist: 我买了一本书. Verneint wird mit 没 (oder 没有) vor dem Verb. Dann fällt 了 weg.
+pattern: [WER] + [VERB] + 了 + [MENGE] + [WAS]  oder  [WER] + 没 + [VERB] + [WAS]
+trap: 了 ist keine einfache Vergangenheitsform. „Gestern war ich froh“ heißt 昨天我很高兴, ohne 了. Und 没 und 了 stehen nicht zusammen.
+more: Eine Frage bildest du mit 吗: 你吃了吗？ („Hast du gegessen?“). Um die Essenszeit herum ist das auch eine lockere Begrüßung. Sätze mit 了 klingen oft runder, wenn nach dem Verb eine Menge steht, zum Beispiel 买了两个 („zwei Stück gekauft“).
+E 我 买 [了] 一 本 书 。 | Ich habe ein Buch gekauft.
+E 他 吃 [了] 两 个 苹果 。 | Er hat zwei Äpfel gegessen.
+E 昨天 你 做 [了] 什么 ？ | Was hast du gestern gemacht?
+E 我 昨天 看 [了] 一 本 书 。 | Ich habe gestern ein Buch gelesen.
+E 昨天 我 [没] 去 超市 。 | Gestern bin ich nicht in den Supermarkt gegangen.
+X 了 | 吗 很 太 和
+
+# Wörter, Lektion 5
+S 日 | 今天 是 五 月 一 日 。 | Heute ist der 1. Mai.
+S 去年 | 去年 我 去 了 中国 。 | Letztes Jahr bin ich nach China gereist.
+S 星期日 | 星期日 你 有 事 吗 ？ | Hast du am Sonntag schon etwas vor?
+S 明年 | 明年 我们 想 买 新 电视 。 | Nächstes Jahr wollen wir einen neuen Fernseher kaufen.
+
+D Pläne für Sonntag
+A: 安娜 ， 你 星期天 有 事 吗 ？ | Anna, hast du am Sonntag schon etwas vor?
+B: 星期天 上午 有 事 ， 下午 没有 。 | Am Sonntagvormittag ja, am Nachmittag nicht.
+A: 下午 我们 去 书店 ， 好 吗 ？ | Wollen wir am Nachmittag in die Buchhandlung gehen?
+B: 好 ！ 几 点 ？ | Gern! Um wie viel Uhr?
+A: 两 点 半 ， 好 吗 ？ | Um halb drei, passt das?
+B: 好 。 王明 ， 你 昨天 做 了 什么 ？ | Passt. Wang Ming, was hast du gestern gemacht?
+A: 我 去 超市 买 了 一些 水果 。 | Ich war im Supermarkt und habe Obst gekauft.
+B: 好 ， 星期天 再见 ！ | Gut, dann bis Sonntag!
+Q Wann hat Anna am Sonntag schon etwas vor? | am Vormittag | am Nachmittag | den ganzen Tag
+Q Um wie viel Uhr wollen die beiden in die Buchhandlung? | um halb drei | um halb zwei | um drei Uhr
+Q Was hat Wang Ming gestern gemacht? | Er hat Obst gekauft | Er hat ein Buch gelesen | Er hat ferngesehen

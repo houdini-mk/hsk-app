@@ -1,0 +1,90 @@
+# HSK 1, Kapitel 1: Grüßen, danken, entschuldigen
+# Reihenfolge der Personen = Sprecher A, B, C im Dialog
+N 安娜{Ānnà} 王明{Wáng Míng} 李丽{Lǐ Lì} 王{Wáng} 李{Lǐ}
+
+# Lektion 1
+S 你 | 你 好 吗 ？ | Wie geht es dir?
+S 好#71 | 好 ， 很 好 ！ | Gut, sehr gut!
+S 我 | 我 很 好 。 | Mir geht es gut.
+S 很 | 你 很 好 。 | Du bist sehr nett.
+S 吗 | 好 吗 ？ | Ist das okay?
+
+# Lektion 2
+S 你好 | 你好 ！ | Hallo!
+S 也 | 我 也 很 好 。 | Mir geht es auch gut.
+S 呢 | 我 很 好 ， 你 呢 ？ | Mir geht es gut, und dir?
+S 不 | 不 ， 谢谢 。 | Nein, danke.
+S 谢谢 | 谢谢 你 ！ | Danke dir!
+
+# Lektion 3
+S 您 | 您 好 ！ | Guten Tag! (höflich)
+S 老师 | 老师 好 ！ | Guten Tag! (zur Lehrerin oder zum Lehrer)
+S 不客气 | 不客气 ！ | Gern geschehen!
+S 请 | 老师 ， 您 请 。 | Bitte, nach Ihnen. (zur Lehrkraft)
+
+# Lektion 4
+S 再见 | 老师 再见 ！ | Auf Wiedersehen! (zur Lehrkraft)
+S 们 | 老师 们 好 ！ | Guten Tag, liebe Lehrerinnen und Lehrer!
+S 你们 | 你们 好 ！ | Hallo, ihr!
+S 对不起 | 对不起 ， 老师 。 | Entschuldigung. (zur Lehrkraft)
+
+# Lektion 5
+S 高兴 | 我 很 高兴 。 | Ich freue mich sehr.
+S 认识 | 认识 你 很 高兴 。 | Schön, dich kennenzulernen.
+S 大家 | 大家 好 ！ | Hallo, alle zusammen!
+S 没关系 | 没关系 ！ | Macht nichts!
+
+# Lektion 6
+S 早 | 老师 早 ！ | Guten Morgen! (zur Lehrkraft)
+S 先生 | 王 先生 ， 您 好 ！ | Guten Tag, Herr Wang!
+S 请问 | 请问 ， 您 认识 王 老师 吗 ？ | Darf ich fragen: Kennen Sie Herrn Wang, den Lehrer?
+S 女士 | 李 女士 ， 您 好 ！ | Guten Tag, Frau Li!
+
+G 1 | Ich, du, Sie, ihr: die ersten Personalpronomen
+rule: 我 heißt „ich“, 你 „du“, 您 ist das höfliche „Sie“. Für die Mehrzahl hängst du 们 an: 我们 „wir“, 你们 „ihr“.
+pattern: [我 / 你] + 们 = Mehrzahl
+trap: Im Chinesischen gibt es keine Fälle: 我 heißt „ich“, „mich“ und „mir“. Das Wort ändert sich nie, und auch die Wörter danach bleiben gleich.
+more: 们 hängst du nur an Wörter für Personen, zum Beispiel 老师们 (die Lehrer). Steht eine Zahl davor, fällt 们 weg. Wenn du mehrere Leute ansprichst, sagst du meistens 你们 oder 大家, auch wenn es höflich sein soll.
+E [我] 很 好 。 | Mir geht es gut.
+E [你] 好 吗 ？ | Geht es dir gut?
+E [您] 好 ！ | Guten Tag! (höflich, zu einer Person)
+E [你们] 好 ！ | Hallo, ihr!
+E [我们] 也 很 好 。 | Uns geht es auch gut.
+X 我 | 吗 呢 们
+
+G 2 | „Mir geht es gut“: Eigenschaftswörter ohne „sein“
+rule: Eigenschaftswörter wie 好 brauchen kein Wort für „sein“. Setze 很 zwischen die Person und die Eigenschaft. Zum Verneinen nimmst du 不 statt 很.
+pattern: [WER] + 很 + [WIE] / [WER] + 不 + [WIE]
+trap: Übersetze „bin“, „bist“ oder „ist“ hier nicht mit. „Mir geht es gut“ ist einfach 我很好, wörtlich „ich sehr gut“.
+more: 很 bedeutet eigentlich „sehr“, ist in solchen Sätzen aber oft nur ein Füllwort ohne Betonung. Ohne 很 klingt ein Satz wie 我好 unfertig oder wie ein Vergleich. In Fragen mit 吗 lässt man 很 meistens weg: 你好吗？
+E 我 [很] 好 。 | Mir geht es gut.
+E 老师 [很] 好 。 | Die Lehrerin ist sehr nett.
+E 你 [不] 好 。 | Du bist nicht nett.
+E 您 也 [很] 好 。 | Sie sind auch sehr nett.
+E 我 很 好 ， 老师 也 [很] 好 。 | Mir geht es gut, dem Lehrer geht es auch gut.
+X 很 | 吗 呢 谢谢 请
+
+G 3 | Fragen mit 吗 und 呢
+rule: Hänge 吗 an das Ende einer Aussage, dann wird daraus eine Ja-Nein-Frage. Mit 呢 gibst du eine Frage zurück: 你呢？ heißt „Und du?“.
+pattern: [AUSSAGE] + 吗？ / [PERSON] + 呢？
+trap: Im Deutschen wandert das Verb in der Frage nach vorn („Kennst du …?“). Im Chinesischen bleibt die Reihenfolge gleich, nur 吗 kommt ans Ende.
+more: Auf eine Frage mit 吗 antwortet man oft, indem man das wichtigste Wort wiederholt: 认识 (ja, ich kenne ihn) oder 不认识 (nein). 呢 funktioniert nur, wenn schon klar ist, worum es geht.
+E 你 好 [吗] ？ | Geht es dir gut?
+E 我 很 好 ， 你 [呢] ？ | Mir geht es gut, und dir?
+E 老师 ， 您 好 [吗] ？ | Wie geht es Ihnen? (zur Lehrkraft)
+E 你 认识 王 老师 [吗] ？ | Kennst du Herrn Wang, den Lehrer?
+E 我 很 高兴 ， 你们 [呢] ？ | Ich freue mich, und ihr?
+X 吗 | 呢 很 您 谢谢
+
+D Guten Morgen, Herr Wang!
+A: 王 老师 ， 早 ！ | Guten Morgen, Herr Wang!
+B: 早 ！ 你 好 吗 ？ | Guten Morgen! Wie geht es dir?
+A: 我 很 好 ， 谢谢 。 您 呢 ？ | Mir geht es gut, danke. Und Ihnen?
+B: 我 也 很 好 。 李 女士 ， 您 认识 安娜 吗 ？ | Mir geht es auch gut. Frau Li, kennen Sie Anna?
+C: 安娜 ， 你 好 ！ 认识 你 很 高兴 。 | Hallo, Anna! Schön, dich kennenzulernen.
+A: 您 好 ！ 认识 您 我 也 很 高兴 。 | Guten Tag! Ich freue mich auch, Sie kennenzulernen.
+A: 王 老师 再见 ！ 李 女士 再见 ！ | Auf Wiedersehen, Herr Wang! Auf Wiedersehen, Frau Li!
+C: 再见 ！ | Auf Wiedersehen!
+Q Wie geht es Anna? | Ihr geht es gut. | Ihr geht es nicht gut. | Das sagt sie nicht.
+Q Wen lernt Anna neu kennen? | Frau Li | Herrn Wang | Herrn Li
+Q Zu welcher Tageszeit treffen sich Anna und Herr Wang? | am Morgen | am Abend | mitten in der Nacht

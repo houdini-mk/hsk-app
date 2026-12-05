@@ -6,6 +6,6 @@ local.properties
 .DS_Store
 captures/
 .kotlin/
-tools/__pycache__/
+__pycache__/
 tools/report/
 site/

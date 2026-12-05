@@ -5,7 +5,12 @@ import { slotKey } from './data.js';
 const DOC_KEY = 'hsk.doc.v1';
 const SET_KEY = 'hsk.settings.v1';
 
-const DEFAULT_SETTINGS = { lang: navigator.language?.startsWith('de') ? 'de' : 'en', dark: true, hard: false, hardIntroShown: false, showPinyin: true, showTrad: true };
+const DEFAULT_SETTINGS = {
+  lang: navigator.language?.startsWith('de') ? 'de' : 'en', dark: true, hard: false, hardIntroShown: false, showPinyin: true, showTrad: true,
+  // Lernweg
+  minutes: 15, pinyinMode: 'new', mic: true, writeAll: false, stage0Skipped: false,
+  reminder: false, reminderTime: '19:00',
+};
 
 function load(key, fallback) {
   try { const s = localStorage.getItem(key); return s ? { ...fallback, ...JSON.parse(s) } : { ...fallback }; } catch { return { ...fallback }; }

@@ -1,0 +1,78 @@
+# HSK 3, Kapitel 5: Alltag erledigen
+
+# Lektion 1
+S 需要 | 你 需要 帮忙 吗 ？ | Brauchst du Hilfe?
+S 办 | 我 想 办 一 张 卡 。 | Ich möchte mir eine Karte ausstellen lassen.
+S 银行 | 请问 ， 银行 在 哪儿 ？ | Entschuldigung, wo ist die Bank?
+S 先 | 你 先 吃 ， 别 等 我 。 | Iss schon mal, warte nicht auf mich.
+S 卡 | 对不起 ， 我 忘 带 卡 了{le} 。 | Tut mir leid, ich habe vergessen, die Karte mitzunehmen.
+
+# Lektion 2
+S 应该 | 你 应该 多 喝 水 。 | Du solltest viel Wasser trinken.
+S 查 | 我 上网 查 一下 。 | Ich schaue kurz im Internet nach.
+S 邮件 | 你 看 我 的 邮件 了{le} 吗 ？ | Hast du meine E-Mail gelesen?
+S 发 | 我 晚上 给 你 发{fā} 邮件 。 | Ich schicke dir heute Abend eine E-Mail.
+S 然后 | 我们 先 吃 饭 ， 然后 去 看 电影 。 | Wir essen zuerst und gehen dann ins Kino.
+
+G 1 | Müssen, sollen, nicht nötig: 需要, 应该, 该……了
+rule: 需要 heißt „brauchen“ oder „müssen“, 应该 heißt „sollen“. 得 (děi) ist das „müssen“ der Alltagssprache. „Nicht müssen“ sagst du mit 不用. 该……了 bedeutet: Es wird Zeit für etwas.
+pattern: [WER] + 需要 / 应该 / 得 / 不用 + [TUN]  oder  该 + [TUN] + 了
+trap: „Du musst nicht“ heißt 你不用……, nicht 你不得. Und 不应该 bedeutet „sollte nicht“, also eher ein Abraten als „muss nicht“.
+more: 需要 kann auch direkt vor einem Ding stehen: 我需要一张卡 (ich brauche eine Karte). Statt 不用 liest man förmlicher auch 不必. Vor 该……了 kann die Person stehen: 你该睡觉了 (du solltest jetzt schlafen). Verwechsle diese Wörter nicht mit 愿意: Es heißt „bereit sein, etwas zu tun“, also freiwillig und ohne Zwang.
+E 我 [得{děi}] 走 了{le} 。 | Ich muss los.
+E [该] 起床 了{le} ！ | Es wird Zeit aufzustehen!
+E 你 [不用] 等 我 。 | Du brauchst nicht auf mich zu warten.
+E 我们 [应该] 帮 他 。 | Wir sollten ihm helfen.
+E 去 银行 办 卡 [需要] 带 什么 ？ | Was muss man mitbringen, um bei der Bank eine Karte zu beantragen?
+X 应该 | 吗 呢 个 的
+
+# Lektion 3
+S 得#587 | 时间 不 早 了{le} ， 我 得{děi} 回去 了{le} 。 | Es ist schon spät, ich muss zurück.
+S 换 | 我 想 去 银行 换 钱 。 | Ich möchte zur Bank gehen und Geld wechseln.
+S 护照 | 换 钱 需要 带 护照 。 | Zum Geldwechseln muss man den Reisepass mitbringen.
+S 马上 | 你 等 一下 ， 我 马上 来 。 | Warte kurz, ich komme sofort.
+S 办法 | 你 有 什么 好 办法 吗 ？ | Weißt du eine gute Lösung?
+
+# Lektion 4
+S 借 | 我 可以 借 一下 你 的 笔 吗 ？ | Darf ich mir kurz deinen Stift ausleihen?
+S 丢 | 我 的 护照 丢 了{le} 。 | Ich habe meinen Reisepass verloren.
+S 银行卡 | 我 的 银行卡 找 不 到 了{le} 。 | Ich kann meine Bankkarte nicht mehr finden.
+S 不用 | 你 不用 来 接 我 。 | Du brauchst mich nicht abzuholen.
+
+G 2 | Zuerst, gleich, dann: 先……然后
+rule: Bei einer Reihenfolge steht 先 (zuerst) vor dem ersten Schritt und 然后 oder 再 (dann) vor dem zweiten. 先, 马上 (sofort) und 刚 (gerade eben) stehen hinter der Person und vor dem Verb.
+pattern: [WER] + 先 + [TUN 1] + ， + 然后 / 再 + [TUN 2]
+trap: Das deutsche „zuerst“ steht oft nach dem Verb, 先 aber immer davor: 我先去银行 (ich gehe zuerst zur Bank), nicht 我去先银行.
+more: 然后 und 再 kannst du auch zusammen sagen: 然后再. 刚 zeigt, dass etwas eben erst passiert ist: 我刚到 (ich bin gerade angekommen). 一直 heißt „die ganze Zeit“: 我一直在家 (ich war die ganze Zeit zu Hause). 不一会儿 heißt „nach kurzer Zeit“ und leitet oft den zweiten Teil ein: 不一会儿，他就回来了 (bald darauf kam er zurück).
+E 我 [先] 走 了{le} 。 | Ich gehe dann schon mal.
+E 他 [马上] 回来 。 | Er kommt gleich zurück.
+E 我 [刚] 到 家 。 | Ich bin gerade erst nach Hause gekommen.
+E 我们 [先] 换 钱 ， [再] 去 商店 。 | Wir wechseln erst Geld und gehen dann ins Geschäft.
+E 你 [先] 休息 一下 ， [然后] 去 银行 吧 。 | Ruh dich erst ein bisschen aus und geh dann zur Bank.
+X 先 | 吗 呢 个 很
+
+# Lektion 5
+S 邮箱 | 请 查 一下 你 的 邮箱 。 | Schau bitte mal in dein E-Mail-Postfach.
+S 还#678 | 这 本 书 我 明天 还{huán} 你 。 | Das Buch gebe ich dir morgen zurück.
+S 该#635 | 下 一 个 该 你 了{le} 。 | Als Nächstes bist du an der Reihe.
+S 信 | 奶奶 喜欢 给 我 写 信 。 | Oma schreibt mir gern Briefe.
+
+# Lektion 6
+S 刚 | 我 刚 下班 ， 现在 很 累 。 | Ich habe gerade Feierabend gemacht und bin jetzt sehr müde.
+S 封 | 这儿 有 你 的 一 封 信 。 | Hier ist ein Brief für dich.
+S 开机 | 你 的 手机 开机 了{le} 吗 ？ | Hast du dein Handy eingeschaltet?
+S 收 | 你 收 到 我 的 邮件 了{le} 吗 ？ | Hast du meine E-Mail bekommen?
+
+D Auf der Bank
+A: 您 好 ！ 请问 ， 您 需要 办 什么 ？ | Guten Tag! Was möchten Sie erledigen?
+B: 我 的 银行卡 丢 了{le} 。 | Ich habe meine Bankkarte verloren.
+A: 您 带 护照 了{le} 吗 ？ | Haben Sie Ihren Reisepass dabei?
+B: 带 了{le} ， 给 您 。 | Ja, bitte sehr.
+A: 好 的 。 请 您 等 一下 ， 我 先 查 一下 。 | In Ordnung. Warten Sie bitte kurz, ich prüfe das zuerst.
+B: 我 今天 能 拿 到 新 卡 吗 ？ | Kann ich die neue Karte heute bekommen?
+A: 能 ， 不用 等 很 长{cháng} 时间 。 | Ja, Sie müssen nicht lange warten.
+B: 太 好 了{le} ！ 我 还{hái} 想 换 一些 钱 。 | Prima! Ich möchte außerdem etwas Geld wechseln.
+A: 可以 。 我们 先 办 卡 ， 然后 换 钱 。 | Gern. Wir erledigen zuerst die Karte und wechseln dann das Geld.
+Q Was ist B passiert? | B hat die Bankkarte verloren. | B hat den Reisepass verloren. | Bs Handy ist kaputt.
+Q Was möchte B außerdem tun? | Geld wechseln | einen Brief abschicken | sich Geld leihen
+Q Was soll B vorzeigen? | den Reisepass | einen Brief | das Handy

@@ -1,0 +1,112 @@
+# HSK 4, Kapitel 14: Sport und Wettkämpfe
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 队 | 你 喜欢 哪 个 队 ？ | Welche Mannschaft magst du?
+S 赢 | 昨天 的 比赛 我们 赢 了{le} 。 | Das Spiel gestern haben wir gewonnen.
+S 场 | 这 场{chǎng} 比赛 很 好看 。 | Dieses Spiel ist sehr sehenswert.
+S 参赛 | 今年 有 二十 个 队 参赛 。 | Dieses Jahr nehmen zwanzig Mannschaften am Wettkampf teil.
+S 尽管 | 尽管 天气 不 好 ， 他们 还是 去 打球 了{le} 。 | Obwohl das Wetter schlecht war, sind sie trotzdem Ball spielen gegangen.
+
+# Lektion 2
+S 球队 | 这 个 球队 很 有名 。 | Diese Mannschaft ist sehr bekannt.
+S 输 | 我们 队 输 了{le} ， 大家 都 很 难过 。 | Unsere Mannschaft hat verloren, alle sind traurig.
+S 教练 | 新 来 的 教练 要求 很 高 。 | Der neue Trainer ist sehr anspruchsvoll.
+S 无论 | 无论 天气 怎样 ， 他 都 去 锻炼 。 | Egal wie das Wetter ist, er geht trainieren.
+S 互相 | 朋友 应该 互相 帮助 。 | Freunde sollten einander helfen.
+
+# Lektion 3
+S 队员 | 我们 队 一共 有 十一 个 队员 。 | Unsere Mannschaft hat insgesamt elf Mitglieder.
+S 乒乓球 | 很多 中国 人 喜欢 打 乒乓球 。 | Viele Chinesen spielen gern Tischtennis.
+S 观看 | 很多 人 在 体育馆 观看 比赛 。 | Viele Leute sehen sich in der Sporthalle den Wettkampf an.
+S 故意 | 对不起 ， 我 不 是 故意 的 。 | Entschuldigung, das war keine Absicht.
+S 成功 | 祝 你们 成功 ！ | Ich wünsche euch viel Erfolg!
+
+G 1 | Egal was: 不管 und 无论 mit 都 oder 也
+rule: 不管 und 无论 heißen „egal ob, wer, wie“. Danach kommt eine offene Frage, zum Beispiel mit 谁, 怎样 oder 去不去. Im zweiten Teil steht 都 oder 也 vor der Tätigkeit: Das Ergebnis bleibt gleich.
+pattern: 不管 / 无论 + [OFFENE FRAGE] ， [WER] + 都 / 也 + [TUT/IST]
+trap: Im Deutschen reicht „Egal wer kommt, ich bleibe“. Im Chinesischen darfst du 都 oder 也 im zweiten Teil nicht vergessen.
+more: 无论 klingt etwas förmlicher als 不管. Nach beiden braucht es eine Wahl oder ein Fragewort: 去不去, A还是B, 谁, 什么, 多. Eine feste Tatsache wie 天气不好 kann dort nicht stehen, dafür nimmst du 尽管.
+E [不管] 你 去 不 去 ， 我 [都] 去 。 | Egal ob du gehst oder nicht, ich gehe.
+E [无论] 谁 [都] 可以 参加 。 | Egal wer, jeder kann mitmachen.
+E [不管] 天气 怎样 ， 他 [都] 去 锻炼 。 | Egal wie das Wetter ist, er geht trainieren.
+E [无论] 输 还是 赢 ， 我们 [都] 很 开心 。 | Ob wir verlieren oder gewinnen, wir haben Spaß.
+E [不管] 多 忙 ， 他 每天 [也] 要 打 一会儿 乒乓球 。 | Egal wie beschäftigt er ist, er will jeden Tag ein bisschen Tischtennis spielen.
+X 都 | 吗 很 呢 个
+
+# Lektion 4
+S 排球 | 下课 以后 ， 我们 常常 打 排球 。 | Nach dem Unterricht spielen wir oft Volleyball.
+S 不管 | 不管 多 忙 ， 他 每天 都 锻炼 。 | Egal wie viel er zu tun hat, er trainiert jeden Tag.
+S 动作 | 他 的 动作 很 快 。 | Seine Bewegungen sind sehr schnell.
+S 队长 | 大家 选 她 当 队长 。 | Alle haben sie zur Mannschaftskapitänin gewählt.
+S 大赛 | 他们 正在 准备 一 场{chǎng} 大赛 。 | Sie bereiten sich gerade auf einen großen Wettbewerb vor.
+
+# Lektion 5
+S 奖 | 她 在 比赛 中 得{dé} 了{le} 一 个 奖 。 | Sie hat beim Wettbewerb einen Preis bekommen.
+S 加快 | 时间 不 多 了{le} ， 我们 要 加快 速度 。 | Die Zeit wird knapp, wir müssen das Tempo erhöhen.
+S 举 | 请 把 手 举 起来 。 | Bitte hebt die Hand.
+S 球迷 | 我 哥哥 是 一 个 老 球迷 。 | Mein älterer Bruder ist seit Langem ein Ballsportfan.
+S 获奖 | 祝贺 你 获奖 ！ | Glückwunsch zu deinem Preis!
+
+D Vor dem Spiel
+A: 王明 ， 下午 的 比赛 你 去 观看 吗 ？ | Wang Ming, schaust du dir das Spiel heute Nachmittag an?
+B: 当然 去 ！ 不管 多 忙 ， 我 都 要 去 。 | Na klar! Egal wie viel ich zu tun habe, ich gehe hin.
+A: 你 喜欢 哪 个 队 ？ | Welche Mannschaft magst du?
+B: 我们 学院 的 排球 队 。 我 朋友 是 队长 。 | Das Volleyballteam unserer Fakultät. Mein Freund ist der Kapitän.
+A: 他们 能 赢 吗 ？ | Können sie gewinnen?
+B: 很 难 说 ， 对方 的 教练 很 有名 。 | Schwer zu sagen, die Gegner haben einen bekannten Trainer.
+A: 无论 输 还是 赢 ， 我们 都 去 给 他们 加油 ！ | Ob sie verlieren oder gewinnen, wir gehen hin und feuern sie an!
+B: 好 ， 两 点 体育馆 见 ！ | Gut, um zwei an der Sporthalle!
+Q Wer ist Kapitän des Volleyballteams? | ein Freund von B | der Bruder von A | Wang Mings Trainer
+Q Warum ist es schwer zu sagen, wer gewinnt? | Die Gegner haben einen bekannten Trainer. | Der Kapitän ist krank. | Das Wetter ist schlecht.
+Q Wo treffen sie sich? | an der Sporthalle | auf dem Sportplatz | in der Bibliothek
+
+# Lektion 6
+S 目标 | 我们 今年 的 目标 是 赢得 大赛 。 | Unser Ziel in diesem Jahr ist es, den großen Wettbewerb zu gewinnen.
+S 抬 | 请 帮 我 抬 一下 这 张 桌子 。 | Bitte hilf mir kurz, diesen Tisch zu tragen.
+S 力气 | 他 的 力气 很 大 。 | Er ist sehr stark.
+S 赢得 | 他们 最后 赢得 了{le} 比赛 。 | Am Ende haben sie den Wettkampf gewonnen.
+S 信心 | 教练 的 话 让 我们 很 有 信心 。 | Die Worte des Trainers geben uns viel Zuversicht.
+
+G 2 | Obwohl … trotzdem: 尽管……但是 / 可是
+rule: 尽管 heißt „obwohl“ und nennt eine Tatsache. Der zweite Teil beginnt mit 但是 oder 可是 und sagt, was man nicht erwartet hätte.
+pattern: 尽管 + [TATSACHE] ， 但是 / 可是 + [UNERWARTETES]
+trap: Im Deutschen sagst du nach „obwohl“ nicht noch „aber“. Im Chinesischen ist genau das normal: 尽管……，但是…….
+more: Im zweiten Teil steht oft zusätzlich 还是 („trotzdem“): 可是他还是去了. 尽管 steht vor etwas, das wirklich so ist. Bei „egal ob“ nimmst du dagegen 不管 oder 无论.
+E [尽管] 很 累 ， [但是] 我 很 开心 。 | Obwohl ich müde bin, bin ich sehr froh.
+E [尽管] 下 雨 了{le} ， [可是] 他们 还 在 打球 。 | Obwohl es regnet, spielen sie noch weiter.
+E [尽管] 我们 队 输 了{le} ， [但是] 大家 都 很 努力 。 | Obwohl unsere Mannschaft verloren hat, haben sich alle sehr angestrengt.
+E [尽管] 他 受伤 了{le} ， [可是] 他 还是 坚持 参赛 。 | Obwohl er verletzt ist, besteht er darauf, anzutreten.
+E [尽管] 对方 很 厉害 ， [但是] 我们 还是 很 有 信心 。 | Obwohl die Gegner stark sind, sind wir trotzdem zuversichtlich.
+X 尽管 | 吗 很 呢 个
+
+# Lektion 7
+S 相互 | 队员 们 应该 相互 帮助 。 | Die Teammitglieder sollten sich gegenseitig helfen.
+S 步 | 他 向 前 走 了{le} 两 步 。 | Er ging zwei Schritte nach vorn.
+S 强 | 对方 球队 很 强 。 | Die gegnerische Mannschaft ist sehr stark.
+S 奖金 | 赢 了{le} 比赛 ， 每 个 队员 都 有 奖金 。 | Wenn das Spiel gewonnen ist, bekommt jedes Teammitglied eine Prämie.
+
+# Lektion 8
+S 抬头 | 我 一 抬头 就 看见 了{le} 教练 。 | Als ich den Kopf hob, sah ich sofort den Trainer.
+S 拉 | 请 把 椅子 拉 过来 。 | Bitte zieh den Stuhl her.
+S 推 | 这 个 门 要 往 里 推 。 | Diese Tür muss man nach innen drücken.
+S 准 | 她 发 球 很 准 。 | Sie schlägt sehr genau auf.
+
+# Lektion 9
+S 暂停 | 因为 下 雨 ， 比赛 暂停 了{le} 。 | Wegen Regen wurde das Spiel unterbrochen.
+S 不论 | 不论 输 还是 赢 ， 我们 都 喜欢 这 个 队 。 | Ob sie verlieren oder gewinnen, wir mögen diese Mannschaft.
+S 快速 | 他 快速 地{de} 跑 到 球场 中间 。 | Er lief schnell in die Mitte des Spielfelds.
+S 停止 | 下 雨 了{le} ， 可是 他们 没有 停止 比赛 。 | Es regnete, aber sie haben das Spiel nicht abgebrochen.
+
+D Nach dem Spiel
+A: 安娜 ， 昨天 的 比赛 怎样 ？ | Anna, wie war das Spiel gestern?
+B: 太 好看 了{le} ！ 我们 学院 的 球队 赢 了{le} 。 | Total spannend! Die Mannschaft unserer Fakultät hat gewonnen.
+A: 真 的 ？ 对方 不 是 很 强 吗 ？ | Wirklich? Waren die Gegner nicht sehr stark?
+B: 是 啊{a} 。 尽管 对方 很 强 ， 但是 我们 的 队员 很 有 信心 。 | Doch. Obwohl die Gegner stark waren, waren unsere Spieler sehr zuversichtlich.
+A: 球迷 一定 很 开心 吧 ？ | Die Fans waren sicher glücklich, oder?
+B: 对 ， 大家 又 叫 又 跳 。 队长 还 把 奖 举 了{le} 起来 。 | Ja, alle haben gejubelt und sind gehüpft. Der Kapitän hat sogar den Preis hochgehoben.
+A: 他们 有 奖金 吗 ？ | Gibt es auch eine Prämie?
+B: 有 ！ 他们 下 个 目标 是 赢得 全国 大赛 。 | Ja! Ihr nächstes Ziel ist es, den landesweiten Wettbewerb zu gewinnen.
+Q Wer hat das Spiel gewonnen? | die Mannschaft der Fakultät | die Gegner | niemand, es wurde abgebrochen
+Q Wie reagierten die Fans? | Sie jubelten und hüpften. | Sie waren traurig. | Sie gingen früh nach Hause.
+Q Was ist das nächste Ziel der Mannschaft? | den landesweiten Wettbewerb zu gewinnen | einen neuen Trainer zu finden | mehr Fans zu bekommen

@@ -1,0 +1,70 @@
+# HSK 2, Kapitel 5: Orte und Wege beschreiben
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 楼 | 那个 楼 很 高 。 | Das Gebäude dort ist sehr hoch.
+S 前面 | 前面 有 一 个 书店 。 | Da vorne ist eine Buchhandlung.
+S 后面 | 学校 后面 有 一 个 超市 。 | Hinter der Schule ist ein Supermarkt.
+S 就 | 超市 就 在 那儿 。 | Der Supermarkt ist gleich dort.
+S 洗手间 | 请问 ， 洗手间 在 哪儿 ？ | Entschuldigung, wo ist die Toilette?
+
+# Lektion 2
+S 旁边 | 电影院 旁边 有 一 个 饭店 。 | Neben dem Kino ist ein Restaurant.
+S 门 | 请 开 一下 门 。 | Mach bitte kurz die Tür auf.
+S 左 | 他 左 手 拿 着{zhe} 一 本 书 。 | In der linken Hand hält er ein Buch.
+S 右 | 你 右 手 里 拿 着{zhe} 什么 ？ | Was hast du in der rechten Hand?
+
+G 1 | Ortswörter: vorne, hinten, links, rechts
+rule: Ortswörter bildest du mit 面 oder 边: 前面 (vorne), 后面 (hinten), 里面 (drinnen), 左边 (links), 右边 (rechts). Erst kommt der Bezugsort, dann das Ortswort: 学校后面 heißt „hinter der Schule“.
+pattern: [DING] + 在 + [BEZUGSORT] + [ORTSWORT]  oder  [BEZUGSORT] + [ORTSWORT] + 有 + [DING]
+trap: Im Deutschen steht „hinter“ vor „der Schule“, im Chinesischen ist es umgekehrt. Nach 在 reicht 左 oder 右 allein nicht, sag 左边 oder 右边.
+more: 在 sagt, wo ein bestimmtes Ding ist: 书店在左边. Mit 有 sagst du, was es an einem Ort gibt: 左边有一个书店. Zwischen Bezugsort und Ortswort kann 的 stehen: 超市的右边. Das Ortswort kann auch allein stehen, wenn klar ist, wovon du sprichst: 他在前面.
+E 他 在 [前面] 。 | Er ist da vorne.
+E 书店 在 [左边] 。 | Die Buchhandlung ist links.
+E 房间 [里面] 有 很 多 人 。 | Im Zimmer sind viele Leute.
+E 电影院 [后面] 有 一 个 饭店 。 | Hinter dem Kino ist ein Restaurant.
+E 洗手间 在 超市 的 [右边] 。 | Die Toilette ist rechts vom Supermarkt.
+X 右边 | 左 右 很 个
+
+# Lektion 3
+S 往 | 你 往 后面 看 。 | Schau mal nach hinten.
+S 走 | 我们 走 吧 ！ | Lass uns gehen!
+S 离 | 我 家 离 学校 很 近 。 | Ich wohne ganz nah bei der Schule.
+S 近 | 医院 很 近 ， 就 在 前面 。 | Das Krankenhaus ist ganz nah, gleich da vorne.
+
+# Lektion 4
+S 远 | 你 家 离 公司 远 吗 ？ | Wohnst du weit weg von der Firma?
+S 间 | 这 间{jiān} 房间 很 大 。 | Dieses Zimmer ist sehr groß.
+S 左边 | 左边 那个 人 是 谁 ？ | Wer ist die Person da links?
+S 右边 | 洗手间 在 您 的 右边 。 | Die Toilette ist rechts von Ihnen.
+
+G 2 | In welche Richtung? 往 + Richtung + Verb
+rule: 往 zeigt die Richtung an. Sag zuerst 往 und die Richtung, danach das Verb: 往前走 (geradeaus gehen), 往左走 (nach links gehen), 往后看 (nach hinten schauen).
+pattern: 往 + 前 / 后 / 左 / 右 + [VERB]
+trap: Im Deutschen steht die Richtung meist nach dem Verb („Geh nach links“). Im Chinesischen kommt 往左 vor 走.
+more: Nach 往 dürfen 前, 后, 左 und 右 allein stehen. Du kannst aber auch die längeren Formen nehmen: 往前面走. Verwechsle 往 nicht mit 离: 往 gibt eine Richtung an, 离 den Abstand zwischen zwei Orten, zum Beispiel 我家离学校很近.
+E [往] 前 走 。 | Geh geradeaus.
+E [往] 左 走 。 | Geh nach links.
+E 请 [往] 右 走 。 | Bitte gehen Sie nach rechts.
+E 别 [往] 后 看 ！ | Schau nicht nach hinten!
+E 你 [往] 前 走 ， 超市 就 在 左边 。 | Geh geradeaus, dann ist der Supermarkt gleich links.
+X 往 | 离 很 吗 的
+
+# Lektion 5
+S 门口 | 我 在 学校 门口 等 你 。 | Ich warte am Schuleingang auf dich.
+S 上面 | 桌子 上面 有 一 本 书 。 | Auf dem Tisch liegt ein Buch.
+S 下面 | 猫 在 椅子 下面 。 | Die Katze ist unter dem Stuhl.
+S 外面 | 外面 下雨 了{le} 。 | Draußen regnet es jetzt.
+
+D Nach dem Weg fragen
+A: 王明 ， 请问 ， 洗手间 在 哪儿 ？ | Wang Ming, entschuldige, wo ist die Toilette?
+B: 就 在 门口 的 左边 。 | Gleich links vom Eingang.
+A: 谢谢 ！ 超市 离 这儿 远 吗 ？ | Danke! Ist der Supermarkt weit von hier?
+B: 不 远 ， 你 往 右 走 。 | Nein, geh einfach nach rechts.
+B: 超市 就 在 书店 旁边 ， 很 近 。 | Der Supermarkt ist direkt neben der Buchhandlung, ganz nah.
+A: 好 ， 我 知道 了{le} 。 | Gut, alles klar.
+B: 外面 下雨 了{le} ， 你 等 一会儿 吧 。 | Draußen regnet es jetzt, warte lieber ein bisschen.
+A: 没事 ， 很 近 。 | Macht nichts, es ist ja ganz nah.
+Q Wo ist die Toilette? | links vom Eingang | rechts vom Eingang | hinter der Buchhandlung
+Q Wo ist der Supermarkt? | neben der Buchhandlung | neben der Toilette | weit weg
+Q Wie ist das Wetter? | Es regnet. | Es schneit. | Es ist heiß.

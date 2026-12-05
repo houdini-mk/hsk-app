@@ -1,0 +1,72 @@
+# HSK 4, Kapitel 26: Wirtschaft und Zahlen
+
+# Lektion 1
+S 经济 | 最近 几 年 ， 这个 城市 的 经济 发展 得{de} 很 快 。 | In den letzten Jahren hat sich die Wirtschaft dieser Stadt schnell entwickelt.
+S 竞争 | 现在 找 工作 的 竞争 很 大 。 | Heute ist der Wettbewerb bei der Jobsuche groß.
+S 市场 | 早上 市场 里 的 菜 又 新鲜 又 便宜 。 | Morgens ist das Gemüse auf dem Markt frisch und billig.
+S 收入 | 他 换 了{le} 工作 以后 ， 收入 比 以前 高 多 了{le} 。 | Seit er die Stelle gewechselt hat, ist sein Einkommen viel höher als früher.
+S 增长 | 今年 公司 的 收入 增长 了{le} 很 多 。 | Die Einnahmen der Firma sind dieses Jahr stark gestiegen.
+
+# Lektion 2
+S 倍 | 这儿 的 房租 是 我们 那儿 的 两 倍 。 | Die Miete hier ist doppelt so hoch wie bei uns.
+S 超过 | 今天 来 参观 的 人 超过 了{le} 一万 。 | Heute kamen mehr als zehntausend Besucher.
+S 货 | 这 家 商店 的 货 很 全 ， 价格 也 不 贵 。 | Dieser Laden hat ein großes Warenangebot, und teuer ist er auch nicht.
+S 生意 | 周末 的 时候 ， 这 家 饭店 的 生意 特别 好 。 | Am Wochenende läuft das Geschäft in diesem Restaurant besonders gut.
+S 工资 | 公司 每 个 月 十 号 发 工资 。 | Die Firma zahlt das Gehalt am Zehnten jedes Monats.
+
+G 1 | Kommazahlen, Brüche, Prozent und Vielfache
+rule: Komma: 点, danach jede Ziffer einzeln. Bruch: erst die Gesamtzahl der Teile, dann 分之, dann die Anzahl. Prozent: 百分之 plus Zahl. Vielfaches: Zahl plus 倍.
+pattern: [ZAHL] + 点 + [ZIFFERN]  /  [UNTEN] + 分之 + [OBEN]  /  百分之 + [ZAHL]  /  [ZAHL] + 倍
+trap: Bei Brüchen und Prozent ist die Reihenfolge umgekehrt: 三分之一 ist ein Drittel, und bei 百分之十 („von hundert Teilen zehn“) steht „Prozent“ vor der Zahl.
+more: 是……的三倍 heißt „dreimal so viel wie“. Bei Zuwächsen zählt 倍 nur das, was dazukommt: 增加了两倍 bedeutet, dass zum alten Wert noch zweimal so viel dazugekommen ist, also jetzt das Dreifache. Nach 点 liest man 3,14 als 三点一四.
+E 这个 西瓜 三 [点] 五 公斤 。 | Diese Wassermelone wiegt 3,5 Kilo.
+E [百分之] 五十 就是 一半 。 | 50 Prozent sind die Hälfte.
+E 我们 班 三 [分之] 一 的 人 是 留学生 。 | Ein Drittel unserer Klasse sind ausländische Studierende.
+E 他 现在 的 工资 是 以前 的 两 [倍] 。 | Sein Gehalt ist jetzt doppelt so hoch wie früher.
+E 今年 的 收入 比 去年 增长 了{le} [百分之] 十 。 | Das Einkommen ist dieses Jahr um zehn Prozent gegenüber dem Vorjahr gestiegen.
+X 百分之 | 很 把 吗 得
+
+# Lektion 3
+S 数量 | 现在 路上 汽车 的 数量 比 以前 多 多 了{le} 。 | Heute sind viel mehr Autos auf den Straßen als früher.
+S 增加 | 来 这儿 旅游 的 人 每 年 都 在 增加 。 | Jedes Jahr kommen mehr Touristen hierher.
+S 赚 | 他 开 了{le} 一 家 小 饭店 ， 赚 了{le} 很 多 钱 。 | Er hat ein kleines Restaurant eröffnet und viel Geld verdient.
+S 费用 | 在 大 城市 生活 的 费用 很 高 。 | Die Lebenshaltungskosten in einer Großstadt sind hoch.
+S 低价 | 那 家 超市 晚上 常常 低价 卖 水果 。 | Der Supermarkt verkauft abends oft Obst zu niedrigen Preisen.
+
+# Lektion 4
+S 估计 | 我 估计 今天 的 生意 不 会 太 好 。 | Ich schätze, das Geschäft wird heute nicht besonders gut laufen.
+S 大大 | 有 了{le} 高铁 ， 路上 的 时间 大大 减少 了{le} 。 | Seit es den Schnellzug gibt, hat sich die Reisezeit stark verkürzt.
+S 降低 | 很 多 商店 都 降低 了{le} 价格 。 | Viele Läden haben ihre Preise gesenkt.
+S 费 | 每 天 开车 上班 太 费 钱 了{le} 。 | Jeden Tag mit dem Auto zur Arbeit zu fahren, kostet viel zu viel Geld.
+S 高价 | 为了 看 这 场{chǎng} 比赛 ， 他 花 高价 买 了{le} 一 张 票 。 | Um dieses Spiel zu sehen, hat er viel Geld für eine Karte bezahlt.
+
+G 2 | Einer nach dem anderen: 一年比一年 und 卖一个是一个
+rule: 一年比一年 oder 一天比一天 plus Eigenschaft heißt „von Jahr zu Jahr / von Tag zu Tag immer mehr“. Verb + 一个 + 是 + 一个 heißt: Jedes einzelne Mal zählt schon als Gewinn.
+pattern: 一 + [ZEIT] + 比 + 一 + [ZEIT] + [WIE]  /  [TUN] + 一 + [EINHEIT] + 是 + 一 + [EINHEIT]
+trap: Hinter 一天比一天 steht kein 很. Es heißt 一天比一天热, nicht 一天比一天很热.
+more: Statt der Zeit kann auch ein Zählwort stehen: 一个比一个高 heißt „einer größer als der andere“. 卖一个是一个 sagt man, wenn man nicht viel erwartet: Was verkauft ist, ist verkauft. Ähnlich: 过一天是一天, „einfach von einem Tag zum nächsten leben“.
+E 天气 一 天 [比] 一 天 热 。 | Es wird von Tag zu Tag heißer.
+E 她 的 汉语 一 天 [比] 一 天 好 。 | Ihr Chinesisch wird jeden Tag besser.
+E 市场 的 竞争 一 年 [比] 一 年 大 。 | Der Wettbewerb auf dem Markt wird von Jahr zu Jahr härter.
+E 现在 生意 不 好 ， 卖 一 个 [是] 一 个 。 | Das Geschäft läuft gerade schlecht, jedes verkaufte Stück zählt.
+E 别 着急 ， 能 赚 一 点 [是] 一 点 。 | Keine Eile, jedes bisschen Verdienst ist schon etwas wert.
+X 比 | 把 被 很 吗
+
+# Lektion 5
+S 减 | 一百 减 三十 是 七十 。 | Hundert minus dreißig ist siebzig.
+S 共 | 我们 三 个 人 吃 饭 共 花 了{le} 两百 块 钱 。 | Wir haben zu dritt für das Essen insgesamt zweihundert Yuan ausgegeben.
+S 期 | 这个 班 分为 三 期 ， 每 期 两 个 月 。 | Der Kurs ist in drei Abschnitte geteilt, jeder dauert zwei Monate.
+S 收费 | 这个 停车场 周末 不 收费 。 | Dieser Parkplatz ist am Wochenende gebührenfrei.
+
+D Wie läuft der Laden?
+A: 最近 你 的 生意 怎么样 ？ | Wie läuft dein Geschäft in letzter Zeit?
+B: 不错 ， 今年 的 收入 比 去年 增长 了{le} 百分之 二十 。 | Nicht schlecht, die Einnahmen sind dieses Jahr um zwanzig Prozent gestiegen.
+A: 现在 市场 竞争 这么 大 ， 你 是 怎么 做 的 ？ | Bei so viel Wettbewerb auf dem Markt, wie hast du das gemacht?
+B: 我们 降低 了{le} 价格 ， 来 买 东西 的 人 增加 了{le} 很 多 。 | Wir haben die Preise gesenkt, und es kommen viel mehr Kunden.
+A: 价格 低 了{le} ， 还 能 赚 钱 吗 ？ | Verdient man denn bei niedrigeren Preisen noch Geld?
+B: 能 。 货 卖 得{de} 多 ， 费用 也 比 以前 少 。 | Ja. Wir verkaufen viel Ware, und die Kosten sind auch niedriger als früher.
+A: 那 你 估计 明年 会 怎么样 ？ | Und was schätzt du, wie wird es nächstes Jahr?
+B: 估计 会 一 年 比 一 年 好 吧 ！ | Ich schätze, es wird von Jahr zu Jahr besser!
+Q Wie haben sich die Einnahmen entwickelt? | Sie sind um 20 Prozent gestiegen. | Sie sind um 20 Prozent gesunken. | Sie haben sich verdoppelt.
+Q Was hat B mit den Preisen gemacht? | gesenkt | erhöht | gleich gelassen
+Q Was erwartet B für die Zukunft? | Es wird immer besser. | Er muss den Laden schließen. | Die Kosten werden stark steigen.

@@ -1,0 +1,107 @@
+# HSK 4, Kapitel 2: Menschen beschreiben
+N 王明{Wáng Míng} 安娜{Ānnà} 王{Wáng}
+
+# Lektion 1
+S 十分 | 她 对 人 十分 热情 。 | Sie ist äußerst herzlich zu anderen.
+S 样子 | 我 忘记 了{le} 他 的 样子 。 | Ich habe vergessen, wie er aussieht.
+S 帅 | 你 哥哥 真 帅 ！ | Dein älterer Bruder sieht wirklich gut aus!
+S 性格 | 我 和 姐姐 的 性格 不 一样 。 | Meine ältere Schwester und ich haben verschiedene Charaktere.
+S 姑娘 | 那个 姑娘 是 谁 ？ | Wer ist die junge Frau dort?
+
+# Lektion 2
+S 小伙子 | 这个 小伙子 又 高 又 帅 。 | Dieser junge Mann ist groß und sieht gut aus.
+S 尤其 | 她 很 漂亮 ， 尤其 是 眼睛 。 | Sie ist sehr hübsch, besonders ihre Augen.
+S 活泼 | 她 的 女儿 很 活泼 ， 很 爱 笑 。 | Ihre Tochter ist sehr lebhaft und lacht gern.
+S 幽默 | 王 老师 很 幽默 ， 我们 都 喜欢 他 。 | Lehrer Wang ist sehr humorvoll, wir mögen ihn alle.
+S 年龄 | 我 和 他 的 年龄 差不多 。 | Er und ich sind ungefähr gleich alt.
+
+# Lektion 3
+S 戴 | 爷爷 看 报纸 的 时候 要 戴 眼镜 。 | Opa muss zum Zeitunglesen eine Brille tragen.
+S 眼镜 | 我 的 眼镜 找 不 到 了{le} 。 | Ich kann meine Brille nicht finden.
+S 诚实 | 他 是 一 个 很 诚实 的 人 。 | Er ist ein sehr ehrlicher Mensch.
+S 稍微 | 哥哥 比 我 稍微 高 一点儿 。 | Mein älterer Bruder ist ein bisschen größer als ich.
+S 害羞 | 她 有点儿 害羞 ， 不 敢 跟 别人 说话 。 | Sie ist etwas schüchtern und traut sich nicht, mit anderen zu reden.
+
+G 1 | Wie sehr? 十分, 尤其, 稍微, 多么 und 不怎么
+rule: Das Wort für „wie sehr“ steht direkt vor der Eigenschaft: 十分 (äußerst), 尤其 (besonders), 稍微 (ein bisschen), 多么 (wie … !). 不怎么 heißt „nicht besonders“.
+pattern: [WER] + 十分 / 尤其 / 不怎么 + [EIGENSCHAFT]  /  [WER] + 稍微 + [EIGENSCHAFT] + 一点儿  /  [WER] + 多么 + [EIGENSCHAFT] + 啊！
+trap: Im Deutschen sagst du „Er ist sehr …“, im Chinesischen steht hier aber kein 是: 他十分帅. Nach 稍微 braucht die Eigenschaft meist noch 一点儿: 稍微高一点儿.
+more: 更加 heißt „noch mehr“ und steht an derselben Stelle: 她更加漂亮了. 稍 ist die kurze Form von 稍微. 多么 benutzt man in Ausrufen. 不怎么 klingt weicher als ein klares 不: 他不怎么高 heißt „Er ist nicht gerade groß“.
+E 他 [十分{shífēn}] 帅 。 | Er sieht äußerst gut aus.
+E 她 [不怎么{bùzěnme}] 害羞 。 | Sie ist nicht besonders schüchtern.
+E 弟弟 比 我 [稍微] 高 一点儿 。 | Mein jüngerer Bruder ist ein bisschen größer als ich.
+E 同学 们 都 很 幽默 ， [尤其] 是 王明 。 | Meine Mitschüler sind alle witzig, besonders Wang Ming.
+E 这个 姑娘 [多么{duōme}] 活泼 啊{a} ！ | Wie lebhaft dieses Mädchen ist!
+X 十分 | 吗 把 和 被
+
+# Lektion 4
+S 优点 | 每 个 人 都 有 自己 的 优点 。 | Jeder Mensch hat seine eigenen Stärken.
+S 笨 | 我 太 笨 了{le} ， 这么 简单 的 题 也 做 错 了{le} 。 | Ich bin so dumm! Sogar so eine einfache Aufgabe habe ich falsch gemacht.
+S 男士 | 这 位 男士 ， 请问 您 找 谁 ？ | Entschuldigen Sie, mein Herr, zu wem möchten Sie?
+S 更加 | 了解 他 以后 ， 我 更加 喜欢 他 了{le} 。 | Seit ich ihn besser kenne, mag ich ihn noch mehr.
+S 耐心 | 王 老师 对 学生 很 有 耐心 。 | Lehrer Wang hat viel Geduld mit den Schülern.
+
+D Der neue Kollege
+A: 安娜 ， 那个 戴 眼镜 的 小伙子 是 谁 ？ | Anna, wer ist der junge Mann mit der Brille?
+B: 他 是 我 的 新 同事 ， 叫 王明 。 | Das ist mein neuer Kollege, er heißt Wang Ming.
+A: 他 很 帅 ！ 性格 怎么样 ？ | Er sieht gut aus! Und wie ist er so?
+B: 他 十分 幽默 ， 对 人 也 很 有 耐心 。 | Er hat viel Humor und ist auch sehr geduldig mit anderen.
+A: 他 活泼 吗 ？ | Ist er lebhaft?
+B: 不 怎么 活泼 ， 稍微 有点儿 害羞 。 | Nicht besonders, er ist ein klein wenig schüchtern.
+A: 那 他 还{hái} 有 什么 优点 ？ | Und welche Stärken hat er noch?
+B: 他 很 诚实 。 你 想 认识 他 吗 ？ | Er ist sehr ehrlich. Möchtest du ihn kennenlernen?
+Q Woran erkennt man den jungen Mann? | Er trägt eine Brille. | Er trägt einen Hut. | Er hat lange Haare.
+Q Wie ist Wang Ming laut B? | humorvoll und geduldig | laut und lebhaft | faul und unachtsam
+Q Welche weitere Stärke nennt B? | Er ist ehrlich. | Er kann gut kochen. | Er ist sportlich.
+
+# Lektion 5
+S 缺点 | 我 最 大 的 缺点 是 不 喜欢 运动 。 | Meine größte Schwäche ist, dass ich nicht gern Sport treibe.
+S 懒 | 周末 他 很 懒 ， 什么 都 不 想 做 。 | Am Wochenende ist er faul und will gar nichts tun.
+S 冷静 | 遇到 问题 的 时候 ， 她 总是 很 冷静 。 | Wenn es Probleme gibt, bleibt sie immer ruhig.
+S 细心 | 姐姐 很 细心 ， 很 会 照顾 人 。 | Meine ältere Schwester ist sehr aufmerksam und kann sich gut um andere kümmern.
+S 性别 | 请 写 一下 你 的 名字 、 性别 和 年龄 。 | Bitte schreib deinen Namen, dein Geschlecht und dein Alter auf.
+
+# Lektion 6
+S 青年 | 他 是 一 个 很 努力 的 青年 。 | Er ist ein sehr fleißiger junger Mann.
+S 自信 | 她 说话 的 时候 很 自信 。 | Sie wirkt beim Sprechen sehr selbstbewusst.
+S 俩 | 他们 俩 的 性格 很 像 。 | Die beiden haben einen sehr ähnlichen Charakter.
+S 脾气 | 我 爸爸 脾气 很 好 ， 很 少 生气 。 | Mein Vater hat ein sanftes Gemüt und wird selten wütend.
+S 男性 | 我们 办公室 里 男性 比较 少 。 | In unserem Büro gibt es eher wenige Männer.
+
+G 2 | Sowohl als auch: 既……又 / 也
+rule: Willst du zwei Eigenschaften oder Tätigkeiten derselben Person verbinden, setze 既 vor die erste und 又 oder 也 vor die zweite. Beides steht hinter der Person.
+pattern: [WER] + 既 + [EIGENSCHAFT / TUN 1] ， + 又 / 也 + [EIGENSCHAFT / TUN 2]
+trap: Die Person nennst du nur einmal, und zwar vor 既. Vor den beiden Eigenschaften steht kein 很, und du verbindest sie nicht mit 和.
+more: 又 und 也 sind hier oft beide möglich. 既不懒也不笨 heißt „weder faul noch dumm“. Im Alltag hört man auch 又……又……, zum Beispiel 又高又帅. 既 klingt etwas gewählter. Bei kurzen Eigenschaften braucht man kein Komma.
+E 他 [既] 高 [又] 帅 。 | Er ist groß und sieht gut aus.
+E 姐姐 [既] 细心 [又] 耐心 。 | Meine ältere Schwester ist sorgfältig und geduldig.
+E 她 [既] 会 唱 歌 ， [也] 会 跳舞 。 | Sie kann sowohl singen als auch tanzen.
+E 王明 [既] 不 懒 [也] 不 笨 。 | Wang Ming ist weder faul noch dumm.
+E 他 [既] 是 我 的 同事 ， [也] 是 我 的 好 朋友 。 | Er ist sowohl mein Kollege als auch mein guter Freund.
+X 既…又 | 又…既 和…和 因为…又 把…又
+
+# Lektion 7
+S 中年 | 他 是 一 个 中年 人 ， 个子 不 高 。 | Er ist ein Mann mittleren Alters und nicht sehr groß.
+S 粗心 | 我 太 粗心 了{le} ， 把 手机 忘 在 车 上 了{le} 。 | Ich war so schusselig und habe mein Handy im Auto liegen lassen.
+S 印象 | 他 给 我 的 印象 很 好 。 | Er hat auf mich einen sehr guten Eindruck gemacht.
+S 棒 | 你 的 汉语 说 得{de} 真 棒 ！ | Du sprichst wirklich toll Chinesisch!
+S 女性 | 我们 的 经理 是 一 位 年轻 女性 。 | Unsere Chefin ist eine junge Frau.
+
+# Lektion 8
+S 老年 | 爷爷 的 老年 生活 过 得{de} 很 开心 。 | Opa führt im Alter ein sehr zufriedenes Leben.
+S 少年 | 那个 少年 每 天 都 来 这儿 打 球 。 | Der Jugendliche dort kommt jeden Tag zum Ballspielen her.
+S 普通 | 我 只是 一 个 很 普通 的 人 。 | Ich bin nur ein ganz gewöhnlicher Mensch.
+S 稍 | 他 的 年龄 比 我 稍 大 一些 。 | Er ist etwas älter als ich.
+S 美丽 | 她 是 一 位 美丽 的 姑娘 。 | Sie ist eine schöne junge Frau.
+
+D Die neue Chefin
+A: 你 对 新 来 的 经理 印象 怎么样 ？ | Was für einen Eindruck hast du von der neuen Chefin?
+B: 很 好 。 她 是 一 位 中年 女性 ， 既 冷静 又 细心 。 | Einen sehr guten. Sie ist eine Frau mittleren Alters, ruhig und sorgfältig.
+A: 她 脾气 好 吗 ？ | Ist sie umgänglich?
+B: 很 好 。 今天 我 太 粗心 了{le} ， 做 错 了{le} 事 ， 她 也 没 生气 。 | Sehr. Heute war ich unachtsam und habe etwas falsch gemacht, aber sie war nicht böse.
+A: 那 她 有 什么 缺点 吗 ？ | Hat sie denn irgendeine Schwäche?
+B: 嗯 ， 她 说话 稍 快 了{le} 一点儿 。 | Hm, sie spricht ein wenig zu schnell.
+A: 没 关系 ， 你们 俩 肯定 能 工作 得{de} 很 好 。 | Das macht nichts, ihr zwei werdet bestimmt gut zusammenarbeiten.
+Q Wie beschreibt B die neue Chefin? | ruhig und sorgfältig | jung und lebhaft | streng und ungeduldig
+Q Was ist B heute passiert? | B hat einen Fehler gemacht. | B ist zu spät gekommen. | B hat die Brille verloren.
+Q Welche Schwäche nennt B? | Sie spricht etwas zu schnell. | Sie wird schnell wütend. | Sie ist unordentlich.

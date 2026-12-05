@@ -1,0 +1,41 @@
+# HSK 2, Kapitel 14: Krank sein und Besuch machen
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 身体 | 喝 水 对 身体 好 。 | Wasser trinken ist gut für die Gesundheit.
+S 头#445 | 我 的 头 很 疼 。 | Mein Kopf tut sehr weh.
+S 疼 | 你 哪儿 疼 ？ | Wo tut es dir weh?
+S 药 | 你 吃 药 了{le} 吗 ？ | Hast du deine Medizin genommen?
+S 舒服 | 我 今天 有点儿 不 舒服 。 | Ich fühle mich heute nicht so wohl.
+
+G 1 | Was ist wo zu sehen? Ort + Verb + 着
+rule: Willst du sagen, was an einem Ort zu sehen ist, nenne zuerst den Ort, dann das Verb mit 着, danach wer oder was dort ist: 门口站着一个人 (Am Eingang steht jemand).
+pattern: [ORT] + [VERB] + 着 + ([ZAHL + ZÄHLWORT]) + [WER / WAS]
+trap: Vor dem Ort lässt du hier 在 weg: Sag 床上坐着一个小孩儿. Und wer dort sitzt oder steht, kommt erst nach dem Verb.
+more: 着 zeigt, dass ein Zustand andauert: Jemand sitzt, steht oder schläft dort, oder etwas steht geschrieben. Nach dem Ort steht oft ein Ortswort wie 上 oder 里面. Am Ende steht meist etwas, das für den Zuhörer neu ist, zum Beispiel „ein Kind“ (一个小孩儿) oder „viele Leute“ (很多人).
+E 门口 站 [着{zhe}] 一 个 人 。 | Am Eingang steht jemand.
+E 里面 坐 [着{zhe}] 很 多 人 。 | Drinnen sitzen viele Leute.
+E 床 上 坐 [着{zhe}] 一 个 小孩儿 。 | Auf dem Bett sitzt ein kleines Kind.
+E 椅子 上 睡 [着{zhe}] 一 只{zhī} 小 猫 。 | Auf dem Stuhl schläft ein Kätzchen.
+E 本子 上 写 [着{zhe}] 你 的 名字 。 | Auf dem Heft steht dein Name.
+X 着 | 吗 很 吧 都
+
+# Lektion 2
+S 眼睛 | 她 的 眼睛 很 漂亮 。 | Sie hat sehr schöne Augen.
+S 药店 | 请问 ， 药店 在 哪儿 ？ | Entschuldigung, wo ist eine Apotheke?
+S 动 | 别 动 ！ | Nicht bewegen!
+S 花#358 | 这些 花 很 好看 。 | Diese Blumen sind sehr hübsch.
+
+D Ein Krankenbesuch
+A: 王明 ， 这些 花 给 你 。 | Wang Ming, die Blumen sind für dich.
+B: 谢谢 ， 真 好看 ！ | Danke, die sind wirklich schön!
+A: 你 身体 怎么样 ？ | Wie geht es dir?
+B: 不 太 舒服 ， 头 很 疼 。 | Nicht so gut, mein Kopf tut sehr weh.
+A: 你 吃 药 了{le} 吗 ？ | Hast du Medizin genommen?
+B: 没有 ， 家 里 没有 药 。 | Nein, ich habe keine Medizin zu Hause.
+A: 你 别 动 ， 我 去 药店 买 。 | Bleib liegen, ich gehe zur Apotheke und hole welche.
+B: 谢谢 你 ！ | Danke dir!
+A: 你 多 喝 水 ， 好 好 休息 。 | Trink viel Wasser und ruh dich gut aus.
+Q Was bringt Anna Wang Ming mit? | Blumen | Obst | Kaffee
+Q Was tut Wang Ming weh? | der Kopf | die Augen | die Hand
+Q Warum geht Anna zur Apotheke? | Wang Ming hat keine Medizin zu Hause. | Anna selbst ist krank. | Sie möchte dort Blumen kaufen.

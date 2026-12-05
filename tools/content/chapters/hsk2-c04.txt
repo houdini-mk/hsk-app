@@ -1,0 +1,58 @@
+# HSK 2, Kapitel 4: Dinge beschreiben
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 拿 | 请 帮 我 拿 一下 。 | Halt das bitte kurz für mich.
+S 本子 | 我 想 买 两 个 本子 。 | Ich möchte zwei Hefte kaufen.
+S 笔 | 你 有 笔 吗 ？ | Hast du einen Stift?
+S 里面 | 房间 里面 很 热 。 | Im Zimmer ist es sehr heiß.
+S 颜色 | 你 喜欢 什么 颜色 ？ | Welche Farbe magst du?
+
+G 1 | Mit 的 beschreiben: „das große“, „der gekaufte Stift“
+rule: Mit 的 beschreibst du ein Ding: erst die Beschreibung, dann 的, dann das Ding. Ist klar, worum es geht, lässt du das Ding weg: 大的 heißt „das große“.
+pattern: [BESCHREIBUNG] + 的 + [DING]  oder  是 + [WO / WANN / WIE] + [TUN] + 的
+trap: Im Deutschen folgt der Nebensatz nach dem Nomen („der Stift, den ich gekauft habe“). Im Chinesischen steht alles davor: 我买的笔.
+more: Die Beschreibung kann eine Eigenschaft, eine Person oder ein ganzer kleiner Satz sein. Mit 是 … 的 nennst du ein Merkmal: wem etwas gehört, wo oder wann es gekauft wurde, welche Farbe es hat. Beispiel: 这个本子是我的 („Dieses Heft ist meins“). In der Mitte steht dann genau die Information, auf die es dir ankommt.
+E 我 要 大 [的] 。 | Ich nehme das große.
+E 这个 本子 是 我 [的] 。 | Dieses Heft gehört mir.
+E 这 是 我 昨天 买 [的] 笔 。 | Das ist der Stift, den ich gestern gekauft habe.
+E 我 喜欢 你 画 [的] 猫 。 | Mir gefällt die Katze, die du gemalt hast.
+E 这个 本子 是 在 超市 买 [的] 。 | Dieses Heft habe ich im Supermarkt gekauft.
+X 的 | 很 呢 都
+
+# Lektion 2
+S 红色 | 我 喜欢 那 件 红色 的 衣服 。 | Mir gefällt das rote Kleidungsstück da.
+S 黑色 | 我 的 手机 是 黑色 的 。 | Mein Handy ist schwarz.
+S 白色 | 雪 是 白色 的 。 | Schnee ist weiß.
+S 着#490 | 电视 开 着{zhe} 呢 。 | Der Fernseher läuft.
+S 手 | 你 的 手 真 冷 ！ | Deine Hände sind ja ganz kalt!
+
+G 2 | Ein Zustand dauert an: Verb + 着
+rule: Setze 着 direkt hinter das Verb, wenn ein Zustand anhält: Etwas wird in der Hand gehalten, ist angezogen oder bleibt eingeschaltet. Es verändert sich dabei nichts.
+pattern: [WER / WAS] + [VERB] + 着 + (DING)
+trap: Hier spricht man 着 leicht und kurz als „zhe“. Auf Deutsch gibt es dafür kein eigenes Wort, oft reicht „an“, „in der Hand“ oder „trägt“.
+more: Vergleiche: 开 beschreibt das Einschalten oder Öffnen, 开着 den Zustand danach (es ist an oder offen). Oft hängt man 呢 an den Satz, dann klingt es wie „gerade, noch“: 电视开着呢. Auch beim Wetter hörst du es: 外边下着雨 („Draußen regnet es gerade“).
+E 电视 开 [着{zhe}] 。 | Der Fernseher ist an.
+E 他 拿 [着{zhe}] 一 本 书 。 | Er hält ein Buch in der Hand.
+E 你 手 里 拿 [着{zhe}] 什么 ？ | Was hältst du da in der Hand?
+E 她 穿 [着{zhe}] 一 件 红色 的 衣服 。 | Sie trägt ein rotes Kleidungsstück.
+E 外边 下 [着{zhe}] 雨 呢 ， 进来 吧 。 | Draußen regnet es gerade, komm doch herein.
+X 着 | 很 都 在
+
+# Lektion 3
+S 绿色 | 这个 绿色 的 本子 是 你 的 吗 ？ | Gehört dieses grüne Heft dir?
+S 手表 | 我 的 手表 很 便宜 。 | Meine Armbanduhr ist sehr billig.
+S 这样 | 你 这样 拿 笔 不 对 。 | So hältst du den Stift nicht richtig.
+S 坏 | 我 的 电脑 坏 了{le} 。 | Mein Computer ist kaputt.
+
+D Wem gehört das?
+A: 王明 ， 这个 黑色 的 手表 是 你 的 吗 ？ | Wang Ming, ist diese schwarze Armbanduhr deine?
+B: 不 是 ， 我 的 是 白色 的 。 | Nein, meine ist weiß.
+B: 你 手 里 还 拿 着{zhe} 什么 ？ | Was hast du noch in der Hand?
+A: 一 个 绿色 的 本子 。 | Ein grünes Heft.
+B: 那 是 我 的 ！ 里面 有 我 写 的 汉字 。 | Das ist meins! Darin stehen Schriftzeichen, die ich geschrieben habe.
+A: 好 ， 给 你 。 那 这个 手表 呢 ？ | Gut, hier, bitte. Und die Uhr?
+B: 老师 的 手表 是 黑色 的 。 | Die Uhr der Lehrerin ist schwarz.
+A: 好 ， 我 去 问 问 老师 。 | Gut, dann gehe ich mal die Lehrerin fragen.
+Q Welche Farbe hat die Uhr, nach der Anna zuerst fragt? | schwarz | weiß | grün
+Q Wem gehört das grüne Heft? | Wang Ming | Anna | der Lehrerin

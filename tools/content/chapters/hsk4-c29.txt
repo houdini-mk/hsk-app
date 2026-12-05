@@ -1,0 +1,81 @@
+# HSK 4, Kapitel 29: Redensarten und Sprichwörter
+
+# Lektion 1
+S 说法 | 这 两 种{zhǒng} 说法 意思 一样 。 | Diese beiden Ausdrucksweisen bedeuten dasselbe.
+S 好处 | 多 运动 对 身体 有 很 多 好处 。 | Viel Bewegung ist in vieler Hinsicht gut für den Körper.
+S 内心 | 他 看 起来 很 安静 ， 内心 却 很 激动 。 | Er wirkt ruhig, ist innerlich aber sehr aufgeregt.
+S 笑话 | 他 很 喜欢 给 大家 讲 笑话 。 | Er erzählt allen sehr gern Witze.
+S 假 | 这 张 钱 是 假{jiǎ} 的 。 | Dieser Geldschein ist falsch.
+
+# Lektion 2
+S 坏处 | 睡觉 太 晚 对 身体 只{zhǐ} 有 坏处 。 | Zu spät ins Bett zu gehen schadet dem Körper nur.
+S 梦 | 昨天 晚上 我 做 了{le} 一 个 奇怪 的 梦 。 | Gestern Nacht hatte ich einen seltsamen Traum.
+S 法 | 声音 太 大 了{le} ， 我 没 法 睡觉 。 | Es ist so laut, dass ich unmöglich schlafen kann.
+S 活 | 这 条 鱼 还{hái} 活 着{zhe} 。 | Dieser Fisch lebt noch.
+S 巧 | 真 巧 ， 我 也 要 去 图书馆 ！ | Was für ein Zufall, ich will auch in die Bibliothek!
+
+G 1 | Rhetorische Fragen mit Fragewörtern
+rule: Eine Frage mit 谁, 哪儿 oder 怎么 will oft keine Antwort. Sie meint das Gegenteil: 谁不知道？ heißt „Jeder weiß das“, 哪儿有时间？ heißt „Ich habe gar keine Zeit“.
+pattern: 谁 + 不 + [TUT] ？ = alle  /  [WER] + 哪儿 + 有 + [WAS] ？ = gar nicht  /  [WER] + 怎么 + 会 + [TUT] ？ = bestimmt nicht
+trap: Nicht auf den Wortlaut antworten! Ohne 不 verneint die Frage, mit 不 bejaht sie: 谁知道？ heißt „Keiner weiß es“, 谁不知道？ heißt „Alle wissen es“.
+more: 哪儿 fragt hier nicht nach einem Ort, sondern bedeutet „wie denn, von wegen“. Solche Fragen klingen lebhaft und manchmal ungeduldig. Mit 啊 oder 呢 am Ende werden sie etwas weicher. Am Tonfall und an der Situation erkennt man, dass es keine echte Frage ist.
+E [谁] 不 知道 啊 ？ | Wer weiß das denn nicht?
+E 我 [哪儿] 有 时间 啊 ？ | Wo soll ich denn die Zeit hernehmen?
+E 这么 简单 的 问题 ， [谁] 不 会 回答 ？ | So eine einfache Frage kann doch jeder beantworten!
+E 你 不 告诉 我 ， 我 [怎么] 知道 ？ | Wie soll ich es wissen, wenn du es mir nicht sagst?
+E 世界 上 [哪儿] 有 这么 巧 的 事 ？ | So einen Zufall gibt es doch nirgends auf der Welt!
+X 谁 | 吗 把 被 了
+
+# Lektion 3
+S 无 | 我们 是 无 话 不 说 的 好 朋友 。 | Wir sind enge Freunde, die sich alles erzählen.
+S 轻 | 这个 箱子 很 轻 ， 我 自己 能 拿 。 | Dieser Koffer ist leicht, ich kann ihn selbst tragen.
+S 做梦 | 我 做梦 也 没 想 到 自己 能 得{dé} 第 一 。 | Nicht im Traum hätte ich gedacht, dass ich Erster werden kann.
+S 相反 | 哥哥 很 安静 ， 弟弟 正 相反 ， 特别 活泼 。 | Der ältere Bruder ist sehr ruhig, der jüngere ganz im Gegenteil sehr lebhaft.
+
+G 2 | Kurzsätze wie in Sprichwörtern: 不……也……
+rule: Zwei kurze Satzteile stehen ohne „wenn“ oder „obwohl“ nebeneinander, der Sinn ergibt sich aus dem Zusammenhang. 不……也…… heißt „auch wenn nicht … , trotzdem …“.
+pattern: 不 + [TUN A] + 也 + [TUN B / ERGEBNIS]  /  [BEDINGUNG] + [FOLGE]
+trap: Im Deutschen braucht man „wenn“, „auch wenn“ oder „so“. Im Chinesischen darf das fehlen: Ergänze es beim Übersetzen im Kopf.
+more: Viele Sprichwörter sind so gebaut. 活到老，学到老 heißt wörtlich „leben bis alt, lernen bis alt“, also: Man lernt nie aus. 人多好办事 bedeutet: Wenn viele Leute da sind, lässt sich etwas leichter erledigen. 不去也行 heißt „Man muss nicht hingehen“.
+E [不] 去 [也] 行{xíng} 。 | Man muss nicht unbedingt hingehen.
+E 你 [不] 说 我 [也] 知道 。 | Du brauchst nichts zu sagen, ich weiß es auch so.
+E 人 多 好 办事 。 | Viele Hände machen die Arbeit leicht.
+E 天气 [不] 好 我们 [也] 要 去 。 | Auch bei schlechtem Wetter gehen wir hin.
+E 你 [不] 想 吃 [也] 得{děi} 吃 一点儿 。 | Auch wenn du nicht willst, musst du ein bisschen essen.
+X 也 | 把 被 吗 的
+
+# Lektion 4
+S 流 | 天气 太 热 了{le} ， 我 一直 流 汗 。 | Es ist so heiß, dass ich ständig schwitze.
+S 重#1960 | 你 的 行李 太 重{zhòng} 了{le} ！ | Dein Gepäck ist viel zu schwer!
+S 指 | 她 用 手 指 着{zhe} 地图 问 我 。 | Sie zeigte mit dem Finger auf die Karte und fragte mich.
+S 既 | 这个 办法 既 简单 又 方便 。 | Diese Methode ist sowohl einfach als auch praktisch.
+
+G 3 | Zwar schon, aber: X是X
+rule: Wiederhole das Wort um 是: 好是好 heißt „gut ist es schon“, danach folgt ein „aber“. In der Form 工作是工作，朋友是朋友 heißt es: Das eine ist das eine, das andere ist das andere.
+pattern: [WIE] + 是 + [WIE] ， 就是 / 可是 + [EINWAND]  /  [A] + 是 + [A] ， [B] + 是 + [B]
+trap: 好是好 heißt nicht „gut ist gut“. Es ist ein halbes Zugeständnis, und fast immer kommt noch ein Einwand.
+more: Auch Tätigkeiten kann man so wiederholen: 去是去，可是…… („Hingehen werde ich schon, aber …“). Wenn etwas bereits geschehen ist, steht das 了 hinten: 说是说了 („Gesagt habe ich es schon“). Vor der Wiederholung steht kein 很.
+E 好 [是] 好 ， 就是 太 贵 了{le} 。 | Gut ist es schon, nur viel zu teuer.
+E 累 [是] 累 ， 不过 很 开心 。 | Anstrengend war es schon, aber schön.
+E 这 件 衣服 漂亮 [是] 漂亮 ， 可是 有点儿 大 。 | Das Kleidungsstück ist zwar schön, aber etwas zu groß.
+E 工作 [是] 工作 ， 朋友 [是] 朋友 。 | Arbeit ist Arbeit, und Freundschaft ist Freundschaft.
+E 他 说 [是] 说 了{le} ， 可是 我 没 听 清楚 。 | Gesagt hat er es zwar, aber ich habe es nicht richtig verstanden.
+X 是 | 很 把 被 吗
+
+# Lektion 5
+S 值 | 五十 块 买 这么 好 的 书 ， 太 值 了{le} ！ | So ein gutes Buch für fünfzig Yuan, das lohnt sich wirklich!
+S 秒 | 他 跑 一百 米 只{zhǐ} 用 了{le} 十一 秒 。 | Er hat für die hundert Meter nur elf Sekunden gebraucht.
+S 有效 | 多 听 多 说 是 学 外语 很 有效 的 办法 。 | Viel hören und sprechen ist ein sehr wirksamer Weg, eine Fremdsprache zu lernen.
+S 着#1924 | 昨天 晚上 我 很 久 都 没 睡 着{zháo} 。 | Gestern Abend konnte ich lange nicht einschlafen.
+
+D Man lernt nie aus
+A: 你 爷爷 八十 岁 了{le} ， 还{hái} 在 学 外语 ？ | Dein Opa ist achtzig und lernt noch eine Fremdsprache?
+B: 是 啊 。 他 常 说 ： “ 活 到 老 ， 学 到 老 。 ” | Ja. Er sagt oft: „Man lernt, solange man lebt.“
+A: 这个 说法 是 什么 意思 ？ | Was bedeutet diese Redensart?
+B: 意思 是 人 老 了{le} 也 应该 学习 。 | Dass man auch im Alter noch lernen sollte.
+A: 学 是 学 ， 可是 他 记 得{de} 住 吗 ？ | Lernen kann er ja, aber kann er es sich auch merken?
+B: 他 记 得{de} 很 慢 ， 不过 他 说 学习 对 身体 有 好处 。 | Er merkt es sich nur langsam, aber er sagt, Lernen tue dem Körper gut.
+A: 你 爷爷 真 棒 ！ 我 跟 他 相反 ， 一 看 书 就 睡 着{zháo} 。 | Dein Opa ist toll! Bei mir ist es umgekehrt: Kaum lese ich, schlafe ich ein.
+Q Was macht der Großvater mit 80 Jahren? | Er lernt Englisch. | Er schreibt Bücher. | Er macht Wettläufe.
+Q Wann passt die Redensart 活到老，学到老? | wenn jemand auch im Alter weiterlernt | wenn jemand zu spät aufsteht | wenn etwas sehr teuer ist
+Q Was passiert A beim Lesen? | A schläft ein. | A lacht laut. | A bekommt Hunger.

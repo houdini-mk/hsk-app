@@ -1,0 +1,113 @@
+# HSK 4, Kapitel 3: Essen und Trinken
+
+# Lektion 1
+S 餐厅 | 这 家 餐厅 的 菜 很 好吃 。 | Das Essen in diesem Restaurant schmeckt sehr gut.
+S 食物 | 冰箱 里 没有 食物 了{le} 。 | Im Kühlschrank ist nichts mehr zu essen.
+S 香 | 妈妈 做 的 菜 真 香 ！ | Was Mama kocht, duftet wirklich lecker!
+S 辣 | 你 能 吃 辣 的 吗 ？ | Kannst du scharf essen?
+S 厉害 | 你 做 菜 真 厉害 ！ | Du kannst wirklich großartig kochen!
+
+# Lektion 2
+S 汤 | 天气 冷 的 时候 ， 我 喜欢 喝 热 汤 。 | Wenn es kalt ist, trinke ich gern heiße Suppe.
+S 早餐 | 你 早餐 一般 吃 什么 ？ | Was isst du normalerweise zum Frühstück?
+S 味道 | 这个 菜 的 味道 怎么样 ？ | Wie schmeckt dieses Gericht?
+S 酸 | 这个 苹果 有点儿 酸 。 | Dieser Apfel ist ein bisschen sauer.
+S 盐 | 汤 里 盐 放 多 了{le} 。 | In der Suppe ist zu viel Salz.
+
+# Lektion 3
+S 顿 | 我 每 天 吃 三 顿 饭 。 | Ich esse jeden Tag drei Mahlzeiten.
+S 午餐 | 我们 常常 在 公司 附近 吃 午餐 。 | Wir essen oft in der Nähe der Firma zu Mittag.
+S 厨房 | 爸爸 在 厨房 做饭 呢 。 | Papa kocht gerade in der Küche.
+S 咸 | 这个 菜 太 咸 了{le} 。 | Dieses Gericht ist zu salzig.
+S 油 | 这个 菜 油 太 多 了{le} 。 | An diesem Gericht ist zu viel Öl.
+
+G 1 | Zählwörter für Dinge und Gefäße
+rule: Zwischen Zahl und Ding steht ein Zählwort: 袋 (Tüte), 棵 (Bäume), 台 (Geräte), 幅 (Bilder). Auch Gefäße und Flächen zählen: 一盒 (eine Schachtel), 一桌子 (ein Tisch voll). 大 und 小 stehen vor dem Zählwort.
+pattern: [ZAHL] + (大 / 小) + 袋 / 棵 / 台 / 幅 / 打 / 盒 / 桌子 + [DING]
+trap: „Eine große Tüte“ heißt 一大袋: Das 大 steht zwischen Zahl und Zählwort, nicht dahinter.
+more: 打 bedeutet als Zählwort „Dutzend“ und wird dá gesprochen: 一打鸡蛋. Weitere Beispiele: 一盒饼干 (eine Schachtel Kekse), 两幅画 (zwei Bilder), 一屋子人 (ein Zimmer voller Leute). Bei 一桌子菜 ist der ganze Tisch voller Gerichte.
+E 我 买 了{le} 一 [袋] 盐 。 | Ich habe eine Tüte Salz gekauft.
+E 厨房 里 有 一 [台] 冰箱 。 | In der Küche steht ein Kühlschrank.
+E 门 前 有 一 [棵] 树 。 | Vor der Tür steht ein Baum.
+E 妈妈 做 了{le} 一 [桌子] 菜 。 | Mama hat einen ganzen Tisch voll Essen gekocht.
+E 他 买 了{le} 一 大 [袋] 食物 。 | Er hat eine große Tüte Lebensmittel gekauft.
+X 袋 | 位 本 条 件
+
+# Lektion 4
+S 份 | 请 给 我们 来 一 份 鱼 。 | Bringen Sie uns bitte einmal Fisch.
+S 晚餐 | 今天 晚餐 我们 在 家 吃 。 | Heute essen wir zu Hause zu Abend.
+S 厨师 | 这 家 饭店 的 厨师 很 有名 。 | Der Koch dieses Restaurants ist sehr bekannt.
+S 苦 | 这 种{zhǒng} 药 太 苦 了{le} 。 | Diese Medizin ist zu bitter.
+S 刀 | 小心 ， 别 玩 刀 ！ | Vorsicht, spiel nicht mit dem Messer!
+
+# Lektion 5
+S 西红柿 | 西红柿 鸡蛋 汤 很 好喝 。 | Tomaten-Eier-Suppe schmeckt sehr gut.
+S 饼干 | 孩子 们 很 喜欢 吃 饼干 。 | Die Kinder essen sehr gern Kekse.
+S 果汁 | 你 想 喝 果汁 还是{háishi} 咖啡 ？ | Möchtest du Saft oder Kaffee?
+S 烤 | 周末 我们 在 公园 里 烤 肉 吧 。 | Lass uns am Wochenende im Park grillen.
+S 熟 | 肉 还{hái} 没 熟{shú} ， 再 等 一下 。 | Das Fleisch ist noch nicht gar, warte noch kurz.
+
+D Was gibt es zum Abendessen?
+A: 好 香 啊{a} ！ 你 在 厨房 做 什么 呢 ？ | Wie das duftet! Was machst du da in der Küche?
+B: 我 在 做 晚餐 ， 有 西红柿 鸡蛋 汤 和 烤 鱼 。 | Ich mache Abendessen, es gibt Tomaten-Eier-Suppe und gegrillten Fisch.
+A: 你 真 厉害 ！ 我 可以 尝 一下 汤 吗 ？ | Du bist ja großartig! Darf ich die Suppe probieren?
+B: 当然 可以 。 味道 怎么样 ？ | Natürlich. Wie schmeckt sie?
+A: 很 好喝 ， 可是 稍微 有点儿 咸 。 | Sehr gut, aber eine Spur zu salzig.
+B: 是 吗 ？ 那 我 再 加 一点儿 水 。 | Wirklich? Dann gieße ich noch etwas Wasser dazu.
+A: 鱼 熟{shú} 了{le} 吗 ？ | Ist der Fisch schon gar?
+B: 还{hái} 没有 ， 你 先 喝 一点儿 果汁 吧 。 | Noch nicht, trink erst einmal etwas Saft.
+Q Was kocht B? | Suppe und Fisch | Nudeln und Fleisch | Reis und Gemüse
+Q Wie findet A die Suppe? | gut, aber etwas zu salzig | viel zu scharf | zu sauer
+Q Was soll A machen, während der Fisch gart? | Saft trinken | den Tisch decken | Salz kaufen
+
+# Lektion 6
+S 袋子 | 请 给 我 一 个 袋子 。 | Geben Sie mir bitte eine Tüte.
+S 巧克力 | 这 是 送 给 你 的 巧克力 。 | Diese Schokolade ist für dich.
+S 汽水 | 天气 太 热 了{le} ， 我 想 喝 汽水 。 | Es ist so heiß, ich möchte eine Limonade trinken.
+S 生#1647 | 这 块 肉 还是{háishi} 生{shēng} 的 ， 不 能 吃 。 | Das Fleisch ist noch roh, das kann man nicht essen.
+S 鲜 | 海 边 的 鱼 特别 鲜 。 | Der Fisch an der Küste ist besonders frisch.
+
+G 2 | Stark übertreiben: 死了, 厉害 und 够……的
+rule: Für starkes Übertreiben hängst du 死了 an eine Eigenschaft oder ein Gefühl, oder 得厉害. Mit 够……的 rahmst du die Eigenschaft ein: „ganz schön …“.
+pattern: [EIGENSCHAFT / GEFÜHL] + 死了  /  [EIGENSCHAFT / GEFÜHL] + 得 + 厉害  /  够 + [EIGENSCHAFT] + 的
+trap: 死了 heißt hier nicht „gestorben“, sondern „total“. Davor steht kein 很: 辣死了, nicht 很辣死了.
+more: 死了 benutzt man vor allem für Unangenehmes (饿死了, 累死了), im Alltag aber auch für Schönes: 高兴死了. 得厉害 passt zu Beschwerden wie 饿, 渴 oder 疼. 够……的 klingt wie ein kleines Stöhnen oder Staunen: 够辣的 heißt „ganz schön scharf“.
+E 辣 [死了{sǐle}] ！ | Wahnsinnig scharf!
+E 我 饿 [死了{sǐle}] 。 | Ich sterbe vor Hunger.
+E 我 渴 得{de} [厉害] 。 | Ich habe fürchterlichen Durst.
+E 今天 的 汤 [够] 咸 [的] 。 | Die Suppe ist heute ganz schön salzig.
+E 这 种{zhǒng} 药 [够] 苦 [的] ， 我 不 想 吃 。 | Diese Medizin ist ganz schön bitter, ich will sie nicht nehmen.
+X 死了 | 真 非常 太 更
+
+# Lektion 7
+S 葡萄 | 这些 葡萄 很 甜 。 | Diese Weintrauben sind sehr süß.
+S 酸奶 | 我 早餐 喜欢 喝 酸奶 。 | Zum Frühstück trinke ich gern Joghurt.
+S 馒头 | 很 多 北方 人 喜欢 吃 馒头 。 | Viele Nordchinesen essen gern Mantou.
+S 零食 | 零食 吃 多 了{le} 对 身体 不 好 。 | Zu viele Snacks sind nicht gut für die Gesundheit.
+S 片 | 我 早上 吃 了{le} 两 片 面包 。 | Ich habe am Morgen zwei Scheiben Brot gegessen.
+
+# Lektion 8
+S 克 | 做 这个 蛋糕 要 用 一百 克 糖 。 | Für diesen Kuchen braucht man hundert Gramm Zucker.
+S 快餐 | 工作 忙 的 时候 ， 我 常常 吃 快餐 。 | Wenn ich viel Arbeit habe, esse ich oft Fast Food.
+S 中餐 | 我 很 喜欢 吃 中餐 。 | Ich esse sehr gern chinesisch.
+S 小吃 | 这 条 街 上 有 很 多 好吃 的 小吃 。 | In dieser Straße gibt es viele leckere Imbisse.
+S 千克 | 这个 西瓜 有 五 千克 。 | Diese Wassermelone wiegt fünf Kilogramm.
+
+# Lektion 9
+S 闻 | 你 闻 一下 ， 香 不 香 ？ | Riech mal, duftet das nicht gut?
+S 食堂 | 我们 学校 的 食堂 又 便宜 又 好吃 。 | Die Mensa unserer Schule ist billig und das Essen schmeckt.
+S 凉 | 菜 要 凉 了{le} ， 快 吃 吧 。 | Das Essen wird gleich kalt, iss schnell.
+S 两#1473 | 请 给 我 二 两{liǎng} 米饭 。 | Geben Sie mir bitte zwei Liang (100 g) Reis.
+
+D In der Mensa
+A: 中午 我们 去 食堂 还是{háishi} 吃 快餐 ？ | Gehen wir mittags in die Mensa oder essen wir Fast Food?
+B: 去 食堂 吧 ， 快餐 吃 多 了{le} 对 身体 不 好 。 | Lass uns in die Mensa gehen, zu viel Fast Food ist ungesund.
+A: 你 闻 ， 好 香 啊{a} ！ 今天 有 什么 ？ | Riech mal, wie gut das duftet! Was gibt es heute?
+B: 有 馒头 、 西红柿 鸡蛋 汤 ， 还{hái} 有 很 多 小吃 。 | Es gibt Mantou, Tomaten-Eier-Suppe und viele Kleinigkeiten.
+A: 我 快 饿 死了{sǐle} ， 我 要 两 个 馒头 和 一 碗 汤 。 | Ich verhungere gleich, ich nehme zwei Mantou und eine Schale Suppe.
+B: 我 要 二 两{liǎng} 米饭 和 一 份 鱼 。 | Ich nehme zwei Liang Reis und eine Portion Fisch.
+A: 吃 完 以后 ， 我 请 你 喝 酸奶 。 | Nach dem Essen lade ich dich auf einen Joghurt ein.
+B: 太 好 了{le} ！ 快 吃 吧 ， 菜 要 凉 了{le} 。 | Super! Iss schnell, sonst wird das Essen kalt.
+Q Warum gehen die beiden nicht Fast Food essen? | Zu viel davon ist ungesund. | Es ist zu teuer. | Es ist zu weit weg.
+Q Was nimmt A? | zwei Mantou und eine Suppe | Reis und Fisch | nur einen Joghurt
+Q Wozu lädt A ein? | zu einem Joghurt | zu einem Kaffee | zu Obst

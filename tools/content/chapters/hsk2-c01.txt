@@ -1,0 +1,70 @@
+# HSK 2, Kapitel 1: Bitten, danken, entschuldigen
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 帮 | 请 帮 我 一下 。 | Bitte hilf mir kurz.
+S 等#334 | 请 等 一下 。 | Warte bitte kurz.
+S 一会儿 | 我 想 休息 一会儿 。 | Ich möchte mich eine Weile ausruhen.
+S 不好意思 | 不好意思 ， 我 来 晚 了{le} 。 | Entschuldigung, ich bin zu spät.
+S 进 | 请 进 ！ | Bitte komm herein!
+
+G 1 | Nicht! Verbote und Bitten mit 别
+rule: Setze 别 vor das Verb, wenn jemand etwas nicht tun soll. Mit 了 am Satzende heißt es: Hör damit auf oder lass es jetzt lieber.
+pattern: 别 + [VERB] + (了) ！
+trap: Im Deutschen steht „nicht“ hinter dem Verb („Warte nicht!“). Im Chinesischen kommt 别 vor das Verb: 别等.
+more: 不要 + Verb bedeutet fast dasselbe wie 别. Ein 请 davor macht die Bitte höflicher. Das einfache 不 sagt dagegen meist nur, dass jemand etwas nicht tut: 我不去 heißt „Ich gehe nicht“.
+E [别] 等 我 。 | Warte nicht auf mich.
+E [别] 看 手机 了{le} 。 | Hör auf, aufs Handy zu schauen.
+E 上课 了{le} ， [别] 说话 了{le} 。 | Der Unterricht beginnt, hört auf zu reden.
+E 太 晚 了{le} ， [别] 看 电视 了{le} 。 | Es ist zu spät, hör auf fernzusehen.
+E 你 [别] 开车 了{le} ， 坐 出租车 吧 。 | Fahr lieber nicht selbst, nimm ein Taxi.
+X 别 | 吗 很 呢 的
+
+# Lektion 2
+S 别#311 | 太 晚 了{le} ， 别 等 我 了{le} 。 | Es ist zu spät, warte nicht mehr auf mich.
+S 告诉 | 请 告诉 我 你 的 名字 。 | Sag mir bitte deinen Namen.
+S 让 | 妈妈 不 让 我 看 电视 。 | Mama lässt mich nicht fernsehen.
+S 进来 | 外边 很 冷 ， 进来 吧 。 | Draußen ist es kalt, komm doch herein.
+S 啊#301 | 今天 天气 真 好 啊{a} ！ | Was für ein schönes Wetter heute!
+
+G 2 | Verben verdoppeln: kurz mal etwas tun
+rule: Sag ein Verb zweimal, wenn du „kurz mal“ meinst. Das klingt locker und freundlich: 看看 oder 看一看 (mal schauen), 看了看 (hat kurz geschaut).
+pattern: [VERB] + (一) + [VERB]
+trap: Verben mit zwei Silben wiederholst du als Ganzes und ohne 一: 休息休息. Falsch wäre 休息一休息.
+more: Bei Verben mit einer Silbe gibt es drei Formen: 等等, 等一等 und, für schon Geschehenes, 等了等. Die zweite Silbe spricht man leicht. Mit 请 wird daraus eine sehr freundliche Bitte: 请等一等. Eine ähnliche Wirkung hat 一下 hinter dem Verb: 等一下.
+E 请 等 [一] 等 。 | Warte bitte einen Moment.
+E 你 看 [一] 看 。 | Schau mal.
+E 请 帮 我 问 [一] 问 。 | Frag bitte mal für mich nach.
+E 你 听 [一] 听 ， 好听 吗 ？ | Hör mal rein: Klingt das schön?
+E 我们 休息 休息 吧 。 | Lass uns ein bisschen ausruhen.
+X 一 | 很 的 吗 都
+
+# Lektion 3
+S 忘 | 我 忘 了{le} 他 的 名字 。 | Ich habe seinen Namen vergessen.
+S 帮忙 | 谢谢 你 来 帮忙 ！ | Danke, dass du gekommen bist, um zu helfen!
+S 笑 | 你 笑 什么 ？ | Worüber lachst du?
+S 意思 | 这个 字 是 什么 意思 ？ | Was bedeutet dieses Schriftzeichen?
+
+G 3 | Jemanden etwas tun lassen: 请, 叫, 让
+rule: Nenne zuerst, wer bittet, dann 请, 叫 oder 让, dann die Person und ihre Handlung. 请 ist höflich (bitten, einladen), 叫 heißt jemandem etwas auftragen, 让 heißt lassen.
+pattern: [WER] + 请 / 叫 / 让 + [PERSON] + [TUT WAS]
+trap: Im Deutschen wandert das zweite Verb oft ans Ende. Im Chinesischen folgt es direkt auf die Person. „Nicht lassen“ heißt 不让: Das 不 steht vor 让.
+more: Die Person in der Mitte hat zwei Rollen: Sie wird gebeten, und sie ist es auch, die dann handelt. In 妈妈叫我吃饭 ist also 我 („ich“) derjenige, der essen soll. 请 kann auch „einladen“ bedeuten: 我请你喝茶.
+E 妈妈 [叫] 我 吃 饭 。 | Mama ruft mich zum Essen.
+E 我 [请] 你 喝 茶 。 | Ich lade dich auf einen Tee ein.
+E 他 [让] 我 等 一会儿 。 | Er bittet mich, eine Weile zu warten.
+E 老师 [让] 我们 写 汉字 。 | Der Lehrer lässt uns Schriftzeichen schreiben.
+E 妈妈 [叫] 我 别 忘 了{le} 买 鸡蛋 。 | Mama sagt, ich soll die Eier nicht vergessen.
+X 让 | 吗 很 的 呢
+
+D Zu Besuch
+A: 王明 ， 不好意思 ， 我 来 晚 了{le} 。 | Wang Ming, entschuldige, ich bin zu spät.
+B: 没关系 ！ 请 进 。 | Macht nichts! Komm herein.
+B: 请 坐 ， 等 我 一会儿 。 我 在 做饭 。 | Setz dich und warte kurz auf mich. Ich koche gerade.
+A: 要 我 帮忙 吗 ？ | Soll ich helfen?
+B: 没事 ， 你 休息 一会儿 吧 。 | Schon gut, ruh dich ruhig ein bisschen aus.
+A: 好 ， 谢谢 。 你 做 什么 好吃 的 啊{a} ？ | Gut, danke. Was kochst du denn Leckeres?
+B: 饺子 。 别 告诉 我 你 不 喜欢 啊{a} ！ | Jiaozi. Sag mir bloß nicht, dass du die nicht magst!
+A: 我 非常 喜欢 ！ | Ich mag sie sehr!
+Q Warum entschuldigt sich Anna? | Sie kommt zu spät. | Sie hat das Essen vergessen. | Sie kann nicht helfen.
+Q Was kocht Wang Ming? | Jiaozi (gefüllte Teigtaschen) | Nudeln | Reis mit Ei

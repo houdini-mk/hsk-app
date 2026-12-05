@@ -1,0 +1,93 @@
+# HSK 4, Kapitel 8: Wohnen und Nachbarschaft
+N 小林{Xiǎo Lín} 张{Zhāng}
+
+# Lektion 1
+S 房东 | 我 的 房东 人 很 热情 。 | Mein Vermieter ist sehr herzlich.
+S 租 | 我 想 在 学校 附近 租 房子 。 | Ich möchte in der Nähe der Uni eine Wohnung mieten.
+S 周围 | 房子 周围 很 安静 。 | Rings um das Haus ist es sehr ruhig.
+S 条件 | 这儿 的 生活 条件 很 好 。 | Die Lebensbedingungen hier sind sehr gut.
+S 不过 | 房子 不 大 ， 不过 很 干净 。 | Die Wohnung ist nicht groß, aber sehr sauber.
+
+# Lektion 2
+S 房租 | 这儿 的 房租 一 个 月 多少 钱 ？ | Wie hoch ist die Miete hier pro Monat?
+S 家具 | 房子 里 的 家具 都 是 新 的 。 | Die Möbel in der Wohnung sind alle neu.
+S 窗户 | 请 把 窗户 打开 。 | Mach bitte das Fenster auf.
+S 满 | 箱子 里 放 满 了{le} 书 。 | Die Kiste ist voller Bücher.
+S 挂 | 把 大衣 挂 在 门 后面 吧 。 | Häng den Mantel doch hinter die Tür.
+
+# Lektion 3
+S 客厅 | 客厅 里 有 一 个 大 沙发 。 | Im Wohnzimmer steht ein großes Sofa.
+S 厕所 | 请问 ， 厕所 在 哪儿 ？ | Entschuldigung, wo ist die Toilette?
+S 院子 | 我们 家 的 院子 很 大 。 | Unser Hof ist sehr groß.
+S 敲 | 有 人 在 敲 门 。 | Da klopft jemand an die Tür.
+S 响 | 电话 响 了{le} ， 你 接 一下 吧 。 | Das Telefon klingelt, geh doch bitte ran.
+
+# Lektion 4
+S 出租 | 请问 ， 这个 房子 出租 吗 ？ | Entschuldigung, wird diese Wohnung vermietet?
+S 郊区 | 我们 住 在 郊区 ， 房租 比较 便宜 。 | Wir wohnen am Stadtrand, die Miete ist recht günstig.
+S 镜子 | 卫生间 里 有 一 个 大 镜子 。 | Im Bad hängt ein großer Spiegel.
+S 修 | 空调 坏 了{le} ， 得{děi} 找 人 修 一下 。 | Die Klimaanlage ist kaputt, wir müssen jemanden zum Reparieren holen.
+S 装 | 房东 给 我 的 房间 装 了{le} 一 个 新 空调 。 | Der Vermieter hat in meinem Zimmer eine neue Klimaanlage installiert.
+
+G 1 | 把-Satz mit 一下, 一天, 一遍 und Wörtern vor dem Tun
+rule: Mit 把 nennst du zuerst die Sache, dann, was mit ihr geschieht. Nach dem Tun kann stehen, wie oft oder wie lange: 一下, 两遍, 一天. Wörter, die das Wie beschreiben, stehen direkt vor dem Tun.
+pattern: [WER] + 把 + [SACHE] + [TUT] + 一下 / 两遍 / 一天  /  [WER] + 把 + [SACHE] + [WIE / WOHIN] + [TUT]
+trap: 一下, 两遍 oder 一天 gehören hinter das Tun, nicht davor. Und die Sache nach 把 muss bestimmt sein: ein bestimmtes Buch, nicht irgendeines.
+more: Normalerweise darf das Tun nach 把 nicht allein am Ende stehen, es braucht eine Ergänzung. 一下 macht eine Bitte weicher („mal kurz“). Verneinungen und Wörter wie 别 oder 又 stehen vor 把 oder, wenn sie nur das Wie beschreiben, vor dem Tun: 别把东西到处放.
+E 请 [把] 门 开 一下 。 | Mach bitte kurz die Tür auf.
+E 你 [把] 房间 打扫 一下 吧 。 | Räum doch mal dein Zimmer auf.
+E 我 [把] 这 本 书 看 了{le} 两 遍 。 | Ich habe dieses Buch zweimal gelesen.
+E 别 [把] 东西 到处 放 。 | Leg die Sachen nicht überall herum.
+E 邻居 [把] 我 的 自行车 借 了{le} 一 天 。 | Der Nachbar hat sich mein Fahrrad für einen Tag ausgeliehen.
+X 把 | 被 比 很 吗
+
+D Eine Wohnung ansehen
+A: 你 好 ， 请问 这个 房子 出租 吗 ？ | Hallo, wird diese Wohnung vermietet?
+B: 出租 。 请 进 ， 这 是 客厅 。 | Ja. Komm rein, das ist das Wohnzimmer.
+A: 客厅 很 大 ， 家具 也 很 新 。 | Das Wohnzimmer ist groß, und die Möbel sind ziemlich neu.
+B: 卫生间 里 还 有 洗衣机 。 | Im Bad gibt es auch eine Waschmaschine.
+A: 房租 一 个 月 多少 钱 ？ | Wie viel kostet die Miete im Monat?
+B: 两千 块 。 周围 很 方便 ， 超市 和 地铁 都 很 近 。 | Zweitausend Yuan. Die Umgebung ist sehr praktisch, Supermarkt und U-Bahn sind ganz nah.
+A: 要是 空调 坏 了{le} 怎么办 ？ | Und wenn die Klimaanlage kaputtgeht?
+B: 我 找 人 来 修 。 | Dann hole ich jemanden, der sie repariert.
+A: 好 ， 那 我 租 了{le} ！ | Gut, dann nehme ich die Wohnung!
+Q Was zeigt B zuerst? | das Wohnzimmer | die Küche | den Hof
+Q Wie hoch ist die Monatsmiete? | 2000 Yuan | 200 Yuan | 3000 Yuan
+Q Wer kümmert sich, wenn die Klimaanlage kaputtgeht? | B holt jemanden zum Reparieren. | A repariert sie selbst. | der Nachbar
+
+# Lektion 5
+S 入住 | 宾馆 下午 两 点 以后 可以 入住 。 | Im Hotel kann man ab zwei Uhr nachmittags einchecken.
+S 市区 | 从 这儿 到 市区 要 半 个 小时 。 | Von hier bis in die Innenstadt braucht man eine halbe Stunde.
+S 街道 | 这 条 街道 很 干净 。 | Diese Straße ist sehr sauber.
+S 师傅 | 师傅 ， 您 能 帮 我 看看 空调 吗 ？ | Meister, können Sie sich bitte meine Klimaanlage ansehen?
+
+# Lektion 6
+S 区 | 我们 这个 区 有 很 多 公园 。 | In unserem Bezirk gibt es viele Parks.
+S 底下 | 小 狗 在 床 底下 睡觉 。 | Der kleine Hund schläft unter dem Bett.
+S 空#1436 | 这个 房间 是 空{kōng} 的 ， 什么 家具 也 没有 。 | Dieses Zimmer ist leer, es stehen überhaupt keine Möbel darin.
+S 上门 | 要是 空调 坏 了{le} ， 师傅 可以 上门 检查 。 | Wenn die Klimaanlage kaputt ist, kann ein Handwerker ins Haus kommen und sie prüfen.
+
+# Lektion 7
+S 直接 | 下 了{le} 班 我 直接 回家 。 | Nach der Arbeit gehe ich direkt nach Hause.
+S 不便 | 住 在 郊区 ， 买 东西 有点儿 不便 。 | Wenn man am Stadtrand wohnt, ist das Einkaufen etwas umständlich.
+S 窗 | 我 喜欢 坐 在 窗 前 看书 。 | Ich sitze gern lesend am Fenster.
+S 修理 | 师傅 明天 上门 修理 洗衣机 。 | Der Handwerker kommt morgen ins Haus und repariert die Waschmaschine.
+
+# Lektion 8
+S 内 | 请 在 三 天 内 回复 我 。 | Bitte antworte mir innerhalb von drei Tagen.
+S 桶 | 这个 桶 已经 装 满 水 了{le} 。 | Dieser Eimer ist schon voll Wasser.
+S 便于 | 房子 在 车站 旁边 ， 便于 出行 。 | Die Wohnung liegt neben dem Bahnhof, so kommt man leicht überallhin.
+S 散步 | 吃 了{le} 晚饭 ， 我们 去 公园 散步 吧 。 | Lass uns nach dem Abendessen im Park spazieren gehen.
+
+D Anruf beim Vermieter
+A: 喂 ， 张 先生 ， 我 房间 的 窗户 关 不 上 了{le} 。 | Hallo, Herr Zhang, das Fenster in meinem Zimmer geht nicht mehr zu.
+B: 别 着急 ， 我 找 师傅 去 修理 。 | Keine Sorge, ich schicke einen Handwerker zum Reparieren.
+A: 师傅 什么 时候 能 上门 ？ | Wann kann er vorbeikommen?
+B: 明天 上午 ， 你 在 家 吗 ？ | Morgen Vormittag. Bist du da?
+A: 上午 我 有 课 ， 下午 行 吗 ？ | Vormittags habe ich Unterricht. Geht es am Nachmittag?
+B: 行 ， 我 让 他 下午 直接 过去 。 | Ja, ich sage ihm, er soll nachmittags direkt hinfahren.
+A: 还有 ， 厕所 的 灯 也 坏 了{le} 。 | Außerdem ist auch das Licht in der Toilette kaputt.
+B: 好 ， 让 他 一块儿 看看 。 | Gut, das soll er sich gleich mit ansehen.
+Q Was ist mit dem Fenster los? | Es geht nicht mehr zu. | Es ist zerbrochen. | Es geht nicht mehr auf.
+Q Wann soll der Handwerker kommen? | morgen Nachmittag | morgen Vormittag | heute Abend
+Q Was ist außerdem kaputt? | das Licht in der Toilette | die Waschmaschine | die Klimaanlage

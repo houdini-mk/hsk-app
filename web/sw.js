@@ -1,5 +1,5 @@
 // Service Worker: App-Dateien und Daten zwischenspeichern (offline nutzbar).
-const VERSION = 'hsk-web-1';
+const VERSION = 'hsk-web-2';
 const SHELL = ['./', 'index.html', 'style.css', 'manifest.webmanifest', 'icon.svg', 'firebase-config.js'];
 
 self.addEventListener('install', (e) => {
@@ -12,22 +12,23 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET') return;
+  if (req.method !== 'GET' || req.headers.has('range')) return; // Teilabrufe (Audio) direkt ans Netz
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // Firebase etc. direkt ans Netz
-  // Programmdateien: zuerst Netz (immer aktuell), sonst Zwischenspeicher. Daten/Striche: zuerst Zwischenspeicher.
-  const isData = url.pathname.includes('/data/');
-  e.respondWith(isData ? cacheFirst(req) : networkFirst(req));
+  // Striche, Aufnahmen und Grunddaten ändern sich selten: zuerst Zwischenspeicher.
+  // Programmdateien und Lerninhalte (data/path): zuerst Netz, damit Korrekturen ankommen.
+  const isStatic = url.pathname.includes('/data/') && !url.pathname.includes('/data/path/') && !url.pathname.endsWith('audio/index.json');
+  e.respondWith(isStatic ? cacheFirst(req) : networkFirst(req));
 });
 
 async function networkFirst(req) {
   const cache = await caches.open(VERSION);
   try {
     const res = await fetch(req);
-    if (res.ok) cache.put(req, res.clone());
+    if (res.status === 200) cache.put(req, res.clone());
     return res;
   } catch {
-    return (await cache.match(req)) || (await cache.match('index.html')) || Response.error();
+    return (await cache.match(req)) || (req.mode === 'navigate' && (await cache.match('index.html'))) || Response.error();
   }
 }
 
@@ -36,6 +37,6 @@ async function cacheFirst(req) {
   const hit = await cache.match(req);
   if (hit) return hit;
   const res = await fetch(req);
-  if (res.ok) cache.put(req, res.clone());
+  if (res.status === 200) cache.put(req, res.clone());
   return res;
 }

@@ -1,0 +1,82 @@
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 吃 | 我们 吃 什么 ？ | Was essen wir?
+S 喝 | 请 喝 茶 。 | Bitte, trink einen Tee.
+S 喜欢 | 你 喜欢 喝 什么 ？ | Was trinkst du gern?
+S 茶 | 这 是 中国 茶 。 | Das ist chinesischer Tee.
+S 水 | 我 喝 水 ，不 喝 茶 。 | Ich trinke Wasser, keinen Tee.
+
+# Lektion 2
+S 都 | 我们 都 喜欢 喝 茶 。 | Wir trinken alle gern Tee.
+S 他们 | 他们 喜欢 吃 什么 ？ | Was essen sie gern?
+S 好吃 | 这个 很 好吃 ！ | Das hier ist sehr lecker!
+S 想 | 我 想 喝 水 。 | Ich möchte Wasser trinken.
+S 面包 | 这个 面包 真 好吃 ！ | Dieses Brot ist wirklich lecker!
+
+# Lektion 3
+S 牛奶 | 弟弟 不 喜欢 喝 牛奶 。 | Mein kleiner Bruder mag keine Milch.
+S 鸡蛋 | 我 想 吃 两 个 鸡蛋 。 | Ich möchte zwei Eier essen.
+S 杯子 | 这个 杯子 是 谁 的 ？ | Wem gehört dieser Becher?
+S 还#67 | 你 还 想 吃 什么 ？ | Was möchtest du noch essen?
+
+# Lektion 4
+S 爱 | 爸爸 很 爱 喝 茶 。 | Papa trinkt für sein Leben gern Tee.
+S 水果 | 我们 都 喜欢 吃 水果 。 | Wir essen alle gern Obst.
+S 苹果 | 这些 苹果 很 大 。 | Diese Äpfel sind sehr groß.
+S 饭 | 妈妈 ，饭 真 好吃 ！ | Mama, das Essen ist richtig lecker!
+
+# Lektion 5
+S 早饭 | 你 早饭 吃 什么 ？ | Was isst du zum Frühstück?
+S 一点儿 | 我 想 喝 一点儿 水 。 | Ich möchte ein bisschen Wasser trinken.
+S 午饭 | 我们 午饭 吃 面包 。 | Zum Mittagessen gibt es bei uns Brot.
+S 晚饭 | 晚饭 很 好吃 ，谢谢 ！ | Das Abendessen war sehr lecker, danke!
+
+G 1 | Der Grundsatzbau: Wer tut was?
+rule: Die Reihenfolge ist: wer – tut – was, zum Beispiel 我喝茶. Zum Verneinen setzt du 不 direkt vor das Tun-Wort. Das Tun-Wort bleibt immer gleich, egal wer etwas tut.
+pattern: [WER] + (不) + [TUT] + [WAS]
+trap: Im Deutschen sagst du „Ich trinke keinen Tee“ und verneinst das Ding. Im Chinesischen steht 不 immer vor dem Tun-Wort: 我不喝茶.
+more: Im Deutschen rutscht das zweite Tun-Wort ans Ende: „Ich möchte Tee trinken.“ Im Chinesischen bleiben beide zusammen, und das Ding kommt zuletzt: 我想喝茶. Auch 喜欢 steht so vor einem zweiten Tun-Wort: 我喜欢吃面包. Zum Verneinen kommt 不 vor das erste: 我不想喝茶. Die Ausnahme kennst du schon: 有 wird zu 没有.
+E 我 喝 茶 。 | Ich trinke Tee.
+E 我 [不] 喝 茶 。 | Ich trinke keinen Tee.
+E 他们 [不] 吃 面包 。 | Sie essen kein Brot.
+E 爸爸 喝 茶 ，[不] 喝 水 。 | Papa trinkt Tee, kein Wasser.
+E 我 弟弟 [不] 喜欢 喝 水 。 | Mein kleiner Bruder trinkt nicht gern Wasser.
+X 不 | 吗 的 个 岁
+
+G 2 | „Alle“, „auch“, „außerdem“: 都, 也, 还
+rule: 都 („alle“), 也 („auch“) und 还 („außerdem, noch“) stehen vor dem Tun-Wort, nach der Person. 都 fasst mehrere Personen oder Dinge zusammen, die davor genannt sind.
+pattern: [WER] + 都 / 也 / 还 + [TUT] + [WAS] oder [SATZ 1]，[WER] + 也 + [TUT] oder [SATZ 1]，还 + [TUT]
+trap: Im Deutschen kannst du „Auch ich …“ sagen. 也 steht aber nie vor der Person: 我也喝茶, nicht 也我喝茶. Ebenso heißt es 我们都, nicht 都我们.
+more: Zwei Sätze stellst du einfach nebeneinander, ohne „und“. Tut eine andere Person dasselbe, nimmst du 也: 我喝茶，他也喝茶. Fügt dieselbe Person etwas hinzu, nimmst du 还: 我喝牛奶，还吃鸡蛋. Das Wort 和 verbindet nur Dinge oder Personen (茶和水), keine ganzen Sätze.
+E 我们 [都] 喝 茶 。 | Wir trinken alle Tee.
+E 我 [也] 喜欢 喝 牛奶 。 | Ich trinke auch gern Milch.
+E 他们 [都] 想 吃 鸡蛋 。 | Sie möchten alle Eier essen.
+E 他 喝 水 ，我 [也] 喝 水 。 | Er trinkt Wasser, ich auch.
+E 我 想 吃 面包 ，[还] 想 喝 牛奶 。 | Ich möchte Brot essen und außerdem Milch trinken.
+X 都 | 吗 的 个 岁
+
+G 3 | Eine Tasse Tee: 杯 als Zählwort
+rule: Ein Gefäß kann als Zählwort dienen: Zahl + 杯 (bēi) + Getränk. 一杯茶 ist „eine Tasse Tee“, 两杯牛奶 sind „zwei Gläser Milch“. Zwischen 杯 und Getränk steht nichts.
+pattern: [ZAHL / 这 / 那] + [杯] + [GETRÄNK]
+trap: Verwechsle 杯 und 杯子 nicht: 一个杯子 ist das Gefäß selbst, 一杯水 ist eine Portion Wasser. Und vor 杯 steht für „zwei“ 两, nicht 二.
+more: Ob Tasse, Glas oder Becher, spielt bei 杯 keine Rolle. Das Deutsche macht hier mehr Unterschiede. Vor 杯 stehen auch 这 und 那: 这杯茶 („diese Tasse Tee“). Fragst du nach der Menge, nimmst du 几: 你喝几杯？
+E 一 [杯] 水 | ein Glas Wasser
+E 我 想 喝 一 [杯] 茶 。 | Ich möchte eine Tasse Tee trinken.
+E 这 [杯] 茶 是 谁 的 ？ | Wem gehört diese Tasse Tee?
+E 他 喝 了 两 [杯] 牛奶 。 | Er hat zwei Gläser Milch getrunken.
+E 爸爸 喝 茶 ，我 喝 一 [杯] 牛奶 。 | Papa trinkt Tee, ich trinke ein Glas Milch.
+X 杯 | 本 只 岁 们
+
+D Frühstück bei Wang Ming
+A: 安娜 ，早 ！ 你 吃 早饭 了 吗 ？ | Morgen, Anna! Hast du schon gefrühstückt?
+B: 没有 。 你们 早饭 吃 什么 ？ | Noch nicht. Was esst ihr zum Frühstück?
+A: 有 面包 、 鸡蛋 和 牛奶 ，还 有 水果 。 | Es gibt Brot, Eier und Milch, außerdem Obst.
+B: 太 好 了 ！ 我 很 喜欢 吃 鸡蛋 。 | Super! Ich esse sehr gern Eier.
+A: 你 喝 牛奶 吗 ？ | Trinkst du Milch?
+B: 我 不 喝 牛奶 。 有 茶 吗 ？ | Milch trinke ich nicht. Gibt es Tee?
+A: 有 。 请 喝 一 杯 茶 。 | Ja. Bitte, eine Tasse Tee.
+B: 谢谢 ！ 这个 面包 真 好吃 ！ | Danke! Das Brot ist wirklich lecker!
+Q Welche Mahlzeit essen die beiden? | das Frühstück | das Mittagessen | das Abendessen
+Q Was isst Anna sehr gern? | Eier | Obst | Äpfel
+Q Was trinkt Anna nicht? | Milch | Tee | Kaffee

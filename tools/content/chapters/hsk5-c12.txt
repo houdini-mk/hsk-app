@@ -1,0 +1,117 @@
+# HSK 5, Kapitel 12: Bildung und Erziehung
+N 王{Wáng}
+
+# Lektion 1
+S 幼儿园 | 我 女儿 今年 开始 上 幼儿园 了{le} 。 | Meine Tochter geht seit diesem Jahr in den Kindergarten.
+S 语文 | 我 上学 的 时候 最 喜欢 语文 课 。 | Als ich zur Schule ging, mochte ich den Chinesischunterricht am liebsten.
+S 美术 | 他 对 美术 很 感兴趣 ， 周末 常常 画画儿 。 | Er interessiert sich sehr für Kunst und malt am Wochenende oft.
+S 培养 | 父母 应该 从小 培养 孩子 的 阅读 习惯 。 | Eltern sollten bei Kindern von klein auf die Gewohnheit zu lesen fördern.
+S 成长 | 每 个 孩子 的 成长 都 需要 父母 的 陪伴 。 | Jedes Kind braucht beim Aufwachsen die Begleitung seiner Eltern.
+
+# Lektion 2
+S 成熟 | 她 虽然 年龄 不 大 ， 但是 很 成熟 。 | Sie ist zwar noch jung, aber sehr reif.
+S 称赞 | 老师 称赞 他 学习 很 认真 。 | Die Lehrerin lobte ihn, weil er sehr gewissenhaft lernt.
+S 奖励 | 爸爸 买 了{le} 一 本 书 奖励 我 。 | Papa hat mir zur Belohnung ein Buch gekauft.
+S 罚 | 他 上班 迟到 ， 被 罚 了{le} 五十 元 。 | Er kam zu spät zur Arbeit und musste 50 Yuan Strafe zahlen.
+S 对待 | 老师 对待 每 个 学生 都 很 有 耐心 。 | Die Lehrerin ist im Umgang mit jedem Schüler sehr geduldig.
+
+# Lektion 3
+S 成年 | 孩子 成年 以后 ， 应该 自己 做 决定 。 | Wenn Kinder volljährig sind, sollten sie selbst entscheiden.
+S 改正 | 发现 错误 就 要 马上 改正 。 | Wenn man einen Fehler bemerkt, muss man ihn sofort korrigieren.
+S 学科 | 数学 是 一 门 很 重要 的 学科 。 | Mathematik ist ein sehr wichtiges Fach.
+S 专家 | 很 多 教育 专家 认为 ， 孩子 需要 多 运动 。 | Viele Bildungsexperten meinen, dass Kinder mehr Bewegung brauchen.
+S 论文 | 我 这个 月 忙 着 写 毕业 论文 。 | Diesen Monat bin ich damit beschäftigt, meine Abschlussarbeit zu schreiben.
+
+# Lektion 4
+S 学历 | 这个 工作 对 学历 没有 太 高 的 要求 。 | Diese Stelle stellt keine allzu hohen Anforderungen an den Bildungsabschluss.
+S 调研 | 他们 去 农村 调研 那里 的 教育 情况 。 | Sie fahren aufs Land, um die Bildungssituation dort zu untersuchen.
+S 参考 | 这 本 书 可以 给 你 写 论文 做 参考 。 | Dieses Buch kann dir beim Schreiben deiner Arbeit als Referenz dienen.
+S 注重 | 现在 的 父母 很 注重 孩子 的 教育 。 | Heutige Eltern legen großen Wert auf die Bildung ihrer Kinder.
+S 强调 | 老师 强调 ， 考试 的 时候 一定 要 看 清楚 题目 。 | Die Lehrerin betonte, dass man in der Prüfung die Aufgaben unbedingt genau lesen muss.
+
+G 1 | Im Gegenteil: 不但不……, 反而……
+rule: Nach 不但不 oder 不但没有 steht, was man erwartet, aber nicht passiert. 反而 nennt dann das Gegenteil. Mit 不是……, 还…… sagst du: Statt das eine zu tun, tut jemand auch noch etwas Unpassendes.
+pattern: [WER] + 不但不 / 不但没有 + [ERWARTETES]，反而 + [GEGENTEIL]  /  不是 + [A]，还 + [B]
+trap: 反而 ist nicht einfach „sondern auch“. Es folgt etwas, das der Erwartung widerspricht. Für eine normale Steigerung nimmst du 不但……而且…….
+more: 不但没有 benutzt du, wenn etwas schon passiert oder nicht passiert ist, 不但不 eher für Gewohnheiten und Haltungen. Das Subjekt steht meist vor 不但. 反而 steht vor dem Tätigkeits- oder Eigenschaftswort. 还是 kann auch „trotzdem“ bedeuten.
+E 他 不但 不 生气 ， [反而] 笑 了{le} 。 | Er war nicht etwa verärgert, sondern hat im Gegenteil gelacht.
+E 吃 了{le} 药 以后 ， 我 不但 没有 好 ， [反而] 更 难受 了{le} 。 | Nach der Medizin ging es mir nicht besser, sondern sogar schlechter.
+E 你 不 是 帮 我 ， [还] 笑 我 ！ | Statt mir zu helfen, lachst du mich auch noch aus!
+E 弟弟 不 是 帮 我 打扫 ， [还] 把 房间 弄 得 更 乱 了{le} 。 | Statt mir beim Putzen zu helfen, hat mein kleiner Bruder das Zimmer auch noch unordentlicher gemacht.
+E 父母 管 得 太 多 ， 孩子 不但 不 听话 ， [反而] 更 不 愿意 学习 了{le} 。 | Wenn Eltern zu viel kontrollieren, gehorcht das Kind nicht etwa, sondern will erst recht nicht mehr lernen.
+X 反而 | 所以 因为 虽然 如果
+
+# Lektion 5
+S 成人 | 这个 节目 儿童 和 成人 都 喜欢 看 。 | Diese Sendung sehen sowohl Kinder als auch Erwachsene gern.
+S 学术 | 下 个 月 我们 学校 有 一 个 学术 活动 。 | Nächsten Monat gibt es an unserer Uni eine wissenschaftliche Veranstaltung.
+S 问卷 | 请 你 花 几 分钟 填写 这 份 问卷 。 | Bitte nimm dir ein paar Minuten, um diesen Fragebogen auszufüllen.
+S 进一步 | 这个 问题 我们 还 需要 进一步 研究 。 | Diese Frage müssen wir noch weiter erforschen.
+S 角度 | 从 孩子 的 角度 看 ， 玩 也 是 一 种 学习 。 | Aus der Sicht eines Kindes ist auch Spielen eine Art Lernen.
+
+D Eine Umfrage zur Erziehung
+A: 你 的 论文 写 得 怎么样 了{le} ？ | Wie läuft es mit deiner Abschlussarbeit?
+B: 我 正在 做 调研 ， 研究 父母 怎么 培养 孩子 。 | Ich forsche gerade dazu, wie Eltern ihre Kinder fördern.
+A: 我 能 帮 什么 忙 吗 ？ | Kann ich irgendwie helfen?
+B: 请 你 填写 一下 这 份 问卷 吧 。 | Füll bitte diesen Fragebogen aus.
+A: 好 。 我 觉得 父母 应该 多 称赞 孩子 ， 少 批评 。 | Gern. Ich finde, Eltern sollten ihre Kinder mehr loben und weniger kritisieren.
+B: 为什么 呢 ？ | Warum?
+A: 老是 批评 ， 孩子 不但 不 改正 ， 反而 没有 信心 了{le} 。 | Wenn man ständig kritisiert, bessert sich das Kind nicht, sondern verliert sogar das Selbstvertrauen.
+B: 这个 角度 很 好 ， 可以 给 我 做 参考 。 | Das ist ein guter Blickwinkel, den kann ich als Anregung nutzen.
+Q Wozu forscht B? | wie Eltern ihre Kinder fördern | wie Kinder Fremdsprachen lernen | wie man Lehrer ausbildet
+Q Was empfiehlt A den Eltern? | mehr loben und weniger kritisieren | strenger bestrafen | öfter Geschenke kaufen
+
+# Lektion 6
+S 理由 | 你 反对 这个 计划 的 理由 是 什么 ？ | Aus welchem Grund bist du gegen diesen Plan?
+S 否定 | 我们 不 能 因为 一 次 失败 就 否定 他 。 | Wir dürfen ihn nicht wegen eines einzigen Misserfolgs abschreiben.
+S 承认 | 他 承认 自己 做 错 了{le} 。 | Er gab zu, einen Fehler gemacht zu haben.
+S 犹豫 | 她 犹豫 了{le} 很 久 ， 最后 决定 去 国外 读 研究生 。 | Sie zögerte lange und beschloss schließlich, für den Master ins Ausland zu gehen.
+S 过度 | 过度 保护 对 孩子 的 成长 没有 好处 。 | Übermäßiges Behüten tut der Entwicklung eines Kindes nicht gut.
+
+# Lektion 7
+S 否认 | 他 不 否认 自己 有 缺点 。 | Er leugnet nicht, dass er Schwächen hat.
+S 适当 | 适当 的 运动 对 身体 很 好 。 | Bewegung in angemessenem Maß ist sehr gesund.
+S 必要 | 我 觉得 没有 必要 给 孩子 报 那么 多 班 。 | Ich finde, es ist nicht nötig, ein Kind für so viele Kurse anzumelden.
+S 限制 | 父母 应该 限制 孩子 看 手机 的 时间 。 | Eltern sollten die Handyzeit ihrer Kinder beschränken.
+S 措施 | 学校 提出 了{le} 一些 保护 学生 安全 的 措施 。 | Die Schule hat einige Maßnahmen zum Schutz der Schüler vorgeschlagen.
+
+G 2 | Mit welchem Ziel: ……, 为的是……
+rule: Nenne zuerst, was jemand tut. Nach dem Komma folgt 为的是 und dann der Zweck. 为的是 bedeutet „und zwar, damit …“.
+pattern: [HANDLUNG]，为的是 + [ZWECK]
+trap: Im Deutschen kann „um … zu“ am Satzanfang stehen. 为的是 steht dagegen immer hinter der Handlung, nie am Anfang des Satzes.
+more: 为的是 betont den Zweck stärker als ein einfaches 为了. Mit 为了 nennt man das Ziel meist zuerst: 为了考试，他每天学习. Mit 为的是 kommt es als Erklärung hinterher: 他每天学习，为的是考试.
+E 我 每 天 跑步 ， [为的是] 身体 健康 。 | Ich laufe jeden Tag, um gesund zu bleiben.
+E 他 努力 学 汉语 ， [为的是] 去 中国 工作 。 | Er lernt fleißig Chinesisch, um in China arbeiten zu können.
+E 妈妈 很 早 起床 ， [为的是] 给 我们 做 早餐 。 | Mama steht sehr früh auf, um uns Frühstück zu machen.
+E 爸爸 周末 不 加班 ， [为的是] 有 时间 陪 孩子 。 | Papa macht am Wochenende keine Überstunden, um Zeit für die Kinder zu haben.
+E 学校 限制 学生 用 手机 ， [为的是] 让 他们 专心 上课 。 | Die Schule beschränkt die Handynutzung, damit die Schüler sich im Unterricht konzentrieren.
+X 为的是 | 反而 虽然 不但 否则
+
+# Lektion 8
+S 过于 | 父母 不要 过于 担心 孩子 的 成绩 。 | Eltern sollten sich nicht allzu große Sorgen um die Noten ihrer Kinder machen.
+S 完善 | 这个 计划 还 需要 进一步 完善 。 | Dieser Plan muss noch weiter vervollkommnet werden.
+S 实施 | 新 的 规定 从 九月 开始 实施 。 | Die neue Regelung wird ab September umgesetzt.
+S 普及 | 现在 互联网 已经 很 普及 了{le} 。 | Das Internet ist heute schon sehr verbreitet.
+S 公平 | 大家 都 希望 考试 是 公平 的 。 | Alle hoffen, dass Prüfungen gerecht sind.
+
+# Lektion 9
+S 过分 | 你 这样 说 太 过分 了{le} ！ | So etwas zu sagen, geht wirklich zu weit!
+S 实行 | 我们 公司 开始 实行 新 的 工作 时间 。 | Unsere Firma führt neue Arbeitszeiten ein.
+S 现状 | 很 多 人 对 现状 不满 ， 却 不 想 改变 。 | Viele Menschen sind mit der jetzigen Lage unzufrieden, wollen aber nichts ändern.
+S 全面 | 我们 应该 全面 地{de} 了解 一 个 学生 。 | Wir sollten einen Schüler umfassend kennenlernen.
+
+# Lektion 10
+S 综合 | 综合 大家 的 意见 ， 我们 决定 改 时间 。 | Nach Abwägung aller Meinungen haben wir beschlossen, den Termin zu ändern.
+S 状况 | 医生 先 问 了{le} 问 我 的 健康 状况 。 | Der Arzt erkundigte sich zuerst nach meinem Gesundheitszustand.
+S 在于 | 学习 语言 的 关键 在于 多 听 多 说 。 | Der Schlüssel zum Sprachenlernen liegt darin, viel zu hören und viel zu sprechen.
+S 严肃 | 王 老师 上课 的 时候 很 严肃 。 | Lehrer Wang ist im Unterricht sehr ernst.
+
+D Wie streng sollen Eltern sein?
+A: 你 儿子 每 天 玩 手机 ， 你 不 管 吗 ？ | Dein Sohn spielt jeden Tag am Handy. Greifst du da nicht ein?
+B: 管 啊 ， 但是 过分 限制 他 ， 他 不但 不 听 ， 反而 更 想 玩 。 | Doch, aber wenn ich ihn übertrieben einschränke, hört er nicht, sondern will erst recht spielen.
+A: 我 承认 ， 过度 限制 不 好 ， 但是 适当 的 限制 很 有 必要 。 | Ich gebe zu, zu viel Einschränkung ist nicht gut, aber in angemessenem Maß ist sie notwendig.
+B: 那 你 有 什么 好 办法 ？ | Hast du denn eine gute Idee?
+A: 可以 跟 孩子 一起 定 时间 ， 为的是 让 他 自己 管 自己 。 | Man kann die Zeiten gemeinsam mit dem Kind festlegen, damit es sich selbst kontrolliert.
+B: 你 说 得 对 。 教育 的 关键 在于 耐心 。 | Du hast recht. Bei der Erziehung kommt es auf Geduld an.
+A: 对 ， 做 得 好 的 时候 ， 别 忘 了{le} 称赞 他 。 | Genau, und vergiss nicht, ihn zu loben, wenn er etwas gut macht.
+Q Was passiert laut B, wenn er den Sohn zu stark einschränkt? | Der Sohn will erst recht spielen. | Der Sohn lernt sofort fleißiger. | Der Sohn verkauft sein Handy.
+Q Was schlägt A vor? | die Zeiten gemeinsam mit dem Kind festlegen | das Handy ganz verbieten | gar nichts regeln

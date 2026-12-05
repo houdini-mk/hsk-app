@@ -1,0 +1,124 @@
+# HSK 5, Kapitel 17: Umwelt schützen
+
+# Lektion 1
+S 爱护 | 大家 都 应该 爱护 环境 。 | Alle sollten pfleglich mit der Umwelt umgehen.
+S 破坏 | 污染 严重 破坏 了{le} 这里 的 环境 。 | Die Verschmutzung hat die Umwelt hier schwer zerstört.
+S 危害 | 空气 污染 对 健康 的 危害 很 大 。 | Luftverschmutzung schadet der Gesundheit sehr.
+S 后果 | 如果 现在 不 保护 环境 ， 后果 会 很 严重 。 | Wenn wir die Umwelt jetzt nicht schützen, werden die Folgen schwerwiegend sein.
+S 资源 | 水 是 很 重要 的 资源 ， 不 能 浪费 。 | Wasser ist eine sehr wichtige Ressource, man darf es nicht verschwenden.
+
+# Lektion 2
+S 损害 | 脏 空气 会 损害 人们 的 健康 。 | Schmutzige Luft schadet der Gesundheit der Menschen.
+S 威胁 | 气候 变化 威胁 着{zhe} 很多 动物 的 生命 。 | Der Klimawandel bedroht das Leben vieler Tiere.
+S 节省 | 随手 关 灯 可以 节省 很多 电 。 | Wenn man immer gleich das Licht ausschaltet, spart man viel Strom.
+S 回收 | 这些 塑料 瓶子 可以 回收 。 | Diese Plastikflaschen kann man recyceln.
+S 分类 | 扔 垃圾 以前 要 先 分类 。 | Bevor man Müll wegwirft, muss man ihn erst trennen.
+
+# Lektion 3
+S 伤害 | 请 不要 伤害 小 动物 。 | Bitte tu den kleinen Tieren nichts.
+S 一次性 | 我们 应该 少 用 一次性 筷子 。 | Wir sollten weniger Einwegstäbchen benutzen.
+S 堆 | 路边 有 一 大 堆 垃圾 。 | Am Straßenrand liegt ein großer Haufen Müll.
+S 烧 | 烧 垃圾 会 污染 空气 。 | Müll zu verbrennen verschmutzt die Luft.
+S 增 | 参加 环保 活动 的 人 从 五十 个 增 到 了{le} 两百 个 。 | Die Zahl der Teilnehmer an der Umweltaktion ist von 50 auf 200 gestiegen.
+
+# Lektion 4
+S 省#2998 | 用 洗 菜 的 水 浇 花 ， 能 省 不少 水 。 | Wenn man mit dem Gemüsewaschwasser die Blumen gießt, spart man eine Menge Wasser.
+S 缩小 | 这些 年 ， 这个 湖 的 面积 缩小 了{le} 很多 。 | In den letzten Jahren ist die Fläche dieses Sees stark geschrumpft.
+S 扩大 | 城市 的 范围 不断 扩大 ， 树林 越来越 少 。 | Die Stadt dehnt sich immer weiter aus, und es gibt immer weniger Wald.
+S 防 | 这 种{zhǒng} 袋子 可以 防 水 ， 能 用 很多 次 。 | Diese Art Tasche ist wasserfest und kann oft benutzt werden.
+S 造成 | 汽车 太 多 造成 了{le} 严重 的 空气 污染 。 | Die vielen Autos haben eine starke Luftverschmutzung verursacht.
+
+G 1 | Daher, dadurch, also: 因而, 从而, 可见, 总之
+rule: Alle vier stehen am Anfang des zweiten Satzteils: 因而 nennt das Ergebnis, 从而 das, was man durch eine Handlung erreicht, 可见 deine Schlussfolgerung, 总之 dein Fazit.
+pattern: [GRUND] ， 因而 + [ERGEBNIS]  /  [HANDLUNG] ， 从而 + [ERREICHTES]  /  [BEOBACHTUNG] ， 可见 + [SCHLUSS]  /  [VIELES] ， 总之 + [FAZIT]
+trap: Nach „daher“ kommt im Deutschen sofort das Verb. Im Chinesischen bleibt die Reihenfolge normal: erst 因而, dann wer oder was, dann was passiert.
+more: Alle vier klingen eher schriftlich oder nach Vortrag. Im Alltag sagt man statt 因而 meist 所以. 从而 braucht davor eine Handlung, und danach wird die Person nicht wiederholt. 可见 heißt wörtlich „man kann sehen“, oft als 由此可见. 总之 fasst mehrere Punkte zusammen, wie „kurz gesagt“.
+E 今年 雨水 很 少 ， [因而] 河 里 的 水 也 少 了{le} 。 | Dieses Jahr hat es wenig geregnet, daher führt auch der Fluss weniger Wasser.
+E 连 孩子 都 知道 垃圾 要 分类 ， [可见] 宣传 很 有效 。 | Sogar Kinder wissen, dass man Müll trennt. Die Aufklärung wirkt also gut.
+E 工厂 采用 了{le} 新 技术 ， [从而] 减少 了{le} 污染 。 | Die Fabrik hat eine neue Technik eingesetzt und dadurch die Verschmutzung verringert.
+E 他 每 天 骑 自行车 上班 ， 从来 不 用 一次性 筷子 ， [可见] 他 很 重视 环保 。 | Er fährt täglich mit dem Rad zur Arbeit und benutzt nie Einwegstäbchen. Umweltschutz ist ihm also wichtig.
+E 节省 水 和 电 也 好 ， 垃圾 分类 也 好 ， [总之] ， 每 个 人 都 有 责任 。 | Ob Wasser und Strom sparen oder Müll trennen: Kurz gesagt, jeder trägt Verantwortung.
+X 因而 | 把 被 吗 比
+
+# Lektion 5
+S 增强 | 经常 锻炼 可以 增强 体力 。 | Regelmäßiger Sport stärkt die körperliche Kraft.
+S 避免 | 为了 避免 浪费 ， 我们 别 点 太 多 菜 。 | Um nichts zu verschwenden, sollten wir nicht zu viele Gerichte bestellen.
+S 导致 | 水 污染 导致 河 里 的 鱼 越来越 少 。 | Die Wasserverschmutzung führt dazu, dass es im Fluss immer weniger Fische gibt.
+S 生存 | 没有 水 ， 人 就 无法 生存 。 | Ohne Wasser kann der Mensch nicht überleben.
+S 保持 | 请 大家 保持 公园 卫生 。 | Bitte haltet alle den Park sauber.
+
+# Lektion 6
+S 防止 | 为了 防止 污染 ， 工厂 不 能 把 脏 水 倒{dào} 进 河 里 。 | Um Verschmutzung zu verhindern, dürfen Fabriken kein schmutziges Wasser in den Fluss leiten.
+S 促进 | 垃圾 分类 能 促进 资源 回收 。 | Mülltrennung fördert die Wiederverwertung von Rohstoffen.
+S 改善 | 这 几 年 ， 这里 的 空气 质量 改善 了{le} 很多 。 | In den letzten Jahren hat sich die Luftqualität hier stark verbessert.
+S 平衡 | 任何 一 种{zhǒng} 动物 减少 太 多 ， 都 会 影响 大自然 的 平衡 。 | Wenn irgendeine Tierart zu stark zurückgeht, beeinträchtigt das das Gleichgewicht der Natur.
+S 人类 | 地球 是 人类 共同 的 家 。 | Die Erde ist das gemeinsame Zuhause der Menschheit.
+
+D Müll trennen
+A: 你 手 里 拿 的 是 什么 ？ | Was hast du da in der Hand?
+B: 一些 旧 瓶子 和 纸 ， 我 准备 拿 去 回收 。 | Ein paar alte Flaschen und Papier, die will ich zum Recyceln bringen.
+A: 现在 扔 垃圾 都 要 分类 ， 你 习惯 了{le} 吗 ？ | Jetzt muss man den Müll immer trennen. Hast du dich daran gewöhnt?
+B: 刚 开始 觉得{de} 很 麻烦 ， 现在 已经 习惯 了{le} 。 | Am Anfang fand ich es sehr lästig, inzwischen bin ich es gewohnt.
+A: 我 也 是 。 这样 可以 节省 资源 ， 也 能 改善 环境 。 | Ich auch. So spart man Rohstoffe und verbessert die Umwelt.
+B: 对 ， 我 现在 买 东西 也 自己 带 袋子 ， 尽量 不 用 一次性 的 。 | Ja, ich nehme jetzt auch beim Einkaufen eine eigene Tasche mit und benutze möglichst nichts zum Wegwerfen.
+A: 好 习惯 ！ 塑料 垃圾 对 大自然 的 危害 太 大 了{le} 。 | Gute Angewohnheit! Plastikmüll schadet der Natur einfach zu sehr.
+B: 是 啊 ， 能 避免 就 避免 吧 。 | Stimmt. Was man vermeiden kann, sollte man vermeiden.
+Q Was will B mit den Flaschen und dem Papier machen? | zum Recyceln bringen | verbrennen | im Laden zurückkaufen
+Q Wie findet B die Mülltrennung inzwischen? | Er hat sich daran gewöhnt. | Er findet sie immer noch zu lästig. | Er hat damit aufgehört.
+Q Was nimmt B beim Einkaufen mit? | eine eigene Tasche | eigene Stäbchen | eine leere Flasche
+
+# Lektion 7
+S 使得 | 连续 的 高温 使得 用 电 量{liàng} 大大 增加 。 | Die anhaltende Hitze lässt den Stromverbrauch stark steigen.
+S 自身 | 保护 环境 也 是 保护 我们 自身 。 | Die Umwelt zu schützen heißt auch, uns selbst zu schützen.
+S 忽视 | 环境 问题 不 能 忽视 。 | Umweltprobleme darf man nicht vernachlässigen.
+S 持续 | 高温 天气 已经 持续 了{le} 两 个 星期 。 | Die Hitzewelle hält schon seit zwei Wochen an.
+S 长期 | 长期 生活 在 污染 严重 的 地方 ， 身体 会 出 问题 。 | Wer langfristig an einem stark verschmutzten Ort lebt, bekommt gesundheitliche Probleme.
+
+# Lektion 8
+S 促使 | 严重 的 污染 促使 人们 改变 生活 方式 。 | Die starke Verschmutzung veranlasst die Menschen, ihre Lebensweise zu ändern.
+S 维持 | 要 维持 大自然 的 平衡 ， 就 要 保护 各种 动物 。 | Um das Gleichgewicht der Natur zu erhalten, muss man die verschiedensten Tiere schützen.
+S 短期 | 环境 污染 的 问题 很 难 在 短期 内 解决 。 | Das Problem der Umweltverschmutzung lässt sich kaum kurzfristig lösen.
+S 有害 | 旧 电池 对 环境 有害 ， 不 能 随便 扔 。 | Alte Batterien sind schädlich für die Umwelt, man darf sie nicht einfach wegwerfen.
+
+G 2 | Ohne das eine kein anderes: 没有……就没有, 不……不……
+rule: 没有A就没有B heißt „ohne A kein B“. 不A不B heißt „wenn nicht A, dann auch nicht B“. Ein Wort für „wenn“ brauchst du nicht.
+pattern: 没有 + [A] + 就 没有 + [B]  /  不 + [TUT A] + ， + [WER] + 不 + [TUT B]  /  [TUT] + 不 + [TUN] + 不 行
+trap: Die zwei Verneinungen heben sich nicht auf, und du brauchst weder 如果 noch ein anderes Wort für „wenn“. Der erste Teil ist die Bedingung, der zweite die Folge.
+more: 没有 steht vor Dingen und Personen, 不 vor Tätigkeiten und Eigenschaften. Sehr häufig ist 不……不行: „nicht … geht nicht“, also „man muss unbedingt“. Auch feste Wendungen folgen dem Muster, etwa 不见不散: Wir gehen nicht, bevor wir uns getroffen haben.
+E [不] 学 [不] 会 。 | Ohne zu lernen kann man es nicht.
+E [没有] 水 [就] [没有] 生命 。 | Ohne Wasser kein Leben.
+E 这个 问题 [不] 解决 [不] 行{xíng} 。 | Dieses Problem muss unbedingt gelöst werden.
+E [没有] 大家 的 努力 ， [就] [没有] 干净 的 环境 。 | Ohne den Einsatz aller gibt es keine saubere Umwelt.
+E 今天 的 工作 [不] 做 完 ， 我 [不] 回 家 。 | Solange die heutige Arbeit nicht fertig ist, gehe ich nicht nach Hause.
+X 没有 | 虽然 把 被 吗
+
+# Lektion 9
+S 强烈 | 居民 强烈 反对 在 这里 建 工厂 。 | Die Anwohner sind entschieden dagegen, hier eine Fabrik zu bauen.
+S 长远 | 从 长远 来 看 ， 环保 对 经济 也 有 好处 。 | Auf lange Sicht nützt Umweltschutz auch der Wirtschaft.
+S 从不 | 他 买 东西 的 时候 从不 用 塑料 袋子 。 | Beim Einkaufen benutzt er nie Plastiktüten.
+S 有益 | 多 种{zhòng} 树 对 环境 和 健康 都 有益 。 | Mehr Bäume zu pflanzen ist gut für Umwelt und Gesundheit.
+
+# Lektion 10
+S 令 | 这 条 河 的 污染 状况 令 人 担心 。 | Der Verschmutzungszustand dieses Flusses ist besorgniserregend.
+S 因而 | 这里 的 环境 很 好 ， 因而 吸引 了{le} 很多 旅客 。 | Die Umwelt hier ist sehr schön und zieht daher viele Reisende an.
+S 不利 | 天天 开车 对 环保 不利 。 | Jeden Tag Auto zu fahren ist schlecht für die Umwelt.
+S 可见 | 连 高山 上 都 有 塑料 垃圾 ， 可见 污染 有 多么 严重 。 | Sogar auf hohen Bergen liegt Plastikmüll. Man sieht also, wie schlimm die Verschmutzung ist.
+
+# Lektion 11
+S 总之 | 总之 ， 保护 环境 要 从 小事 做 起 。 | Kurz gesagt: Umweltschutz fängt im Kleinen an.
+S 从而 | 工厂 更新 了{le} 设备 ， 从而 减少 了{le} 污染 。 | Die Fabrik hat ihre Anlagen erneuert und dadurch die Verschmutzung verringert.
+S 行动 | 保护 环境 ， 光 说 不 行{xíng} ， 还 要 行动 。 | Beim Umweltschutz reicht Reden nicht, man muss auch handeln.
+S 由此 | 由此 可见 ， 垃圾 分类 的 效果 很 好 。 | Daraus sieht man, dass die Mülltrennung gut wirkt.
+
+D Plastik im Meer
+A: 你 看 了{le} 昨天 那个 关于 海洋 污染 的 节目 吗 ？ | Hast du gestern die Sendung über die Meeresverschmutzung gesehen?
+B: 看 了{le} ， 那么 多 塑料 垃圾 ， 真 令 人 担心 。 | Ja. So viel Plastikmüll, das macht einem wirklich Sorgen.
+A: 很多 动物 吃 了{le} 塑料 ， 连 生存 都 成 了{le} 问题 。 | Viele Tiere fressen Plastik, sogar ihr Überleben ist in Gefahr.
+B: 长期 这样 下去 ， 人类 自身 也 会 受到 危害 。 | Wenn das lange so weitergeht, wird auch die Menschheit selbst Schaden nehmen.
+A: 所以 不 能 只{zhǐ} 看 短期 的 方便 ， 要 从 长远 考虑 。 | Deshalb darf man nicht nur auf die kurzfristige Bequemlichkeit schauen, sondern muss langfristig denken.
+B: 可是 一 个 人 能 做 什么 呢 ？ | Aber was kann ein einzelner Mensch schon tun?
+A: 没有 每 个 人 的 行动 ， 就 没有 大 的 改变 。 | Ohne das Handeln jedes Einzelnen gibt es keine große Veränderung.
+B: 你 说 得{de} 对 。 从 今天 起 ， 我 不 再 用 一次性 杯子 了{le} 。 | Du hast recht. Ab heute benutze ich keine Einwegbecher mehr.
+Q Worum ging es in der Sendung? | um die Verschmutzung der Meere | um die Luft in den Städten | um den Wald in den Bergen
+Q Was soll man laut A tun? | langfristig denken | auf die Bequemlichkeit achten | weniger fernsehen
+Q Was nimmt sich B vor? | keine Einwegbecher mehr zu benutzen | nie mehr Auto zu fahren | keinen Fisch mehr zu essen

@@ -1,0 +1,47 @@
+# HSK 3, Kapitel 17: Feste und Bräuche
+N 安娜{Ānnà} 王明{Wáng Míng} 德国{Déguó} 春节{Chūnjié} 中秋节{Zhōngqiū Jié}
+
+# Lektion 1
+S 节日 | 春节 是 中国 最 大 的 节日 。 | Das Frühlingsfest ist das größte Fest in China.
+S 新年 | 新年 快乐 ！ | Frohes neues Jahr!
+S 过节 | 过节 的 时候 ， 我们 一 家 人 一起 吃 饭 。 | An Festtagen isst unsere ganze Familie zusammen.
+S 文化 | 我 对 中国 文化 很 感兴趣 。 | Ich interessiere mich sehr für die chinesische Kultur.
+S 了解 | 我 想 了解 中国 的 节日 。 | Ich möchte die chinesischen Feste kennenlernen.
+
+# Lektion 2
+S 东方 | 太阳 从 东方 出来 了 。 | Die Sonne ist im Osten aufgegangen.
+S 马 | 我 爷爷 家 以前 养 过{guo} 一 匹 马 。 | Die Familie meines Opas hatte früher ein Pferd.
+S 西方 | 西方 国家 过 新年 的 时间 和 春节 不 一样 。 | In westlichen Ländern wird Neujahr zu einer anderen Zeit gefeiert als das Frühlingsfest.
+S 月亮 | 今天 晚上 的 月亮 又{yòu} 大 又 漂亮 。 | Der Mond heute Abend ist groß und schön.
+S 有关 | 我 喜欢 看 有关 中国 文化 的 书 。 | Ich lese gern Bücher über die chinesische Kultur.
+
+G 1 | Weder zu viel noch zu wenig: 不大不小
+rule: Mit 不 + A + 不 + B und zwei Gegenteilen (groß und klein, viel und wenig) sagst du: weder das eine noch das andere. Meist heißt das „genau richtig“.
+pattern: 不 + [EIGENSCHAFT] + 不 + [GEGENTEIL]
+trap: Setze kein 很 davor und kein 也 dazwischen. Die vier Zeichen bilden eine feste Gruppe. Steht sie vor einem Nomen, folgt 的.
+more: Beliebte Paare sind 不大不小 (genau richtig groß), 不多不少 (genau die richtige Menge), 不长不短, 不高不矮, 不胖不瘦 und 不冷不热 (angenehm warm). Manchmal klingt es auch nach „mittelmäßig“ oder „weder Fisch noch Fleisch“. Nicht jedes Paar ist üblich, lerne sie am besten als ganze Wörter.
+E 这个 房间 [不] 大 [不] 小 。 | Dieses Zimmer ist genau richtig groß.
+E 他 [不] 高 [不] 矮 。 | Er ist weder groß noch klein.
+E 今天 的 天气 [不] 冷 [不] 热 。 | Das Wetter heute ist weder kalt noch heiß.
+E 钱 [不] 多 [不] 少 ， 正好 。 | Das Geld reicht genau, nicht zu viel und nicht zu wenig.
+E 这 条 裙子 [不] 长{cháng} [不] 短 ， 我 很 喜欢 。 | Dieser Rock ist weder zu lang noch zu kurz, er gefällt mir sehr.
+X 不…不 | 很…很 太…太 没…没 和…和
+
+# Lektion 3
+S 羊 | 山 上 有 很 多 羊 。 | Auf dem Berg sind viele Schafe.
+S 身边 | 过节 的 时候 ， 我 希望 家人 都 在 身边 。 | An Festtagen wünsche ich mir, dass meine Familie bei mir ist.
+S 打算 | 过年 你 打算 做 什么 ？ | Was hast du zum chinesischen Neujahr vor?
+S 好像 | 他 今天 好像 不 太 高兴 。 | Er scheint heute nicht sehr gut gelaunt zu sein.
+S 只能 | 我 没 买 到 机票 ， 只能 坐 高铁 回去 。 | Ich habe kein Flugticket bekommen und kann nur mit dem Schnellzug zurückfahren.
+
+D Pläne für das Frühlingsfest
+A: 安娜 ， 春节 你 打算 做 什么 ？ | Anna, was hast du zum Frühlingsfest vor?
+B: 我 不 能 回 德国 ， 只能 在 学校 过节 。 | Ich kann nicht nach Deutschland zurück, ich kann nur an der Uni feiern.
+A: 那 你 来 我 家 吧 ！ 你 可以 了解 一下 中国 文化 。 | Dann komm doch zu uns! Da kannst du die chinesische Kultur kennenlernen.
+B: 太 好 了 ， 谢谢 你 ！ 你们 怎么 过节 ？ | Super, danke dir! Wie feiert ihr das Fest?
+A: 一 家 人 一起 吃 饭 ， 看 电视 ， 说 “ 新年 快乐 ” 。 | Die ganze Familie isst zusammen, sieht fern und wünscht sich ein frohes neues Jahr.
+B: 听 起来 跟 西方 的 节日 好像 差不多 。 | Das klingt so ähnlich wie die Feste im Westen.
+A: 对 ， 过节 的 时候 ， 大家 都 希望 家人 在 身边 。 | Ja, an Festtagen wünschen sich alle, dass die Familie bei ihnen ist.
+Q Wo hätte Anna ohne die Einladung das Fest verbracht? | an der Uni | in Deutschland | im Hotel
+Q Was schlägt der Gesprächspartner vor? | Anna soll zu ihm nach Hause kommen | Anna soll nach Deutschland fliegen | Anna soll mit ihm verreisen
+Q Was macht die Familie beim Fest? | zusammen essen und fernsehen | Sport treiben | arbeiten

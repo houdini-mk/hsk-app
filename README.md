@@ -1,56 +1,64 @@
-# HSK Mandarin – Wortschatz und Schriftzeichen
+# HSK Mandarin – Chinesisch von null bis HSK 6
 
-Android-App zum Mandarin-Lernen, aufgebaut auf der Oxford-5000-App (gleiche Level-, Marathon- und Fehlerlogik).
+Lern-App für Android und Web mit einer gemeinsamen Oberfläche. Das Lernkonzept samt Quellen und Annahmen
+steht in [docs/KONZEPT.md](docs/KONZEPT.md).
 
-**Grundlage:** der neue HSK-Prüfungslehrplan (CLEC, November 2025; Prüfungen ab Dezember 2026), Stufen 1–6:
-5.400 Wörter, daraus 1.940 Schriftzeichen.
+**Grundlage:** der neue HSK-Prüfungslehrplan (CLEC, November 2025), Stufen 1–6: 5.400 Wörter.
 
-## Zwei Bereiche
+## Aufbau
 
-**Sprache** – gesprochenes Chinesisch
-- *Wortschatz*: Level à 20 Wörter, 25 Fragen (20 neu + 5 Wiederholung), ab 3 Fehlern nicht bestanden.
-  Dunkler Modus: beide Richtungen und reine Hörfragen.
-- *Aussprache & Töne*: Wort hören, richtige Pinyin-Schreibweise wählen; die falschen Antworten unterscheiden sich nur im Ton.
+- **Heute lernen:** ein Knopf mit Tonhören, fälligen Wiederholungen und neuen Lektionen. Der Umfang richtet
+  sich nach dem Tagesziel; bei Rückstand kommt nichts Neues dazu.
+- **Lernweg:** Stufe 0 (Pinyin, Töne, Bausteine), dann 136 Kapitel mit Wörtern, Grammatik, Dialogen und
+  Kapiteltest. Das nächste Kapitel öffnet sich nach bestandenem Test (oder per Test überspringen), dazu
+  Probetests je HSK-Stufe.
+- **Karteikasten und Wiederholung:** Planung mit FSRS-6.
+- **Töne & Aussprache:** Einstufung, Hörtraining je Tonpaar, Tonkurve beim Nachsprechen.
+- **Sammlung, Fortschritt, Schreiben:** alles Gelernte antippbar (Wort → Silbe → Zeichen → Bausteine).
+- **Freie Trainer:** die bisherigen Stufenlisten, Marathon und Fehlerlisten mit dem bisherigen Fortschritt.
+- **Erinnerung (Android):** höchstens eine am Tag, nicht nach dem Lernen, nach sieben Tagen Pause Ruhe.
 
-**Schriftzeichen**
-- *Zeichen erkennen*: Bedeutung und Lesung; Ablenker sind ähnlich aussehende Zeichen.
-- *Bausteine*: die häufigsten Radikale/Komponenten der HSK-Zeichen.
-- *Schreiben*: Strichfolge mit dem Finger, jeder Strich wird geprüft (heller Modus nachzeichnen, dunkler Modus aus dem Gedächtnis).
-- Zeichen-Detailseite mit Strichfolge-Animation, Zerlegung und Beispielwörtern.
+## Ordner
 
-Einstellungen: Deutsch/Englisch, Pinyin an/aus, Langzeichen an/aus. Sprachausgabe über Android-TTS (chinesische Stimme nötig).
+- `web/` – die Oberfläche (reines JavaScript). Android zeigt dieselben Dateien in einer WebView.
+- `app/` – Android-Rahmen: Anmeldung/Abgleich, Sprachausgabe, Spracherkennung, Mikrofon, Erinnerungen.
+- `app/src/main/assets/` – Lerndaten für beide: Wörter, Zeichen, Strichfolgen, `path/`, `audio/`.
+- `tools/` – Erzeugung der Daten.
 
-## Daten neu bauen
+## Inhalte neu bauen
 
 ```
-python tools/build_hsk.py <datenordner> <projektordner>
+python tools/content/check_chapter.py all     # Kapiteldateien prüfen (im Ordner tools/content ausführen)
+python tools/build_path.py                    # Lernweg -> app/src/main/assets/path/
+python tools/build_audio.py <audio-cmn>       # Aufnahmen und Tonverläufe -> app/src/main/assets/audio/
+python tools/build_hsk.py <datenordner> <projektordner>   # Grunddaten (Wörter, Zeichen, Striche)
 ```
 
-Der Datenordner braucht diese Repos:
-`uranbekanarbaev/hsk-3.0-vocabulary-dataset`, `bezlant/hsk-3-vocabulary`, `skishore/makemeahanzi`, `chanind/hanzi-writer-data`.
-Deutsche Übersetzungen: `tools/de/*.tsv` (Wörter), `tools/de_chars/*.tsv` (Zeichen), `tools/radicals.tsv` (Bausteine).
+Format der Kapiteldateien: `tools/content/FORMAT.md`.
 
-## Bauen
+## Bauen und ansehen
 
-Jeder Push auf `main` startet GitHub Actions: Tests → APK → Release (`hsk-mandarin.apk`).
-Lokal: `gradle testDebugUnitTest assembleDebug`.
+Jeder Push auf `main` startet GitHub Actions: Tests → APK → Release (`hsk-mandarin.apk`) und die
+Web-Version auf GitHub Pages. Lokal: `gradle testDebugUnitTest assembleDebug` bzw.
+`python tools/build_web.py` und `python -m http.server 8080 --directory site`.
+
+## Fortschritt und Abgleich
+
+Google-Anmeldung (Firebase Auth) und Firestore, Regeln in `firestore.rules`. Einstellungen bleiben je Gerät.
+
+- `users/{uid}/data/progress` – bisheriger Fortschritt (Freie Trainer), Format unverändert.
+- `users/{uid}/v2/meta` und `v2/cards0…cards7` – neuer Lernweg. Zusammenführung: erledigte Lektionen und
+  Lerntage werden vereinigt, je Karte gilt die zuletzt gelernte Fassung.
+
+Die Android-App liest den Fortschritt der früheren nativen Version (DataStore) nur und verändert ihn nicht.
+Anwendungs-ID und Signatur sind unverändert, ein Update installiert also darüber.
 
 ## Quellen und Lizenzen
 
-- Wortliste: Abschrift des HSK-Lehrplans von hsk-tutor.com; Langzeichen und englische Bedeutungen: bezlant/hsk-3-vocabulary (CC BY-SA 4.0, basiert auf CC-CEDICT).
-- Zeichendaten und Strichfolge: Make Me a Hanzi / hanzi-writer-data (Arphic Public License, LGPL).
-- Deutsche Kurzbedeutungen: für diese App erstellt.
-
-## Web-Version
-
-Dieselben Inhalte laufen im Browser (PC, Handy): Ordner `web/` (reines JavaScript, kein Build-Schritt).
-`python tools/build_web.py` setzt `web/` und die Daten aus `app/src/main/assets` zu `site/` zusammen;
-lokal ansehen mit `python -m http.server 8080 --directory site`. GitHub Actions (`pages.yml`) veröffentlicht die Seite per GitHub Pages.
-
-## Abgleich zwischen App und Web
-
-Google-Anmeldung (Firebase Auth) und Firestore, ein Dokument je Person: `users/{uid}/data/progress`
-(Regeln: `firestore.rules`). Abgeglichen wird der Lernfortschritt (bestandene Level, Lektionen, Grammatik,
-Fehlerlisten, Marathon, Wiederholungsplan); Einstellungen bleiben je Gerät. Zusammenführung: Mengen werden
-vereinigt, Fehlerlisten/Marathon/Wiederholung nach neuestem Zeitstempel. Ohne `web/firebase-config.js` bzw.
-`app/src/main/assets/firebase.json` bleibt alles rein lokal.
+- Wortliste: HSK-Prüfungslehrplan 11/2025 (Rechte bei CLEC/CTI); Langzeichen und englische Bedeutungen:
+  bezlant/hsk-3-vocabulary (CC BY-SA 4.0, basiert auf CC-CEDICT).
+- Zeichendaten und Strichfolge: Make Me a Hanzi (LGPL) / hanzi-writer-data (Arphic Public License).
+- Aufnahmen: hugolpz/audio-cmn (CC BY-SA).
+- Wiederholungsplan: FSRS-6 (open-spaced-repetition, MIT).
+- Beispielsätze, Dialoge, Erklärungen und deutsche Bedeutungen: von einer KI für diese App geschrieben und
+  automatisch sowie durch eine zweite KI geprüft, nicht von Muttersprachlern.

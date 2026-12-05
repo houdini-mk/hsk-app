@@ -1,0 +1,88 @@
+# HSK 3, Kapitel 8: Gewohnheiten und Familie
+N 王明{Wáng Míng}
+
+# Lektion 1
+S 生活 | 我 很 喜欢 现在 的 生活 。 | Ich mag mein jetziges Leben sehr.
+S 习惯 | 我 习惯 早 睡 早 起 。 | Ich bin es gewohnt, früh ins Bett zu gehen und früh aufzustehen.
+S 常常 | 我 常常 跟 朋友 一起 看 电影 。 | Ich sehe oft mit Freunden Filme.
+S 起 | 明天 要 早 起 。 | Morgen muss ich früh aufstehen.
+S 洗澡 | 我 每 天 晚上 洗澡 。 | Ich dusche jeden Abend.
+
+# Lektion 2
+S 刷 | 睡觉 前 要 刷 牙 。 | Vor dem Schlafengehen muss man sich die Zähne putzen.
+S 牙 | 我 今天 牙 很 疼 。 | Mein Zahn tut heute sehr weh.
+S 一边 | 他 喜欢 一边 吃 饭 一边 看 手机 。 | Er schaut beim Essen gern aufs Handy.
+S 总是 | 他 总是 起 得{de} 很 晚 。 | Er steht immer sehr spät auf.
+S 周末 | 周末 你 想 做 什么 ？ | Was möchtest du am Wochenende machen?
+
+G 1 | Trennbare Verben: 洗个澡 und 离不开
+rule: Manche Verben haben zwei Teile: Tun + Ding (洗澡) oder Tun + Ergebnis (离开). Beim ersten Typ kommen 个, 了, 过 oder „einmal“ (一次) in die Mitte, beim zweiten 不 oder 得.
+pattern: [TUN] + 个 / 了 / 过 / 一次 + [DING]  oder  [TUN] + 不 / 得 + [ERGEBNIS]
+trap: Eine Person hängst du nicht hinten an: „Ich treffe ihn“ heißt 我跟他见面, nicht 我见面他.
+more: 洗个澡 klingt locker, wie „kurz duschen“. Beim zweiten Typ heißt 不 „es klappt nicht“: 离不开 „nicht ohne etwas auskommen“, 完不成 „nicht schaffen“, 分不开 „nicht trennen können“. Ebenso trennt man später 结了婚 („geheiratet“) und 放了假 („die Ferien haben begonnen“).
+E 我 想 洗 [个] 澡 。 | Ich möchte kurz duschen.
+E 你 能 帮 我 [个] 忙 吗 ？ | Kannst du mir einen Gefallen tun?
+E 我 洗 [了{le}] 澡 就 睡觉 。 | Nach dem Duschen gehe ich gleich schlafen.
+E 我 跟 他 见 [过{guo}] 一 次 面 。 | Ich habe ihn einmal getroffen.
+E 现在 很 多 人 离 [不] 开 手机 。 | Heute kommen viele Menschen nicht ohne Handy aus.
+X 个 | 很 都 吗 呢
+
+# Lektion 3
+S 牙刷 | 我 要 买 一 把 新 牙刷 。 | Ich muss mir eine neue Zahnbürste kaufen.
+S 又 | 他 今天 又 起 晚 了{le} 。 | Er hat heute schon wieder verschlafen.
+S 平时 | 你 平时 几 点 睡觉 ？ | Um wie viel Uhr gehst du normalerweise schlafen?
+S 老人 | 很 多 老人 起 得{de} 很 早 。 | Viele alte Menschen stehen sehr früh auf.
+
+G 2 | Immer wieder: 总是, 常常, 又
+rule: 总是 heißt „immer“, 常常 „oft“, 又 „schon wieder“. Sie stehen vor dem Tun- oder Eigenschaftswort. 又 A 又 B heißt „sowohl A als auch B“, 一会儿 A 一会儿 B „mal A, mal B“.
+pattern: [WER] + 总是 / 常常 / 又 + [TUN]  oder  又 + [A] + 又 + [B]
+trap: Das deutsche „wieder“ für etwas, das erst noch kommt („Komm mal wieder!“), heißt 再. 又 benutzt du vor allem, wenn etwas schon wieder passiert ist.
+more: 总 ist die kurze Form von 总是: 他总很忙. 常 ist die kurze Form von 常常. Auch 经常 heißt „oft“. „Nicht oft“ sagst du mit 不常 oder 不经常. Bei 又……又…… müssen beide Teile zusammenpassen, zum Beispiel zwei gute Eigenschaften.
+E 我 周末 [常常] 去 超市 。 | Am Wochenende gehe ich oft in den Supermarkt.
+E 他 平时 [总是] 很 忙 。 | Er ist normalerweise immer sehr beschäftigt.
+E 你 怎么 [又] 忘 了{le} ？ | Wieso hast du es schon wieder vergessen?
+E 这个 房间 [又] 大 [又] 干净 。 | Dieses Zimmer ist groß und sauber.
+E 天气 [一会儿] 冷 ， [一会儿] 热 。 | Das Wetter ist mal kalt, mal heiß.
+X 又 | 吗 们 比 个
+
+# Lektion 4
+S 照顾 | 他 每 天 在 家 照顾 孩子 。 | Er kümmert sich jeden Tag zu Hause um das Kind.
+S 夫妻 | 他们 夫妻 两 个 都 是 老师 。 | Die beiden Eheleute sind Lehrer.
+S 结婚 | 我 姐姐 明年 结婚 。 | Meine ältere Schwester heiratet nächstes Jahr.
+S 关系 | 我 跟 妈妈 的 关系 很 好 。 | Ich habe ein sehr gutes Verhältnis zu meiner Mutter.
+
+# Lektion 5
+S 离开 | 他 十八 岁 就 离开 了{le} 家 。 | Er hat schon mit achtzehn sein Zuhause verlassen.
+S 常 | 我 常 给 奶奶 打电话 。 | Ich rufe oft meine Oma an.
+S 关心 | 爸爸 妈妈 很 关心 我 的 学习 。 | Meine Eltern kümmern sich sehr darum, wie es bei mir mit dem Lernen läuft.
+S 姐妹 | 她们 两 个 是 姐妹 。 | Die beiden sind Schwestern.
+
+G 3 | Zwei Dinge zugleich: 一边 und 着
+rule: Für zwei gleichzeitige Handlungen setzt du 一边 vor beide Tun-Wörter. Beschreibt eine Handlung nur die Haltung oder Begleitung (sitzend, lächelnd), hängst du 着 an sie und nennst danach die Haupthandlung.
+pattern: [WER] + 一边 + [TUN 1] + 一边 + [TUN 2]  oder  [WER] + [BEGLEITUNG] + 着 + [HAUPTHANDLUNG]
+trap: Die Person nennst du nur einmal, vor dem ersten 一边. Bei 着 kommt die Haupthandlung zuletzt: 坐着看书 heißt „im Sitzen lesen“, nicht „beim Lesen sitzen“.
+more: 一边……一边…… passt nur zu Dingen, die man wirklich tut, nicht zu Eigenschaften. Für „groß und sauber“ nimmst du 又……又……. Im Gespräch hörst du auch die kurze Form 边……边……. Das 着 spricht man leicht und kurz als „zhe“.
+E 他 [一边] 吃 饭 ， [一边] 看 电视 。 | Er isst und sieht dabei fern.
+E 老人 喜欢 坐 [着{zhe}] 聊天儿 。 | Alte Leute unterhalten sich gern im Sitzen.
+E 她 笑 [着{zhe}] 说 ： “ 没关系 。 ” | Sie sagte lächelnd: „Macht nichts.“
+E 爸爸 喜欢 听 [着{zhe}] 歌 做饭 。 | Papa hört beim Kochen gern Lieder.
+E 姐妹 两 个 [一边] 做饭 ， [一边] 聊天儿 。 | Die beiden Schwestern unterhalten sich beim Kochen.
+X 一边 | 吗 很 比 太
+
+# Lektion 6
+S 分开 | 我 不 想 跟 家人 分开 。 | Ich möchte nicht von meiner Familie getrennt sein.
+S 养 | 我们 家 养 了{le} 一 只 猫 。 | Wir haben zu Hause eine Katze.
+S 总 | 周末 他 总 很 晚 起床 。 | Am Wochenende steht er immer sehr spät auf.
+S 干#640 | 你 在 干{gàn} 什么 呢 ？ | Was machst du gerade?
+
+D Das Wochenende
+A: 王明 ， 你 周末 常常 干{gàn} 什么 ？ | Wang Ming, was machst du am Wochenende so?
+B: 我 平时 很 早 起床 ， 周末 总是 起 得{de} 很 晚 。 | Normalerweise stehe ich sehr früh auf, aber am Wochenende immer sehr spät.
+A: 起床 后 干{gàn} 什么 ？ | Und was machst du nach dem Aufstehen?
+B: 先 洗 个 澡 ， 然后 一边 喝 咖啡 一边 看 书 。 | Erst dusche ich kurz, dann lese ich beim Kaffeetrinken.
+B: 下午 我 常 去 看 爷爷 奶奶 。 | Nachmittags besuche ich oft Opa und Oma.
+A: 他们 身体 好 吗 ？ | Sind sie gesund?
+B: 很 好 。 他们 养 了{le} 一 只 狗 ， 每 天 都 带 它 出去 走 走 。 | Ja, sehr. Sie haben einen Hund und gehen jeden Tag mit ihm raus.
+A: 真 好 ！ 我 也 想 养 狗 ， 可是 没有 时间 照顾 它 。 | Wie schön! Ich hätte auch gern einen Hund, aber ich habe keine Zeit, mich um ihn zu kümmern.
+Q Was macht Wang Ming am Wochenende nach dem Aufstehen? | Er duscht und liest dann beim Kaffee. | Er geht sofort zur Arbeit. | Er geht joggen.
+Q Warum hat A keinen Hund? | A hat keine Zeit, sich um ihn zu kümmern. | A mag keine Hunde. | A hat schon eine Katze.

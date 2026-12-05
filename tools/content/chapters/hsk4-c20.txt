@@ -1,0 +1,76 @@
+# HSK 4, Kapitel 20: Feste und Bräuche
+N 王明{Wáng Míng} 安娜{Ānnà} 小美{Xiǎoměi} 春节{Chūnjié} 中秋节{Zhōngqiū Jié} 元宵节{Yuánxiāo Jié} 除夕{Chúxī}
+
+# Lektion 1
+S 庆祝 | 我们 一起 庆祝 新年 吧 ！ | Lass uns zusammen Neujahr feiern!
+S 红包 | 春节 的 时候 ， 孩子 们 能 收到 红包 。 | Zum Frühlingsfest bekommen die Kinder rote Umschläge mit Geld.
+S 为#1771 | 他 被 大家 选 为{wéi} 队长 。 | Er wurde von allen zum Mannschaftskapitän gewählt.
+S 尊重 | 我们 应该 尊重 老人 。 | Wir sollten alte Menschen respektieren.
+S 就是 | 这 就是 我 常常 说 的 那个 地方 。 | Genau das ist der Ort, von dem ich oft erzähle.
+
+# Lektion 2
+S 月饼 | 中秋节 的 时候 ， 中国 人 常常 吃 月饼 。 | Zum Mittherbstfest essen Chinesen oft Mondkuchen.
+S 年底 | 年底 大家 都 很 忙 。 | Am Jahresende haben alle viel zu tun.
+S 日子 | 今天 是 个 好 日子 。 | Heute ist ein guter Tag.
+S 接着 | 我们 先 吃饭 ， 接着 看 节目 。 | Wir essen zuerst und sehen danach das Programm.
+S 到来 | 孩子 们 都 在 等 新年 的 到来 。 | Alle Kinder warten darauf, dass das neue Jahr kommt.
+
+# Lektion 3
+S 月份 | 春节 一般 在 一 月份 或者 二 月份 。 | Das Frühlingsfest liegt normalerweise im Januar oder Februar.
+S 末 | 这个 月 末 我们 有 一 个 晚会 。 | Ende dieses Monats haben wir eine Abendfeier.
+S 算 | 今天 不 算 太 冷 。 | Heute kann man nicht sagen, dass es sehr kalt ist.
+S 正式 | 参加 正式 的 晚会 要 穿 得{de} 好看 一点儿 。 | Zu einem förmlichen Abendempfang sollte man sich etwas schicker anziehen.
+S 叫作 | 春节 前 一 天 的 晚上 叫作 除夕 。 | Der Abend vor dem Frühlingsfest heißt Chuxi, also Silvesterabend.
+
+G 1 | Erklären: 就是说, 等, 者, 之
+rule: 就是说 oder 这就是说 heißt „das heißt“. 等 steht nach einer Aufzählung und heißt „und so weiter“. 者 nach einem Tun meint die Person, die es tut. 之 ist ein schriftliches 的.
+pattern: [AUSSAGE] + ，（这）就是说 + [FOLGE]  /  [A] 、 [B] + 等  /  [TUN] + 者  /  [GRUPPE] + 之一
+trap: 之一 steht ganz hinten: „eines der wichtigsten Feste“ heißt 最重要的节日之一, wörtlich „der wichtigsten Feste eines“.
+more: Mit 就是说 erklärst du etwas noch einmal anders oder ziehst eine Folgerung. 等, 者 und 之 klingen schriftlich: Du liest sie in Einladungen, Nachrichten und auf Schildern. 参加者 sind die Teilnehmer, 作者 ist der Autor. Im Gespräch sagt man für 者 meist 的人.
+E 他 明天 不 来 ， [就是说] 我们 少 一 个 人 。 | Er kommt morgen nicht, das heißt, uns fehlt eine Person.
+E 她 下 个 月 结婚 ， 这 [就是说] 我们 要 准备 红包 了{le} 。 | Sie heiratet nächsten Monat, das heißt, wir müssen rote Umschläge vorbereiten.
+E 过节 的 时候 ， 我们 吃 鱼 、 鸡 [等] 。 | An Festtagen essen wir Fisch, Huhn und so weiter.
+E 参加 [者] 都 能 收到 一 个 红包 。 | Alle Teilnehmer bekommen einen roten Umschlag.
+E 春节 是 中国 最 重要 的 节日 [之] 一 。 | Das Frühlingsfest ist eines der wichtigsten Feste Chinas.
+X 之 | 得 地 了 吗
+
+D Das Frühlingsfest
+A: 王明 ， 你们 怎么 庆祝 春节 ？ | Wang Ming, wie feiert ihr das Frühlingsfest?
+B: 除夕 我们 一家 人 一起 吃饭 ， 接着 看 节目 。 | Am Silvesterabend essen wir mit der Familie, danach sehen wir das Programm.
+A: 孩子 们 能 收到 红包 吗 ？ | Bekommen die Kinder rote Umschläge?
+B: 能 ， 这 就是 他们 最 开心 的 时候 。 | Ja, das ist für sie der schönste Moment.
+A: 春节 是 几 月份 ？ | In welchem Monat ist das Frühlingsfest?
+B: 一般 在 一 月份 或者 二 月份 。 | Normalerweise im Januar oder Februar.
+Q Was macht die Familie nach dem Essen am Silvesterabend? | Sie sieht sich das Programm an. | Sie geht spazieren. | Sie backt Mondkuchen.
+Q Wer bekommt rote Umschläge? | die Kinder | der Mannschaftskapitän | die Nachbarn
+
+# Lektion 4
+S 正好 | 你 来 得{de} 正好 ， 我们 刚 要 吃饭 。 | Du kommst genau richtig, wir wollen gerade essen.
+S 早晨 | 春节 的 早晨 ， 孩子 们 特别 开心 。 | Am Morgen des Frühlingsfests sind die Kinder besonders fröhlich.
+S 等到 | 等到 周末 ， 我们 再 庆祝 吧 。 | Lass uns erst am Wochenende feiern.
+S 约 | 我 约 了{le} 朋友 一起 过节 。 | Ich habe mich mit Freunden verabredet, um das Fest zusammen zu feiern.
+S 全部 | 月饼 全部 吃 完 了{le} 。 | Die Mondkuchen sind alle aufgegessen.
+
+# Lektion 5
+S 此 | 请 在 此 排队 。 | Bitte hier anstellen.
+S 干杯 | 为{wèi} 大家 的 健康 干杯 ！ | Trinken wir auf die Gesundheit von allen!
+S 主意 | 这个 主意 真 不错 ！ | Das ist wirklich eine gute Idee!
+S 美好 | 祝 你 有 美好 的 一 天 ！ | Ich wünsche dir einen schönen Tag!
+S 重新 | 新 的 一 年 ， 我们 重新 开始 。 | Im neuen Jahr fangen wir von vorn an.
+
+# Lektion 6
+S 此次 | 此次 晚会 由 我们 班 安排 。 | Die Abendfeier wird diesmal von unserer Klasse organisiert.
+S 各个 | 各个 地方 过节 的 习惯 不 一样 。 | Jede Gegend hat andere Festbräuche.
+S 全 | 春节 的 时候 ， 我们 全 家 都 在 一起 。 | Zum Frühlingsfest ist unsere ganze Familie beisammen.
+S 定 | 晚会 的 时间 定 了{le} 吗 ？ | Steht der Termin für die Feier schon fest?
+
+D Einladung zum Mittherbstfest
+A: 安娜 ， 中秋节 你 有 什么 打算 ？ | Anna, was hast du zum Mittherbstfest vor?
+B: 还{hái} 没 定 。 | Das steht noch nicht fest.
+A: 来 我 家 吧 ， 我们 一起 吃 月饼 。 | Komm doch zu uns, wir essen zusammen Mondkuchen.
+B: 好 主意 ！ 我 带 什么 礼物 好 ？ | Gute Idee! Was bringe ich am besten als Geschenk mit?
+A: 带 一点儿 水果 就 行 。 | Ein bisschen Obst reicht.
+B: 正好 ， 我 家 附近 的 水果 很 新鲜 。 | Das passt gut, in der Nähe meiner Wohnung gibt es sehr frisches Obst.
+A: 那 我们 晚上 干杯 ！ | Dann stoßen wir am Abend an!
+Q Wozu wird Anna eingeladen? | zum Mondkuchenessen | zu einer Hochzeit | zum Neujahrsessen
+Q Was soll sie mitbringen? | etwas Obst | Mondkuchen | Wein

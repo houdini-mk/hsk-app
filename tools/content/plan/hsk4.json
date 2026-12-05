@@ -1,0 +1,1673 @@
+{
+ "level": 4,
+ "chapters": [
+  {
+   "task": "T03",
+   "title": "Grüßen, danken, sich entschuldigen",
+   "cando": "Du kannst jemanden höflich begrüßen, einladen, um Verzeihung bitten und ein Missverständnis aufklären.",
+   "words": [
+    "各位",
+    "打招呼",
+    "客气",
+    "敢",
+    "啊#1001",
+    "麻烦",
+    "打扰",
+    "抱歉",
+    "能否",
+    "嗯",
+    "礼貌",
+    "道歉",
+    "原谅",
+    "不必",
+    "随便",
+    "感谢",
+    "邀请",
+    "答应",
+    "顺便",
+    "陪",
+    "祝",
+    "晚安",
+    "拒绝",
+    "是否",
+    "商量",
+    "祝贺",
+    "提醒",
+    "联系",
+    "肯定",
+    "对方",
+    "解释",
+    "开玩笑",
+    "回复",
+    "同样",
+    "点头",
+    "误会",
+    "意见",
+    "通知",
+    "谈"
+   ],
+   "grammar": [
+    {
+     "title": "敢: sich etwas trauen",
+     "refs": [
+      "S4-01"
+     ],
+     "focus": "敢 und 不敢 vor dem Verb, z. B. 你敢问吗？"
+    }
+   ]
+  },
+  {
+   "task": "T01",
+   "title": "Menschen beschreiben",
+   "cando": "Du kannst Aussehen, Alter und Charakter einer Person mit ihren Stärken und Schwächen beschreiben.",
+   "words": [
+    "十分",
+    "样子",
+    "帅",
+    "性格",
+    "姑娘",
+    "小伙子",
+    "尤其",
+    "活泼",
+    "幽默",
+    "年龄",
+    "戴",
+    "眼镜",
+    "诚实",
+    "稍微",
+    "害羞",
+    "优点",
+    "笨",
+    "男士",
+    "更加",
+    "耐心",
+    "缺点",
+    "懒",
+    "冷静",
+    "细心",
+    "性别",
+    "青年",
+    "自信",
+    "俩",
+    "脾气",
+    "男性",
+    "中年",
+    "粗心",
+    "印象",
+    "棒",
+    "女性",
+    "老年",
+    "少年",
+    "普通",
+    "稍",
+    "美丽"
+   ],
+   "grammar": [
+    {
+     "title": "Wie sehr? Gradadverbien und 不怎么",
+     "refs": [
+      "S4-06",
+      "S4-31"
+     ],
+     "focus": "十分、尤其、稍(微)、更加、多么 und 不怎么 vor Eigenschaften"
+    },
+    {
+     "title": "Sowohl … als auch mit 既……又/也……",
+     "refs": [
+      "S4-67"
+     ],
+     "focus": "Zwei Eigenschaften derselben Person verbinden"
+    }
+   ]
+  },
+  {
+   "task": "T05",
+   "title": "Essen und Trinken",
+   "cando": "Du kannst über Mahlzeiten, Lebensmittel und Geschmack sprechen und sagen, wie dir ein Gericht schmeckt.",
+   "words": [
+    "餐厅",
+    "食物",
+    "香",
+    "辣",
+    "厉害",
+    "汤",
+    "早餐",
+    "味道",
+    "酸",
+    "盐",
+    "顿",
+    "午餐",
+    "厨房",
+    "咸",
+    "油",
+    "份",
+    "晚餐",
+    "厨师",
+    "苦",
+    "刀",
+    "西红柿",
+    "饼干",
+    "果汁",
+    "烤",
+    "熟",
+    "袋子",
+    "巧克力",
+    "汽水",
+    "生#1647",
+    "鲜",
+    "葡萄",
+    "酸奶",
+    "馒头",
+    "零食",
+    "片",
+    "克",
+    "快餐",
+    "中餐",
+    "小吃",
+    "千克",
+    "闻",
+    "食堂",
+    "凉",
+    "两#1473"
+   ],
+   "grammar": [
+    {
+     "title": "Zählwörter für Dinge und Gefäße",
+     "refs": [
+      "S4-03",
+      "S4-04",
+      "S4-24"
+     ],
+     "focus": "打、袋、棵、台、幅, 一桌子/一盒 und Zahl + 大/小 + Zählwort wie 一大袋"
+    },
+    {
+     "title": "Stark übertreiben: 死了, 厉害 und 够……的",
+     "refs": [
+      "S4-51",
+      "S4-35"
+     ],
+     "focus": "辣死了, 饿得厉害, 够酸的 als lebhafte Verstärkung"
+    }
+   ]
+  },
+  {
+   "task": "T11",
+   "title": "Familie und Haushalt",
+   "cando": "Du kannst vom Familienalltag, von Verwandten, Hausarbeit und Kleidung erzählen.",
+   "words": [
+    "父母",
+    "家庭",
+    "管",
+    "抱",
+    "弄",
+    "父亲",
+    "收拾",
+    "乱",
+    "扔",
+    "好好",
+    "母亲",
+    "干活儿",
+    "擦",
+    "脱",
+    "够",
+    "儿童",
+    "毛巾",
+    "外套",
+    "日常",
+    "辛苦",
+    "亲戚",
+    "牙膏",
+    "袜子",
+    "父子",
+    "生#1646",
+    "兄弟",
+    "纸巾",
+    "毛衣",
+    "母女",
+    "整理",
+    "孙子",
+    "帽子",
+    "零花钱",
+    "父女",
+    "暖和",
+    "孙女",
+    "童年",
+    "母子",
+    "喊",
+    "平常"
+   ],
+   "grammar": [
+    {
+     "title": "把-Satz: etwas erledigen",
+     "refs": [
+      "S4-55",
+      "S4-56"
+     ],
+     "focus": "把 + Objekt + Verb(一/了)Verb oder Verb + 了"
+    },
+    {
+     "title": "Passiv mit 叫 und 让",
+     "refs": [
+      "S4-59",
+      "S4-15"
+     ],
+     "focus": "Betroffenes + 叫/让 + Täter + Verb + Ergebnis"
+    },
+    {
+     "title": "Nachgeben und gewähren lassen im Alltag",
+     "refs": [
+      "S4-46",
+      "S4-47",
+      "S4-49"
+     ],
+     "focus": "你忙你的吧, 让你去你就去, 大就大点儿吧"
+    }
+   ]
+  },
+  {
+   "task": "T07",
+   "title": "Einkaufen und bezahlen",
+   "cando": "Du kannst im Laden und online nach Preisen und Rabatten fragen, bestellen und bezahlen.",
+   "words": [
+    "购物",
+    "顾客",
+    "价格",
+    "付",
+    "仅",
+    "商品",
+    "逛",
+    "打折",
+    "现金",
+    "大约",
+    "左右",
+    "免费",
+    "支付",
+    "质量",
+    "光",
+    "价钱",
+    "扫码",
+    "广告",
+    "适合",
+    "网购",
+    "零钱",
+    "购买",
+    "降价",
+    "值得",
+    "快递",
+    "结账",
+    "至少",
+    "牌子",
+    "订",
+    "各种",
+    "皮鞋",
+    "盒子",
+    "台",
+    "取",
+    "仅仅",
+    "保证",
+    "说明书",
+    "排队",
+    "各"
+   ],
+   "grammar": [
+    {
+     "title": "Alle, jede, irgendein: 各、任何、此",
+     "refs": [
+      "S4-02"
+     ],
+     "focus": "各种、各位、任何 + Nomen und das schriftsprachliche 此"
+    },
+    {
+     "title": "Ungefähre und große Mengen",
+     "refs": [
+      "S4-93",
+      "S4-94",
+      "S4-29"
+     ],
+     "focus": "Zahl + 来, 大约/左右/前后 und 有的是 für reichlich"
+    }
+   ]
+  },
+  {
+   "task": "T06",
+   "title": "Unterwegs mit Auto, Bahn und Flugzeug",
+   "cando": "Du kannst über Stau, Umsteigen, Parken und Flüge sprechen und sagen, ob du es noch rechtzeitig schaffst.",
+   "words": [
+    "交通",
+    "来得及",
+    "赶",
+    "要是",
+    "堵车",
+    "出行",
+    "停",
+    "否则",
+    "乘坐",
+    "错过",
+    "道路",
+    "来不及",
+    "对面",
+    "乘客",
+    "路过",
+    "十字路口",
+    "换乘",
+    "动车",
+    "赶上",
+    "加油",
+    "大巴",
+    "速度",
+    "危险",
+    "交警",
+    "停车场",
+    "公路",
+    "高速",
+    "警察",
+    "转#1970",
+    "车位",
+    "停车",
+    "车速",
+    "座位",
+    "准时",
+    "加油站",
+    "航班",
+    "登机",
+    "安检",
+    "售票员",
+    "旅客",
+    "降落",
+    "转机",
+    "迟",
+    "前后",
+    "提"
+   ],
+   "grammar": [
+    {
+     "title": "Schaffe ich es noch? 来得及 und 动词+得了",
+     "refs": [
+      "S4-28",
+      "S4-52"
+     ],
+     "focus": "来得及/来不及 und Verb + 得了/不了 für Möglichkeit"
+    },
+    {
+     "title": "Wenn … dann, sonst …",
+     "refs": [
+      "S4-82",
+      "S4-81",
+      "S4-83"
+     ],
+     "focus": "要是……就……, ……否则…… und beide kombiniert"
+    }
+   ]
+  },
+  {
+   "task": "T02",
+   "title": "Formalitäten erledigen",
+   "cando": "Du kannst bei Ämtern und Dienstleistern Formulare ausfüllen, Unterlagen abgeben und Termine regeln.",
+   "words": [
+    "办事",
+    "首先",
+    "按照",
+    "填写",
+    "已",
+    "办理",
+    "安排",
+    "表格",
+    "交",
+    "赶紧",
+    "签证",
+    "提前",
+    "按",
+    "寄",
+    "其次",
+    "申请",
+    "证件",
+    "复印",
+    "密码",
+    "空#1439",
+    "身份证",
+    "打印机",
+    "钥匙",
+    "赶快",
+    "取消",
+    "按时",
+    "日期",
+    "地址",
+    "打印",
+    "存",
+    "使馆",
+    "证明",
+    "查看",
+    "理发",
+    "目的",
+    "证",
+    "表",
+    "符合"
+   ],
+   "grammar": [
+    {
+     "title": "Schritt für Schritt: 首先……然后/其次",
+     "refs": [
+      "S4-70",
+      "S4-69"
+     ],
+     "focus": "Abläufe und Argumente der Reihe nach ordnen"
+    },
+    {
+     "title": "Nach Vorschrift: 按、按照、作为",
+     "refs": [
+      "S4-18"
+     ],
+     "focus": "Grundlage oder Rolle vor dem Verb angeben"
+    },
+    {
+     "title": "Zeitadverbien: schon, schnell, plötzlich",
+     "refs": [
+      "S4-08"
+     ],
+     "focus": "按时、赶紧、赶快、已、将(要)、本来、从来、忽然、从"
+    }
+   ]
+  },
+  {
+   "task": "T10",
+   "title": "Wohnen und Nachbarschaft",
+   "cando": "Du kannst eine Wohnung mieten, Räume und Umgebung beschreiben und eine Reparatur ansprechen.",
+   "words": [
+    "房东",
+    "租",
+    "周围",
+    "条件",
+    "不过",
+    "房租",
+    "家具",
+    "窗户",
+    "满",
+    "挂",
+    "客厅",
+    "厕所",
+    "院子",
+    "敲",
+    "响",
+    "出租",
+    "郊区",
+    "镜子",
+    "修",
+    "装",
+    "入住",
+    "市区",
+    "街道",
+    "师傅",
+    "区",
+    "底下",
+    "空#1436",
+    "上门",
+    "直接",
+    "不便",
+    "窗",
+    "修理",
+    "内",
+    "桶",
+    "便于",
+    "散步"
+   ],
+   "grammar": [
+    {
+     "title": "把-Satz mit Dauer, Häufigkeit und Art",
+     "refs": [
+      "S4-57",
+      "S4-58"
+     ],
+     "focus": "把 + Objekt + Verb + 一下/一天 oder Adverbial vor dem Verb"
+    }
+   ]
+  },
+  {
+   "task": "T04",
+   "title": "Über Gefühle sprechen",
+   "cando": "Du kannst ausdrücken, wie du dich fühlst und was dich freut, ärgert oder überrascht.",
+   "words": [
+    "心情",
+    "感觉",
+    "使",
+    "竟然",
+    "兴奋",
+    "感情",
+    "紧张",
+    "烦",
+    "难道",
+    "放松",
+    "爱情",
+    "幸福",
+    "感动",
+    "到底",
+    "可惜",
+    "约会",
+    "愉快",
+    "伤心",
+    "确实",
+    "浪漫",
+    "感受",
+    "激动",
+    "失望",
+    "后悔",
+    "究竟",
+    "得意",
+    "烦恼",
+    "吃惊",
+    "怀疑",
+    "讨厌",
+    "骄傲",
+    "羡慕",
+    "难受",
+    "受不了",
+    "轻松"
+   ],
+   "grammar": [
+    {
+     "title": "Erstaunen und Nachfragen: 竟然、到底、难道",
+     "refs": [
+      "S4-13",
+      "S4-53"
+     ],
+     "focus": "才、就、并、还、竟然、究竟、到底、确实 und 难道……吗？"
+    },
+    {
+     "title": "Etwas macht mich froh: 使 und 让",
+     "refs": [
+      "S4-62"
+     ],
+     "focus": "Auslöser + 使/让 + Person + Gefühl oder Handlung"
+    }
+   ]
+  },
+  {
+   "task": "T08",
+   "title": "Beim Arzt und gesund bleiben",
+   "cando": "Du kannst Beschwerden beschreiben, eine Untersuchung verstehen und über gesunde Gewohnheiten sprechen.",
+   "words": [
+    "大夫",
+    "千万",
+    "肚子",
+    "痛",
+    "躺",
+    "护士",
+    "恐怕",
+    "咳嗽",
+    "困",
+    "只好",
+    "也许",
+    "鼻子",
+    "打针",
+    "汗",
+    "严重",
+    "体检",
+    "胳膊",
+    "血",
+    "醒",
+    "差点儿",
+    "受伤",
+    "头痛",
+    "健身",
+    "吸",
+    "体温",
+    "皮肤",
+    "咳",
+    "全身",
+    "深",
+    "体重",
+    "量#1472",
+    "身",
+    "健身房",
+    "正常",
+    "减轻"
+   ],
+   "grammar": [
+    {
+     "title": "Vielleicht: 也许、恐怕、说不定",
+     "refs": [
+      "S4-12",
+      "S4-30"
+     ],
+     "focus": "Vermutungen vorsichtig, besorgt oder offen ausdrücken"
+    },
+    {
+     "title": "Bloß nicht, notgedrungen, beinahe",
+     "refs": [
+      "S4-13"
+     ],
+     "focus": "千万、只好、差(一)点儿、正好 als Haltung des Sprechers"
+    },
+    {
+     "title": "Nie wieder und einfach nicht",
+     "refs": [
+      "S4-37",
+      "S4-38"
+     ],
+     "focus": "再也不/没…… und 怎么都/也 + 不/没……"
+    }
+   ]
+  },
+  {
+   "task": "T12",
+   "title": "Lehren und Lernen",
+   "cando": "Du kannst darüber sprechen, wie du eine Sprache lernst, was dir schwerfällt und wie du übst.",
+   "words": [
+    "课堂",
+    "语法",
+    "改",
+    "连",
+    "继续",
+    "词语",
+    "答",
+    "即使",
+    "仔细",
+    "放弃",
+    "课程",
+    "阅读",
+    "正确",
+    "困难",
+    "猜",
+    "口语",
+    "预习",
+    "错误",
+    "复杂",
+    "知识",
+    "听力",
+    "答案",
+    "例如",
+    "讨论",
+    "基础",
+    "作文",
+    "翻译",
+    "例子",
+    "小组",
+    "积累",
+    "文字",
+    "重点",
+    "详细",
+    "总结",
+    "功课",
+    "举例",
+    "流利",
+    "查找",
+    "资料"
+   ],
+   "grammar": [
+    {
+     "title": "Sogar: 连……也/都……",
+     "refs": [
+      "S4-75"
+     ],
+     "focus": "Das Unerwartete hervorheben, mit 更 steigern"
+    },
+    {
+     "title": "Selbst wenn: 即使/就是……也……",
+     "refs": [
+      "S4-89",
+      "S4-90"
+     ],
+     "focus": "Einräumen, dass sich am Ergebnis nichts ändert"
+    }
+   ]
+  },
+  {
+   "task": "T13",
+   "title": "Leben auf dem Campus",
+   "cando": "Du kannst von Studium, Prüfungen, Abschlüssen, Ferien und Aktivitäten an der Uni erzählen.",
+   "words": [
+    "教师",
+    "报名",
+    "对于",
+    "与",
+    "活动",
+    "学院",
+    "自习",
+    "操场",
+    "交流",
+    "加入",
+    "教授",
+    "毕业",
+    "点名",
+    "暑假",
+    "通过",
+    "本科",
+    "学费",
+    "专业",
+    "寒假",
+    "会员",
+    "硕士",
+    "奖学金",
+    "期末",
+    "打工",
+    "师生",
+    "博士",
+    "毕业生",
+    "期中",
+    "聚会",
+    "背#1020",
+    "研究生",
+    "笔试",
+    "时间表",
+    "背包",
+    "杂志",
+    "院长",
+    "入学",
+    "日记"
+   ],
+   "grammar": [
+    {
+     "title": "Bezug nehmen mit 对于 und 与",
+     "refs": [
+      "S4-17"
+     ],
+     "focus": "对于 für das Thema, 与 für den Partner einer Handlung"
+    }
+   ]
+  },
+  {
+   "task": "T09",
+   "title": "Hobbys und Urlaub",
+   "cando": "Du kannst von Reisen, Freizeitbeschäftigungen und schönen Erlebnissen erzählen.",
+   "words": [
+    "度假",
+    "旅行",
+    "偶尔",
+    "趟",
+    "计划",
+    "旅馆",
+    "导游",
+    "往往",
+    "拍",
+    "有趣",
+    "游玩",
+    "参观",
+    "钢琴",
+    "弹",
+    "无聊",
+    "外出",
+    "风景",
+    "老是",
+    "小说",
+    "图片",
+    "假日",
+    "美景",
+    "琴",
+    "视频",
+    "播放",
+    "节假日",
+    "收听",
+    "广播",
+    "好笑",
+    "夜晚",
+    "星星",
+    "聚",
+    "难忘",
+    "听众",
+    "读者",
+    "梦想",
+    "夜",
+    "待#1131",
+    "忽然"
+   ],
+   "grammar": [
+    {
+     "title": "Wie oft passiert etwas? 场、顿、趟",
+     "refs": [
+      "S4-05"
+     ],
+     "focus": "Zählwörter für Veranstaltungen, Mahlzeiten und Fahrten"
+    }
+   ]
+  },
+  {
+   "task": "T24",
+   "title": "Sport und Wettkämpfe",
+   "cando": "Du kannst über ein Spiel berichten: wer antritt, wer gewinnt und wie die Fans reagieren.",
+   "words": [
+    "队",
+    "赢",
+    "场",
+    "参赛",
+    "尽管",
+    "球队",
+    "输",
+    "教练",
+    "无论",
+    "互相",
+    "队员",
+    "乒乓球",
+    "观看",
+    "故意",
+    "成功",
+    "排球",
+    "不管",
+    "动作",
+    "队长",
+    "大赛",
+    "奖",
+    "加快",
+    "举",
+    "球迷",
+    "获奖",
+    "目标",
+    "抬",
+    "力气",
+    "赢得",
+    "信心",
+    "相互",
+    "步",
+    "强",
+    "奖金",
+    "抬头",
+    "拉",
+    "推",
+    "准",
+    "暂停",
+    "不论",
+    "快速",
+    "停止"
+   ],
+   "grammar": [
+    {
+     "title": "Egal was: 不管/无论……都/也……",
+     "refs": [
+      "S4-84",
+      "S4-85"
+     ],
+     "focus": "Bedingungen, die am Ergebnis nichts ändern"
+    },
+    {
+     "title": "Obwohl … trotzdem: 尽管……但是/可是……",
+     "refs": [
+      "S4-77"
+     ],
+     "focus": "Gegensatz zwischen Tatsache und Ergebnis"
+    }
+   ]
+  },
+  {
+   "task": "T17",
+   "title": "Natur, Wetter und Klima",
+   "cando": "Du kannst Landschaften, Tiere, Pflanzen und Temperaturen beschreiben und vergleichen.",
+   "words": [
+    "自然",
+    "气温",
+    "不如",
+    "云",
+    "当#1135",
+    "温度",
+    "阳光",
+    "随着",
+    "空气",
+    "棵",
+    "相比",
+    "干#1220",
+    "森林",
+    "降",
+    "大自然",
+    "寒冷",
+    "叶子",
+    "种#1959",
+    "自",
+    "摄氏度",
+    "植物",
+    "零下",
+    "海洋",
+    "下降",
+    "高温",
+    "鲜花",
+    "地球",
+    "高于",
+    "低温",
+    "树林",
+    "土",
+    "老虎",
+    "低于",
+    "降温",
+    "低",
+    "熊",
+    "吹",
+    "落#1493",
+    "火",
+    "出现",
+    "着火",
+    "亮"
+   ],
+   "grammar": [
+    {
+     "title": "Vergleichen mit 不如 und 跟……相比",
+     "refs": [
+      "S4-63",
+      "S4-64"
+     ],
+     "focus": "A 不如 B (+ Adjektiv) und 跟 B 相比, A ..."
+    },
+    {
+     "title": "Wann und von wo: 随着、当、自、由、等",
+     "refs": [
+      "S4-14"
+     ],
+     "focus": "Zeit und Ort mit Präpositionen einleiten"
+    }
+   ]
+  },
+  {
+   "task": "T15",
+   "title": "Arbeit und Leistung",
+   "cando": "Du kannst über Aufgaben, Verantwortung, Überstunden sowie Lob und Kritik im Job sprechen.",
+   "words": [
+    "任务",
+    "负责",
+    "加班",
+    "项",
+    "既然",
+    "办公",
+    "表现",
+    "批评",
+    "及时",
+    "完全",
+    "管理",
+    "出差",
+    "顺利",
+    "表扬",
+    "责任",
+    "建议",
+    "考虑",
+    "暂时",
+    "进行",
+    "文件",
+    "提出",
+    "指出",
+    "目前",
+    "负责人",
+    "积极",
+    "准确",
+    "同时",
+    "方式",
+    "推迟",
+    "不断",
+    "掉",
+    "仍"
+   ],
+   "grammar": [
+    {
+     "title": "Loben, kritisieren, auswählen",
+     "refs": [
+      "S4-60",
+      "S4-61"
+     ],
+     "focus": "表扬/批评 + Person + Verb und 选/收 + Person + 当/做/为"
+    },
+    {
+     "title": "Wenn schon, denn schon: 既然……就……",
+     "refs": [
+      "S4-86"
+     ],
+     "focus": "Aus einer bekannten Tatsache eine Folge ziehen"
+    }
+   ]
+  },
+  {
+   "task": "T16",
+   "title": "Berufsweg und Arbeitgeber",
+   "cando": "Du kannst von Bewerbung, Vorstellungsgespräch und deiner bisherigen Berufserfahrung berichten.",
+   "words": [
+    "职业",
+    "由于",
+    "招聘",
+    "单位",
+    "应聘",
+    "因此",
+    "经验",
+    "能力",
+    "部门",
+    "作为",
+    "面试",
+    "提供",
+    "适应",
+    "优秀",
+    "工厂",
+    "将来",
+    "记者",
+    "工人",
+    "接受",
+    "今后",
+    "律师",
+    "人员",
+    "厂",
+    "实际",
+    "加上",
+    "获取",
+    "另",
+    "失去",
+    "实际上"
+   ],
+   "grammar": [
+    {
+     "title": "Weil … deshalb: 由于……因此……",
+     "refs": [
+      "S4-16",
+      "S4-87"
+     ],
+     "focus": "Förmliche Begründungen im Berufsleben"
+    }
+   ]
+  },
+  {
+   "task": "T23",
+   "title": "Kunst, Theater und Musik",
+   "cando": "Du kannst über Aufführungen, Serien, Bücher und ihre Künstler sprechen und sie bewerten.",
+   "words": [
+    "艺术",
+    "演员",
+    "甚至",
+    "精彩",
+    "首",
+    "演出",
+    "作品",
+    "观众",
+    "吸引",
+    "部",
+    "京剧",
+    "演",
+    "歌手",
+    "内容",
+    "幅",
+    "话剧",
+    "作家",
+    "歌声",
+    "感人",
+    "篇",
+    "剧院",
+    "电视剧",
+    "演唱",
+    "举办",
+    "真正",
+    "图",
+    "作者",
+    "文章",
+    "举行",
+    "功夫",
+    "感"
+   ],
+   "grammar": [
+    {
+     "title": "Nicht A, sondern B oder entweder – oder",
+     "refs": [
+      "S4-66",
+      "S4-76"
+     ],
+     "focus": "不是……而是…… gegenüber 不是……就是……"
+    },
+    {
+     "title": "Abwinken: 有什么好X的, 还X呢, 就是了",
+     "refs": [
+      "S4-41",
+      "S4-45",
+      "S4-44"
+     ],
+     "focus": "Gelassen oder spöttisch abwinken, mit 就是了 am Satzende"
+    }
+   ]
+  },
+  {
+   "task": "T29",
+   "title": "Sehenswürdigkeiten besichtigen",
+   "cando": "Du kannst eine berühmte Sehenswürdigkeit mit Lage, Aufbau und Eingängen vorstellen.",
+   "words": [
+    "景点",
+    "城",
+    "座",
+    "将",
+    "由",
+    "景区",
+    "桥",
+    "其中",
+    "之间",
+    "景色",
+    "入口",
+    "进入",
+    "美",
+    "部分",
+    "目的地",
+    "出口",
+    "大厅",
+    "之前",
+    "乘#1078",
+    "牌",
+    "入",
+    "排",
+    "之后",
+    "分为",
+    "眼前",
+    "以内",
+    "底",
+    "之中",
+    "整个",
+    "多么",
+    "前方",
+    "整",
+    "列"
+   ],
+   "grammar": [
+    {
+     "title": "Schriftsprache: 由 und 将",
+     "refs": [
+      "S4-15"
+     ],
+     "focus": "由 für den Zuständigen, 将 als förmliches 把"
+    }
+   ]
+  },
+  {
+   "task": "T28",
+   "title": "Feste und Bräuche",
+   "cando": "Du kannst erklären, wie man ein Fest feiert, was man schenkt und was sich gehört.",
+   "words": [
+    "庆祝",
+    "红包",
+    "为#1771",
+    "尊重",
+    "就是",
+    "月饼",
+    "年底",
+    "日子",
+    "接着",
+    "到来",
+    "月份",
+    "末",
+    "算",
+    "正式",
+    "叫作",
+    "正好",
+    "早晨",
+    "等到",
+    "约",
+    "全部",
+    "此",
+    "干杯",
+    "主意",
+    "美好",
+    "重新",
+    "此次",
+    "各个",
+    "全",
+    "定"
+   ],
+   "grammar": [
+    {
+     "title": "Erklären mit 就是 und 就是说",
+     "refs": [
+      "S4-22",
+      "S4-32"
+     ],
+     "focus": "就是(说)/这就是说 sowie die Partikeln 等、者、之"
+    }
+   ]
+  },
+  {
+   "task": "T27",
+   "title": "Traditionelle Esskultur",
+   "cando": "Du kannst chinesische Spezialitäten, Tee und Alkohol sowie das gemeinsame Essen vorstellen.",
+   "words": [
+    "美食",
+    "道",
+    "特点",
+    "丰富",
+    "倒#1139",
+    "茶叶",
+    "味",
+    "白酒",
+    "许多",
+    "用来",
+    "聚餐",
+    "有着",
+    "做法",
+    "葡萄酒",
+    "起到",
+    "厚",
+    "作用",
+    "等#1147",
+    "大量",
+    "气",
+    "细",
+    "食品",
+    "全都",
+    "剩",
+    "少量",
+    "粗",
+    "从中"
+   ],
+   "grammar": [
+    {
+     "title": "Vier-Silben-Muster: 一A一B, 有A有B, 无A无B",
+     "refs": [
+      "S4-25",
+      "S4-27",
+      "S4-26"
+     ],
+     "focus": "Feste Muster wie 一山一水, 有山有水, 无边无际 verstehen"
+    }
+   ]
+  },
+  {
+   "task": "T25",
+   "title": "Geschichten über Freundschaft",
+   "cando": "Du kannst eine Geschichte über eine Freundschaft zwischen Menschen aus verschiedenen Ländern erzählen.",
+   "words": [
+    "友好",
+    "于是",
+    "却",
+    "原来",
+    "国际",
+    "友谊",
+    "留",
+    "支持",
+    "态度",
+    "熟悉",
+    "留下",
+    "友情",
+    "表示",
+    "爱心",
+    "回信",
+    "面对",
+    "实在",
+    "共同",
+    "心",
+    "获得",
+    "相同",
+    "结果#1382",
+    "不得不",
+    "仍然",
+    "理解",
+    "关键"
+   ],
+   "grammar": [
+    {
+     "title": "Daraufhin und jedoch: 于是 und 却",
+     "refs": [
+      "S4-71",
+      "S4-11"
+     ],
+     "focus": "Eine Geschichte mit Folge und Wendung erzählen"
+    }
+   ]
+  },
+  {
+   "task": "T19",
+   "title": "Neue Technik und Internet",
+   "cando": "Du kannst beschreiben, wozu eine neue Technik oder Online-Anwendung dient und wie man sie nutzt.",
+   "words": [
+    "科技",
+    "互联网",
+    "使用",
+    "并",
+    "能够",
+    "科学",
+    "网页",
+    "线上",
+    "用于",
+    "并且",
+    "技术",
+    "短信",
+    "线下",
+    "发送",
+    "效果",
+    "研究",
+    "网址",
+    "信息",
+    "说明",
+    "推出",
+    "材料",
+    "网友",
+    "转发",
+    "专门",
+    "通",
+    "信号",
+    "电动车",
+    "而",
+    "产生"
+   ],
+   "grammar": [
+    {
+     "title": "Verbinden mit 并、并且、而、与",
+     "refs": [
+      "S4-19",
+      "S4-74"
+     ],
+     "focus": "Schriftsprachlich Wörter und Sätze verknüpfen"
+    }
+   ]
+  },
+  {
+   "task": "T18",
+   "title": "Umweltschutz im Alltag",
+   "cando": "Du kannst über Müll, Verschmutzung und Verschwendung sprechen und sagen, was man dagegen tun kann.",
+   "words": [
+    "环保",
+    "保护",
+    "污染",
+    "垃圾",
+    "无法",
+    "塑料",
+    "节约",
+    "引起",
+    "重视",
+    "任何",
+    "卫生",
+    "浪费",
+    "全球",
+    "一切",
+    "不光",
+    "减少",
+    "远离",
+    "烟",
+    "缺",
+    "不仅",
+    "禁止",
+    "加强",
+    "破",
+    "不够",
+    "所有",
+    "缺少",
+    "再次"
+   ],
+   "grammar": [
+    {
+     "title": "Nicht nur … sondern auch",
+     "refs": [
+      "S4-73",
+      "S4-21"
+     ],
+     "focus": "不仅/不光……还/而且…… und verwandte Satzverbinder"
+    },
+    {
+     "title": "Doppelte Verneinung zur Betonung",
+     "refs": [
+      "S4-65"
+     ],
+     "focus": "没有……不, 不能不, 无法不 als starkes Ja"
+    }
+   ]
+  },
+  {
+   "task": "T14",
+   "title": "Bildung und Erziehung",
+   "cando": "Du kannst deine Meinung zu Prüfungsdruck, Erziehung und Bildungszielen begründen.",
+   "words": [
+    "教育",
+    "家长",
+    "教学",
+    "方面",
+    "鼓励",
+    "高考",
+    "考生",
+    "标准",
+    "严格",
+    "数字",
+    "报考",
+    "试题",
+    "想法",
+    "自学",
+    "合格",
+    "分数",
+    "判断",
+    "区别",
+    "理想",
+    "基本",
+    "压",
+    "重#1086",
+    "养成",
+    "组",
+    "顺序",
+    "数#1691",
+    "基本上"
+   ],
+   "grammar": [
+    {
+     "title": "Aspekte abwägen: 方面 und 拿……来说",
+     "refs": [
+      "S4-34",
+      "S4-68",
+      "S4-36"
+     ],
+     "focus": "在……方面, 一方面……另一方面…… und 拿……来说 beim Argumentieren"
+    },
+    {
+     "title": "Auf jeden Fall müssen: X也得X",
+     "refs": [
+      "S4-43",
+      "S4-48"
+     ],
+     "focus": "去也得去，不去也得去 und 说什么/怎么也得 + Verb"
+    }
+   ]
+  },
+  {
+   "task": "T21",
+   "title": "Wirtschaft und Zahlen",
+   "cando": "Du kannst einfache Wirtschaftsnachrichten mit Zuwächsen, Kosten und Prozentzahlen wiedergeben.",
+   "words": [
+    "经济",
+    "竞争",
+    "市场",
+    "收入",
+    "增长",
+    "倍",
+    "超过",
+    "货",
+    "生意",
+    "工资",
+    "数量",
+    "增加",
+    "赚",
+    "费用",
+    "低价",
+    "估计",
+    "大大",
+    "降低",
+    "费",
+    "高价",
+    "减",
+    "共",
+    "期",
+    "收费"
+   ],
+   "grammar": [
+    {
+     "title": "Dezimalzahlen, Brüche, Prozent und Vielfache",
+     "refs": [
+      "S4-95"
+     ],
+     "focus": "点, ……分之…… und 倍 richtig lesen"
+    },
+    {
+     "title": "Einer nach dem anderen: 一X比一X und 是一X",
+     "refs": [
+      "S4-33",
+      "S4-40"
+     ],
+     "focus": "一年比一年高 und 卖一个是一个"
+    }
+   ]
+  },
+  {
+   "task": "T22",
+   "title": "Gesellschaftliche Themen",
+   "cando": "Du kannst über ein gesellschaftliches Phänomen, seine Ursachen und geltende Regeln diskutieren.",
+   "words": [
+    "社会",
+    "普遍",
+    "然而",
+    "此外",
+    "情况",
+    "压力",
+    "人数",
+    "调查",
+    "看法",
+    "另外",
+    "原因",
+    "反对",
+    "公共",
+    "不满",
+    "多数",
+    "现有",
+    "法律",
+    "规定",
+    "允许",
+    "消息",
+    "流行",
+    "少数",
+    "提到",
+    "从来",
+    "再说",
+    "性"
+   ],
+   "grammar": [
+    {
+     "title": "Argumentieren: 此外、甚至、不过、然而",
+     "refs": [
+      "S4-20",
+      "S4-72",
+      "S4-79",
+      "S4-78"
+     ],
+     "focus": "Zusätze, Steigerungen und Einwände zwischen Sätzen"
+    }
+   ]
+  },
+  {
+   "task": "T20",
+   "title": "Provinzen und Volksgruppen Chinas",
+   "cando": "Du kannst eine chinesische Region mit Lage, Klima, Bevölkerung und Besonderheiten vorstellen.",
+   "words": [
+    "省#1650",
+    "首都",
+    "民族",
+    "气候",
+    "农村",
+    "村",
+    "多样",
+    "家乡",
+    "热闹",
+    "普通话",
+    "北部",
+    "南部",
+    "者",
+    "东部",
+    "西部",
+    "江",
+    "各地",
+    "之",
+    "国籍",
+    "亚洲",
+    "老家",
+    "少见",
+    "距离",
+    "公里"
+   ],
+   "grammar": []
+  },
+  {
+   "task": "T26",
+   "title": "Redensarten und Sprichwörter",
+   "cando": "Du kannst eine bekannte Redensart erklären und sagen, in welcher Situation sie passt.",
+   "words": [
+    "说法",
+    "好处",
+    "内心",
+    "笑话",
+    "假",
+    "坏处",
+    "梦",
+    "法",
+    "活",
+    "巧",
+    "无",
+    "轻",
+    "做梦",
+    "相反",
+    "流",
+    "重#1960",
+    "指",
+    "既",
+    "值",
+    "秒",
+    "有效",
+    "着#1924"
+   ],
+   "grammar": [
+    {
+     "title": "Rhetorische Fragen mit Fragewörtern",
+     "refs": [
+      "S4-54"
+     ],
+     "focus": "谁不知道？哪儿有时间？ als Aussage verstehen"
+    },
+    {
+     "title": "Kurzsätze wie in Sprichwörtern",
+     "refs": [
+      "S4-91",
+      "S4-92"
+     ],
+     "focus": "Verkürzte Satzgefüge ohne Konnektor und 不……也……"
+    },
+    {
+     "title": "Zwar schon, aber: X是X",
+     "refs": [
+      "S4-50",
+      "S4-80",
+      "S4-42"
+     ],
+     "focus": "好是好，就是太贵 und 工作是工作，朋友是朋友"
+    }
+   ]
+  },
+  {
+   "task": "T30",
+   "title": "Menschen und Ereignisse der Geschichte",
+   "cando": "Du kannst in einfachen Sätzen vom Leben einer historischen Person und von einem Ereignis erzählen.",
+   "words": [
+    "本来",
+    "当时",
+    "世纪",
+    "著名",
+    "成为",
+    "死",
+    "一生",
+    "过程",
+    "经历",
+    "改变",
+    "达到",
+    "打败",
+    "发出",
+    "人生",
+    "勇敢",
+    "将要",
+    "从此",
+    "取得",
+    "失败",
+    "生命",
+    "最终",
+    "回忆",
+    "永远"
+   ],
+   "grammar": [
+    {
+     "title": "Zweck ausdrücken: 好 und 为了……而……",
+     "refs": [
+      "S4-88",
+      "S4-39"
+     ],
+     "focus": "……，好…… für „damit“ und 为了 + Ziel + 而 + Handlung"
+    }
+   ]
+  }
+ ],
+ "coveredByWords": [
+  "S4-07",
+  "S4-09",
+  "S4-10",
+  "S4-23"
+ ]
+}

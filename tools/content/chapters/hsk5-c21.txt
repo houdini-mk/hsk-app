@@ -1,0 +1,111 @@
+# HSK 5, Kapitel 21: Chinesische Sprache und Schrift
+N 王明{Wáng Míng} 安娜{Ānnà} 北京{Běijīng} 王{Wáng}
+
+# Lektion 1
+S 拼音 | 你 会 用 拼音 打 汉字 吗 ？ | Kannst du mit Pinyin chinesische Zeichen tippen?
+S 字母 | 英语 一共 有 二十六 个 字母 。 | Das Englische hat insgesamt 26 Buchstaben.
+S 读音 | 这个 字 有 两 个 读音 。 | Dieses Zeichen hat zwei Aussprachen.
+S 词汇 | 多 看 书 可以 扩大 你 的 词汇 。 | Viel zu lesen erweitert deinen Wortschatz.
+S 语气 | 他 说话 的 语气 很 客气 。 | Er spricht in einem sehr höflichen Ton.
+
+# Lektion 2
+S 发音 | 你 的 发音 很 清楚 。 | Deine Aussprache ist sehr deutlich.
+S 用法 | 你 能 给 我 讲 讲 这个 词 的 用法 吗 ？ | Kannst du mir erklären, wie man dieses Wort verwendet?
+S 含 | 他 的 话 里 含 着{zhe} 批评 的 意思 。 | In seinen Worten steckt Kritik.
+S 表明 | 研究 表明 ， 每天 练习 对 学 语言 很 有 帮助 。 | Studien zeigen, dass tägliches Üben beim Sprachenlernen sehr hilft.
+S 称为 | 在 中国 ， 标准 汉语 被 称为 普通话 。 | In China wird das Standardchinesisch Putonghua genannt.
+
+# Lektion 3
+S 名称 | 很 多 公司 的 中文 名称 都{dōu} 很 有意思 。 | Viele Firmen haben sehr interessante chinesische Namen.
+S 标志 | 这个 红色 的 标志 是 什么 意思 ？ | Was bedeutet dieses rote Zeichen?
+S 构成 | 两 个 汉字 常常 可以 构成 一 个 词 。 | Zwei Schriftzeichen können oft ein Wort bilden.
+S 形状 | “ 山 ” 字 的 形状 很 像 一 座 山 。 | Die Form des Zeichens „山“ erinnert sehr an einen Berg.
+S 如 | 有些 汉字 很 难 写 ， 如 “ 赢 ” 字 。 | Manche Zeichen sind schwer zu schreiben, wie zum Beispiel „赢“.
+
+# Lektion 4
+S 包含 | 这 本 书 的 内容 包含 语法 和 词汇 。 | Das Buch enthält Grammatik und Wortschatz.
+S 外形 | 这 两 个 汉字 外形 很 像 ， 意思 却 不 一样 。 | Diese zwei Zeichen sehen sehr ähnlich aus, bedeuten aber nicht dasselbe.
+S 正如 | 正如 老师 说 的{de} ， 学 语言 要 多 听 多 说 。 | Genau wie die Lehrerin gesagt hat: Beim Sprachenlernen muss man viel hören und viel sprechen.
+S 以 | 普通话 以 北京 语音 为{wéi} 标准 。 | Putonghua nimmt die Pekinger Aussprache als Standard.
+S 其 | 这个 词 看起来 简单 ， 其 用法 却 很 复杂 。 | Dieses Wort sieht einfach aus, seine Verwendung ist aber kompliziert.
+
+# Lektion 5
+S 含有 | 很 多 汉语 词语 含有 很 深 的 意思 。 | Viele chinesische Ausdrücke haben eine sehr tiefe Bedeutung.
+S 称#2133 | 学生 们 都{dōu} 称 她 王 老师 。 | Die Schüler nennen sie alle Lehrerin Wang.
+S 本#2040 | 本 课 的 生词 不 太 多 。 | In dieser Lektion gibt es nicht allzu viele neue Wörter.
+S 同 | 我 的 看法 同 你 一样 。 | Ich sehe das genauso wie du.
+S 或是 | 有 问题 可以 打 电话 ， 或是 发 短信 。 | Bei Fragen kannst du anrufen oder eine SMS schicken.
+
+# Lektion 6
+S 及 | 请 在 表 上 写 姓名 及 电话 。 | Bitte trag Namen und Telefonnummer in das Formular ein.
+S 以及 | 这 本 词典 说明 了{le} 每 个 字 的 读音 以及 用法 。 | Dieses Wörterbuch erklärt bei jedem Zeichen die Aussprache sowie die Verwendung.
+S 属于 | 这些 词语 属于 口语 。 | Diese Ausdrücke gehören zur Umgangssprache.
+S 来源 | 你 知道 这个 词 的 来源 吗 ？ | Weißt du, woher dieses Wort kommt?
+S 讲话 | 他 讲话 太 快 ， 我 听 不 懂 。 | Er spricht zu schnell, ich verstehe ihn nicht.
+
+G 1 | Sowie und entweder oder: 以及, 同, 或是
+rule: 以及 („sowie“) und 同 („mit, und“) verbinden Wörter oder Satzteile. Mit 或是……，或是…… zählst du Möglichkeiten auf: „entweder … oder …“. Beides klingt etwas gehobener als die Alltagssprache.
+pattern: [A] + 、 + [B] + 以及 + [C]  /  [A] + 同 + [B] + [SO]  /  或是 + [MÖGLICHKEIT 1] ， 或是 + [MÖGLICHKEIT 2]
+trap: 以及 verbindet nicht wie das deutsche „und“ zwei ganze Sätze nach Belieben. Und in einer Frage mit „oder“ nimmst du 还是, nicht 或是: 你喝茶还是咖啡？
+more: Bei Aufzählungen steht 以及 meist vor dem letzten Glied und trennt oft das weniger Wichtige ab. 同 bedeutet in Wendungen wie 同……一样 („genauso wie“) und 同……无关 dasselbe wie 跟.
+E 我 的 看法 [同] 你 一样 。 | Ich sehe das genauso wie du.
+E 我们 学习 汉字 [以及] 拼音 。 | Wir lernen Schriftzeichen sowie Pinyin.
+E [或是] 今天 去 ， [或是] 明天 去 ， 都{dōu} 可以 。 | Ob wir heute oder morgen hingehen, beides ist möglich.
+E 这个 词 的 用法 [同] 那个 词 很 不 一样 。 | Dieses Wort wird ganz anders verwendet als jenes.
+E 老师 介绍 了{le} 这个 字 的 读音 、 来源 [以及] 用法 。 | Die Lehrerin hat Aussprache, Herkunft sowie Verwendung dieses Zeichens vorgestellt.
+X 以及 | 虽然 把 被 得
+
+D Ein Zeichen, zwei Aussprachen
+A: 王明{Wáng Míng} ， “ 长 ” 这个 字 的 读音 是 什么 ？ | Wang Ming, wie spricht man das Zeichen „长“ aus?
+B: 它 有 两 个 发音 ， 用法 也 不 一样 。 | Es hat zwei Aussprachen, und sie werden auch unterschiedlich verwendet.
+A: 你 能 给 我 举 个 例子 吗 ？ | Kannst du mir ein Beispiel geben?
+B: “ 很 长{cháng} ” 说 的{de} 是 东西 ， “ 长{zhǎng} 大 ” 说 的{de} 是 人 。 | „很长“ (sehr lang) sagt man über Dinge, „长大“ (groß werden) über Menschen.
+A: 原来 是 这样 。 拼音 真 有用 。 | Ach so ist das. Pinyin ist wirklich nützlich.
+B: 对 ， 看 拼音 就 知道 怎么 读 了{le} 。 | Ja, am Pinyin siehst du sofort, wie man es liest.
+Q Wie viele Aussprachen hat das Zeichen 长? | zwei | eine | vier
+Q Was hilft laut A und B beim Lesen? | das Pinyin | die Form des Zeichens | der Tonfall
+
+# Lektion 7
+S 或许 | 他 或许 已经 知道 了{le} 。 | Vielleicht weiß er es schon.
+S 出自 | 这 句 话 出自 一 本 很 老 的 书 。 | Dieser Satz stammt aus einem sehr alten Buch.
+S 广泛 | 汉语 拼音 的 使用 很 广泛 。 | Pinyin ist weit verbreitet.
+S 对比 | 把 这 两 个 句子 对比 一下 ， 你 就 明白 了{le} 。 | Vergleich diese beiden Sätze, dann wird es dir klar.
+S 沟通 | 学 好 语言 才 能 更 好 地{de} 沟通 。 | Erst wenn man die Sprache gut lernt, kann man sich besser verständigen.
+
+# Lektion 8
+S 谈话 | 我们 的 谈话 很 愉快 。 | Unser Gespräch war sehr angenehm.
+S 差别 | 这 两 个 词 的 意思 差别 不 大 。 | Der Bedeutungsunterschied zwischen diesen beiden Wörtern ist nicht groß.
+S 类似 | 德语 里 有 没有 类似 的 说法 ？ | Gibt es im Deutschen eine ähnliche Redewendung?
+S 无关 | 这个 问题 同 语法 无关 。 | Diese Frage hat nichts mit Grammatik zu tun.
+S 单一 | 学习 方式 太 单一 ， 很 容易 觉得{juéde} 无聊 。 | Wenn man immer nur auf eine Art lernt, wird es schnell langweilig.
+
+# Lektion 9
+S 差距 | 我 的 口语 跟 他 还 有 很 大 的 差距 。 | Beim Sprechen liege ich noch weit hinter ihm.
+S 不符 | 他 说 的{de} 同 实际 情况 不符 。 | Was er sagt, stimmt nicht mit den Tatsachen überein.
+S 当作 | 我 把 每 次 聊天 都{dōu} 当作 练习 口语 的 机会 。 | Ich sehe jede Unterhaltung als Gelegenheit, das Sprechen zu üben.
+S 代 | 我们 这 一 代 人 都{dōu} 是 从 拼音 学 起 的{de} 。 | Unsere Generation hat beim Lernen mit Pinyin angefangen.
+S 意味着 | 他 不 说话 ， 并 不 意味着 他 同意 。 | Dass er nichts sagt, bedeutet noch lange nicht, dass er zustimmt.
+
+# Lektion 10
+S 相似 | 这 两 个 字 的 外形 很 相似 。 | Diese beiden Zeichen sehen sich sehr ähnlich.
+S 同一 | 这 两 个 词 说 的{de} 是 同一 种 东西 。 | Diese beiden Wörter bezeichnen ein und dasselbe.
+S 代替 | 现在 手机 常常 代替 词典 。 | Heute ersetzt das Handy oft das Wörterbuch.
+S 当成 | 我 常常 把 “ 买 ” 当成 “ 卖 ” 。 | Ich halte „买“ (kaufen) oft für „卖“ (verkaufen).
+
+# Lektion 11
+S 形容 | 你 能 用 汉语 形容 一下 你 的 家乡 吗 ？ | Kannst du deine Heimat auf Chinesisch beschreiben?
+S 当#2250 | 我 一直 当{dàng} 他 是 好 朋友 。 | Ich habe ihn immer als guten Freund betrachtet.
+S 相关 | 我 在 找 跟 汉语 发音 相关 的 资料 。 | Ich suche Material zur chinesischen Aussprache.
+S 围绕 | 今天 的 课 围绕 汉字 的 来源 进行 。 | Im heutigen Unterricht dreht sich alles um die Herkunft der Schriftzeichen.
+
+D Ähnliche Wörter
+A: 安娜{Ānnà} ， 你 在 看 什么 ？ | Anna, was liest du da?
+B: 我 在 对比 两 个 意思 相似 的 词 。 | Ich vergleiche zwei Wörter mit ähnlicher Bedeutung.
+A: 它们 有 什么 差别 ？ | Worin unterscheiden sie sich?
+B: 意思 差别 不 大 ， 可是 用法 不 一样 。 | Die Bedeutung ist fast gleich, aber man verwendet sie anders.
+A: 我 以前 也 常常 把 它们 当成 同一 个 词 。 | Ich habe sie früher auch oft für dasselbe Wort gehalten.
+B: 一 个 能 代替 另 一 个 吗 ？ | Kann das eine das andere ersetzen?
+A: 有 时候 不 行{xíng} 。 你 可以 找 一些 相关 的 例子 看 看 。 | Manchmal nicht. Du kannst dir ein paar passende Beispiele dazu ansehen.
+B: 好 主意 ， 这样 或许 就 明白 了{le} 。 | Gute Idee, so verstehe ich es vielleicht.
+Q Was macht Anna gerade? | zwei ähnliche Wörter vergleichen | Pinyin tippen | einen Brief schreiben
+Q Was schlägt A vor? | passende Beispiele ansehen | die Lehrerin anrufen | die Wörter nicht mehr benutzen

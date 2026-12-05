@@ -1,0 +1,118 @@
+S 进步 | 你 最近 汉语 进步 很 大 。 | Du hast in letzter Zeit große Fortschritte im Chinesischen gemacht.
+S 掌握 | 他 已经 掌握 了 两 门 外语 。 | Er beherrscht bereits zwei Fremdsprachen.
+S 熟练 | 他 开车 开 得{de} 很 熟练 。 | Er fährt sehr geübt Auto.
+S 级 | 我 打算 明年 考 汉语 五 级 。 | Ich habe vor, nächstes Jahr die Chinesischprüfung der Stufe fünf zu machen.
+S 测试 | 明天 我们 有 一 个 听力 测试 。 | Morgen haben wir einen Hörverständnistest.
+S 技能 | 开车 是 一 个 很 有用 的 技能 。 | Autofahren ist eine sehr nützliche Fertigkeit.
+S 及格 | 这 次 考试 我 刚好 及格 。 | Diese Prüfung habe ich gerade so bestanden.
+S 题目 | 这 道 题目 太 难 了 ，我 不 会 做 。 | Diese Aufgabe ist zu schwer, ich kann sie nicht lösen.
+S 提问 | 有 不 懂 的 地方 ，可以 随时 提问 。 | Wenn du etwas nicht verstehst, kannst du jederzeit fragen.
+S 难度 | 这 次 考试 的 难度 比 上 次 大 。 | Diese Prüfung ist schwieriger als die letzte.
+S 试卷 | 请 在 试卷 上 写 上 你 的 名字 。 | Bitte schreib deinen Namen auf den Prüfungsbogen.
+S 单元 | 这个 单元 的 生词 很 多 。 | In dieser Lektion gibt es viele neue Wörter.
+S 难以 | 这个 问题 难以 回答 。 | Diese Frage ist schwer zu beantworten.
+S 背景 | 要 理解 这 篇 文章 ，先 要 了解 它 的 背景 。 | Um diesen Text zu verstehen, muss man zuerst seinen Hintergrund kennen.
+S 念 | 请 你 把 这个 句子 念 一 遍 。 | Lies diesen Satz bitte einmal laut vor.
+S 疑问 | 大家 还 有 什么 疑问 吗 ？ | Habt ihr noch irgendwelche Fragen?
+S 重复 | 老师 又 重复 了 一 遍 。 | Die Lehrerin hat es noch einmal wiederholt.
+S 翻 | 请 把 书 翻 到 第 二十 页 。 | Bitte schlagt im Buch Seite zwanzig auf.
+S 记忆 | 早上 的 记忆 效果 最 好 。 | Morgens kann man sich Dinge am besten merken.
+S 难得 | 难得 周末 天气 这么 好 ，别 在 家 学习 了 。 | So schönes Wetter am Wochenende ist selten, lern nicht zu Hause.
+S 橡皮 | 你 的 橡皮 能 借 我 用 一下 吗 ？ | Kannst du mir kurz deinen Radiergummi leihen?
+S 支#3499 | 我 买 了 两 支{zhī} 笔 。 | Ich habe zwei Stifte gekauft.
+S 册 | 这 套 书 一共 有 三 册 。 | Diese Buchreihe besteht aus drei Bänden.
+S 克服 | 他 终于 克服 了 说 汉语 时 的 紧张 。 | Er hat endlich seine Nervosität beim Chinesischsprechen überwunden.
+S 专心 | 做 作业 的 时候 要 专心 。 | Bei den Hausaufgaben muss man konzentriert sein.
+
+G 1 | Weitermachen, festhalten: 下来, 下去, 起来, 过来, 过去
+rule: Hänge die Richtung hinter ein Verb oder Eigenschaftswort: 下去 = weitermachen, 下来 = zur Ruhe oder zum Stehen kommen, 起来 = beginnen, 过来 = zurück zum richtigen Zustand, 过去 = vom normalen Zustand weg.
+pattern: [TUT / IST] + 下来 / 下去 / 起来 / 过来 / 过去
+trap: Hier geht niemand wirklich hinauf oder hinunter. Übersetze nicht die Richtung, sondern den Sinn: 说下去 heißt „weiterreden“, nicht „hinunterreden“.
+more: Beispiele für 过去: 他太累了，一坐下就睡过去了 (er war so müde, dass er beim Hinsetzen sofort wegschlief). Bei einem neuen Zustand mit Eigenschaftswörtern: 安静下来 (es wird still), 热起来 (es wird allmählich heiß).
+E 你 要 坚持 [下去] 。 | Du musst durchhalten und weitermachen.
+E 教室 里 安静 [下来] 了 。 | Im Klassenzimmer ist es still geworden.
+E 天气 慢慢 暖和 [起来] 了 。 | Das Wetter wird langsam warm.
+E 我 终于 把 错误 的 发音 改 [过来] 了 。 | Ich habe mir endlich die falsche Aussprache abgewöhnt.
+E 只要 坚持 [下去] ，你 的 成绩 一定 会 好 [起来] 。 | Wenn du nur dranbleibst, werden deine Noten bestimmt besser.
+X 下去 | 过来 出来 上去 回去
+
+D Nach der Prüfung
+A: 这 次 测试 你 考 得{de} 怎么样 ？ | Wie ist der Test bei dir gelaufen?
+B: 刚好 及格 ，难度 太 大 了 。 | Ich habe gerade so bestanden, er war sehr schwer.
+A: 哪个 单元 你 还 没 掌握 ？ | Welche Lektion beherrschst du noch nicht?
+B: 第 五 单元 。有些 题目 我 看 不 懂 。 | Lektion fünf. Manche Aufgaben habe ich nicht verstanden.
+A: 别 担心 ，你 已经 进步 很 大 了 。学 下去 ，会 好 起来 的 。 | Keine Sorge, du hast schon große Fortschritte gemacht. Lern weiter, dann wird es besser.
+B: 谢谢 ！你 有 时间 帮 我 复习 一下 吗 ？ | Danke! Hast du Zeit, mit mir zu wiederholen?
+Q Wie hat B beim Test abgeschnitten? | gerade so bestanden | sehr gut | durchgefallen
+Q Worum bittet B? | um Hilfe beim Wiederholen | um einen Radiergummi | um den Prüfungsbogen
+
+S 集中 | 太 累 的 时候 ，精神 很 难 集中 。 | Wenn man zu müde ist, kann man sich schwer konzentrieren.
+S 实现 | 他 终于 实现 了 自己 的 梦想 。 | Er hat endlich seinen Traum verwirklicht.
+S 自觉 | 这个 孩子 很 自觉 ，每天 自己 做 作业 。 | Dieses Kind ist sehr pflichtbewusst und macht jeden Tag von selbst die Hausaufgaben.
+S 主动 | 上课 的 时候 他 总是 主动 回答 问题 。 | Im Unterricht meldet er sich immer von sich aus, um Fragen zu beantworten.
+S 独立 | 她 从小 就 很 独立 。 | Sie war schon als Kind sehr selbstständig.
+S 依靠 | 学习 不能 只{zhǐ} 依靠 老师 。 | Beim Lernen kann man sich nicht nur auf die Lehrer verlassen.
+S 效率 | 早上 学习 效率 最 高 。 | Morgens lernt man am effizientesten.
+S 缺乏 | 他 缺乏 信心 ，不 敢 说 汉语 。 | Ihm fehlt das Selbstvertrauen, er traut sich nicht, Chinesisch zu sprechen.
+S 长处 | 每 个 人 都 有 自己 的 长处{chángchù} 。 | Jeder Mensch hat seine eigenen Stärken.
+S 短处 | 他 很 清楚 自己 的 短处 。 | Er kennt seine Schwächen sehr genau.
+S 独自 | 她 独自 在 图书馆 复习 到 很 晚 。 | Sie hat bis spät allein in der Bibliothek wiederholt.
+S 高效 | 这 是 一 个 很 高效 的 学习 方法 。 | Das ist eine sehr effiziente Lernmethode.
+S 不足 | 我 的 口语 还 有 很 多 不足 。 | Mein mündlicher Ausdruck hat noch viele Mängel.
+S 优良 | 她 学习 认真 ，成绩 优良 。 | Sie lernt gewissenhaft und hat sehr gute Noten.
+S 出色 | 你 这 次 考试 的 表现 很 出色 。 | Du hast dich in dieser Prüfung hervorragend geschlagen.
+S 充分 | 考试 前 他 做 了 充分 的 准备 。 | Vor der Prüfung hat er sich gründlich vorbereitet.
+S 良好 | 我们 应该 养成 良好 的 学习 习惯 。 | Wir sollten uns gute Lerngewohnheiten aneignen.
+S 提升 | 多 看 中文 电影 可以 提升 听力 水平 。 | Wenn man viele chinesische Filme sieht, kann man sein Hörverständnis verbessern.
+S 补充 | 对 这个 问题 ，谁 还 要 补充 ？ | Wer möchte zu dieser Frage noch etwas ergänzen?
+S 加深 | 多 练习 可以 加深 记忆 。 | Viel üben prägt den Stoff tiefer ins Gedächtnis ein.
+
+G 2 | 把 für eine knappe Handlung oder zwei Dinge
+rule: Mit 把 + Ding + 一 + Verb beschreibst du eine kurze, schnelle Handlung, auf die etwas folgt. Mit 把 + Ding + Verb + zweitem Ding sagst du, wem oder wohin etwas geht.
+pattern: [WER] + 把 + [DING] + 一 + [TUN] ，… ； [WER] + 把 + [DING 1] + [TUN] + [DING 2 / PERSON]
+trap: 把门一关 ist kein fertiger Satz: Danach erwartet man, was als Nächstes passiert. Übersetze 一 hier nicht als „ein“.
+more: Bei 把 steht das Ding vor dem Verb. Das Ding ist bekannt oder bestimmt, also „das Buch“ und nicht „irgendein Buch“. Bei zwei Dingen: 我把这件事告诉他 (ich erzähle ihm diese Sache).
+E 他 [把] 门 一 关 ，开始 学习 。 | Er machte kurzerhand die Tür zu und fing an zu lernen.
+E 她 [把] 书 一 放 ，就 出去 玩 了 。 | Sie legte das Buch hin und ging gleich raus zum Spielen.
+E 请 [把] 你 的 答案 告诉 大家 。 | Bitte sag allen deine Antwort.
+E 我 [把] 这 件 事 告诉 老师 了 。 | Ich habe der Lehrerin von dieser Sache erzählt.
+E 他 [把] 试卷 一 交 ，高高兴兴 地{de} 走 了 。 | Er gab seinen Prüfungsbogen ab und ging fröhlich davon.
+X 把 | 比 从 向 在
+
+D Gute Lerngewohnheiten
+A: 你 的 汉语 提升 得{de} 真 快 ！有 什么 高效 的 方法 吗 ？ | Dein Chinesisch wird wirklich schnell besser! Hast du eine effiziente Methode?
+B: 我 每天 早上 念 课文 ，那 时候 效率 最 高 。 | Ich lese jeden Morgen die Lektionstexte laut, da bin ich am effizientesten.
+A: 我 总是 难以 集中 ，手机 一 响 就 想 看 。 | Mir fällt es immer schwer, mich zu konzentrieren. Sobald das Handy klingelt, will ich draufschauen.
+B: 学习 的 时候 ，把 手机 一 关 就 好 了 。 | Mach beim Lernen einfach das Handy aus.
+A: 我 还 缺乏 信心 ，不 敢 主动 提问 。 | Außerdem fehlt mir das Selbstvertrauen, ich traue mich nicht, von mir aus Fragen zu stellen.
+B: 每 个 人 都 有 短处 ，也 有 长处{chángchù} 。你 的 发音 就 很 出色 。 | Jeder hat Schwächen und auch Stärken. Deine Aussprache zum Beispiel ist hervorragend.
+Q Wann liest B die Texte laut? | jeden Morgen | jeden Abend | nur am Wochenende
+Q Was lobt B bei A? | die Aussprache | die Schrift | die Grammatik
+
+S 概括 | 请 用 一 句 话 概括 这 篇 文章 。 | Fasse diesen Artikel bitte in einem Satz zusammen.
+S 报告 | 我 下 星期 要 交 一 份 报告 。 | Ich muss nächste Woche einen Bericht abgeben.
+S 证书 | 通过 考试 以后 ，你 会 得到 一 张 证书 。 | Wenn du die Prüfung bestehst, bekommst du ein Zertifikat.
+S 等于 | 三 加 五 等于 八 。 | Drei plus fünf ist gleich acht.
+S 深入 | 我 想 深入 了解 中国 文化 。 | Ich möchte die chinesische Kultur gründlich kennenlernen.
+S 阶段 | 学习 外语 可以 分为 几 个 阶段 。 | Das Lernen einer Fremdsprache lässt sich in mehrere Phasen einteilen.
+S 初级 | 我 刚 开始 学 汉语 ，在 初级 班 。 | Ich habe gerade mit Chinesisch angefangen und bin im Anfängerkurs.
+S 中级 | 通过 考试 以后 ，我 就 可以 上 中级 班 了 。 | Wenn ich die Prüfung bestehe, kann ich in den Mittelstufenkurs gehen.
+S 高级 | 她 的 汉语 很 好 ，已经 在 学 高级 课程 了 。 | Ihr Chinesisch ist sehr gut, sie belegt schon einen Fortgeschrittenenkurs.
+S 程度 | 他 的 汉语 达到 了 什么 程度 ？ | Welches Niveau hat sein Chinesisch erreicht?
+S 渐渐 | 我 渐渐 习惯 了 这里 的 生活 。 | Ich habe mich allmählich an das Leben hier gewöhnt.
+S 早晚 | 他 每天 早晚 都 念 课文 。 | Er liest jeden Tag morgens und abends die Lektionstexte laut.
+S 逐步 | 我们 会 逐步 提高 难度 。 | Wir werden den Schwierigkeitsgrad schrittweise erhöhen.
+S 尝试 | 你 可以 尝试 一下 新 的 学习 方法 。 | Du kannst mal eine neue Lernmethode ausprobieren.
+S 敢于 | 学 外语 要 敢于 提问 。 | Beim Sprachenlernen muss man sich trauen, Fragen zu stellen.
+S 甲 | 甲 问 问题 ，别 的 同学 回答 。 | Person A stellt die Fragen, die anderen antworten.
+S 乙 | 请 甲 先 说 ，然后 乙 回答 。 | Bitte spricht zuerst A, dann antwortet B.
+
+D Gespräch mit der Lehrerin
+A: 老师 ，我 的 汉语 现在 是 什么 程度 ？ | Frau Lehrerin, auf welchem Niveau ist mein Chinesisch jetzt?
+B: 你 已经 从 初级 阶段 进入 中级 阶段 了 。 | Du bist schon von der Anfängerstufe in die Mittelstufe gekommen.
+A: 真 的 吗 ？可是 我 觉得 口语 还 有 很 多 不足 。 | Wirklich? Aber ich finde, beim Sprechen habe ich noch viele Schwächen.
+B: 别 着急 ，要 敢于 尝试 ，早晚 会 说 得{de} 很 流利 。 | Keine Eile. Trau dich, es zu versuchen, früher oder später wirst du sehr flüssig sprechen.
+A: 我 想 明年 拿到 高级 证书 。 | Ich möchte nächstes Jahr das Zertifikat für Fortgeschrittene bekommen.
+B: 只要 逐步 提高 ，这个 目标 一定 能 实现 。 | Wenn du dich Schritt für Schritt verbesserst, erreichst du dieses Ziel bestimmt.
+Q Auf welcher Stufe ist A inzwischen? | in der Mittelstufe | noch Anfänger | bei den Fortgeschrittenen
+Q Was möchte A nächstes Jahr bekommen? | ein Zertifikat für Fortgeschrittene | ein Stipendium | einen neuen Kurs

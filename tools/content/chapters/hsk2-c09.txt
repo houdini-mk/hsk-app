@@ -1,0 +1,62 @@
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 晴 | 天 晴 了 ，太 好{hǎo} 了 ！ | Es hat aufgeklart, wie schön!
+S 阴 | 今天 天 很 阴 。 | Heute ist der Himmel stark bewölkt.
+S 可能 | 明天 可能 下雨 。 | Morgen regnet es vielleicht.
+S 因为 | 因为 下雨 ，我 没有 去 。 | Weil es geregnet hat, bin ich nicht hingegangen.
+
+G 1 | Gleich ist es so weit: 要 / 快要 / 就要 … 了
+rule: Passiert etwas gleich, setze 要, 快要 oder 就要 vor das Geschehen und 了 ans Satzende.
+pattern: ([WER / WAS]) + 要 / 快要 / 就要 + [GESCHEHEN] + 了
+trap: Steht eine genaue Zeit wie 明天 im Satz, nimm 就要, nicht 快要: 我 明天 就要 去 中国 了.
+more: 了 zeigt hier nicht Vergangenes, sondern eine neue Lage, die gleich da ist. 要 allein und 快要 heißen „gleich“ oder „bald“. 就要 betont, dass es wirklich nicht mehr lange dauert, und verträgt auch eine Zeitangabe davor.
+E [要] 下雨 [了] 。 | Gleich regnet es.
+E 天 [快要] 晴 [了] 。 | Gleich klart es auf.
+E 火车 [快要] 开 [了] 。 | Der Zug fährt gleich ab.
+E 我们 [就要] 上课 [了] 。 | Unser Unterricht fängt gleich an.
+E 我 明天 [就要] 去 中国 [了] 。 | Schon morgen fahre ich nach China.
+X 要 | 和 次 吗 比
+
+G 2 | Warum? Weil …, deshalb …
+rule: Nach dem Grund fragst du mit 为什么 vor dem Tun-Wort. Die Antwort beginnt mit 因为 („weil“). Die Folge leitest du mit 所以 („deshalb“) ein.
+pattern: [WER] + 为什么 + [TUN] ？ → 因为 + [GRUND] ，所以 + [FOLGE]
+trap: Im Chinesischen stehen „weil“ und „deshalb“ oft beide im Satz. Der Grund kommt meistens zuerst, und das Tun-Wort rückt nicht ans Ende.
+more: Du kannst auch nur eine der beiden Hälften benutzen. Auf eine Frage mit 为什么 reicht 因为 und der Grund. Wenn der Grund schon bekannt ist, sagst du nur 所以 und die Folge. 为什么 steht meist hinter der Person: 你 为什么 不 去 ？
+E 你 [为什么] 不 去 ？ | Warum gehst du nicht hin?
+E [因为] 太 冷 了 。 | Weil es zu kalt ist.
+E [因为] 下雨 ，[所以] 我 不 去 。 | Weil es regnet, gehe ich nicht hin.
+E [因为] 天气 很 好{hǎo} ，[所以] 我们 去 玩 。 | Weil das Wetter schön ist, gehen wir etwas unternehmen.
+E 他 [因为] 生病 了 ，[所以] 没有 来 。 | Weil er krank ist, ist er nicht gekommen.
+X 因为 | 虽然 比 很 吗
+
+# Lektion 2
+S 所以 | 太 热 了 ，所以 我 不 想 去 。 | Es ist zu heiß, deshalb möchte ich nicht hin.
+S 快要 | 快要 下雨 了 。 | Gleich fängt es an zu regnen.
+S 有时 | 我 有时 坐 地铁 上班 。 | Manchmal fahre ich mit der U-Bahn zur Arbeit.
+S 出去 | 天气 这么 好{hǎo} ，我们 出去 玩 吧 ！ | Das Wetter ist so schön, lass uns rausgehen!
+
+G 3 | Große und ungefähre Zahlen: 万, 几, 多
+rule: 万 ist zehntausend. 几 heißt auch „ein paar“. 多 heißt „über“: bei runden Zahlen wie 20 steht es vor dem Zählwort, bei Zahlen unter zehn dahinter.
+pattern: [ZAHL] + 万 ｜ 几 + [ZÄHLWORT] ｜ [RUNDE ZAHL AB 10] + 多 + [ZÄHLWORT] ｜ [ZAHL] + [ZÄHLWORT] + 多
+trap: Chinesisch zählt in Zehntausendern: 100.000 ist 十 万, also „zehn Zehntausender“, und nicht „hundert Tausender“.
+more: Vergleiche: 十 多 块 sind etwas über zehn Kuai, zum Beispiel 12 Kuai. 一 块 多 ist etwas über ein Kuai, also weniger als zwei. 几 十 个 heißt „einige Dutzend“, 十 几 个 heißt „zwischen elf und neunzehn“.
+E 我 买 了 [几] 本 书 。 | Ich habe ein paar Bücher gekauft.
+E 今天 来 了 二十 [多] 个 人 。 | Heute sind über zwanzig Leute gekommen.
+E 他 睡 了 一 个 [多] 小时 。 | Er hat über eine Stunde geschlafen.
+E 这个 手机 三千 [多] 块 。 | Dieses Handy kostet über dreitausend Kuai.
+E 我们 大学 有 三 [万] 多 个 学生 。 | Unsere Universität hat über dreißigtausend Studenten.
+X 多 | 很 太 都 吗
+
+D Rausgehen oder nicht?
+A: 安娜 ，我们 出去 玩 吧 ！ | Anna, lass uns rausgehen!
+B: 今天 天气 怎么样 ？ | Wie ist das Wetter heute?
+A: 现在 是 阴 天 ，有点儿 冷 。 | Gerade ist es bewölkt und etwas kalt.
+B: 快要 下雨 了 吧 ？ | Dann fängt es wohl gleich an zu regnen, oder?
+A: 下午 可能 会 晴 。 | Am Nachmittag wird es vielleicht sonnig.
+B: 天气 不 好{hǎo} ，所以 我 不 想 出去 。 | Das Wetter ist schlecht, deshalb möchte ich nicht raus.
+A: 那 我们 在 家 看{kàn} 电影 ，怎么样 ？ | Wie wäre es dann, wenn wir zu Hause einen Film schauen?
+B: 好{hǎo} 啊{a} ！ | Ja, gern!
+Q Wie ist das Wetter gerade? | bewölkt und etwas kalt | sonnig und heiß | Es regnet schon stark
+Q Warum möchte Anna nicht hinausgehen? | weil das Wetter schlecht ist | weil sie krank ist | weil sie arbeiten muss
+Q Was schlägt Wang Ming am Ende vor? | zu Hause einen Film zu schauen | ins Kino zu gehen | am Nachmittag einkaufen zu gehen

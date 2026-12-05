@@ -1,0 +1,107 @@
+# HSK 4, Kapitel 11: Lehren und Lernen
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 课堂 | 在 课堂 上 ， 我们 常常 用 汉语 对话 。 | Im Unterricht führen wir oft Gespräche auf Chinesisch.
+S 语法 | 汉语 语法 不 太 难 。 | Die chinesische Grammatik ist nicht allzu schwer.
+S 改 | 老师 在 改 我们 的 作业 。 | Die Lehrerin korrigiert gerade unsere Hausaufgaben.
+S 连 | 他 忙 得{de} 连 饭 都{dōu} 没有 吃 。 | Er war so beschäftigt, dass er nicht einmal gegessen hat.
+S 继续 | 休息 一下 ， 然后 我们 继续 上课 。 | Wir machen kurz Pause, dann setzen wir den Unterricht fort.
+
+# Lektion 2
+S 词语 | 这 一 课 有 很 多 新 词语 。 | In dieser Lektion gibt es viele neue Wörter.
+S 答 | 这 个 题 我 不 会 答 。 | Diese Aufgabe kann ich nicht beantworten.
+S 即使 | 即使 很 忙 ， 他 也 每 天 学习 汉语 。 | Selbst wenn er viel zu tun hat, lernt er jeden Tag Chinesisch.
+S 仔细 | 请 仔细 看{kàn} 一下 这 个 句子 。 | Sieh dir diesen Satz bitte genau an.
+S 放弃 | 学 汉语 很 有意思 ， 你 别 放弃 。 | Chinesischlernen macht Spaß, gib nicht auf.
+
+# Lektion 3
+S 课程 | 这 个 学期 的 课程 很 多 。 | In diesem Semester gibt es viele Kurse.
+S 阅读 | 每 天 阅读 对 学 外语 很 有 帮助 。 | Jeden Tag zu lesen hilft sehr beim Fremdsprachenlernen.
+S 正确 | 你 的 回答 很 正确 。 | Deine Antwort ist richtig.
+S 困难 | 学习 上 有 困难 可以 问 老师 。 | Wenn du beim Lernen Schwierigkeiten hast, kannst du die Lehrerin fragen.
+S 猜 | 你 猜 这 个 词语 是 什么 意思 ？ | Rate mal, was dieser Ausdruck bedeutet.
+
+G 1 | Sogar: 连 … 也/都
+rule: Mit 连 hebst du etwas Unerwartetes hervor: „sogar, nicht einmal“. 连 steht direkt vor dem überraschenden Teil, danach folgt immer 都 oder 也 vor dem Tun.
+pattern: [WER] + 连 + [DAS UNERWARTETE] + 都/也 + (不/没) + [TUN]
+trap: Im Deutschen reicht ein Wort („sogar“). Im Chinesischen brauchst du zwei: Ohne 都 oder 也 ist der Satz mit 连 unvollständig.
+more: Du kannst einen zweiten Satzteil mit 更 („erst recht“) anhängen: 他连汉字都会写，说汉语更没问题。 Das heißt: Wenn schon das Schwierige geht, dann das Leichtere erst recht.
+E 他 [连] 饭 都{dōu} 没有 吃 。 | Er hat nicht einmal gegessen.
+E 这 个 字 [连] 老师 也 不 认得 。 | Dieses Zeichen kennt nicht einmal die Lehrerin.
+E 他 [连] 星期天 都{dōu} 在 学习 。 | Er lernt sogar am Sonntag.
+E 我 忙 得{de} [连] 睡觉 的 时间 都{dōu} 没有 。 | Ich habe so viel zu tun, dass mir nicht einmal Zeit zum Schlafen bleibt.
+E 他 [连] 汉字 都{dōu} 会 写 ， 说 汉语 更 没 问题 了{le} 。 | Er kann sogar chinesische Zeichen schreiben, da ist Sprechen erst recht kein Problem.
+X 连 | 很 吗 的 把
+
+# Lektion 4
+S 口语 | 他 的 汉语 口语 很 好{hǎo} 。 | Er spricht sehr gut Chinesisch.
+S 预习 | 上课 以前 要 预习 课文 。 | Vor dem Unterricht soll man den Lektionstext vorbereiten.
+S 错误 | 老师 帮 我 改 了{le} 作业 里 的 错误 。 | Die Lehrerin hat mir die Fehler in den Hausaufgaben korrigiert.
+S 复杂 | 这 个 问题 有点儿 复杂 。 | Diese Frage ist etwas kompliziert.
+S 知识 | 看{kàn} 书 可以 学 到 很 多 知识 。 | Durch Lesen kann man sich viel Wissen aneignen.
+
+D Probleme beim Chinesischlernen
+A: 安娜 ， 你 的 汉语 课程 怎么样 ？ | Anna, wie läuft dein Chinesischkurs?
+B: 很 有意思 ， 可是 语法 有点儿 复杂 。 | Er ist sehr interessant, aber die Grammatik ist etwas kompliziert.
+A: 你 上课 以前 预习 吗 ？ | Bereitest du dich vor dem Unterricht vor?
+B: 预习 。 即使 很 忙 ， 我 也 看{kàn} 一下 新 词语 。 | Ja. Selbst wenn ich viel zu tun habe, schaue ich mir die neuen Wörter an.
+A: 那 很 好{hǎo} 。 还{hái} 有 什么 困难 吗 ？ | Das ist gut. Gibt es sonst noch Schwierigkeiten?
+B: 我 的 口语 不 好{hǎo} ， 在 课堂 上 不 敢 说话 。 | Ich spreche nicht gut und traue mich im Unterricht nicht, etwas zu sagen.
+A: 别 怕 错误 ！ 以后 我们 每 个 星期 一起 练习 口语 吧 。 | Hab keine Angst vor Fehlern! Lass uns ab jetzt jede Woche zusammen sprechen üben.
+B: 太 好{hǎo} 了{le} ！ 那 我 一定 继续 努力 ， 不 放弃 。 | Super! Dann strenge ich mich weiter an und gebe nicht auf.
+Q Was findet B kompliziert? | die Grammatik | die Schriftzeichen | die Aussprache
+Q Was traut sich B im Unterricht nicht? | zu sprechen | Fragen aufzuschreiben | vorzulesen
+Q Was schlägt A vor? | jede Woche zusammen sprechen zu üben | den Kurs zu wechseln | mehr Grammatik zu lernen
+
+# Lektion 5
+S 听力 | 我 每 天 听 中文 歌 练习 听力 。 | Ich höre jeden Tag chinesische Lieder, um mein Hörverstehen zu üben.
+S 答案 | 这 个 问题 的 答案 是 什么 ？ | Was ist die Antwort auf diese Frage?
+S 例如 | 我 有 很 多 爱好 ， 例如 唱 歌 和{hé} 跳舞 。 | Ich habe viele Hobbys, zum Beispiel Singen und Tanzen.
+S 讨论 | 我们 在 课堂 上 讨论 这 个 问题 。 | Wir diskutieren diese Frage im Unterricht.
+S 基础 | 学 语言 要 先 打 好{hǎo} 基础 。 | Beim Sprachenlernen muss man zuerst eine gute Grundlage schaffen.
+
+# Lektion 6
+S 作文 | 今天 的 作业 是 写 一 篇 作文 。 | Die Hausaufgabe heute ist, einen Aufsatz zu schreiben.
+S 翻译 | 你 能 帮 我 翻译 一下 这 个 句子 吗 ？ | Kannst du mir diesen Satz übersetzen?
+S 例子 | 请 你 给{gěi} 我们 一 个 例子 。 | Gib uns bitte ein Beispiel.
+S 小组 | 我们 小组 一共 有 五 个 人 。 | Unsere Gruppe hat insgesamt fünf Leute.
+S 积累 | 学 外语 要 每 天 积累 词语 。 | Beim Fremdsprachenlernen muss man jeden Tag Wörter sammeln.
+
+G 2 | Selbst wenn: 即使 / 就是 … 也
+rule: Mit 即使 oder 就是 sagst du „selbst wenn“: Auch in diesem Fall ändert sich nichts. Im zweiten Satzteil steht 也 vor dem Tun, nach der Person.
+pattern: 即使/就是 + [ANGENOMMENER FALL] ， [WER] + 也 + [TUT]
+trap: 也 steht nie vor der Person. Sag 即使下雨，我也去, nicht 也我去. Anders als im Deutschen rückt das Verb nicht nach vorn.
+more: 即使 und 就是 bedeuten hier dasselbe, 就是 klingt etwas umgangssprachlicher. Es geht meist um einen angenommenen Fall. Für etwas, das wirklich so ist („obwohl“), nimmt man 虽然 … 但是.
+E [即使] 下雨 ， 我 也 去 。 | Selbst wenn es regnet, gehe ich hin.
+E [即使] 很 难 ， 我 也 不 放弃 。 | Selbst wenn es schwer ist, gebe ich nicht auf.
+E [就是] 工作 很 忙 ， 他 也 每 天 阅读 。 | Selbst wenn er viel Arbeit hat, liest er jeden Tag.
+E [即使] 你 不 同意 ， 我 也 要 这样 做 。 | Auch wenn du nicht einverstanden bist, werde ich es so machen.
+E [就是] 老师 不 检查 ， 我们 也 应该 认真 预习 。 | Selbst wenn die Lehrerin nicht kontrolliert, sollten wir uns sorgfältig vorbereiten.
+X 即使 | 所以 但是 很 吗
+
+# Lektion 7
+S 文字 | 汉字 是 一 种{zhǒng} 很 有意思 的 文字 。 | Die chinesischen Zeichen sind eine sehr interessante Schrift.
+S 重点 | 这 一 课 的 重点 是 语法 。 | Der Schwerpunkt dieser Lektion ist die Grammatik.
+S 详细 | 老师 解释 得{de} 很 详细 。 | Die Lehrerin erklärt sehr ausführlich.
+S 总结 | 下课 以前 ， 老师 总结 了{le} 今天 的 重点 。 | Vor Unterrichtsende hat die Lehrerin die wichtigsten Punkte von heute zusammengefasst.
+S 功课 | 孩子 每 天 放学 以后 先 做 功课 。 | Das Kind macht jeden Tag nach der Schule zuerst Hausaufgaben.
+
+# Lektion 8
+S 举例 | 你 能 举例 说明 一下 吗 ？ | Kannst du das mit einem Beispiel erklären?
+S 流利 | 她 的 汉语 说 得{de} 很 流利 。 | Sie spricht fließend Chinesisch.
+S 查找 | 我 常常 在 网站 上 查找 资料 。 | Ich suche oft auf Websites nach Material.
+S 资料 | 这些 资料 对 我 很 有用 。 | Diese Unterlagen sind sehr nützlich für mich.
+
+D Vor der Prüfung
+A: 王明 ， 下 个 星期 考试 ， 你 复习 得{de} 怎么样 了{le} ？ | Wang Ming, nächste Woche ist Prüfung. Wie weit bist du mit dem Wiederholen?
+B: 还{hái} 在 复习 。 我 不 知道 重点 是 什么 。 | Ich bin noch dabei. Ich weiß nicht, was die Schwerpunkte sind.
+A: 老师 总结 过{guo} ， 重点 是 语法 和{hé} 阅读 。 | Die Lehrerin hat es zusammengefasst: Grammatik und Lesen.
+B: 有 的 语法 我 连 例子 都{dōu} 看{kàn} 不 懂 。 | Bei mancher Grammatik verstehe ich nicht einmal die Beispiele.
+A: 我 有 一些 资料 ， 解释 得{de} 很 详细 。 | Ich habe Unterlagen, die das sehr ausführlich erklären.
+B: 太 好{hǎo} 了{le} ！ 听力 呢 ？ 你 是 怎么 练习 的 ？ | Super! Und das Hörverstehen? Wie übst du das?
+A: 我 每 天 听 二十 分钟 ， 慢慢 积累 。 | Ich höre jeden Tag zwanzig Minuten und baue es nach und nach auf.
+B: 所以 你 的 汉语 这么 流利 ！ | Deshalb sprichst du so fließend Chinesisch!
+Q Was sind die Schwerpunkte der Prüfung? | Grammatik und Lesen | Hören und Sprechen | Schreiben und Übersetzen
+Q Was bietet A an? | ausführliche Unterlagen | einen eigenen Aufsatz | die Lösungen der Prüfung
+Q Wie übt A das Hörverstehen? | jeden Tag zwanzig Minuten hören | einmal pro Woche einen Film sehen | mit der Lehrerin telefonieren

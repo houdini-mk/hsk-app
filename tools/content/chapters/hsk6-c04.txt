@@ -1,0 +1,198 @@
+# HSK 6, Kapitel 4: Nachbarschaft und Gemeinschaft
+N 王{Wáng} 小李{Xiǎo Lǐ} 小张{Xiǎo Zhāng}
+
+# Lektion 1
+S 隔壁 | 隔壁 新 搬 来 了{le} 一 家 人 。 | Nebenan ist eine neue Familie eingezogen.
+S 户 | 我们 这 层{céng} 楼 一共 住 着{zhe} 四 户 人家 。 | Auf unserer Etage wohnen insgesamt vier Haushalte.
+S 住宅 | 这 一带 大多 是 住宅 ， 商店 很 少{shǎo} 。 | In dieser Gegend stehen überwiegend Wohnhäuser, Geschäfte gibt es nur wenige.
+S 也好 | 搬 到 这儿 也好 ， 离 公司 比较 近 。 | Hierher zu ziehen ist auch gut, es ist näher an der Firma.
+S 楼道 | 请 不要 把 自行车 放 在 楼道 里 。 | Bitte stell dein Fahrrad nicht im Hausflur ab.
+
+# Lektion 2
+S 互助 | 邻居 之间 应该 互助 。 | Nachbarn sollten sich gegenseitig helfen.
+S 老太太 | 隔壁 的 老太太 每 天 早上 都 去 公园 散步 。 | Die alte Dame von nebenan geht jeden Morgen im Park spazieren.
+S 除非 | 除非 有 急 事 ， 否则 他 不 会 半夜 给 我 打 电话 。 | Es sei denn, es ist dringend, sonst ruft er mich nicht mitten in der Nacht an.
+S 长辈 | 见 到 长辈 要 主动 打招呼 。 | Wenn man Ältere trifft, sollte man sie von sich aus grüßen.
+S 打交道 | 我 在 物业 工作 ， 每 天 都 要 跟 居民 打交道 。 | Ich arbeite bei der Hausverwaltung und habe jeden Tag mit den Bewohnern zu tun.
+
+# Lektion 3
+S 热线 | 有 问题 可以 拨打 社区 的 服务 热线 。 | Bei Problemen kannst du die Service-Hotline des Wohnviertels anrufen.
+S 公告 | 楼 下 贴 了{le} 一 张 停 水 的 公告 。 | Unten hängt eine Bekanntmachung, dass das Wasser abgestellt wird.
+S 待#3856 | 邻居 们 待{dài} 我 像 亲人 一样 。 | Die Nachbarn behandeln mich wie eine Verwandte.
+S 姑姑 | 我 姑姑 就 住 在 我们 隔壁 。 | Meine Tante, die Schwester meines Vaters, wohnt direkt neben uns.
+S 舅舅 | 舅舅 每 次 来 看 我们 ， 都 会 带 很 多 水果 。 | Jedes Mal, wenn mein Onkel (Mamas Bruder) uns besucht, bringt er viel Obst mit.
+
+# Lektion 4
+S 侄子 | 这个 周末 我 要 带 侄子 去 公园 玩 。 | Dieses Wochenende gehe ich mit meinem Neffen, dem Sohn meines Bruders, in den Park.
+S 启事 | 他 的 猫 丢 了{le} ， 所以 在 楼 下 贴 了{le} 一 张 启事 。 | Seine Katze ist verschwunden, deshalb hat er unten eine Suchanzeige aufgehängt.
+S 媳妇 | 王 奶奶 常 说 她 儿子 的 媳妇 很 能干 。 | Oma Wang sagt oft, dass die Frau ihres Sohnes sehr tüchtig ist.
+S 姨 | 我 姨 做 的 菜 特别 好吃 。 | Das Essen, das meine Tante (Mamas Schwester) kocht, schmeckt besonders gut.
+S 亲属 | 只有 病人 的 亲属 才 能 进 病房 。 | Nur Angehörige des Patienten dürfen ins Krankenzimmer.
+
+# Lektion 5
+S 外甥 | 我 外甥 是 我 姐姐 的 儿子 ， 今年 五 岁 。 | Mein Neffe ist der Sohn meiner älteren Schwester, er ist dieses Jahr fünf.
+S 怀孕 | 隔壁 的 小张 怀孕 了{le} ， 大家 都 为 她 高兴 。 | Xiao Zhang von nebenan ist schwanger, alle freuen sich für sie.
+S 跟前 | 小 狗 跑 到 我 跟前 ， 一直 摇 尾巴 。 | Der kleine Hund lief zu mir hin und wedelte die ganze Zeit mit dem Schwanz.
+S 婴儿 | 婴儿 刚 睡 着{zháo} ， 我们 说话 声音 小 一 点 。 | Der Säugling ist gerade eingeschlafen, lass uns leiser sprechen.
+S 家属 | 医生 请 病人 家属 在 外面 等候 。 | Der Arzt bittet die Familienangehörigen des Patienten, draußen zu warten.
+
+G 1 | Zustimmen mit Einschränkung: 那倒(也)是 und 也好
+rule: Mit 那倒是 oder 那倒也是 gibst du jemandem recht, oft nachdem du erst anders gedacht hast. 也好 steht am Ende eines Gedankens und heißt: Das ist auch in Ordnung, es hat ebenfalls Vorteile.
+pattern: 那倒是 / 那倒也是 ， [BEGRÜNDUNG]  /  [VORSCHLAG ODER LAGE] + 也好
+trap: 也好 ist keine Begeisterung. Es klingt eher wie „auch nicht schlecht“. Und 那倒是 bedeutet nicht „das ist umgekehrt“, sondern „da hast du allerdings recht“.
+more: 那倒是 kommt immer als Antwort auf etwas, das jemand gerade gesagt hat. Mit 也 wird die Zustimmung noch etwas vorsichtiger: „Na ja, stimmt auch wieder.“ Nach 也好 folgt oft ein Grund, warum die Sache doch ihr Gutes hat.
+E 早 一点儿 去 [也好] 。 | Früh hinzugehen ist auch nicht schlecht.
+E 那 [倒是] ， 你 说 得{de} 对 。 | Da hast du allerdings recht.
+E 让 他 自己 试 一 试 [也好] ， 可以 增加 一 点 经验 。 | Es ist auch gut, ihn selbst probieren zu lassen, so sammelt er etwas Erfahrung.
+E 那 [倒] 也 是 ， 有 个 好 邻居 确实 很 方便 。 | Stimmt auch wieder, ein guter Nachbar ist wirklich praktisch.
+E 周末 在 家 休息 [也好] ， 反正 外面 人 太 多 了{le} 。 | Das Wochenende zu Hause zu verbringen ist auch gut, draußen ist es sowieso zu voll.
+X 也好 | 难道 因为 虽然 如果
+
+# Lektion 6
+S 娃娃 | 邻居 家 的 孩子 抱 着{zhe} 一 个 娃娃 在 楼 下 玩 。 | Das Nachbarskind spielt unten mit einer Puppe im Arm.
+S 少儿 | 社区 周末 开 了{le} 一 个 少儿 书法 班 。 | Das Wohnviertel hat am Wochenende einen Kalligrafiekurs für Kinder eingerichtet.
+S 岁数 | 王 爷爷 这么 大 岁数 了{le} ， 身体 还 很 好 。 | Opa Wang ist schon so alt und trotzdem noch sehr fit.
+S 听话 | 这个 孩子 很 听话 ， 从不 让 父母 担心 。 | Dieses Kind ist sehr brav und macht seinen Eltern nie Sorgen.
+S 淘气 | 我 侄子 特别 淘气 ， 总是 把 玩具 扔 得{de} 到处 都 是 。 | Mein Neffe ist besonders frech und wirft sein Spielzeug immer überall herum.
+
+D Die neuen Nachbarn
+A: 小李 ， 隔壁 是 不 是 搬 来 新 邻居 了{le} ？ | Xiao Li, sind nebenan neue Nachbarn eingezogen?
+B: 是 啊 ， 一 对 夫妇 ， 还 有 一 个 婴儿 。 | Ja, ein Ehepaar mit einem Säugling.
+A: 我 昨天 晚上 好像 听见 孩子 哭 了{le} 。 | Ich glaube, ich habe gestern Abend ein Kind weinen gehört.
+B: 他们 还 有 一 个 五 岁 的 女儿 ， 很 听话 。 | Sie haben auch eine fünfjährige Tochter, die sehr brav ist.
+A: 我们 要 不要 去 打招呼 ？ | Sollen wir mal hingehen und Hallo sagen?
+B: 去 一下 也好 ， 以后 可以 互助 。 | Das wäre auch nicht schlecht, dann kann man sich später gegenseitig helfen.
+A: 那 我 带 一 个 娃娃 送 给 他们 的 女儿 吧 。 | Dann bringe ich ihrer Tochter eine Puppe mit.
+Q Wer wohnt jetzt nebenan? | ein Ehepaar mit zwei Kindern | eine alte Dame allein | drei Studenten
+Q Was will A mitbringen? | eine Puppe | Obst | einen Kuchen
+
+# Lektion 7
+S 逗 | 舅舅 很 会 逗 孩子 笑 。 | Mein Onkel kann Kinder sehr gut zum Lachen bringen.
+S 未成年人 | 这 家 酒吧 不 接待 未成年人 。 | Diese Bar bedient keine Minderjährigen.
+S 养老 | 很 多 老人 希望 在 自己 家 里 养老 。 | Viele alte Menschen möchten ihren Lebensabend in den eigenen vier Wänden verbringen.
+S 福利 | 社区 为 老人 提供 了{le} 很 多 福利 。 | Das Wohnviertel bietet alten Menschen viele Sozialleistungen.
+S 关爱 | 独自 生活 的 老人 更 需要 大家 的 关爱 。 | Alleinlebende alte Menschen brauchen die Fürsorge aller ganz besonders.
+
+# Lektion 8
+S 街头 | 晚上 ， 街头 有 很 多 卖 小吃 的 。 | Abends gibt es auf der Straße viele Imbissverkäufer.
+S 大方 | 隔壁 阿姨 很 大方 ， 做 了{le} 好吃 的 总是 分 给 我们 。 | Die Frau nebenan ist sehr großzügig: Wenn sie etwas Leckeres kocht, gibt sie uns immer etwas ab.
+S 养老院 | 周末 有些 志愿者 去 养老院 看望 老人 。 | Am Wochenende besuchen einige Freiwillige die alten Leute im Altenheim.
+S 小气 | 他 太 小气 了{le} ， 连 一 支 笔 都 舍不得 借 给 别人 。 | Er ist so geizig, dass er nicht einmal einen Stift verleihen mag.
+S 关怀 | 老人 们 感受 到 了{le} 社区 的 关怀 。 | Die alten Leute haben die Fürsorge des Wohnviertels gespürt.
+
+# Lektion 9
+S 来往 | 搬家 以后 ， 我们 跟 原来 的 邻居 很 少{shǎo} 来往 了{le} 。 | Seit dem Umzug haben wir kaum noch Kontakt zu den früheren Nachbarn.
+S 吵架 | 楼 上 那 对 夫妇 昨天 晚上 又 吵架 了{le} 。 | Das Ehepaar oben hat gestern Abend schon wieder gestritten.
+S 纠纷 | 邻居 之间 有 了{le} 纠纷 ， 最好 坐 下来 好好 谈谈 。 | Wenn es unter Nachbarn Streit gibt, setzt man sich am besten zusammen und redet in Ruhe.
+S 净 | 这 几 天 净 下雨 ， 衣服 都 干{gān} 不 了{liǎo} 。 | In den letzten Tagen hat es nur geregnet, die Wäsche wird einfach nicht trocken.
+S 投诉 | 因为 楼 上 太 吵 ， 他 向 物业 投诉 了{le} 好 几 次 。 | Weil es oben so laut ist, hat er sich schon mehrmals bei der Hausverwaltung beschwert.
+
+G 2 | Nur wenn: 除非……才 / 否则
+rule: 除非 nennt die einzige Bedingung. Mit 才 sagst du: Nur dann passiert es. Mit 否则 oder 不然 sagst du: Wenn die Bedingung nicht erfüllt ist, dann passiert Folgendes.
+pattern: 除非 + [BEDINGUNG] ， [WER] 才 + [TUT]  /  除非 + [BEDINGUNG] ， 否则 / 不然 + [FOLGE]
+trap: Nach 才 kommt das Ergebnis, wenn die Bedingung erfüllt ist. Nach 否则 kommt das Ergebnis, wenn sie nicht erfüllt ist. Verwechsle die beiden nicht.
+more: Im Deutschen entspricht 除非……才 meist „nur wenn“, 除非……否则 eher „es sei denn …, sonst …“. 才 steht hinter der handelnden Person, 否则 und 不然 stehen davor, am Anfang des zweiten Satzteils. 不然 klingt etwas mehr nach gesprochener Sprache.
+E [除非] 你 请 我 ， 我 才 去 。 | Ich gehe nur, wenn du mich einlädst.
+E [除非] 下雨 ， [否则] 我 每 天 都 走路 上班 。 | Es sei denn, es regnet, sonst gehe ich jeden Tag zu Fuß zur Arbeit.
+E [除非] 你 亲自 去 请 他 ， 他 才 肯 来 。 | Er ist nur bereit zu kommen, wenn du ihn persönlich einlädst.
+E [除非] 邻居 同意 ， [否则] 你 不 能 把 东西 放 在 他 门口 。 | Es sei denn, der Nachbar ist einverstanden, sonst darfst du nichts vor seine Tür stellen.
+E 除非 楼 上 晚上 能 安静 一 点 ， [不然] 我 就 向 物业 投诉 。 | Wenn es oben abends nicht ruhiger wird, beschwere ich mich bei der Hausverwaltung.
+X 除非 | 虽然 即使 尽管
+
+# Lektion 10
+S 噪声 | 装修 的 噪声 让 人 没法儿 休息 。 | Bei dem Renovierungslärm kann man sich unmöglich ausruhen.
+S 打架 | 两 个 孩子 为了 一 个 玩具 打架 了{le} 。 | Zwei Kinder haben sich wegen eines Spielzeugs geprügelt.
+S 争吵 | 他们 常常 为了 停车 的 事情 争吵 。 | Sie streiten oft wegen des Parkens.
+S 妨碍 | 把 车 停 在 这儿 会 妨碍 别人 通行 。 | Wenn du das Auto hier parkst, behinderst du die anderen beim Durchkommen.
+S 干扰 | 请 把 声音 开 小 一 点 ， 别 干扰 邻居 休息 。 | Bitte mach leiser und stör die Nachbarn nicht beim Ausruhen.
+
+# Lektion 11
+S 为难 | 我 知道 你 很 忙 ， 我 不 想 为难 你 。 | Ich weiß, dass du viel zu tun hast, ich will dich nicht in Verlegenheit bringen.
+S 委屈 | 孩子 觉得 很 委屈 ， 哭 了{le} 起来 。 | Das Kind fühlte sich ungerecht behandelt und fing an zu weinen.
+S 尴尬 | 我 叫 错 了{le} 邻居 的 名字 ， 真 尴尬 。 | Ich habe den Nachbarn mit dem falschen Namen angeredet, wie peinlich.
+S 认错 | 他 知道 自己 不 对 ， 主动 向 邻居 认错 。 | Er wusste, dass er im Unrecht war, und gab dem Nachbarn gegenüber von sich aus seinen Fehler zu.
+S 困扰 | 楼 上 的 噪声 困扰 了{le} 我们 很 长{cháng} 时间 。 | Der Lärm von oben hat uns lange Zeit geplagt.
+
+# Lektion 12
+S 不耐烦 | 他 等 得{de} 不耐烦 了{le} 。 | Er wurde beim Warten ungeduldig.
+S 招 | 她 站 在 阳台 上 向 我 招 了{le} 招 手 。 | Sie stand auf dem Balkon und winkte mir zu.
+S 当面 | 有 什么 意见 ， 最好 当面 说 清楚 。 | Wenn dich etwas stört, sprichst du es am besten persönlich an.
+S 牵 | 老太太 牵 着{zhe} 小 狗 在 楼 下 散步 。 | Die alte Dame führt unten ihren kleinen Hund spazieren.
+S 家园 | 保护 环境 就是 保护 我们 共同 的 家园 。 | Die Umwelt zu schützen heißt, unsere gemeinsame Heimat zu schützen.
+
+D Die Beschwerde
+A: 您 好 ， 我 是 楼 下 的 小 王 。 不好意思 ， 打扰 一下 。 | Guten Tag, ich bin Xiao Wang von unten. Entschuldigen Sie die Störung.
+B: 你 好 ， 有 什么 事 吗 ？ | Hallo, was gibt es?
+A: 最近 晚上 噪声 有点儿 大 ， 干扰 我们 休息 。 | In letzter Zeit ist es abends ziemlich laut, das stört unsere Ruhe.
+B: 真 对不起 ， 是 我 外甥 在 我 家 住 ， 他 很 淘气 。 | Das tut mir wirklich leid, mein Neffe wohnt gerade bei mir, und er ist sehr wild.
+A: 没关系 。 我 不 想 为难 您 ， 也 不 想 向 物业 投诉 。 | Schon gut. Ich will Sie nicht in Verlegenheit bringen und mich auch nicht bei der Hausverwaltung beschweren.
+B: 谢谢 你 当面 告诉 我 。 九 点 以后 我 不 让 他 跑 了{le} 。 | Danke, dass du es mir persönlich sagst. Nach neun Uhr lasse ich ihn nicht mehr herumrennen.
+A: 那 太 好 了{le} ， 邻居 之间 有 事 好好 说 。 | Wunderbar, unter Nachbarn kann man ja in Ruhe über alles reden.
+Q Warum klingelt A bei B? | Es ist abends zu laut. | Das Wasser tropft durch die Decke. | Ein Paket ist falsch angekommen.
+Q Wer verursacht den Lärm? | Bs Neffe | Bs Hund | Bs Mann
+Q Was verspricht B? | Ab neun Uhr rennt das Kind nicht mehr. | Der Neffe zieht morgen aus. | B ruft die Hausverwaltung an.
+
+# Lektion 13
+S 家居 | 这 家 商店 专门 卖 家居 用品 。 | Dieses Geschäft verkauft speziell Haushalts- und Wohnartikel.
+S 角落 | 楼道 的 角落 里 堆 着{zhe} 很 多 旧 箱子 。 | In der Ecke des Hausflurs stapeln sich viele alte Kisten.
+S 空地 | 楼 前面 有 一 块 空地 ， 孩子 们 常 在 那儿 踢 足球 。 | Vor dem Haus gibt es eine freie Fläche, auf der die Kinder oft Fußball spielen.
+S 周边 | 小区 周边 有 超市 、 医院 和 学校 ， 生活 很 方便 。 | In der Umgebung der Wohnanlage gibt es Supermarkt, Krankenhaus und Schule, man lebt dort sehr bequem.
+S 绿化 | 这个 小区 绿化 得{de} 很 好 ， 到处 都 是 树 和 花 。 | Diese Wohnanlage ist sehr schön begrünt, überall sind Bäume und Blumen.
+
+# Lektion 14
+S 栏 | 社区 的 公告 栏 里 贴 了{le} 一 张 启事 。 | Am Schwarzen Brett des Wohnviertels hängt eine Anzeige.
+S 墙壁 | 墙壁 太 薄{báo} ， 隔壁 说话 都 听 得{de} 见 。 | Die Wände sind so dünn, dass man die Nachbarn sogar reden hört.
+S 走廊 | 请 不要 在 走廊 里 抽 烟 。 | Bitte rauch nicht im Korridor.
+S 照明 | 楼道 里 的 照明 坏 了{le} ， 晚上 什么 都 看 不 见 。 | Die Beleuchtung im Hausflur ist kaputt, abends sieht man gar nichts.
+S 通风 | 每 天 早上 开 窗 通风 对 身体 好 。 | Jeden Morgen das Fenster zum Lüften zu öffnen ist gesund.
+
+G 3 | Hin und her: A这A那 und 左A右B
+rule: Wiederhole dasselbe Tunwort mit 这 und 那, um „alles Mögliche tun“ zu sagen. Mit 左 und 右 vor zwei Tunwörtern sagst du, dass jemand etwas immer wieder tut.
+pattern: [TUN] + 这 + [TUN] + 那  /  左 + [TUN] + 右 + [TUN]
+trap: 左 und 右 meinen hier nicht wirklich links und rechts. 左思右想 heißt einfach „hin und her überlegen“. Hänge an diese Vierergruppen auch kein Ding mehr an.
+more: Beide Muster bestehen aus genau vier Zeichen und brauchen einsilbige Tunwörter, zum Beispiel 问, 说, 买, 忙, 看. 问这问那 klingt nach vielen Fragen, 说这说那 nach viel Gerede, manchmal leicht genervt. Einige Formen wie 左思右想 sind feste Wendungen.
+E 孩子 总是 [问这问那] 。 | Das Kind fragt ständig alles Mögliche.
+E 他 [左看右看] ， 还是 没有 找 到 钥匙 。 | Er schaute überall hin und her und fand den Schlüssel trotzdem nicht.
+E 奶奶 一 来 就 [忙这忙那] ， 一会儿 也 不 休息 。 | Kaum ist Oma da, werkelt sie an allem herum und ruht sich keinen Moment aus.
+E 我 [左思右想] ， 决定 去 跟 邻居 当面 谈谈 。 | Ich habe hin und her überlegt und beschlossen, persönlich mit dem Nachbarn zu reden.
+E 搬 到 新 家 以后 ， 妈妈 天 天 [买这买那] ， 房间 都 快 放 不 下 了{le} 。 | Seit dem Umzug kauft Mama täglich dies und das, bald passt nichts mehr ins Zimmer.
+X 左看右看 | 一模一样 不得了 不要紧
+
+# Lektion 15
+S 暖气 | 家 里 的 暖气 坏 了{le} ， 我 给 物业 打 了{le} 电话 。 | Die Heizung zu Hause ist kaputt, ich habe die Hausverwaltung angerufen.
+S 心疼 | 看 到 老太太 一 个 人 搬 那么 重{zhòng} 的 东西 ， 我 很 心疼 。 | Als ich sah, wie die alte Dame allein so schwere Sachen schleppte, tat sie mir sehr leid.
+S 消防 | 不要 在 消防 通道 停车 。 | Parke nicht in der Feuerwehrzufahrt.
+S 火灾 | 冬天 天气 很 干{gān} ， 要 注意 防止 火灾 。 | Im Winter ist die Luft trocken, man muss darauf achten, Brände zu verhindern.
+S 点燃 | 请 不要 在 楼道 里 点燃 任何 东西 。 | Bitte zünde im Hausflur nichts an.
+
+# Lektion 16
+S 暖 | 开 了{le} 暖气 以后 ， 房间 里 暖 多 了{le} 。 | Seit die Heizung läuft, ist es im Zimmer viel wärmer.
+S 灭 | 离开 以前 ， 请 把 火 灭 了{le} 。 | Bitte lösch das Feuer, bevor du gehst.
+S 小偷儿 | 邻居 发现 了{le} 小偷儿 ， 马上 就 报警 了{le} 。 | Der Nachbar bemerkte den Dieb und rief sofort die Polizei.
+S 上当 | 王 奶奶 差点儿 上当 。 | Oma Wang wäre beinahe darauf hereingefallen.
+S 骗子 | 打 电话 的 那个 人 是 个 骗子 ， 别 相信 他 。 | Der Anrufer ist ein Betrüger, glaub ihm nicht.
+
+# Lektion 17
+S 公安 | 公安 部门 提醒 老人 小心 骗子 。 | Die Polizeibehörde warnt alte Menschen vor Betrügern.
+S 扑灭 | 大 火 很 快 就 被 扑灭 了{le} 。 | Der Großbrand wurde rasch gelöscht.
+S 偷 | 他 的 自行车 昨天 晚上 被 人 偷 了{le} 。 | Sein Fahrrad wurde gestern Abend gestohlen.
+S 捐款 | 很 多 居民 为 生病 的 孩子 捐款 。 | Viele Bewohner spenden Geld für das kranke Kind.
+S 欺骗 | 做 生意 不 能 欺骗 顾客 。 | Als Geschäftsmann darf man die Kunden nicht betrügen.
+
+# Lektion 18
+S 公益 | 她 经常 参加 社区 的 公益 活动 。 | Sie macht oft bei gemeinnützigen Aktionen im Wohnviertel mit.
+S 自愿 | 参加 这 项 活动 完全 是 自愿 的 。 | Die Teilnahme an dieser Aktion ist völlig freiwillig.
+S 出力 | 小区 的 事情 ， 大家 都 应该 出力 。 | Bei Angelegenheiten der Wohnanlage sollten sich alle einsetzen.
+S 捐赠 | 他 把 很 多 旧 书 捐赠 给 了{le} 山区 的 学校 。 | Er hat viele alte Bücher an eine Schule in den Bergen gespendet.
+
+D Der Anruf
+A: 小李 ， 刚才 有 人 打 电话 ， 让 我 给 养老院 捐款 。 | Xiao Li, gerade hat jemand angerufen, ich soll Geld für ein Altenheim spenden.
+B: 王 奶奶 ， 您 把 钱 给 他 了{le} 吗 ？ | Oma Wang, haben Sie ihm das Geld geschickt?
+A: 还 没有 。 做 公益 是 好 事 嘛 ， 我 也 想 出力 。 | Noch nicht. Etwas Gemeinnütziges zu tun ist doch eine gute Sache, ich will auch meinen Beitrag leisten.
+B: 您 别 急 ， 他 可能 是 个 骗子 ， 专门 欺骗 老人 。 | Nichts überstürzen, das könnte ein Betrüger sein, der gezielt alte Leute reinlegt.
+A: 那 倒是 ， 我 左思右想 ， 也 觉得 有点儿 奇怪 。 | Da hast du recht, ich habe hin und her überlegt und finde es auch etwas seltsam.
+B: 除非 您 亲自 去 养老院 问 清楚 ， 否则 别 给 钱 。 | Geben Sie kein Geld, es sei denn, Sie fragen selbst beim Altenheim nach.
+A: 好 ， 差点儿 上当 。 谢谢 你 的 关心 ！ | Gut, fast wäre ich darauf hereingefallen. Danke, dass du dich kümmerst!
+Q Worum bat der Anrufer? | um eine Geldspende | um alte Bücher | um Hilfe beim Umzug
+Q Was vermutet B? | Der Anrufer ist ein Betrüger. | Das Altenheim wird geschlossen. | Oma Wang hat sich verwählt.
+Q Was rät B? | erst selbst beim Altenheim nachfragen | sofort bezahlen | dem Anrufer Bücher schicken

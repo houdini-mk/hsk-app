@@ -1,0 +1,65 @@
+# HSK 3, Kapitel 15: Sport und Wettkampf
+N 小李{Xiǎo Lǐ}
+
+# Lektion 1
+S 比赛 | 明天 的 比赛 几 点 开始 ？ | Um wie viel Uhr beginnt morgen das Spiel?
+S 体育 | 我 最 喜欢 上 体育 课 。 | Am liebsten habe ich Sportunterricht.
+S 网球 | 周末 我们 去 打 网球 吧 。 | Lass uns am Wochenende Tennis spielen gehen.
+S 运动员 | 我 哥哥 是 运动员 。 | Mein großer Bruder ist Sportler.
+S 跳 | 他 跳 得{de} 很 高 。 | Er springt sehr hoch.
+
+# Lektion 2
+S 羽毛球 | 你 会 打 羽毛球 吗 ？ | Kannst du Badminton spielen?
+S 球场 | 球场 上 有 很 多 人 。 | Auf dem Sportplatz sind viele Leute.
+S 坚持 | 他 每 天 坚持 跑步 。 | Er geht beharrlich jeden Tag laufen.
+S 得分 | 太 好 了{le} ， 他 又 得分 了{le} ！ | Super, er hat schon wieder gepunktet!
+S 突然 | 比赛 的 时候 ， 突然 下雨 了{le} 。 | Während des Spiels begann es plötzlich zu regnen.
+
+G 1 | Früher, später, mehr: 比他早到十分钟
+rule: Vergleichst du, wie früh oder wie viel jemand etwas tut, setze 早, 晚, 多 oder 少 direkt vor das Tun-Wort. Um wie viel, sagst du erst danach.
+pattern: [A] + 比 + [B] + 早 / 晚 / 多 / 少 + [TUN] + [WIE VIEL]
+trap: Die Menge steht hinter dem Tun-Wort: nicht 他比我十分钟早到, sondern 他比我早到十分钟.
+more: Das deutsche „zehn Minuten früher“ steht im Chinesischen also verteilt: 早 vor dem Tun, 十分钟 danach. Ohne genaue Menge passt 一会儿 oder 一点儿: 我比你早到一会儿. Ein Ding gehört direkt hinter die Menge: 他比我多喝了一杯茶 („Er hat eine Tasse Tee mehr getrunken als ich“).
+E 他 比 我 [早] 到 十 分钟 。 | Er kommt zehn Minuten früher an als ich.
+E 我 比 他 [晚] 到 了{le} 五 分钟 。 | Ich bin fünf Minuten später angekommen als er.
+E 哥哥 比 我 [多] 吃 了{le} 一 个 苹果 。 | Mein großer Bruder hat einen Apfel mehr gegessen als ich.
+E 今天 我 比 昨天 [少] 睡 了{le} 一 个 小时 。 | Heute habe ich eine Stunde weniger geschlafen als gestern.
+E 他 每 天 比 我 [多] 练 一 个 小时 网球 。 | Er trainiert jeden Tag eine Stunde länger Tennis als ich.
+X 早 | 很 太 最 更
+
+# Lektion 3
+S 体育馆 | 我们 学校 的 体育馆 很 大 。 | Die Sporthalle unserer Schule ist groß.
+S 得#583 | 她 这 次 比赛 得{dé} 了{le} 第 一 名 。 | Sie hat bei diesem Wettkampf den ersten Platz belegt.
+S 差 | 我 网球 打 得{de} 很 差 。 | Ich spiele sehr schlecht Tennis.
+S 世界 | 世界 上 很 多 人 喜欢 足球 。 | Viele Menschen auf der Welt mögen Fußball.
+
+G 2 | Anfangen und weitermachen: 起来, 下去
+rule: Hinter einem Tun- oder Wie-Wort zeigt 起来, dass etwas anfängt, bei manchen Tun-Wörtern auch 上. 下去 zeigt, dass es von jetzt an weitergeht. 下来 zeigt, dass jemand bis zu einem Zeitpunkt durchgehalten hat.
+pattern: [TUN / WIE] + 起来 (Beginn)  oder  [TUN] + 上 (Beginn)  oder  [TUN] + 下去 / 下来 (Fortdauer)
+trap: Übersetze 起来 und 下去 hier nicht als „aufstehen“ und „hinuntergehen“. Sie sagen nur, dass etwas beginnt oder weitergeht.
+more: Hat das Tun-Wort ein Ding bei sich, steht es vor 来: 下起雨来 („es beginnt zu regnen“), 打起球来. 喜欢上 heißt „anfangen zu mögen“. 坚持下去 schaut nach vorn („weiter durchhalten“), 坚持下来 schaut zurück („bis hierher durchgehalten“).
+E 大家 都 笑 [起来] 了{le} 。 | Alle fingen an zu lachen.
+E 天气 热 [起来] 了{le} 。 | Es wird langsam heiß.
+E 请 你 说 [下去] 。 | Bitte sprich weiter.
+E 虽然 很 累 ， 可是 我 想 坚持 [下去] 。 | Ich bin zwar müde, aber ich möchte weiter durchhalten.
+E 从 那 以后 ， 我 喜欢 [上] 了{le} 打 网球 。 | Seitdem spiele ich richtig gern Tennis.
+X 起来 | 进去 进来 出去
+
+# Lektion 4
+S 半天 | 我 等 了{le} 半天 ， 他 还{hái} 没 来 。 | Ich habe ewig gewartet, und er ist immer noch nicht da.
+S 得到 | 他 得到 了{le} 很 多 人 的 帮助 。 | Er hat von vielen Menschen Hilfe bekommen.
+S 名单 | 比赛 的 名单 上 有 你 的 名字 。 | Dein Name steht auf der Liste für den Wettkampf.
+S 最近 | 你 最近 常常 运动 吗 ？ | Treibst du in letzter Zeit oft Sport?
+
+D Training in der Sporthalle
+A: 小李 ， 你 最近 怎么 这么 忙 ？ | Xiao Li, warum bist du in letzter Zeit so beschäftigt?
+B: 下 个 星期 有 羽毛球 比赛 ， 我 每 天 都 去 体育馆 练习 。 | Nächste Woche ist ein Badmintonturnier, ich trainiere jeden Tag in der Sporthalle.
+A: 你 每 天 练 多 长{cháng} 时间 ？ | Wie lange trainierst du jeden Tag?
+B: 两 个 小时 ， 比 以前 多 练 一 个 小时 。 | Zwei Stunden, eine Stunde länger als früher.
+A: 你 不 累 吗 ？ | Bist du da nicht müde?
+B: 很 累 ， 可是 我 要 坚持 下去 。 | Sehr müde, aber ich will durchhalten.
+A: 我 看 了{le} 比赛 的 名单 ， 上面 有 很 多 很 好 的 运动员 。 | Ich habe die Teilnehmerliste gesehen. Da stehen viele sehr gute Sportler drauf.
+B: 没 关系 。 如果 我 得{dé} 了{le} 第 一 名 ， 我 请 你 吃 饭 ！ | Macht nichts. Wenn ich Erster werde, lade ich dich zum Essen ein!
+A: 太 好 了{le} ！ 比赛 那 天 我 一定 去 看 。 | Super! Am Tag des Turniers komme ich auf jeden Fall zum Zuschauen.
+Q Warum ist B so beschäftigt? | B trainiert für ein Badmintonturnier | B lernt für eine Prüfung | B arbeitet in der Sporthalle
+Q Was verspricht B für den Fall eines Sieges? | A zum Essen einzuladen | A Badminton beizubringen | weniger zu trainieren

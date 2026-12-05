@@ -1,0 +1,53 @@
+# HSK 3, Kapitel 22: Nachrichten und Gesellschaft
+
+# Lektion 1
+S 新闻 | 爸爸 每 天 晚上 都 看 新闻 。 | Papa sieht jeden Abend die Nachrichten.
+S 报纸 | 爷爷 喜欢 一边 喝 茶 ， 一边 看 报纸 。 | Opa trinkt gern Tee und liest dabei Zeitung.
+S 关于 | 我 想 买 一 本 关于 中国 历史 的 书 。 | Ich möchte ein Buch über chinesische Geschichte kaufen.
+S 电子书 | 我 常常 在 手机 上 看 电子书 。 | Ich lese oft E-Books auf dem Handy.
+S 网站 | 在 这个 网站 上 可以 买 机票 。 | Auf dieser Website kann man Flugtickets kaufen.
+
+# Lektion 2
+S 根据 | 根据 网上 的 新闻 ， 明天 有 大 雨 。 | Laut den Nachrichten im Internet regnet es morgen stark.
+S 听说 | 听说 学校 附近 开 了{le} 一 家 新 书店 。 | Ich habe gehört, dass in der Nähe der Schule eine neue Buchhandlung aufgemacht hat.
+S 发生 | 昨天 发生 了{le} 什么 事情 ？ | Was ist gestern passiert?
+S 关注 | 很 多 人 都 很 关注 这 条 新闻 。 | Viele Menschen verfolgen diese Meldung aufmerksam.
+S 解决 | 这个 问题 已经 解决 了{le} 。 | Dieses Problem ist schon gelöst.
+
+G 1 | Worüber und wonach: 关于, 根据, 向, 为
+rule: Diese Wörter stehen vor dem Wort, auf das sie sich beziehen: 关于 nennt das Thema („über“), 根据 die Grundlage („laut“), 向 die Person, an die sich ein Tun richtet, 为 die Person, für die man etwas tut.
+pattern: 关于 + [THEMA] + 的 + [DING]  /  根据 + [QUELLE] ， [AUSSAGE]  /  [WER] + 向 / 为 + [PERSON] + [TUT]
+trap: Im Deutschen heißt es „ein Buch über China“, im Chinesischen steht das Thema davor: 关于中国的书. Auch die Gruppe mit 向 oder 为 kommt vor das Tun, nicht ans Satzende.
+more: 关于 kann auch ganz am Satzanfang stehen und sagt dann, worum es jetzt geht. Mit 根据 nennst du deine Quelle, zum Beispiel 根据报纸 („laut der Zeitung“). 向他学习 heißt „von ihm lernen“, wörtlich lernt man „zu ihm hin“. 为 liest man hier wèi.
+E 这 是 一 本 [关于] 中国 的 书 。 | Das ist ein Buch über China.
+E 我们 应该 [向] 他 学习 。 | Wir sollten uns an ihm ein Beispiel nehmen.
+E 她 每 天 [为] 家人 做 早饭 。 | Sie macht jeden Tag Frühstück für ihre Familie.
+E [根据] 报纸 上 的 新闻 ， 明天 会 很 冷 。 | Laut der Zeitung wird es morgen sehr kalt.
+E [关于] 这个 问题 ， 我们 明天 再 说 吧 。 | Lass uns über diese Frage morgen reden.
+X 关于 | 把 被 离
+
+# Lektion 3
+S 受到 | 这个 网站 受到 很 多 年轻 人 的 欢迎 。 | Diese Website ist bei vielen jungen Leuten beliebt.
+S 其他 | 除了 新闻 以外 ， 他 不 看 其他 节目 。 | Außer den Nachrichten sieht er keine anderen Sendungen.
+S 以上 | 七十 岁 以上 的 老人 不 用 买 门票 。 | Senioren ab siebzig Jahren brauchen keine Eintrittskarte zu kaufen.
+S 以下 | 六 岁 以下 的 孩子 不 用 买 票 。 | Kinder unter sechs Jahren brauchen keine Karte zu kaufen.
+S 信用卡 | 您 好 ， 这儿 可以 用 信用卡 吗 ？ | Guten Tag, kann man hier mit Kreditkarte zahlen?
+
+# Lektion 4
+S 认得 | 你 还{hái} 认得 我 吗 ？ | Erkennst du mich noch?
+S 收到 | 我 收到 了{le} 你 的 邮件 。 | Ich habe deine E-Mail bekommen.
+S 遇见 | 昨天 我 在 路 上 遇见 了{le} 一 位 老 朋友 。 | Gestern habe ich unterwegs einen alten Freund getroffen.
+S 受 | 这个 节目 很 受 年轻 人 喜爱 。 | Diese Sendung ist bei jungen Leuten sehr beliebt.
+
+D Eine neue Bibliothek
+A: 你 看 昨天 的 新闻 了{le} 吗 ？ | Hast du gestern die Nachrichten gesehen?
+B: 没有 。 发生 了{le} 什么 事情 ？ | Nein. Was ist denn passiert?
+A: 听说 我们 小区 附近 要 开 一 个 新 图书馆 。 | Ich habe gehört, dass in der Nähe unserer Wohnanlage eine neue Bibliothek eröffnet werden soll.
+B: 你 是 在 哪儿 看 的 ？ | Wo hast du das gelesen?
+A: 在 一 个 网站 上 。 根据 这 条 新闻 ， 图书馆 明年 开 门 。 | Auf einer Website. Laut dieser Meldung öffnet die Bibliothek nächstes Jahr.
+B: 那儿 有 电子书 吗 ？ | Gibt es dort auch E-Books?
+A: 有 。 而且 十八 岁 以下 的 人 借 书 不 用 花 钱 。 | Ja. Und wer unter achtzehn ist, kann kostenlos Bücher ausleihen.
+B: 太 好 了{le} ！ 我 弟弟 一定 很 高兴 。 | Super! Mein jüngerer Bruder freut sich bestimmt.
+Q Wovon hat A erfahren? | In der Nähe eröffnet eine neue Bibliothek. | In der Nähe eröffnet eine neue Buchhandlung. | In der Nähe eröffnet ein neues Restaurant.
+Q Woher hat A die Information? | von einer Website | aus der Zeitung | von einem Nachbarn
+Q Wer kann laut Meldung kostenlos Bücher ausleihen? | Personen unter achtzehn | Personen über achtzehn | nur Studierende

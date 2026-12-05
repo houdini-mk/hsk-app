@@ -1,0 +1,79 @@
+# HSK 1, Kapitel 9: Chinesisch lernen
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Wörter 1
+S 会#82 | 我 爸爸 会 做 饭 。 | Mein Vater kann kochen.
+S 说 | 她 说 她 很 高兴 。 | Sie sagt, dass sie sich sehr freut.
+S 汉语 | 你 会 说 汉语 吗 ？ | Kannst du Chinesisch sprechen?
+S 学 | 我 想 学 汉语 。 | Ich möchte Chinesisch lernen.
+S 怎么 | 这个 汉语 怎么 说 ？ | Wie sagt man das auf Chinesisch?
+
+G 1 | Zwei Arten von „können“: 会 und 能
+rule: 会 benutzt du für Dinge, die man gelernt hat (eine Sprache, Kochen). 能 benutzt du, wenn etwas gerade möglich ist, zum Beispiel weil du Zeit hast oder die Umstände es erlauben. Beide stehen vor dem Tunwort.
+pattern: [WER] + 会 / 能 + [TUT] (+ 吗？)
+trap: Deutsch hat nur ein „können“. Frag dich: Habe ich es gelernt (会) oder geht es in dieser Lage (能)? Verneint wird mit 不: 不会, 不能.
+more: Auf Fragen mit 会 antwortest du oft einfach mit 会 oder 不会, auf Fragen mit 能 mit 能 oder 不能. 会 kann außerdem „werden“ bedeuten, wenn es um die Zukunft geht: 他明天会去学校 – Er wird morgen zur Schule gehen.
+E 我 [会] 说 汉语 。 | Ich kann Chinesisch sprechen.
+E 他 不 [会] 做 饭 。 | Er kann nicht kochen.
+E 你 [能] 听见 吗 ？ | Kannst du das hören?
+E 你 明天 [能] 去 吗 ？ | Kannst du morgen hingehen?
+E 对不起 ， 我 今天 不 [能] 去 。 | Tut mir leid, ich kann heute nicht hingehen.
+X 会 | 很 吗 的 个
+
+# Wörter 2
+S 写 | 你 的 名字 怎么 写 ？ | Wie schreibt man deinen Namen?
+S 问 | 你 去 问 老师 吧 。 | Geh doch den Lehrer fragen.
+S 汉字 | 我 喜欢 写 汉字 。 | Ich schreibe gern chinesische Schriftzeichen.
+S 一下 | 请问 一下 ， 书店 在 哪儿 ？ | Entschuldigung, darf ich kurz fragen: Wo ist die Buchhandlung?
+S 读 | 请 你 读 一下 。 | Lies das bitte mal vor.
+
+G 2 | „Mal kurz“: Verb + 一下
+rule: Setze 一下 direkt hinter das Tunwort. Dann bedeutet es „kurz mal“, und eine Bitte klingt freundlicher und lockerer.
+pattern: (请) + [WER] + [TUT] + 一下
+trap: 一下 steht nach dem Tunwort, nicht davor wie das deutsche „mal kurz“. Also 读一下, nicht 一下读.
+more: Wenn es um eine Person oder Sache geht, kommt sie hinter 一下: 问一下老师 – kurz den Lehrer fragen. Auch 请问 („Darf ich fragen?“) wird mit 请问一下 noch etwas höflicher und weicher.
+E 你 听 [一下] 。 | Hör mal kurz.
+E 请 你 写 [一下] 。 | Schreib das bitte mal auf.
+E 我 看 [一下] ， 好 吗 ？ | Ich schau mal kurz, ja?
+E 请 读 [一下] 这个 汉字 。 | Lies bitte mal dieses Schriftzeichen vor.
+E 你 去 问 [一下] 老师 吧 。 | Geh doch mal kurz den Lehrer fragen.
+X 一下 | 很 太 都 不
+
+# Wörter 3
+S 能 | 你 能 读 一下 吗 ？ | Kannst du das mal vorlesen?
+S 问题 | 老师 ， 我 有 一 个 问题 。 | Herr Lehrer, ich habe eine Frage.
+S 课 | 我们 今天 没有 课 。 | Wir haben heute keinen Unterricht.
+S 字 | 这个 字 怎么 读 ？ | Wie liest man dieses Schriftzeichen?
+S 学生 | 他们 都 是 我 的 学生 。 | Sie sind alle meine Schüler.
+
+G 3 | Der erste, die zweite: 第 (und die Vorsilbe 小)
+rule: Setze 第 vor eine Zahl, dann wird aus „drei“ „der, die, das dritte“. Danach folgt meist ein Zählwort (个, 本) und dann die Sache. Vor 课 („Lektion“) braucht es kein Zählwort.
+pattern: 第 + [ZAHL] + (ZÄHLWORT) + [SACHE]
+trap: Ohne 第 ist es nur eine Menge: 两本书 sind zwei Bücher, 第二本书 ist das zweite Buch. Bei der Reihenfolge sagst du 二, nicht 两.
+more: Auch 小 („klein“) kann man vor ein Wort setzen. 小朋友 ist eine freundliche Anrede für Kinder und meint nicht wörtlich „kleiner Freund“. Jüngere Bekannte spricht man oft mit 小 und dem Familiennamen an, zum Beispiel 小王.
+E [第] 一 课 | Lektion eins
+E 这 是 [第] 二 课 。 | Das ist die zweite Lektion.
+E 这 是 我 的 [第] 一 个 汉字 。 | Das ist mein erstes Schriftzeichen.
+E 请 读 一下 [第] 五 课 。 | Lies bitte mal Lektion fünf vor.
+E 小朋友 ， 你 几 岁 了 ？ | Na, Kleines, wie alt bist du denn?
+X 第 | 很 个 些 们
+
+# Wörter 4
+S 中文 | 你 的 中文 很 好 ！ | Dein Chinesisch ist sehr gut!
+S 第 | 今天 我们 学 第 五 课 。 | Heute lernen wir Lektion fünf.
+S 学习 | 我 在 中国 学习 中文 。 | Ich lerne in China Chinesisch.
+S 同学 | 她 是 我 的 同学 。 | Sie ist meine Mitschülerin.
+
+D Wie heißt das auf Chinesisch?
+A: 王明 ， 我 能 问 一 个 问题 吗 ？ | Wang Ming, kann ich dich etwas fragen?
+B: 好 ， 安娜 ， 你 问 吧 。 | Klar, Anna, frag ruhig.
+A: 这个 汉语 怎么 说 ？ | Wie sagt man das hier auf Chinesisch?
+B: 这个 叫 “ 杯子 ” 。 | Das heißt „bēizi“, Tasse.
+A: “ 杯子 ” 的 汉字 怎么 写 ？ | Und wie schreibt man die Schriftzeichen für „bēizi“?
+B: 我 写 一下 ， 你 看 。 | Ich schreibe sie mal auf, schau.
+A: 谢谢 ！ 你 真 是 个 好 老师 。 | Danke! Du bist wirklich ein guter Lehrer.
+B: 不客气 。 你 的 汉语 很 好 ！ | Gern geschehen. Dein Chinesisch ist sehr gut!
+A: 没有 没有 ， 我 还 在 学习 呢 。 | Ach was, ich lerne ja noch.
+Q Was möchte Anna zuerst wissen? | wie etwas auf Chinesisch heißt | wie viel eine Tasse kostet | wann der Unterricht beginnt
+Q Was macht Wang Ming, damit Anna die Schriftzeichen sieht? | Er schreibt sie auf. | Er zeigt ihr ein Video. | Er kauft ihr ein Buch.
+Q Was sagt Anna am Ende über ihr Chinesisch? | Sie lernt noch. | Sie spricht schon perfekt. | Sie will nicht mehr weiterlernen.

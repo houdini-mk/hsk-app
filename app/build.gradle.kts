@@ -1,8 +1,13 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    id("org.jetbrains.kotlin.plugin.compose")
-    id("org.jetbrains.kotlin.plugin.serialization")
+}
+
+// Die Oberfläche ist die Web-Version: web/ wandert beim Bauen als assets/web/ in die App.
+val webAssets = layout.buildDirectory.dir("generated/webAssets")
+val copyWeb = tasks.register<Sync>("copyWeb") {
+    from(rootProject.file("web")) { exclude("firebase-config.js", "sw.js") }
+    into(webAssets.map { it.dir("web") })
 }
 
 android {
@@ -32,6 +37,8 @@ android {
         }
     }
 
+    sourceSets.getByName("main").assets.srcDir(webAssets.get().asFile)
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -39,28 +46,17 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
-    buildFeatures {
-        compose = true
-    }
 }
 
-dependencies {
-    val composeBom = platform("androidx.compose:compose-bom:2024.10.01")
-    implementation(composeBom)
-    implementation("androidx.compose.ui:ui")
-    implementation("androidx.compose.material3:material3")
-    implementation("androidx.compose.material:material-icons-extended")
-    implementation("androidx.compose.ui:ui-tooling-preview")
-    debugImplementation("androidx.compose.ui:ui-tooling")
+tasks.named("preBuild") { dependsOn(copyWeb) }
 
+dependencies {
     implementation("androidx.core:core-ktx:1.13.1")
-    implementation("androidx.activity:activity-compose:1.9.3")
-    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
-    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+    implementation("androidx.activity:activity-ktx:1.9.3")
+    implementation("androidx.webkit:webkit:1.12.1")
+    // nur noch, um den Fortschritt der früheren App-Version zu lesen
     implementation("androidx.datastore:datastore-preferences:1.1.1")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0")
 
     // Abgleich mit der Web-App (Anmeldung und Datenbank). Ohne assets/firebase.json bleibt die App lokal.
     implementation(platform("com.google.firebase:firebase-bom:33.5.1"))
@@ -68,4 +64,6 @@ dependencies {
     implementation("com.google.firebase:firebase-firestore")
 
     testImplementation("junit:junit:4.13.2")
+    // org.json ist in lokalen Tests sonst nur eine leere Hülle
+    testImplementation("org.json:json:20240303")
 }

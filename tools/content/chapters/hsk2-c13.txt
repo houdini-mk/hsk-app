@@ -1,0 +1,51 @@
+# HSK 2, Kapitel 13: Lernen und Prüfungen
+N 安娜{Ānnà} 王明{Wáng Míng}
+
+# Lektion 1
+S 高中 | 我 弟弟 在 上 高中 。 | Mein kleiner Bruder geht auf die Oberschule.
+S 考 | 你 考 得{de} 怎么样 ？ | Wie ist deine Prüfung gelaufen?
+S 词 | 这个 词 是 什么 意思 ？ | Was bedeutet dieses Wort?
+S 错 | 对不起 ， 是 我 错 了 。 | Entschuldigung, das war mein Fehler.
+
+G 1 | Mit welchem Ergebnis? 完, 懂, 错, 好, 会
+rule: Hänge das Ergebnis direkt an das Tun-Wort: 看完 (zu Ende lesen), 看懂 (beim Lesen verstehen), 做错 (falsch machen), 做好 (fertig machen), 学会 (lernen, bis man es kann). Verneinung: 没(有) davor.
+pattern: [WER] + [TUN] + [ERGEBNIS] + 了  oder  [WER] + 没有 + [TUN] + [ERGEBNIS]
+trap: 听了 sagt nur, dass du zugehört hast, nicht dass du es verstanden hast. Dafür brauchst du 听懂了. Verneint wird mit 没(有), nicht mit 不, und dann ohne 了.
+more: Die beiden Teile bleiben zusammen: Das Ding steht dahinter oder davor, nie dazwischen (看完这本书). Fragen kannst du so: 你听懂了吗？ 完 heißt „zu Ende“, 好 „fertig und in Ordnung“, 会 „jetzt kann ich es“.
+E 我 听 [懂] 了 。 | Ich habe es verstanden.
+E 你 说 [错] 了 。 | Du hast dich versprochen.
+E 我 看{kàn} [完] 这 本 书 了 。 | Ich habe dieses Buch ausgelesen.
+E 妈妈 做 [好{hǎo}] 晚饭 了 。 | Mama hat das Abendessen fertig gekocht.
+E 我 还{hái} 没有 学 [会] 游泳 。 | Ich habe noch nicht schwimmen gelernt.
+X 完 | 很 吗 本 太
+
+# Lektion 2
+S 完 | 我 吃 完 了 。 | Ich bin fertig mit dem Essen.
+S 题 | 这个 题 我 不 会 做 。 | Diese Aufgabe kann ich nicht lösen.
+S 考试 | 我 明天 有 考试 。 | Ich habe morgen eine Prüfung.
+S 出国 | 我 姐姐 明年 想 出国 读书 。 | Meine Schwester will nächstes Jahr im Ausland studieren.
+
+G 2 | Die Sache zuerst: 题做完了
+rule: Geht es darum, was mit einer bekannten Sache passiert ist, stell sie an den Satzanfang: 题做完了 (Die Aufgaben sind erledigt). Ein eigenes Wort für „sein“ oder „werden“ brauchst du nicht.
+pattern: [SACHE] + (WER) + [TUN] + [ERGEBNIS] + (了)
+trap: Übersetze „Das Essen ist fertig gekocht“ nicht mit 是. Sag einfach 饭做好了. Dass das Essen nicht selbst kocht, ergibt sich aus dem Sinn.
+more: Wer etwas tut, kann zwischen Sache und Tun-Wort stehen: 这本书我看完了 (Dieses Buch habe ich ausgelesen). Verneint heißt es: 题还没有做完. Als Frage: 票买好了吗？ Die Sache vorn ist das, worüber du gerade sprichst.
+E 题 做 [完] 了 。 | Die Aufgaben sind erledigt.
+E 票 买 [好{hǎo}] 了 。 | Die Karten sind besorgt.
+E 衣服 洗 [完] 了 吗 ？ | Ist die Wäsche fertig gewaschen?
+E 这个 词 你 写 [错] 了 。 | Dieses Wort hast du falsch geschrieben.
+E 这 本 书 我 还{hái} 没有 看{kàn} [完] 。 | Dieses Buch habe ich noch nicht ausgelesen.
+X 完 | 很 吗 本 太
+
+D Nach der Prüfung
+A: 王明 ， 昨天 的 考试 怎么样 ？ | Wang Ming, wie war die Prüfung gestern?
+B: 题 太 多 了 ， 我 没有 做 完 。 | Es waren zu viele Aufgaben, ich bin nicht fertig geworden.
+A: 那些 题 你 都 看{kàn} 懂 了 吗 ？ | Hast du die Aufgaben alle verstanden?
+B: 有 一 个 词 我 没有 看{kàn} 懂 。 | Ein Wort habe ich nicht verstanden.
+A: 我 也 有 一 个 题 做 错 了 。 | Ich habe auch eine Aufgabe falsch gemacht.
+B: 没事 ， 安娜 ， 考 完 了 ， 休息 一下 吧 。 | Halb so wild, Anna. Die Prüfung ist vorbei, ruhen wir uns aus.
+A: 对 了 ， 你 明年 想 出国 吗 ？ | Ach ja, willst du nächstes Jahr ins Ausland?
+B: 想 ， 我 想 出国 读 大学 。 | Ja, ich möchte im Ausland studieren.
+Q Welches Problem hatte Wang Ming in der Prüfung? | Er ist nicht fertig geworden. | Er ist zu spät gekommen. | Er hatte seinen Stift vergessen.
+Q Was ist Anna passiert? | Sie hat eine Aufgabe falsch gemacht. | Sie hat die Prüfung verpasst. | Sie hat gar nichts verstanden.
+Q Was möchte Wang Ming nächstes Jahr tun? | im Ausland studieren | an einer Oberschule unterrichten | zu Hause bleiben und arbeiten

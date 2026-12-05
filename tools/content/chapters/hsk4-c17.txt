@@ -1,0 +1,80 @@
+# HSK 4, Kapitel 17: Berufsweg und Arbeitgeber
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 职业 | 老师 是 我 最 喜欢 的 职业 。 | Lehrer ist mein Lieblingsberuf.
+S 由于 | 由于 天气 不好 ， 比赛 取消 了{le} 。 | Wegen des schlechten Wetters wurde das Spiel abgesagt.
+S 招聘 | 我们 公司 正在 招聘 新 同事 。 | Unsere Firma sucht gerade neue Kollegen.
+S 单位 | 你 在 哪个 单位 工作 ？ | In welcher Einrichtung arbeitest du?
+S 应聘 | 我 想 去 那 家 公司 应聘 。 | Ich möchte mich bei der Firma dort bewerben.
+
+# Lektion 2
+S 因此 | 他 对 人 很 热情 ， 因此 大家 都 喜欢 他 。 | Er ist sehr herzlich zu den Menschen, deshalb mögen ihn alle.
+S 经验 | 她 有 三 年 的 工作 经验 。 | Sie hat drei Jahre Berufserfahrung.
+S 能力 | 他 的 工作 能力 很 强 。 | Er ist beruflich sehr fähig.
+S 部门 | 我们 部门 一共 有 十 个 人 。 | Unsere Abteilung hat insgesamt zehn Leute.
+S 作为 | 作为 老师 ， 我 应该 帮助 学生 。 | Als Lehrer sollte ich den Schülern helfen.
+
+# Lektion 3
+S 面试 | 我 明天 上午 有 一 个 面试 。 | Ich habe morgen Vormittag ein Vorstellungsgespräch.
+S 提供 | 公司 每天 提供 免费 午餐 。 | Die Firma bietet jeden Tag ein kostenloses Mittagessen an.
+S 适应 | 我 已经 适应 了{le} 新 的 工作 。 | Ich habe mich schon an die neue Arbeit gewöhnt.
+S 优秀 | 她 是 一 个 很 优秀 的 学生 。 | Sie ist eine hervorragende Studentin.
+S 工厂 | 我 叔叔 在 一 家 工厂 工作 。 | Mein Onkel arbeitet in einer Fabrik.
+
+G 1 | Weil … deshalb: 由于……因此……
+rule: 由于 nennt den Grund, 因此 die Folge. Du kannst beide zusammen oder nur eines davon benutzen. Der Grund steht zuerst. Beide klingen förmlich, passend für Beruf und Schriftliches.
+pattern: 由于 + [GRUND] ， (因此) + [FOLGE]  /  [GRUND] ， 因此 + [FOLGE]
+trap: Nach „weil“ steht im Deutschen das Verb am Ende. Nach 由于 bleibt die Wortstellung ganz normal.
+more: Im lockeren Gespräch sagt man eher 因为……所以……. Mit 由于 passt hinten 因此 oder 所以. 因为 und 因此 kombiniert man dagegen nicht.
+E [由于] 下雨 ， 我们 没 去 。 | Wegen des Regens sind wir nicht hingegangen.
+E [由于] 工作 太 忙 ， 他 没 来 。 | Weil er zu viel Arbeit hatte, ist er nicht gekommen.
+E 她 能力 很 强 ， [因此] 经理 很 满意 。 | Sie ist sehr fähig, deshalb ist der Chef sehr zufrieden.
+E [由于] 他 没有 经验 ， [因此] 还 需要 学习 。 | Da er keine Erfahrung hat, muss er noch lernen.
+E [由于] 公司 发展 很 快 ， [因此] 要 招聘 更 多 的 人 。 | Weil die Firma schnell wächst, will sie mehr Leute einstellen.
+X 由于 | 很 吗 把 被
+
+D Vor dem Vorstellungsgespräch
+A: 王明 ， 听说 你 明天 有 面试 ？ | Wang Ming, ich habe gehört, du hast morgen ein Vorstellungsgespräch?
+B: 对 ， 一 家 很 有名 的 公司 在 招聘 。 | Ja, eine sehr bekannte Firma stellt gerade ein.
+A: 你 应聘 的 是 哪个 部门 ？ | Für welche Abteilung bewirbst du dich?
+B: 我 应聘 的 是 服务 部门 。 可是 我 的 经验 不 多 。 | Für die Serviceabteilung. Aber ich habe nicht viel Erfahrung.
+A: 别 担心 ， 你 很 热情 ， 能力 也 很 强 。 | Keine Sorge, du bist sehr engagiert und auch sehr fähig.
+B: 谢谢 ！ 希望 我 能 很 快 适应 那里 的 工作 。 | Danke! Hoffentlich kann ich mich dort schnell einarbeiten.
+A: 祝 你 面试 顺利 ！ | Viel Erfolg beim Gespräch!
+Q Was hat Wang Ming morgen? | ein Vorstellungsgespräch | eine Prüfung | eine Dienstreise
+Q Worüber macht er sich Sorgen? | Er hat wenig Erfahrung. | Der Weg ist sehr weit. | Er hat keine Zeit.
+Q Für welche Abteilung bewirbt er sich? | die Serviceabteilung | die Fabrik | die Schulabteilung
+
+# Lektion 4
+S 将来 | 你 将来 想 做 什么 工作 ？ | Als was möchtest du künftig arbeiten?
+S 记者 | 我 姐姐 是 记者 ， 常常 出差 。 | Meine ältere Schwester ist Journalistin und oft auf Dienstreise.
+S 工人 | 这 家 工厂 有 三百 多 个 工人 。 | Diese Fabrik hat über dreihundert Arbeiter.
+S 接受 | 我 决定 接受 这 份 工作 。 | Ich habe beschlossen, diese Stelle anzunehmen.
+S 今后 | 今后 我 会 更 努力 地{de} 工作 。 | Von nun an werde ich noch fleißiger arbeiten.
+
+# Lektion 5
+S 律师 | 她 的 丈夫 是 律师 。 | Ihr Mann ist Anwalt.
+S 人员 | 这里 的 工作 人员 都 很 热情 。 | Das Personal hier ist sehr freundlich.
+S 厂 | 爷爷 在 这个 厂 工作 了{le} 二十 年 。 | Opa hat zwanzig Jahre in dieser Fabrik gearbeitet.
+S 实际 | 实际 工作 和 书 上 写 的 很 不 一样 。 | Die tatsächliche Arbeit ist ganz anders als das, was in Büchern steht.
+S 加上 | 路 很 远 ， 加上 下雨 ， 所以 我 迟到 了{le} 。 | Der Weg ist weit, dazu kam der Regen, deshalb bin ich zu spät.
+
+# Lektion 6
+S 获取 | 现在 我们 可以 从 网上 获取 很 多 知识 。 | Heute können wir viel Wissen aus dem Internet beziehen.
+S 另 | 他 找到 了{le} 另 一 份 工作 。 | Er hat eine andere Stelle gefunden.
+S 失去 | 我 不 想 失去 这个 机会 。 | Ich will diese Chance nicht verlieren.
+S 实际上 | 这个 工作 看 起来 简单 ， 实际上 很 难 。 | Diese Arbeit sieht einfach aus, ist aber in Wirklichkeit sehr schwer.
+
+D Ein Berufswechsel
+A: 安娜 ， 你 以前 做 什么 工作 ？ | Anna, was hast du früher gearbeitet?
+B: 我 当{dāng} 过{guo} 两 年 记者 。 | Ich war zwei Jahre Journalistin.
+A: 记者 这个 职业 很 有意思 啊{a} ， 你 为什么 离开 了{le} ？ | Journalistin ist doch ein spannender Beruf. Warum hast du aufgehört?
+B: 工作 很 累 ， 加上 常常 出差 ， 我 没有 时间 照顾 家人 。 | Die Arbeit war anstrengend, dazu die vielen Dienstreisen, ich hatte keine Zeit für meine Familie.
+A: 那 你 将来 有 什么 打算 ？ | Und was hast du künftig vor?
+B: 我 的 一 个 律师 朋友 请 我 去 他 那里 工作 ， 我 打算 接受 。 | Ein befreundeter Anwalt hat mir eine Stelle bei sich angeboten, ich will sie annehmen.
+A: 你 又 不 是 律师 ， 去 那里 做 什么 ？ | Du bist doch keine Anwältin. Was machst du dort?
+B: 他 那里 需要 管理 人员 。 实际上 我 对 管理 很 感兴趣 。 | Er braucht jemanden für die Verwaltung. Tatsächlich interessiert mich Management sehr.
+Q Was hat Anna früher gearbeitet? | Sie war Journalistin. | Sie war Anwältin. | Sie war Lehrerin.
+Q Warum hat sie aufgehört? | Die Arbeit war anstrengend und mit vielen Reisen verbunden. | Das Gehalt war zu niedrig. | Die Firma wurde geschlossen.
+Q Was wird sie an der neuen Stelle machen? | Verwaltung | als Anwältin arbeiten | Zeitungsartikel schreiben

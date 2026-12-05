@@ -1,0 +1,170 @@
+N 王{Wáng}
+
+S 凡是 | 凡是 报名 的 学生 ， 都 可以 免费 参加 。 | Alle Schüler, die sich angemeldet haben, dürfen kostenlos teilnehmen.
+S 引导 | 好 老师 会 引导 学生 自己 思考 问题 。 | Ein guter Lehrer leitet die Schüler an, selbst über Fragen nachzudenken.
+S 一时 | 成绩 不 好 只是 一时 的 ， 别 太 难过 。 | Die schlechten Noten sind nur vorübergehend, sei nicht zu traurig.
+S 培育 | 学校 应该 注重 培育 具有 创新 能力 的 人才 。 | Die Schule sollte Wert darauf legen, kreative Talente heranzuziehen.
+S 示范 | 老师 先 示范 一 遍 ， 然后 让 学生 自己 做 。 | Die Lehrerin macht es erst einmal vor und lässt die Schüler es dann selbst machen.
+
+S 鉴定 | 这 张 画 要 请 专家 鉴定 一下 。 | Dieses Bild muss man von einem Experten begutachten lassen.
+S 评估 | 学期 结束 前 ， 老师 会 评估 每 个 学生 的 进步 。 | Vor Semesterende bewertet der Lehrer die Fortschritte jedes Schülers.
+S 不时 | 上课 的 时候 ， 他 不时 看 一下 手机 。 | Im Unterricht schaut er ab und zu auf sein Handy.
+S 分级 | 图书馆 按照 难度 给 儿童 图书 分级 。 | Die Bibliothek stuft die Kinderbücher nach Schwierigkeit ein.
+S 层次 | 老师 根据 学生 的 不同 层次 布置 作业 。 | Die Lehrerin gibt Hausaufgaben je nach dem unterschiedlichen Niveau der Schüler auf.
+
+S 弱点 | 每 个 人 都 有 弱点 ， 关键 是 怎么 面对 。 | Jeder hat Schwachstellen, entscheidend ist, wie man damit umgeht.
+S 缺陷 | 这 个 教学 方案 还 存在 一些 缺陷 。 | Dieses Unterrichtskonzept hat noch einige Mängel.
+S 益处 | 从小 养成 阅读 的 习惯 ， 对 孩子 有 很 多 益处 。 | Von klein auf eine Lesegewohnheit zu entwickeln, bringt Kindern viel Nutzen.
+S 等级 | 他 通过 了 汉语 水平 考试 的 最 高 等级 。 | Er hat die höchste Stufe der Chinesischprüfung HSK bestanden.
+S 层面 | 我们 应该 从 不同 的 层面 来 分析 这 个 问题 。 | Wir sollten dieses Problem auf verschiedenen Ebenen analysieren.
+
+S 害 | 对 孩子 过分 保护 ， 反而 会 害 了 他们 。 | Wenn man Kinder übermäßig behütet, schadet man ihnen eher.
+S 看待 | 家长 应该 正确 看待 孩子 的 分数 。 | Eltern sollten die Noten ihrer Kinder richtig einordnen.
+S 用处 | 他 觉得 学 历史 没有 什么 用处 ， 我 不 同意 。 | Er findet, Geschichte zu lernen habe keinen Nutzen, aber ich bin anderer Meinung.
+S 尽 | 老师 尽{jìn} 了 最 大 的 努力 帮助 他 。 | Die Lehrerin hat ihr Äußerstes getan, um ihm zu helfen.
+S 教训 | 这 次 失败 给 了 我 一 个 很 大 的 教训 。 | Dieser Misserfolg war mir eine große Lehre.
+
+G 1 | Ausnahmslos alle: 凡是……都……
+rule: Setze 凡是 vor die Gruppe, die du meinst, und 都 im zweiten Teil direkt vor das, was für alle gilt. So sagst du: Ausnahmslos jeder Fall ist gemeint.
+pattern: 凡是 + [GRUPPE / ALLE FÄLLE] ， ([WER]) + 都 + [TUT/IST]。
+trap: Im Deutschen reicht „alle“. Im Chinesischen darfst du nach 凡是 das 都 nicht weglassen. 凡是 steht außerdem ganz vorn, nicht vor dem Verb.
+more: 凡是 klingt etwas nachdrücklich und passt gut zu Regeln und allgemeinen Aussagen. Es meint immer eine ganze Gruppe, nie eine einzelne Person. Oft steht nach der Beschreibung ein 的, zum Beispiel 凡是他喜欢的书: alle Bücher, die er mag.
+E [凡是] 学生 [都] 可以 参加 。 | Alle Schüler können teilnehmen.
+E [凡是] 他 喜欢 的 书 ， 他 [都] 看 过{guo} 。 | Alle Bücher, die er mag, hat er gelesen.
+E [凡是] 参加 比赛 的 孩子 ， [都] 能 得到 一 份 礼物 。 | Jedes Kind, das am Wettbewerb teilnimmt, bekommt ein Geschenk.
+E [凡是] 对 孩子 有 益处 的 活动 ， 我们 [都] 支持 。 | Alle Aktivitäten, die den Kindern nützen, unterstützen wir.
+E [凡是] 老师 示范 过{guo} 的 动作 ， 学生 [都] 要 自己 练习 几 遍 。 | Jede Bewegung, die die Lehrerin vorgemacht hat, müssen die Schüler selbst ein paar Mal üben.
+X 凡是 | 虽然 难道 从而 以及
+
+S 初步 | 我们 对 下 学期 的 活动 已经 有 了 初步 的 计划 。 | Für die Aktivitäten im nächsten Semester haben wir schon einen vorläufigen Plan.
+S 看重 | 这 所 学校 很 看重 学生 的 动手 能力 。 | Diese Schule legt großen Wert auf die praktischen Fähigkeiten der Schüler.
+S 健全 | 这 所 新 学校 的 管理 制度 还 不够 健全 。 | Das Verwaltungssystem dieser neuen Schule ist noch nicht ausgereift genug.
+S 体系 | 很 多 国家 都 在 不断 完善 自己 的 教育 体系 。 | Viele Länder verbessern ständig ihr Bildungssystem.
+S 机制 | 学校 建立 了 一 个 听取 家长 意见 的 机制 。 | Die Schule hat einen Mechanismus geschaffen, um die Meinung der Eltern anzuhören.
+
+S 确立 | 开学 的 时候 ， 每 个 学生 都 确立 了 自己 的 学习 目标 。 | Zu Schulbeginn hat jeder Schüler sein eigenes Lernziel festgelegt.
+S 看中 | 很 多 家长 看中 了 这 所 学校 的 环境 。 | Vielen Eltern hat das Umfeld dieser Schule besonders zugesagt.
+S 推行 | 从 今年 开始 ， 我们 学校 推行 新 的 评价 方法 。 | Ab diesem Jahr führt unsere Schule eine neue Bewertungsmethode ein.
+S 政策 | 政府 公布 了 支持 农村 教育 的 新 政策 。 | Die Regierung hat neue Maßnahmen zur Förderung der Bildung auf dem Land bekannt gegeben.
+S 方方面面 | 教育 影响 着{zhe} 我们 生活 的 方方面面 。 | Bildung beeinflusst alle Aspekte unseres Lebens.
+
+D Ein neuer Unterrichtsansatz
+A: 听说 你们 学校 正在 推行 一 种 新 的 教学 方法 ？ | Ich habe gehört, eure Schule führt gerade eine neue Unterrichtsmethode ein?
+B: 对 ， 我们 很 看重 培育 孩子 的 好奇 心 。 | Ja, wir legen großen Wert darauf, die Neugier der Kinder zu fördern.
+A: 具体 是 怎么 做 的 呢 ？ | Wie macht ihr das konkret?
+B: 老师 不 直接 给 答案 ， 而是 引导 学生 自己 去 找 。 | Die Lehrer geben nicht direkt die Antwort, sondern leiten die Schüler an, sie selbst zu finden.
+A: 那 考试 成绩 会 不 会 受到 影响 ？ | Leiden dann nicht die Prüfungsergebnisse?
+B: 一时 可能 看 不 出 效果 ， 但是 从 长远 来 看 ， 益处 很 大 。 | Vorübergehend sieht man vielleicht keine Wirkung, aber auf lange Sicht ist der Nutzen groß.
+A: 你们 怎么 评估 学生 的 进步 呢 ？ | Wie bewertet ihr die Fortschritte der Schüler?
+B: 除了 分数 以外 ， 我们 还 看 他们 平时 表现 的 方方面面 。 | Außer den Noten schauen wir uns auch alle Aspekte ihres Verhaltens im Alltag an.
+Q Was ist der Schule besonders wichtig? | die Neugier der Kinder zu fördern | möglichst viele Prüfungen zu schreiben | den Kindern die Antworten vorzugeben
+Q Wie schätzt B die Wirkung der Methode ein? | auf lange Sicht ist der Nutzen groß | man sieht sofort bessere Noten | sie schadet den Kindern
+
+S 树立 | 老师 的 鼓励 帮助 他 树立 了 自信 。 | Die Ermutigung der Lehrerin half ihm, Selbstvertrauen aufzubauen.
+S 要素 | 兴趣 是 学习 成功 的 重要 要素 之一 。 | Interesse ist einer der wichtigen Faktoren für Lernerfolg.
+S 前提 | 尊重 孩子 是 良好 沟通 的 前提 。 | Das Kind zu respektieren ist die Voraussetzung für gute Verständigung.
+S 核心 | 这 种 教育 思想 的 核心 是 让 学生 主动 学习 。 | Der Kern dieser Erziehungsidee ist, die Schüler selbstständig lernen zu lassen.
+S 本身 | 学习 本身 就 是 一 件 很 有 乐趣 的 事 。 | Das Lernen an sich macht schon viel Freude.
+
+S 案例 | 王 老师 在 课 上 分析 了 一 个 真实 的 案例 。 | Lehrer Wang hat im Unterricht einen echten Fall analysiert.
+S 多元 | 现代 社会 需要 多元 的 人才 。 | Die moderne Gesellschaft braucht vielfältige Talente.
+S 差异 | 孩子 和 孩子 之间 总是 存在 差异 。 | Zwischen Kindern gibt es immer Unterschiede.
+S 类别 | 图书馆 的 书 按照 类别 摆放 得 很 整齐 。 | Die Bücher in der Bibliothek sind ordentlich nach Kategorien aufgestellt.
+S 终身 | 现在 很 多 人 认为 学习 是 终身 的 事情 。 | Heute meinen viele, dass Lernen eine lebenslange Sache ist.
+
+G 2 | Selbst wenn: 就算……也……
+rule: Setze 就算 vor den angenommenen Fall und 也 im zweiten Teil direkt vor das Verb oder die Eigenschaft. So sagst du: Auch in diesem Fall bleibt das Ergebnis gleich.
+pattern: 就算 + [ANGENOMMENER FALL] ， [WER] + 也 + [TUT/IST]。
+trap: 也 steht nie vor der Person: 他也每天看 书, nicht „也他每天看 书“. Anders als im Deutschen dreht sich nach „selbst wenn“ die Wortstellung nicht um.
+more: 就算 klingt locker und ist in Gesprächen sehr häufig. 即便 bedeutet dasselbe, klingt aber etwas schriftlicher. Der angenommene Fall kann wahr sein oder nur gedacht.
+E [就算] 下雨 ， 我 [也] 去 。 | Selbst wenn es regnet, gehe ich.
+E [就算] 很 忙 ， 他 [也] 每 天 看 书 。 | Selbst wenn er sehr beschäftigt ist, liest er jeden Tag.
+E [就算] 成绩 不 好 ， 你 [也] 不要 放弃 。 | Selbst wenn die Noten schlecht sind, gib nicht auf.
+E [就算] 父母 不 同意 ， 她 [也] 要 学 音乐 。 | Selbst wenn die Eltern nicht einverstanden sind, will sie Musik studieren.
+E [就算] 学生 之间 的 差异 很 大 ， 老师 [也] 应该 公平 地 对待 每 个 人 。 | Selbst wenn die Unterschiede zwischen den Schülern groß sind, sollte die Lehrkraft alle fair behandeln.
+X 就算 | 难道 从而 以及 凡是
+
+S 例外 | 每 个 人 都 要 遵守 规则 ， 老师 也 不 例外 。 | Alle müssen die Regeln einhalten, auch die Lehrer sind keine Ausnahme.
+S 特定 | 有些 课程 只{zhǐ} 适合 特定 年龄 的 孩子 。 | Manche Kurse eignen sich nur für Kinder eines bestimmten Alters.
+S 融合 | 这 所 学校 把 传统 文化 和 现代 科技 融合 在 一起 。 | Diese Schule lässt traditionelle Kultur und moderne Technik miteinander verschmelzen.
+S 涉及 | 今天 的 讨论 涉及 很 多 教育 问题 。 | Die heutige Diskussion betrifft viele Bildungsfragen.
+S 关联 | 孩子 的 性格 和 家庭 环境 有 很 大 的 关联 。 | Der Charakter eines Kindes hängt stark mit dem familiären Umfeld zusammen.
+
+S 贴近 | 老师 举 的 例子 很 贴近 学生 的 生活 。 | Die Beispiele der Lehrerin sind sehr nah am Leben der Schüler.
+S 特性 | 教学 方法 应该 符合 儿童 的 心理 特性 。 | Die Unterrichtsmethoden sollten zu den psychischen Eigenschaften von Kindern passen.
+S 融入 | 新 来 的 同学 很 快 就 融入 了 这 个 集体 。 | Der neue Mitschüler hat sich schnell in die Gemeinschaft eingefügt.
+S 对应 | 每 个 年级 都 有 对应 的 教材 。 | Zu jeder Klassenstufe gibt es das entsprechende Lehrmaterial.
+S 则 | 有的 孩子 喜欢 安静 地 看 书 ， 有的 则 喜欢 动手 做 实验 。 | Manche Kinder lesen gern in Ruhe, andere dagegen experimentieren lieber selbst.
+
+S 与其 | 与其 批评 孩子 ， 不如 多 鼓励 他 。 | Statt das Kind zu kritisieren, ermutigt man es besser öfter.
+S 即便 | 即便 工作 再 忙 ， 父母 也 应该 抽 时间 陪 孩子 。 | Selbst wenn die Arbeit noch so viel ist, sollten sich Eltern Zeit für ihr Kind nehmen.
+S 进而 | 先 让 孩子 对 学习 感兴趣 ， 进而 培养 他们 的 能力 。 | Zuerst weckt man bei den Kindern Interesse am Lernen und fördert darüber hinaus ihre Fähigkeiten.
+S 相应 | 孩子 长{zhǎng} 大 了 ， 教育 方法 也 要 作出 相应 的 调整 。 | Wenn das Kind größer wird, muss man auch die Erziehungsmethoden entsprechend anpassen.
+S 之所以 | 他 之所以 进步 这么 快 ， 是 因为 找 到 了 适合 自己 的 方法 。 | Der Grund, warum er so schnell Fortschritte macht: Er hat eine Methode gefunden, die zu ihm passt.
+
+D Ein Beispiel aus der Klasse
+A: 请 您 介绍 一下 您 的 教育 思想 。 | Stellen Sie bitte Ihre Erziehungsidee vor.
+B: 我 认为 教育 的 核心 是 尊重 每 个 孩子 的 差异 。 | Ich meine, der Kern der Erziehung ist, die Unterschiede jedes Kindes zu achten.
+A: 能 不 能 举 一 个 案例 ？ | Können Sie ein Fallbeispiel nennen?
+B: 我 班 上 有 个 学生 ， 以前 不 爱 说话 ， 很 难 融入 集体 。 | In meiner Klasse gab es einen Schüler, der früher wenig sprach und sich schwer in die Gruppe einfügte.
+B: 他 喜欢 画 画儿 ， 我 就 请 他 为 班 里 的 活动 画 画儿 。 | Er zeichnete gern, also bat ich ihn, für die Aktionen der Klasse zu zeichnen.
+A: 后来 呢 ？ | Und dann?
+B: 他 渐渐 树立 了 自信 ， 进而 主动 和 同学 交流 。 | Er baute allmählich Selbstvertrauen auf und ging darüber hinaus von sich aus auf Mitschüler zu.
+A: 您 之所以 能 成功 ， 秘密 是 什么 ？ | Was ist das Geheimnis Ihres Erfolgs?
+B: 要 有 耐心 ， 即便 进步 很 小 ， 也 要 表扬 他 。 | Man braucht Geduld: Selbst wenn der Fortschritt klein ist, muss man das Kind loben.
+Q Was ist für B der Kern der Erziehung? | die Unterschiede jedes Kindes zu achten | strenge Regeln für alle | möglichst gute Noten
+Q Wie half B dem Schüler? | Der Schüler durfte für Klassenaktionen zeichnen. | Der Schüler wechselte die Klasse. | Der Schüler bekam Nachhilfe.
+
+S 为此 | 很 多 学生 睡眠 不足 ， 为此 ， 学校 推迟 了 上课 时间 。 | Viele Schüler schlafen zu wenig, deshalb hat die Schule den Unterrichtsbeginn nach hinten verlegt.
+S 就算 | 就算 失败 了 ， 我们 也 能 学 到 很 多 东西 。 | Selbst wenn wir scheitern, können wir viel dabei lernen.
+S 出于 | 出于 好奇 ， 他 把 闹钟 拆 开 了 。 | Aus Neugier nahm er den Wecker auseinander.
+S 限 | 这 次 活动 限 十二 岁 以下 的 儿童 参加 。 | Die Teilnahme an dieser Veranstaltung ist auf Kinder unter zwölf Jahren begrenzt.
+S 足 | 准备 了 一 个 月 ， 她 现在 信心 很 足 。 | Nach einem Monat Vorbereitung hat sie jetzt reichlich Selbstvertrauen.
+
+G 3 | Dauer und Gelegentlichkeit: 一向, 仍旧, 一时, 不时
+rule: Setze diese Zeitwörter vor das Verb oder die Eigenschaft. 一向: schon immer. 仍旧: noch immer. 不时: ab und zu. 一时: im Moment. 一时……一时……: mal so, mal so.
+pattern: [WER] + 一向 / 仍旧 / 不时 / 一时 + [TUT/IST]。 | [WER] + 一时 + [A] ， 一时 + 又 + [B]。
+trap: Diese Wörter stehen nicht am Satzende wie oft im Deutschen. Verwechsle außerdem 一向 (eine Gewohnheit seit langem) nicht mit 一直, das auch eine einzelne ununterbrochene Handlung beschreiben kann.
+more: 一向 beschreibt, wie jemand schon immer ist oder denkt. 仍旧 sagt, dass sich trotz Zeit oder Veränderung nichts geändert hat. 一时 allein heißt oft „auf die Schnelle“ oder „vorübergehend“. Doppelt gebraucht zeigt es, dass etwas ständig wechselt.
+E 他 [一向] 很 认真 。 | Er ist schon immer sehr gewissenhaft.
+E 十 年 过去 了 ， 她 [仍旧] 喜欢 当 老师 。 | Zehn Jahre sind vergangen, und sie ist noch immer gern Lehrerin.
+E 听 课 的 时候 ， 他 [不时] 点头 。 | Beim Zuhören im Unterricht nickt er ab und zu.
+E 我 [一时] 想 不 起来 他 的 名字 。 | Mir fällt sein Name im Moment nicht ein.
+E 孩子 的 想法 变 得 很 快 ， [一时] 想 学 画 画儿 ， [一时] 又 想 学 跳舞 。 | Die Wünsche des Kindes wechseln schnell: Mal will es zeichnen lernen, mal tanzen.
+X 一向 | 万一 难道 从而 凡是
+
+S 无所谓 | 考 第 几 名 无所谓 ， 重要 的 是 你 学 到 了 什么 。 | Welchen Platz du in der Prüfung belegst, ist egal; wichtig ist, was du gelernt hast.
+S 难免 | 第一 次 上台 发言 ， 紧张 是 难免 的 。 | Wenn man zum ersten Mal auf der Bühne spricht, ist Nervosität unvermeidlich.
+S 源于 | 很 多 科学 发现 都 源于 好奇 心 。 | Viele wissenschaftliche Entdeckungen entspringen der Neugier.
+S 限度 | 一 个 人 的 耐心 是 有 限度 的 。 | Die Geduld eines Menschen hat Grenzen.
+S 至关重要 | 家庭 教育 对 孩子 的 成长 至关重要 。 | Die Erziehung in der Familie ist für die Entwicklung eines Kindes äußerst wichtig.
+
+S 优先 | 在 这 所 学校 ， 学生 的 安全 永远 优先 。 | An dieser Schule hat die Sicherheit der Schüler immer Vorrang.
+S 迫切 | 这些 农村 学校 迫切 需要 更 多 的 年轻 老师 。 | Diese Dorfschulen brauchen dringend mehr junge Lehrkräfte.
+S 恰当 | 老师 要 用 恰当 的 方式 指出 学生 的 错误 。 | Lehrkräfte sollten Fehler der Schüler auf angemessene Weise ansprechen.
+S 限于 | 学习 不 应该 限于 课本 上 的 知识 。 | Lernen sollte nicht auf das Wissen aus dem Lehrbuch beschränkt sein.
+S 毫不 | 遇到 不 懂 的 问题 ， 她 毫不 犹豫 地 向 老师 请教 。 | Wenn sie etwas nicht versteht, fragt sie die Lehrerin, ohne im Geringsten zu zögern.
+
+S 首要 | 保证 学生 的 健康 是 学校 的 首要 任务 。 | Die Gesundheit der Schüler zu sichern, ist die vorrangige Aufgabe der Schule.
+S 一贯 | 我们 学校 一贯 重视 学生 的 全面 发展 。 | Unsere Schule legt seit jeher Wert auf die umfassende Entwicklung der Schüler.
+S 依旧 | 过 了 很 多 年 ， 王 老师 依旧 记得 每 个 学生 的 名字 。 | Nach vielen Jahren erinnert sich Lehrer Wang nach wie vor an den Namen jedes Schülers.
+S 急切 | 看 到 孩子 的 成绩 下降 了 ， 他 急切 地 想 知道 原因 。 | Als er sah, dass die Noten seines Kindes schlechter wurden, wollte er dringend den Grund wissen.
+S 不成 | 难道 不 补课 就 考 不 上 大学 不成 ？ | Soll man ohne Nachhilfe etwa nicht an die Uni kommen?
+
+S 恰恰 | 孩子 犯 错 的 时候 ， 恰恰 是 教育 他 的 好 机会 。 | Gerade wenn ein Kind einen Fehler macht, ist das eine gute Gelegenheit, ihm etwas beizubringen.
+S 局限 | 我们 不 应该 把 教育 局限 在 教室 里 。 | Wir sollten Bildung nicht auf das Klassenzimmer beschränken.
+S 一向 | 她 一向 主张 让 孩子 自己 做 决定 。 | Sie hat sich schon immer dafür ausgesprochen, Kinder selbst entscheiden zu lassen.
+S 仍旧 | 虽然 方法 变 了 ， 但是 我们 的 目标 仍旧 没有 变 。 | Die Methoden haben sich zwar geändert, aber unser Ziel ist immer noch dasselbe.
+S 不至于 | 只是 一 次 考试 没 考 好 ， 不至于 这么 难过 吧 ？ | Es ist doch nur eine Prüfung schlecht gelaufen, deshalb muss man doch nicht so traurig sein, oder?
+
+D Muss Nachhilfe sein?
+A: 现在 很 多 家长 急切 地 想 让 孩子 多 学 一些 东西 ， 你 怎么 看 ？ | Viele Eltern wollen heute unbedingt, dass ihr Kind mehr lernt. Wie siehst du das?
+B: 我 觉得 首要 的 是 保证 孩子 的 健康 和 睡眠 。 | Ich finde, vorrangig ist, die Gesundheit und den Schlaf des Kindes zu sichern.
+A: 可是 别人 都 在 补课 ， 难免 会 担心 吧 ？ | Aber wenn alle anderen Nachhilfe nehmen, macht man sich zwangsläufig Sorgen, oder?
+B: 担心 可以 理解 ， 可是 难道 不 补课 就 没有 前途 不成 ？ | Die Sorge ist verständlich, aber hat man ohne Nachhilfe etwa keine Zukunft?
+A: 那么 孩子 的 成绩 对 你 来说 无所谓 吗 ？ | Sind dir die Noten deines Kindes dann egal?
+B: 不至于 无所谓 ， 只是 学习 不 应该 限于 分数 。 | So weit, dass sie mir egal wären, geht es nicht. Nur sollte sich Lernen nicht auf Noten beschränken.
+A: 你 一向 这么 想 吗 ？ | Hast du schon immer so gedacht?
+B: 对 ， 我 认为 兴趣 对 孩子 的 成长 至关重要 。 | Ja, ich meine, dass Interesse für die Entwicklung eines Kindes äußerst wichtig ist.
+Q Was ist für B vorrangig? | Gesundheit und Schlaf des Kindes | möglichst viel Nachhilfe | die besten Noten der Klasse
+Q Wie steht B zu Noten? | Sie sind nicht egal, aber Lernen ist mehr als Noten. | Sie sind B völlig egal. | Sie sind das Wichtigste überhaupt.

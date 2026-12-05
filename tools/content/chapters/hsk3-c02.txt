@@ -1,0 +1,65 @@
+# HSK 3, Kapitel 2: Besuch und Begegnungen
+N 王明{Wáng Míng}
+
+# Lektion 1
+S 欢迎 | 欢迎 你 来 我们 家 ！ | Willkommen bei uns zu Hause!
+S 阿姨 | 阿姨 好{hǎo} ， 我 是 王明 的 同学 。 | Guten Tag, Tante, ich bin ein Mitschüler von Wang Ming.
+S 叔叔 | 叔叔 ， 您 喝 茶 吗 ？ | Onkel, möchten Sie Tee trinken?
+S 好久 | 好久 不见 ， 你 好{hǎo} 吗 ？ | Lange nicht gesehen, wie geht es dir?
+S 不见 | 我 的 手机 不见 了 ！ | Mein Handy ist verschwunden!
+
+# Lektion 2
+S 咱们 | 咱们 一起 吃 饭 吧 。 | Lass uns zusammen essen.
+S 邻居 | 我们 的 邻居 是 中国 人 。 | Unsere Nachbarn sind Chinesen.
+S 客人 | 今天 晚上 家 里 有 客人 。 | Heute Abend haben wir Gäste zu Hause.
+S 热情 | 我 的 邻居 很 热情 。 | Mein Nachbar ist sehr herzlich.
+S 见面 | 我们 明天 几 点 见面 ？ | Um wie viel Uhr treffen wir uns morgen?
+
+# Lektion 3
+S 带 | 别 忘 了 带 手机 。 | Vergiss nicht, dein Handy mitzunehmen.
+S 礼物 | 这 是 送 你 的 礼物 。 | Das ist ein Geschenk für dich.
+S 当然 | 我 可以 进来 吗 ？ 当然 可以 ！ | Darf ich hereinkommen? Natürlich!
+S 做客 | 欢迎 你 来 我 家 做客 。 | Du bist herzlich eingeladen, mich zu Hause zu besuchen.
+
+G 1 | Nachfragen mit Nachdruck: 不是……吗 und 什么啊
+rule: 不是……吗？ heißt etwa „… doch, oder?“: Du erinnerst an etwas, das eigentlich klar ist. Mit Verb + 什么 (啊) winkst du etwas ab: 谢什么啊 bedeutet „Wofür denn danken!“.
+pattern: [WER] + 不是 + [IST/TUT] + 吗？  oder  [TUT] + 什么 + 啊！
+trap: Trotz 不 ist nichts verneint: 你不是学生吗？ heißt „Du bist doch Student, oder?“. Wer so fragt, glaubt eigentlich, dass es stimmt.
+more: Auf 不是……吗 antwortet man zum Bestätigen mit 是啊 oder 对啊. Verb + 什么 klingt unter Freunden herzlich, wenn du Dank oder Geschenke abwehrst. In anderen Lagen kann es unfreundlich wirken: 笑什么！ heißt „Was gibt es da zu lachen!“.
+E 你 [不是] 喜欢 喝 茶 吗 ？ | Du trinkst doch gern Tee, oder?
+E 他 [不是] 你 的 邻居 吗 ？ | Ist er denn nicht dein Nachbar?
+E 谢{xiè} [什么] 啊{a} ！ 咱们 是 邻居 。 | Wofür denn danken! Wir sind doch Nachbarn.
+E 你们 [不是] 每 天 都 见面 吗 ？ | Ihr trefft euch doch jeden Tag, oder?
+E 来 就 来 吧 ， 带 [什么] 礼物 啊{a} ！ | Schön, dass du da bist, aber du hättest doch kein Geschenk mitbringen müssen!
+X 不是 | 张 岁 位 块
+
+# Lektion 4
+S 接 | 我 去 车站 接 你 。 | Ich hole dich am Bahnhof ab.
+S 别人 | 别 告诉 别人 。 | Erzähl es niemand anderem.
+S 聊 | 我们 聊 了 很 长{cháng} 时间 。 | Wir haben lange geplaudert.
+S 行#908 | 我 明天 去 你 家 ， 行{xíng} 吗 ？ | Ich komme morgen zu dir, ist das okay?
+
+# Lektion 5
+S 遇到 | 我 在 商场 遇到 了 一 个 老 同学 。 | Ich habe im Einkaufszentrum zufällig einen alten Schulfreund getroffen.
+S 刚才 | 刚才 谁 给 你 打 电话 了 ？ | Wer hat dich gerade eben angerufen?
+S 可是 | 我 很 想 去 ， 可是 没有 时间 。 | Ich würde sehr gern hingehen, aber ich habe keine Zeit.
+S 请客 | 今天 我 请客 ！ | Heute lade ich ein!
+
+# Lektion 6
+S 愿意 | 你 愿意 帮 我 吗 ？ | Bist du bereit, mir zu helfen?
+S 一块儿 | 咱们 一块儿 去 吧 。 | Lass uns zusammen hingehen.
+S 忘记 | 我 忘记 他 的 名字 了 。 | Ich habe seinen Namen vergessen.
+S 聊天儿 | 奶奶 喜欢 跟 邻居 聊天儿 。 | Oma plaudert gern mit den Nachbarn.
+
+D Zu Besuch
+A: 叔叔 ， 阿姨 ， 你们 好{hǎo} ！ | Guten Tag, Onkel, guten Tag, Tante!
+B: 欢迎 欢迎 ！ 快 请 进 。 | Herzlich willkommen! Komm schnell herein.
+A: 这 是 送 你们 的 礼物 。 | Das ist ein Geschenk für Sie.
+C: 来 就 来 吧 ， 带 什么 礼物 啊{a} ！ | Schön, dass du da bist, du hättest doch nichts mitbringen müssen!
+B: 咱们 是 不 是 见 过{guo} 面 ？ | Haben wir uns nicht schon einmal gesehen?
+A: 对 ， 上 个 星期 我们 在 商场 遇到 过{guo} 。 | Ja, letzte Woche sind wir uns im Einkaufszentrum begegnet.
+C: 今天 在 我们 家 吃 饭 吧 ， 咱们 一块儿 聊 聊天儿 。 | Iss heute bei uns, dann können wir zusammen ein bisschen plaudern.
+A: 行{xíng} ， 那 我 就 不客气 了 。 | Gut, dann sage ich nicht Nein.
+Q Was bringt der Gast mit? | ein Geschenk | etwas zu trinken | ein Foto
+Q Wo sind sie sich schon einmal begegnet? | im Einkaufszentrum | am Bahnhof | in der Schule
+Q Bleibt der Gast zum Essen? | Ja, er nimmt die Einladung an. | Nein, er hat keine Zeit. | Nein, er hat schon gegessen.

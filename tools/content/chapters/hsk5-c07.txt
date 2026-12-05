@@ -1,0 +1,130 @@
+S 医疗 | 这 家 医院 的 医疗 条件 很 好 。 | Die medizinische Versorgung in diesem Krankenhaus ist sehr gut.
+S 门诊 | 门诊 在 一 楼 ，请 往 这边 走 。 | Die Ambulanz ist im Erdgeschoss, bitte hier entlang.
+S 挂号 | 看病 以前 要 先 挂号 。 | Vor der Untersuchung muss man sich erst anmelden.
+S 胃 | 我 最近 胃 不 太 舒服 。 | Mein Magen macht mir in letzter Zeit Probleme.
+S 腰 | 坐 的 时间 太 长{cháng} 了 ，我 的 腰 很 疼 。 | Ich habe zu lange gesessen, jetzt tut mir das Kreuz weh.
+S 急诊 | 他 半夜 肚子 疼 得 很 厉害 ，只好 去 看 急诊 。 | Mitten in der Nacht hatte er so starke Bauchschmerzen, dass er in die Notaufnahme musste.
+S 医学 | 她 在 大学 学 医学 。 | Sie studiert an der Universität Medizin.
+S 牙齿 | 吃 太 多 糖 对 牙齿 不 好 。 | Zu viel Zucker ist schlecht für die Zähne.
+S 嘴巴 | 请 张开 嘴巴 ，让 我 看 一下 。 | Bitte machen Sie den Mund auf und lassen Sie mich nachsehen.
+S 手指 | 我 做饭 的 时候 切 到 了 手指 。 | Beim Kochen habe ich mir in den Finger geschnitten.
+S 流感 | 最近 流感 很 严重 ，出门 最好 戴 口罩 。 | Die Grippe geht gerade stark um, draußen trägt man am besten eine Maske.
+S 着凉 | 多 穿 点儿 衣服 ，小心 着凉{zháoliáng} 。 | Zieh dich wärmer an, damit du dich nicht erkältest.
+S 疾病 | 经常 运动 能 让 人 远离 疾病 。 | Regelmäßige Bewegung hält Krankheiten fern.
+S 过敏 | 我 对 海鲜 过敏 。 | Ich bin gegen Meeresfrüchte allergisch.
+S 疼痛 | 吃 了 药 以后 ，疼痛 减轻 了 很 多 。 | Nach dem Medikament haben die Schmerzen deutlich nachgelassen.
+S 诊断 | 医生 诊断 他 得{dé} 了 流感 。 | Der Arzt stellte bei ihm eine Grippe fest.
+S 治疗 | 她 的 病 需要 住院 治疗 。 | Ihre Krankheit muss im Krankenhaus behandelt werden.
+S 手术 | 爷爷 的 手术 很 成功 。 | Opas Operation ist sehr gut verlaufen.
+S 病房 | 病房 里 很 安静 ，请 不要 大声 说话 。 | Im Krankenzimmer ist es ruhig, bitte sprechen Sie nicht laut.
+S 药品 | 这些 药品 要 放 在 孩子 拿 不 到 的 地方 。 | Diese Arzneimittel muss man außerhalb der Reichweite von Kindern aufbewahren.
+S 病情 | 医生 说 他 的 病情 不 严重 。 | Der Arzt sagt, sein Zustand sei nicht ernst.
+S 中药 | 很 多 中药 的 味道 都 很 苦 。 | Viele chinesische Arzneien schmecken sehr bitter.
+S 治 | 这 种 药 是 治 咳嗽 的 。 | Dieses Medikament ist gegen Husten.
+S 中医 | 我 奶奶 很 相信 中医 。 | Meine Oma vertraut sehr auf die traditionelle chinesische Medizin.
+S 眼 | 看 电脑 的 时间 长{cháng} 了 ，我 的 左 眼 有点儿 疼 。 | Nach langem Arbeiten am Computer tut mir das linke Auge etwas weh.
+
+G 1 | Darf man oder nicht: 动词 + 不得
+rule: Hänge 不得 direkt an ein Verb oder eine Eigenschaft, um zu warnen: Das darf oder sollte man auf keinen Fall. 吃不得 heißt „das sollte man nicht essen“.
+pattern: [WAS/WER] + [Verb/Eigenschaft] + 不得
+trap: Das ist nicht dasselbe wie 吃不了{liǎo}. 吃不了 heißt „nicht schaffen“, 吃不得 heißt „nicht essen dürfen, weil es schadet“.
+more: 得 liest man hier leicht und tonlos „de“. Häufig sind 马虎不得 (man darf nicht nachlässig sein) und 急不得 (man darf nichts überstürzen). Ein Objekt steht nicht hinter 不得, sondern vorn im Satz.
+E 这个 菜 坏 了 ，吃 [不得{bude}] 。 | Das Gericht ist verdorben, das darf man nicht essen.
+E 这 种 药 小 孩子 可 吃 [不得{bude}] 。 | Dieses Medikament dürfen kleine Kinder auf keinen Fall nehmen.
+E 看病 的 事 马虎 [不得{bude}] 。 | Beim Arztbesuch darf man nicht nachlässig sein.
+E 治 病 这 种 事 急 [不得{bude}] ，要 有 耐心 。 | Bei einer Behandlung darf man nichts überstürzen, man braucht Geduld.
+E 他 的 腰 受伤 了 ，现在 动 [不得{bude}] 。 | Er hat sich am Kreuz verletzt und darf jetzt nicht bewegt werden.
+X 不得 | 得不 没得 不地 别得
+
+D Bei der Anmeldung
+A: 你 好 ，我 想 挂号 。 | Guten Tag, ich möchte mich anmelden.
+B: 您 哪儿 不 舒服 ？ | Welche Beschwerden haben Sie?
+A: 我 胃 疼 ，从 昨天 晚上 开始 的 。 | Ich habe Magenschmerzen, seit gestern Abend.
+B: 那 您 挂 内科 门诊 吧 。 | Dann melden Sie sich in der Ambulanz für Innere Medizin an.
+C: 你 昨天 吃 什么 了 ？ | Was haben Sie gestern gegessen?
+A: 吃 了 很 多 海鲜 。我 要 做 手术 吗 ？ | Viele Meeresfrüchte. Muss ich operiert werden?
+C: 不用 ，病情 不 严重 ，吃 点儿 药 就 好 了 。 | Nein, es ist nichts Ernstes, mit ein paar Tabletten wird es wieder gut.
+C: 不过 这 几 天 凉 的 东西 可 吃 不得{bude} 。 | Aber in den nächsten Tagen dürfen Sie auf keinen Fall Kaltes essen.
+A: 好 的 ，谢谢 医生 。 | In Ordnung, danke, Herr Doktor.
+Q Welche Beschwerden hat A? | Magenschmerzen | Husten | Zahnschmerzen
+Q Was soll A in den nächsten Tagen nicht tun? | Kaltes essen | Medikamente nehmen | arbeiten gehen
+
+S 药物 | 这 种 药物 必须 按时 吃 。 | Dieses Medikament muss man pünktlich nach Plan einnehmen.
+S 背#2036 | 昨天 搬 东西 太 多 ，今天 我 的 背{bèi} 很 疼 。 | Ich habe gestern zu viel geschleppt, heute tut mir der Rücken weh.
+S 肌肉 | 跑步 以后 ，我 腿 上 的 肌肉 很 酸 。 | Nach dem Laufen habe ich Muskelkater in den Beinen.
+S 睡眠 | 睡眠 不 好 会 影响 健康 。 | Schlechter Schlaf schadet der Gesundheit.
+S 泪 | 那个 孩子 打针 的 时候 流 了 很 多 泪 。 | Das Kind hat bei der Spritze viele Tränen vergossen.
+S 失眠 | 我 昨天 晚上 又 失眠 了 。 | Ich konnte letzte Nacht wieder nicht schlafen.
+S 缓解 | 听 音乐 可以 缓解 压力 。 | Musikhören kann Stress lindern.
+S 恢复 | 手术 以后 ，他 恢复 得 很 快 。 | Nach der Operation hat er sich schnell erholt.
+S 预防 | 常 洗手 可以 预防 流感 。 | Häufiges Händewaschen kann einer Grippe vorbeugen.
+S 抢救 | 医生 正在 抢救 受伤 的 人 。 | Die Ärzte kämpfen gerade um das Leben des Verletzten.
+S 好转 | 吃 了 几 天 药 ，他 的 病情 开始 好转 了 。 | Nachdem er einige Tage Medikamente genommen hatte, begann es ihm besser zu gehen.
+S 救护车 | 快 叫 救护车 ！ | Ruf schnell einen Krankenwagen!
+S 伤 | 他 打球 的 时候 伤 了 腿 。 | Er hat sich beim Ballspielen am Bein verletzt.
+S 忍 | 我 牙 疼 得 实在 忍 不 住 了 。 | Meine Zahnschmerzen sind wirklich nicht mehr auszuhalten.
+S 咬 | 别 咬 手指 了 ，不 卫生 。 | Hör auf, an den Fingern zu kauen, das ist unhygienisch.
+S 救 | 是 这 位 医生 救 了 我 爸爸 。 | Dieser Arzt hat meinen Vater gerettet.
+S 摇 | 医生 摇 了 摇 头 ，说 不用 打针 。 | Der Arzt schüttelte den Kopf und sagte, eine Spritze sei nicht nötig.
+S 伸 | 请 把 手 伸 出来 ，让 我 看看 。 | Strecken Sie bitte die Hand aus und lassen Sie mich sehen.
+S 脸色 | 你 脸色 不 太 好 ，是 不 是 病 了 ？ | Du siehst nicht gut aus, bist du krank?
+S 状态 | 他 最近 的 身体 状态 很 不错 。 | Er ist zurzeit körperlich in guter Verfassung.
+
+G 2 | Weder so noch so: 坐也不是，站也不是
+rule: Mit X也不是，Y也不是 sagst du, dass man ratlos ist: Beides fühlt sich falsch an. X也X不得，Y也Y不得 heißt, dass beides nicht geht, oft wegen Schmerzen oder einer heiklen Lage.
+pattern: [X]也不是，[Y]也不是 / [X]也[X]不得，[Y]也[Y]不得
+trap: Übersetze nicht Wort für Wort mit 不…也不…. Das Muster braucht zwei Gegenstücke wie 坐 und 站 oder 哭 und 笑, jedes mit 也.
+more: 哭笑不得 ist eine feste Kurzform mit ähnlicher Idee: Man weiß nicht, ob man weinen oder lachen soll. 坐也不是，站也不是 beschreibt typischerweise jemanden, der nervös oder verlegen ist.
+E 他 紧张 得 坐 [也] 不 是 ，站 [也] 不 是 。 | Er ist so nervös, dass er weder sitzen noch stehen mag.
+E 听 了 这 句 话 ，她 哭 [也] 不 是 ，笑 [也] 不 是 。 | Als sie das hörte, wusste sie nicht, ob sie weinen oder lachen sollte.
+E 这个 聚会 真 让 我 头痛 ，去 [也] 不 是 ，不 去 [也] 不 是 。 | Diese Feier bereitet mir Kopfzerbrechen: Hingehen ist falsch, wegbleiben auch.
+E 我 的 腰 太 疼 了 ，坐 [也] 坐 不 得 ，站 [也] 站 不 得 。 | Mein Kreuz tut so weh, dass ich weder sitzen noch stehen kann.
+E 他 背{bèi} 上 受 了 伤 ，躺 [也] 躺 不 得 ，动 [也] 动 不 得 。 | Er ist am Rücken verletzt und kann weder liegen noch sich bewegen.
+X 也 | 就 才 更 却
+
+D Rückenschmerzen
+A: 你 脸色 不 太 好 ，怎么 了 ？ | Du siehst nicht gut aus. Was ist los?
+B: 我 昨天 晚上 失眠 了 ，背{bèi} 也 很 疼 。 | Ich konnte letzte Nacht nicht schlafen, und der Rücken tut mir auch weh.
+A: 是 不 是 受伤 了 ？ | Hast du dich verletzt?
+B: 搬 家具 的 时候 伤 了 肌肉 ，现在 坐 也 不 是 ，站 也 不 是 。 | Beim Möbelschleppen habe ich mir einen Muskel gezerrt, jetzt ist weder Sitzen noch Stehen angenehm.
+A: 去 医院 看 过{guo} 吗 ？ | Warst du damit schon im Krankenhaus?
+B: 还 没有 。我 想 忍 一 忍 ，过 几 天 就 好 了 。 | Noch nicht. Ich halte es einfach aus, in ein paar Tagen ist es gut.
+A: 那 可 不 行{xíng} 。早 点儿 治疗 ，恢复 得 快 。 | So geht das nicht. Wenn du dich früh behandeln lässt, erholst du dich schneller.
+B: 吃 点儿 药 能 缓解 吗 ？ | Helfen vielleicht ein paar Tabletten dagegen?
+A: 药物 不 能 随便 吃 ，先 让 医生 看看 。 | Medikamente sollte man nicht einfach so nehmen, lass erst einen Arzt schauen.
+B: 好 吧 ，我 下午 就 去 挂号 。 | Na gut, ich melde mich gleich heute Nachmittag an.
+Q Wobei hat B sich verletzt? | beim Möbelschleppen | beim Ballspielen | beim Laufen
+Q Was will B am Nachmittag tun? | sich im Krankenhaus anmelden | ausschlafen | Möbel kaufen
+
+S 控制 | 医生 让 他 控制 体重 。 | Der Arzt hat ihm gesagt, er solle auf sein Gewicht achten.
+S 定期 | 我们 应该 定期 去 医院 做 体检 。 | Wir sollten regelmäßig zur Vorsorgeuntersuchung ins Krankenhaus gehen.
+S 紧急 | 遇到 紧急 情况 ，请 马上 打 电话 。 | Bitte rufen Sie in einem Notfall sofort an.
+S 弱 | 他 病 刚 好 ，身体 还 很 弱 。 | Er ist gerade erst wieder gesund und noch sehr schwach.
+S 糟糕 | 糟糕 ，我 忘 了 吃 药 ！ | Mist, ich habe vergessen, meine Tablette zu nehmen!
+S 痛苦 | 这个 病 让 他 很 痛苦 。 | Diese Krankheit macht ihm sehr zu schaffen.
+S 低头 | 老是 低头 看 手机 对 身体 不 好 。 | Ständig mit gesenktem Kopf aufs Handy zu schauen ist ungesund.
+S 眼泪 | 听 到 这个 好 消息 ，妈妈 流 下 了 眼泪 。 | Als Mama die gute Nachricht hörte, kamen ihr die Tränen.
+S 醉 | 他 昨天 喝 醉 了 ，今天 头 很 痛 。 | Er war gestern betrunken und hat heute starke Kopfschmerzen.
+S 似乎 | 他 的 病情 似乎 好转 了 一些 。 | Sein Zustand scheint sich etwas gebessert zu haben.
+S 糟 | 我 今天 的 身体 状态 很 糟 。 | Ich bin heute körperlich in schlechter Verfassung.
+S 敏感 | 我 的 牙齿 很 敏感 ，不 能 吃 太 凉 的 东西 。 | Meine Zähne sind empfindlich, ich kann nichts sehr Kaltes essen.
+S 不良 | 熬夜 是 一 种 不良 习惯 。 | Lange aufzubleiben ist eine ungesunde Gewohnheit.
+S 承受 | 他 承受 着 很 大 的 压力 。 | Er steht unter großem Druck.
+S 抽 | 为了 健康 ，你 别 再 抽 烟 了 。 | Hör deiner Gesundheit zuliebe mit dem Rauchen auf.
+S 泪水 | 她 的 眼睛 里 都 是 泪水 。 | Ihre Augen sind voller Tränen.
+S 行走 | 手术 一 个 月 以后 ，他 就 能 自己 行走 了 。 | Einen Monat nach der Operation konnte er wieder selbst gehen.
+S 有助于 | 每天 散步 有助于 身体 健康 。 | Ein täglicher Spaziergang trägt zur Gesundheit bei.
+
+D Schlaflose Nächte
+A: 医生 ，我 最近 老是 失眠 。 | Herr Doktor, ich kann in letzter Zeit oft nicht schlafen.
+B: 工作 压力 大 吗 ？ | Haben Sie viel Druck bei der Arbeit?
+A: 很 大 ，我 似乎 快 承受 不 了{liǎo} 了 。 | Sehr viel, ich glaube, ich halte es bald nicht mehr aus.
+B: 你 抽 烟 吗 ？ | Rauchen Sie?
+A: 抽 ，睡 不 着{zháo} 的 时候 抽 得 更 多 。 | Ja, und wenn ich nicht einschlafen kann, noch mehr.
+B: 这 可 是 不良 习惯 ，一定 要 控制 一下 。 | Das ist eine ungesunde Gewohnheit, die müssen Sie unbedingt in den Griff bekommen.
+A: 那 我 应该 怎么 办 ？ | Was soll ich denn tun?
+B: 睡觉 以前 别 看 手机 。每天 散步 也 有助于 睡眠 。 | Kein Handy vor dem Schlafen. Auch ein täglicher Spaziergang hilft beim Schlafen.
+A: 需要 吃 药 吗 ？ | Muss ich Medikamente nehmen?
+B: 暂时 不用 。两 个 星期 以后 再 来 看看 。 | Vorerst nicht. Kommen Sie in zwei Wochen noch einmal vorbei.
+Q Welches Problem hat A? | A kann oft nicht schlafen | A hat Zahnschmerzen | A hat sich das Bein verletzt
+Q Was empfiehlt der Arzt? | täglich spazieren zu gehen | sofort Medikamente zu nehmen | abends länger zu arbeiten

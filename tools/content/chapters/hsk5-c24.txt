@@ -1,0 +1,94 @@
+# HSK 5, Kapitel 24: Wissenschaftliche Grundkenntnisse
+
+# Lektion 1
+S 物理 | 我 对 物理 很 感兴趣 。 | Ich interessiere mich sehr für Physik.
+S 化学 | 今天 下午 我们 有 化学 课 。 | Heute Nachmittag haben wir Chemieunterricht.
+S 实验 | 老师 在 课 上 做 了 一 个 很 有意思 的 实验 。 | Der Lehrer hat im Unterricht ein sehr interessantes Experiment gemacht.
+S 常识 | 饭 前 要 洗手 ， 这 是 常识 。 | Vor dem Essen wäscht man sich die Hände, das gehört zum Allgemeinwissen.
+S 分析 | 请 你 帮 我 分析 一下 这个 问题 。 | Bitte hilf mir, dieses Problem zu analysieren.
+
+# Lektion 2
+S 试验 | 这 种 新 技术 还 需要 多 次 试验 。 | Diese neue Technik braucht noch viele Tests.
+S 实验室 | 她 每 天 在 实验室 工作 到 很 晚 。 | Sie arbeitet jeden Tag bis spät im Labor.
+S 科研 | 他 大学 毕业 以后 一直 从事 科研 工作 。 | Seit seinem Studienabschluss arbeitet er in der Forschung.
+S 性质 | 这 两 种 东西 看起来 很 像 ， 性质 却 完全 不同 。 | Diese beiden Stoffe sehen sehr ähnlich aus, sind aber von ganz anderer Beschaffenheit.
+S 物质 | 水 是 一 种 很 常见 的 物质 。 | Wasser ist ein sehr häufiger Stoff.
+
+# Lektion 3
+S 研制 | 他们 正在 研制 一 种 新 药 。 | Sie entwickeln gerade ein neues Medikament.
+S 成分 | 买 食品 以前 ， 我 常常 看看 里面 有 什么 成分 。 | Bevor ich Lebensmittel kaufe, schaue ich oft nach, welche Bestandteile drin sind.
+S 因素 | 天气 是 影响 实验 结果 的 一 个 重要 因素 。 | Das Wetter ist ein wichtiger Faktor, der die Versuchsergebnisse beeinflusst.
+S 生物 | 海洋 里 有 很 多 我们 不 认识 的 生物 。 | Im Meer gibt es viele Lebewesen, die wir nicht kennen.
+S 现象 | 冬天 窗户 上 有 水 ， 这 是 一 种 很 常见 的 现象 。 | Wasser an den Fenstern ist im Winter ein sehr häufiges Phänomen.
+
+# Lektion 4
+S 昆虫 | 蝴蝶 是 一 种 很 漂亮 的 昆虫 。 | Der Schmetterling ist ein sehr schönes Insekt.
+S 反应 | 这 两 种 物质 放 在 一起 会 发生 化学 反应 。 | Wenn man diese beiden Stoffe zusammenbringt, kommt es zu einer chemischen Reaktion.
+S 人体 | 水 对 人体 非常 重要 。 | Wasser ist für den menschlichen Körper sehr wichtig.
+S 大脑 | 人 睡觉 的 时候 ， 大脑 并 没有 完全 休息 。 | Wenn man schläft, ruht das Gehirn keineswegs vollständig.
+S 呼吸 | 到 了 山 上 ， 我们 可以 呼吸 新鲜 的 空气 。 | Oben auf dem Berg können wir frische Luft atmen.
+
+# Lektion 5
+S 消化 | 吃 得 太 快 ， 不 容易 消化 。 | Wenn man zu schnell isst, ist das schwer zu verdauen.
+S 吸收 | 植物 从 土 里 吸收 水分 。 | Pflanzen nehmen Wasser aus der Erde auf.
+S 水分 | 夏天 出汗 多 ， 要 及时 补充 水分 。 | Im Sommer schwitzt man viel und sollte rechtzeitig Flüssigkeit nachfüllen.
+S 空间 | 这个 房间 很 小 ， 空间 不够 用 。 | Dieses Zimmer ist klein, der Platz reicht nicht.
+S 表面 | 月亮 的 表面 并 不 平 。 | Die Oberfläche des Mondes ist keineswegs eben.
+
+D Spät im Labor
+A: 你 怎么 还 在 实验室 ？ | Warum bist du noch im Labor?
+B: 今天 的 化学 实验 结果 有点儿 奇怪 ， 我 正在 分析 原因 。 | Das Ergebnis des Chemieexperiments heute ist etwas seltsam, ich analysiere gerade die Ursache.
+A: 是 不 是 温度 的 因素 ？ | Liegt es vielleicht an der Temperatur?
+B: 有 可能 。 这 两 种 物质 的 反应 跟 温度 有 很 大 关系 。 | Möglich. Wie diese beiden Stoffe reagieren, hängt stark von der Temperatur ab.
+A: 你 吃 晚饭 了 吗 ？ | Hast du schon zu Abend gegessen?
+B: 还 没有 呢 。 | Noch nicht.
+A: 大脑 也 需要 休息 ， 先 去 吃 点儿 东西 吧 。 | Auch das Gehirn braucht eine Pause, iss erst einmal etwas.
+B: 好 吧 ， 出去 呼吸 一下 新鲜 空气 也 不错 。 | Na gut, draußen etwas frische Luft zu atmen, ist auch nicht schlecht.
+Q Warum ist B noch im Labor? | Das Ergebnis eines Chemieexperiments ist seltsam. | B hat den Schlüssel verloren. | B lernt für eine Physikprüfung.
+Q Was schlägt A vor? | zuerst etwas essen gehen | die Temperatur erhöhen | nach Hause gehen und schlafen
+
+# Lektion 6
+S 含量 | 这 种 饮料 的 糖 含量 很 高 。 | Dieses Getränk hat einen hohen Zuckergehalt.
+S 反映 | 这些 数字 反映 了 人们 生活 的 变化 。 | Diese Zahlen spiegeln die Veränderungen im Leben der Menschen wider.
+S 方 | 桌子 上 放 着{zhe} 一 个 方 盒子 。 | Auf dem Tisch steht eine quadratische Schachtel.
+S 转变 | 他 对 科学 的 态度 有 了 很 大 的 转变 。 | Seine Einstellung zur Wissenschaft hat sich stark gewandelt.
+S 化 | 太阳 一 出来 ， 雪 就 化{huà} 了 。 | Sobald die Sonne herauskam, schmolz der Schnee.
+
+# Lektion 7
+S 反而 | 吃 了 药 以后 ， 他 的 头{tóu} 反而 更 疼 了 。 | Nach der Tablette tat ihm der Kopf stattdessen noch mehr weh.
+S 头#3149 | 盒子 里 头{tou} 有 什么 ？ | Was ist in der Schachtel drin?
+S 洒 | 小心 ， 别 把 水 洒 在 电脑 上 。 | Pass auf, verschütte kein Wasser auf den Computer.
+S 滚 | 球 从 桌子 上 滚 下来 了 。 | Der Ball ist vom Tisch gerollt.
+S 升#2989 | 今天 气温 升{shēng} 到 了 三十 度 。 | Die Temperatur ist heute auf dreißig Grad gestiegen.
+
+# Lektion 8
+S 倒#2253 | 风 太 大 了 ， 门 前 的 树 倒{dǎo} 了 。 | Der Wind war so stark, dass der Baum vor der Tür umgefallen ist.
+S 细节 | 做 实验 的 时候 ， 要 注意 每 一 个 细节 。 | Beim Experimentieren muss man auf jedes Detail achten.
+S 主观 | 这 只{zhǐ} 是 我 主观 的 看法 。 | Das ist nur meine subjektive Ansicht.
+S 绝对 | 实验室 里 绝对 不 能 吃 东西 。 | Im Labor darf man auf keinen Fall essen.
+S 的确 | 这个 问题 的确 很 难 回答 。 | Diese Frage ist tatsächlich schwer zu beantworten.
+
+# Lektion 9
+S 客观 | 我们 应该 客观 地{de} 分析 这个 问题 。 | Wir sollten dieses Problem objektiv analysieren.
+S 必然 | 不 认真 复习 ， 考 得 不 好 是 必然 的 。 | Wer nicht gründlich wiederholt, schneidet zwangsläufig schlecht ab.
+S 真实 | 这个 故事 是 真实 的 。 | Diese Geschichte ist wahr.
+S 根本 | 他 说 得 太 快 ， 我 根本 听 不 懂 。 | Er sprach so schnell, dass ich überhaupt nichts verstehen konnte.
+S 原 | 考试 还是 按 原 计划 进行 。 | Die Prüfung findet doch wie ursprünglich geplant statt.
+
+# Lektion 10
+S 可靠 | 网 上 的 消息 不 一定 可靠 。 | Nachrichten im Internet sind nicht unbedingt zuverlässig.
+S 数据 | 这些 数据 都 是 从 实验 中 得到 的 。 | Alle diese Daten stammen aus Experimenten.
+S 结论 | 现在 下 结论 还 太 早 。 | Es ist noch zu früh, um Schlüsse zu ziehen.
+S 原有 | 新 的 方法 比 原有 的 方法 简单 得 多 。 | Die neue Methode ist viel einfacher als die ursprüngliche.
+
+D Ergebnisse prüfen
+A: 你 的 实验 做 完 了 吗 ？ | Ist dein Experiment fertig?
+B: 做 完 了 ， 不过 现在 下 结论 还 太 早 。 | Ja, aber für eine Schlussfolgerung ist es noch zu früh.
+A: 为什么 ？ 数据 不 可靠 吗 ？ | Warum? Sind die Daten nicht zuverlässig?
+B: 数据 是 真实 的 ， 可是 太 少 了 。 | Die Daten sind echt, aber es sind zu wenige.
+A: 现在 的 结果 怎么样 ？ | Wie sieht das Ergebnis bisher aus?
+B: 水 越 多 ， 这 种 植物 长{zhǎng} 得 反而 越 慢 。 | Je mehr Wasser, desto langsamer wächst diese Pflanze, entgegen aller Erwartung.
+A: 的确 很 有意思 。 会 不 会 是 你 看 得 太 主观 了 ？ | Das ist wirklich interessant. Siehst du das vielleicht zu subjektiv?
+B: 所以 我 要 再 做 几 次 ， 客观 地{de} 分析 每 一 个 细节 。 | Deshalb wiederhole ich es noch ein paar Mal und analysiere jedes Detail objektiv.
+Q Warum will B noch keine Schlussfolgerung ziehen? | Es gibt noch zu wenige Daten. | Die Daten sind gefälscht. | Das Experiment hat noch nicht begonnen.
+Q Was ist das bisherige Ergebnis? | Mit mehr Wasser wächst die Pflanze langsamer. | Mit mehr Wasser wächst die Pflanze schneller. | Die Pflanze braucht gar kein Wasser.

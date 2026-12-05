@@ -1,0 +1,101 @@
+# HSK 4, Kapitel 9: Über Gefühle sprechen
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 心情 | 今天 天气 很 好 ， 我 的 心情 也 很 好 。 | Heute ist schönes Wetter, und ich habe auch gute Laune.
+S 感觉 | 你 今天 感觉{gǎnjué} 怎么样 ？ | Wie fühlst du dich heute?
+S 使 | 这 件 事 使 大家 很 高兴 。 | Diese Sache hat alle sehr froh gemacht.
+S 竟然 | 他 竟然 忘记 了{le} 自己 的 生日 。 | Er hat doch tatsächlich seinen eigenen Geburtstag vergessen.
+S 兴奋 | 明天 要 去 旅游 ， 孩子 们 很 兴奋 。 | Morgen geht es auf Reisen, die Kinder sind ganz aufgeregt.
+
+# Lektion 2
+S 感情 | 他们 两 个 人 的 感情 很 好 。 | Die beiden verstehen sich sehr gut und hängen aneinander.
+S 紧张 | 考试 以前 我 总是 很 紧张 。 | Vor Prüfungen bin ich immer sehr nervös.
+S 烦 | 工作 太 多 了{le} ， 我 很 烦 。 | Es ist zu viel Arbeit, ich bin richtig genervt.
+S 难道 | 难道 你 不 知道 今天 不 上班 吗 ？ | Weißt du etwa nicht, dass heute nicht gearbeitet wird?
+S 放松 | 周末 我 喜欢 听 音乐 放松 一下 。 | Am Wochenende höre ich gern Musik, um mich zu entspannen.
+
+# Lektion 3
+S 爱情 | 这 是 一 个 关于 爱情 的 故事 。 | Das ist eine Geschichte über die Liebe.
+S 幸福 | 祝 你们 生活 幸福 ！ | Ich wünsche euch ein glückliches Leben!
+S 感动 | 他 的 话 让 我 很 感动 。 | Seine Worte haben mich sehr gerührt.
+S 到底 | 你 到底 想 不 想 去 ？ | Willst du nun eigentlich hin oder nicht?
+S 可惜 | 你 昨天 没 来 ， 太 可惜 了{le} 。 | Du bist gestern nicht gekommen, wie schade.
+
+G 1 | Erstaunen und Nachfragen: 竟然, 到底, 难道
+rule: 竟然 zeigt Überraschung, 到底 hakt ungeduldig nach („eigentlich, nun“), 难道 … 吗 fragt erstaunt „etwa?“. 竟然 und 到底 stehen vor dem Tun, 难道 vor oder nach der Person.
+pattern: [WER] + 竟然 + [TUT]  /  [WER] + 到底 + [FRAGE] ？  /  难道 + [AUSSAGE] + 吗？
+trap: 到底 passt nicht in eine Frage mit 吗. Sag 你到底去不去？ oder benutze ein Fragewort wie 为什么, aber nicht 你到底去吗？
+more: Eine 难道-Frage erwartet eigentlich keine Antwort: 难道你不知道吗？ heißt „Das musst du doch wissen!“. Das klingt schnell vorwurfsvoll. Statt 到底 kann man auch 究竟 sagen, das klingt etwas förmlicher.
+E 他 [竟然] 没 来 ！ | Er ist doch tatsächlich nicht gekommen!
+E 你 [到底] 去 不 去 ？ | Gehst du nun hin oder nicht?
+E [难道] 你 不 知道 吗 ？ | Weißt du das etwa nicht?
+E 天气 这么 冷 ， 他 [竟然] 穿 短裤 ！ | Es ist so kalt, und er trägt tatsächlich kurze Hosen!
+E 你 昨天 [到底] 为什么 没 来 上课 ？ | Warum bist du gestern eigentlich nicht zum Unterricht gekommen?
+X 竟然 | 很 吗 的 们
+
+# Lektion 4
+S 约会 | 今天 晚上 我 有 一 个 约会 。 | Heute Abend habe ich ein Date.
+S 愉快 | 祝 你 周末 愉快 ！ | Ich wünsche dir ein schönes Wochenende!
+S 伤心 | 她 的 狗 丢 了{le} ， 她 很 伤心 。 | Ihr Hund ist weggelaufen, sie ist sehr traurig.
+S 确实 | 这个 地方 确实 很 漂亮 。 | Dieser Ort ist wirklich sehr schön.
+S 浪漫 | 他们 的 约会 很 浪漫 。 | Ihr Date war sehr romantisch.
+
+D Wie war das Date?
+A: 安娜 ， 你 昨天 的 约会 怎么样 ？ | Anna, wie war dein Date gestern?
+B: 很 愉快 ！ 我们 在 公园 一边 看 月亮 ， 一边 吃 蛋糕 。 | Sehr schön! Wir haben im Park den Mond angeschaut und dabei Kuchen gegessen.
+A: 太 浪漫 了{le} ！ 蛋糕 是 在 哪儿 买 的 ？ | Wie romantisch! Wo habt ihr den Kuchen gekauft?
+B: 不 是 买 的 ， 是 他 自己 做 的 。 | Der war nicht gekauft, den hat er selbst gemacht.
+A: 他 竟然 会 做 蛋糕 ？ | Er kann tatsächlich Kuchen backen?
+B: 是 啊{a} ， 我 也 很 感动 。 | Ja, ich war auch ganz gerührt.
+A: 看来 你 现在 很 幸福 。 | Sieht so aus, als wärst du gerade sehr glücklich.
+B: 确实 ， 我 的 心情 好 极 了{le} 。 | Stimmt, ich habe blendende Laune.
+Q Wo war das Date? | im Park | im Restaurant | im Kino
+Q Woher kam der Kuchen? | Er hat ihn selbst gebacken. | Er hat ihn gekauft. | Anna hat ihn gebacken.
+Q Wie fühlt sich B jetzt? | sehr gut gelaunt | enttäuscht | nervös
+
+# Lektion 5
+S 感受 | 请 谈 一下 你 的 感受 。 | Erzähl bitte kurz, wie du das empfunden hast.
+S 激动 | 知道 考试 成绩 以后 ， 他 很 激动 。 | Als er sein Prüfungsergebnis erfuhr, war er ganz aufgeregt.
+S 失望 | 电影 票 卖 完 了{le} ， 大家 都{dōu} 很 失望 。 | Die Kinokarten waren ausverkauft, alle waren sehr enttäuscht.
+S 后悔 | 我 很 后悔 以前 没有 好好 学习 。 | Ich bereue sehr, früher nicht richtig gelernt zu haben.
+S 究竟 | 你 究竟 在 担心 什么 ？ | Worüber machst du dir eigentlich Sorgen?
+
+G 2 | Etwas macht mich froh: 使 und 让
+rule: Mit 让 oder 使 sagst du, was ein Gefühl auslöst. Zuerst kommt der Auslöser, dann 让 oder 使, dann die Person, dann ihr Gefühl oder was sie tut.
+pattern: [AUSLÖSER] + 让/使 + [PERSON] + [GEFÜHL / TUN]
+trap: Deutsch sagt „Das macht mich froh“ mit „machen“. Benutze dafür nicht 做, sondern 让 oder 使: 这让我很高兴.
+more: 让 hörst du im Alltag ständig. 使 klingt förmlicher und steht eher in geschriebenen Texten. Nur 让 kann auch „jemanden etwas tun lassen“ oder „bitten“ heißen: 妈妈让我打扫房间.
+E 他 [让] 我 很 开心 。 | Er macht mich sehr froh.
+E 这 件 事 [让] 她 很 伤心 。 | Diese Sache macht sie sehr traurig.
+E 他 的 话 [使] 我 很 感动 。 | Seine Worte haben mich sehr gerührt.
+E 这 次 旅游 [使] 大家 都{dōu} 很 放松 。 | Diese Reise hat alle richtig entspannt.
+E 这 次 的 考试 成绩 [让] 他 决定 以后 更 努力 。 | Das Prüfungsergebnis hat ihn dazu gebracht, sich künftig mehr anzustrengen.
+X 让 | 很 吗 的 在
+
+# Lektion 6
+S 得意 | 他 考 了{le} 第一 ， 很 得意 。 | Er ist Erster geworden und sehr stolz auf sich.
+S 烦恼 | 每 个 人 都{dōu} 有 自己 的 烦恼 。 | Jeder hat seine eigenen Sorgen.
+S 吃惊 | 听 了{le} 他 的 话 ， 我 很 吃惊 。 | Als ich das von ihm hörte, war ich sehr überrascht.
+S 怀疑 | 我 怀疑 他 说 的 不 是 真 的 。 | Ich bezweifle, dass stimmt, was er sagt.
+S 讨厌 | 我 很 讨厌 这 种 天气 。 | Ich mag so ein Wetter überhaupt nicht.
+
+# Lektion 7
+S 骄傲 | 爸爸 妈妈 为 你 感到 骄傲 。 | Mama und Papa sind stolz auf dich.
+S 羡慕 | 我 很 羡慕 你 会 说 这么 多 种 语言 。 | Ich beneide dich darum, dass du so viele Sprachen sprichst.
+S 难受 | 我 感冒 了{le} ， 很 难受 。 | Ich bin erkältet und fühle mich elend.
+S 受不了 | 天气 太 热 了{le} ， 我 真 受不了 。 | Es ist zu heiß, ich halte das echt nicht aus.
+S 轻松 | 考试 结束 了{le} ， 我们 可以 轻松 一下 了{le} 。 | Die Prüfung ist vorbei, jetzt können wir es locker angehen.
+
+D Nach der Prüfung
+A: 王明 ， 考试 结束 了{le} ， 你 感觉{gǎnjué} 怎么样 ？ | Wang Ming, die Prüfung ist vorbei, wie fühlst du dich?
+B: 轻松 多 了{le} 。 考试 以前 我 紧张 得{de} 很 难受 。 | Viel leichter. Vorher war ich so nervös, dass es mir richtig schlecht ging.
+A: 那 你 为什么 还 不 开心 ？ | Und warum bist du dann immer noch nicht froh?
+B: 有 一 个 题 很 简单 ， 我 竟然 做 错 了{le} ！ | Eine Aufgabe war ganz einfach, und ich habe sie tatsächlich falsch gemacht!
+A: 难道 你 没 好好 检查 吗 ？ | Hast du etwa nicht gründlich nachgeprüft?
+B: 没有 ， 我 现在 很 后悔 。 | Nein, und das bereue ich jetzt sehr.
+A: 别 烦恼 了{le} ！ 周末 我们 去 爬 山 ， 放松 一下 。 | Mach dir keinen Kummer mehr! Am Wochenende gehen wir in die Berge und entspannen uns.
+B: 好 啊{a} ！ 你 让 我 开心 多 了{le} 。 | Gern! Du hast mich gleich viel froher gemacht.
+Q Wie ging es B vor der Prüfung? | Er war sehr nervös. | Er war ganz entspannt. | Er war selbstzufrieden.
+Q Was bereut B? | eine einfache Aufgabe nicht nachgeprüft zu haben | zu spät gekommen zu sein | nicht teilgenommen zu haben
+Q Was schlägt A vor? | am Wochenende in die Berge zu gehen | zusammen zu lernen | ins Kino zu gehen

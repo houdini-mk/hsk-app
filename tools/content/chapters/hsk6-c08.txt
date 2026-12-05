@@ -1,0 +1,165 @@
+# HSK 6, Kapitel 8: Arbeit und Berufsbild
+N 王{Wáng} 李{Lǐ} 张{Zhāng} 小林{Xiǎo Lín} 小陈{Xiǎo Chén}
+
+# Lektion 1
+S 所#4854 | 这 就 是 我 所 知道 的 情况 。 | Das ist alles, was ich über die Lage weiß.
+S 求职 | 他 正在 网 上 找 求职 信息 。 | Er sucht gerade im Internet nach Informationen zur Jobsuche.
+S 录用 | 恭喜 你 ， 你 被 我们 公司 录用 了{le} ！ | Glückwunsch, unsere Firma stellt dich ein!
+S 岗位 | 这个 岗位 需要 会 说 德语 的 人 。 | Für diese Stelle braucht man jemanden, der Deutsch spricht.
+S 白领 | 她 是 一 个 白领 ， 每 天 在 办公室 工作 。 | Sie ist Büroangestellte und arbeitet jeden Tag im Büro.
+
+# Lektion 2
+S 助理 | 王 经理 的 助理 会 给 您 打 电话 。 | Der Assistent von Manager Wang wird Sie anrufen.
+S 兼职 | 很多 大学生 周末 做 兼职 。 | Viele Studierende haben am Wochenende einen Nebenjob.
+S 主管 | 这 件 事 你 得{děi} 先 问问 主管 。 | In dieser Sache musst du zuerst die Leiterin fragen.
+S 上级 | 这个 问题 我 需要 向 上级 报告 。 | Dieses Problem muss ich meinem Vorgesetzten melden.
+S 得以 | 在 大家 的 帮助 下 ， 问题 得以 顺利 解决 。 | Dank der Hilfe aller konnte das Problem problemlos gelöst werden.
+
+# Lektion 3
+S 助手 | 他 是 我 工作 上 最 好 的 助手 。 | Er ist bei der Arbeit mein bester Helfer.
+S 职位 | 你 想 申请 什么 职位 ？ | Auf welche Stelle möchtest du dich bewerben?
+S 高层 | 公司 高层 下 周 要 开会 讨论 这个 计划 。 | Die Führungsebene der Firma trifft sich nächste Woche, um diesen Plan zu besprechen.
+S 总裁 | 公司 的 总裁 今天 来 我们 部门 了{le} 。 | Der Vorstandsvorsitzende der Firma ist heute in unsere Abteilung gekommen.
+S 值班 | 今天 晚上 我 值班 ， 不 能 和 你们 吃饭 了{le} 。 | Heute Abend habe ich Dienst und kann nicht mit euch essen.
+
+# Lektion 4
+S 从业 | 他 在 医疗 行业 从业 二十 年 了{le} 。 | Er ist seit zwanzig Jahren im Gesundheitswesen tätig.
+S 职员 | 她 是 银行 的 一 名 普通 职员 。 | Sie ist eine ganz normale Angestellte bei einer Bank.
+S 同行 | 我们 是 同行{tóngháng} ， 都 做 设计 工作 。 | Wir sind aus derselben Branche, wir arbeiten beide im Design.
+S 薪水 | 这 份 工作 的 薪水 不 太 高 。 | Das Gehalt bei dieser Arbeit ist nicht besonders hoch.
+S 补贴 | 公司 每 个 月 给 员工 交通 补贴 。 | Die Firma zahlt den Mitarbeitern jeden Monat einen Fahrtkostenzuschuss.
+
+# Lektion 5
+S 业 | 她 在 餐饮 业 工作 了{le} 很多 年 。 | Sie hat viele Jahre in der Gastronomiebranche gearbeitet.
+S 职务 | 他 在 公司 担任 什么 职务 ？ | Welche Funktion hat er in der Firma?
+S 年终 | 快 到 年终 了{le} ， 大家 都 很 忙 。 | Das Jahresende rückt näher, alle haben viel zu tun.
+S 协助 | 小 李 会 协助 你 完成 这个 项目 。 | Xiao Li wird dich dabei unterstützen, dieses Projekt abzuschließen.
+S 分工 | 我们 先 分工 ， 这样 做 得 快 一些 。 | Teilen wir zuerst die Arbeit auf, dann geht es schneller.
+
+# Lektion 6
+S 配套 | 新 小区 里 的 配套 设施 很 完善 。 | Die ergänzenden Einrichtungen in der neuen Wohnanlage sind sehr gut ausgebaut.
+S 职责 | 保护 客户 的 信息 是 我们 的 职责 。 | Die Daten der Kunden zu schützen, ist unsere Pflicht.
+S 年度 | 公司 下 个 月 公布 年度 计划 。 | Die Firma gibt nächsten Monat ihren Jahresplan bekannt.
+S 局#4342 | 他 在 市 教育 局 工作 。 | Er arbeitet beim städtischen Bildungsamt.
+S 汇报 | 下午 我 要 向 经理 汇报 工作 。 | Am Nachmittag muss ich dem Manager über meine Arbeit berichten.
+
+D Am ersten Arbeitstag
+A: 小林 ， 恭喜 你 被 录用 了{le} ！ 你 的 岗位 是 什么 ？ | Xiao Lin, Glückwunsch zur Einstellung! Was ist deine Stelle?
+B: 我 是 经理 助理 。 | Ich bin Assistentin des Managers.
+A: 那 你 平时 的 职责 是 什么 ？ | Und was sind normalerweise deine Aufgaben?
+B: 主要 是 协助 经理 安排 会议 ， 还 要 向 他 汇报 工作 。 | Vor allem unterstütze ich den Manager bei der Planung von Besprechungen, außerdem berichte ich ihm über die Arbeit.
+A: 薪水 怎么样 ？ | Wie ist das Gehalt?
+B: 薪水 还 可以 ， 公司 还 给 交通 补贴 。 | Das Gehalt ist ganz ordentlich, und die Firma zahlt auch einen Fahrtkostenzuschuss.
+A: 听 起来 不错 ， 比 我 的 兼职 好多 了{le} 。 | Klingt gut, viel besser als mein Nebenjob.
+Q Welche Stelle hat B bekommen? | Assistentin des Managers | Leiterin einer Abteilung | Angestellte bei einer Bank
+Q Was bekommt B zusätzlich zum Gehalt? | einen Fahrtkostenzuschuss | eine Wohnung | ein Mittagessen
+Q Was hat A? | einen Nebenjob | eine neue Stelle als Manager | gerade Urlaub
+
+# Lektion 7
+S 配备 | 每 个 办公室 都 配备 了{le} 电脑 和 打印机 。 | Jedes Büro ist mit Computern und Druckern ausgestattet.
+S 指示 | 我们 还 在 等 上级 的 指示 。 | Wir warten noch auf die Anweisung von oben.
+S 传达 | 请 你 把 会议 的 内容 传达 给 大家 。 | Gib bitte den Inhalt der Besprechung an alle weiter.
+S 命令 | 他 说话 的 语气 像 在 下 命令 一样 。 | Sein Tonfall klingt, als würde er Befehle erteilen.
+S 加以 | 对 这些 问题 ， 我们 要 认真 加以 解决 。 | Diese Probleme müssen wir ernsthaft lösen.
+
+# Lektion 8
+S 切实 | 我们 应该 切实 解决 员工 的 困难 。 | Wir sollten die Schwierigkeiten der Mitarbeiter ganz konkret lösen.
+S 履行 | 双方 都 应该 履行 合同 中 的 义务 。 | Beide Seiten sollten ihre Pflichten aus dem Vertrag erfüllen.
+S 追究 | 这 次 只是 一 个 小 错误 ， 公司 不 会 追究 。 | Diesmal war es nur ein kleiner Fehler, die Firma wird niemanden dafür zur Rechenschaft ziehen.
+S 承诺 | 经理 承诺 年终 给 大家 发 奖金 。 | Der Manager hat zugesagt, am Jahresende allen eine Prämie zu zahlen.
+S 认可 | 他 的 能力 得到 了{le} 同事 们 的 认可 。 | Seine Fähigkeiten werden von den Kollegen anerkannt.
+
+# Lektion 9
+S 赞同 | 大部分 同事 都 赞同 这个 方案 。 | Die meisten Kollegen stimmen diesem Vorschlag zu.
+S 默默 | 他 每 天 默默 地 工作 ， 从不 抱怨 。 | Er arbeitet jeden Tag still vor sich hin und beklagt sich nie.
+S 采纳 | 经理 采纳 了{le} 我 的 建议 。 | Der Manager hat meinen Vorschlag angenommen.
+S 征求 | 做 决定 以前 ， 我们 想 征求 一下 您 的 意见 。 | Bevor wir entscheiden, möchten wir Ihre Meinung einholen.
+S 认定 | 他 认定 的 事 ， 别人 很 难 改变 。 | Wovon er einmal überzeugt ist, daran können andere kaum etwas ändern.
+
+G 1 | 所 + Verb: das, was man …
+rule: Setze 所 direkt vor das Verb, danach meist 的: „das, was jemand …“. In der Wendung 为 … 所 + Verb nennst du, von wem etwas getan wird. Das klingt gehoben.
+pattern: [WER] + 所 + [VERB] + 的 (+ [SACHE])  /  为 + [WER] + 所 + [VERB]
+trap: Im Deutschen steht ein „was“ oder „das“ am Anfang. 所 ist kein Fragewort und steht nicht am Satzanfang, sondern nach der Person und direkt vor dem Verb.
+more: Ohne 所 bleibt der Sinn oft gleich: 我知道的 und 我所知道的 bedeuten beide „was ich weiß“. Mit 所 klingt es förmlicher. Häufige feste Wendungen sind 据我所知 (soweit ich weiß), 大家所说的 (wovon alle sprechen) und 为人所知 (den Leuten bekannt).
+E 我 [所] 知道 的 不 多 。 | Was ich weiß, ist nicht viel.
+E 据 我 [所] 知 ， 他 已经 离职 了{le} 。 | Soweit ich weiß, hat er schon gekündigt.
+E 你 [所] 说 的 情况 ， 我们 会 认真 考虑 。 | Die Lage, die du schilderst, werden wir sorgfältig prüfen.
+E 这 就 是 大家 [所] 关心 的 问题 。 | Das ist die Frage, die alle beschäftigt.
+E 这 家 公司 的 产品 早已 为{wéi} 人们 [所] 熟悉 。 | Die Produkte dieser Firma sind den Leuten längst vertraut.
+X 所 | 被 把 得 地
+
+# Lektion 10
+S 听取 | 经理 很 愿意 听取 员工 的 意见 。 | Der Manager hört sich gern die Meinungen der Mitarbeiter an.
+S 素质 | 这 家 公司 很 重视 员工 的 素质 。 | Diese Firma legt großen Wert auf die Qualitäten ihrer Mitarbeiter.
+S 高手 | 说到 电脑 ， 小 王 可 是 个 高手 。 | Wenn es um Computer geht, ist Xiao Wang ein echtes Ass.
+S 潜力 | 这个 年轻人 很 有 潜力 。 | Dieser junge Mensch hat großes Potenzial.
+S 认同 | 我 很 认同 你 的 看法 。 | Ich teile deine Ansicht voll und ganz.
+
+# Lektion 11
+S 倾听 | 好 的 领导 懂得 倾听 别人 的 想法 。 | Eine gute Führungskraft versteht es, den Ideen anderer zuzuhören.
+S 坚决 | 对 这个 决定 ， 他 坚决 反对 。 | Er ist entschieden gegen diese Entscheidung.
+S 平凡 | 他 的 工作 很 平凡 ， 但 很 重要 。 | Seine Arbeit ist ganz gewöhnlich, aber sehr wichtig.
+S 艰难 | 刚 创业 的 时候 ， 他们 的 生活 很 艰难 。 | Als sie ihr Unternehmen gerade gegründet hatten, war ihr Leben sehr hart.
+S 工夫 | 他 花 了{le} 很多 工夫 准备 面试 。 | Er hat viel Zeit und Mühe in die Vorbereitung des Vorstellungsgesprächs gesteckt.
+
+# Lektion 12
+S 杰出 | 她 是 一 位 杰出 的 工程师 。 | Sie ist eine herausragende Ingenieurin.
+S 精心 | 为了 这 次 展览 ， 团队 做 了{le} 精心 的 准备 。 | Das Team hat sich sorgfältig auf diese Ausstellung vorbereitet.
+S 高超 | 这 位 医生 的 手术 水平 很 高超 。 | Diese Ärztin operiert hervorragend.
+S 艰辛 | 只有 他 自己 知道 创业 的 艰辛 。 | Nur er selbst weiß, wie mühsam die Firmengründung war.
+S 调动 | 他 下 个 月 要 调动{diàodòng} 到 北京 工作 。 | Er wird nächsten Monat nach Peking versetzt.
+
+D Ein Vorschlag im Team
+A: 经理 采纳 你 的 建议 了{le} 吗 ？ | Hat der Manager deinen Vorschlag angenommen?
+B: 采纳 了{le} 。 他 先 征求 了{le} 大家 的 意见 ， 很多 人 都 赞同 。 | Ja. Er hat erst die Meinung aller eingeholt, und viele waren dafür.
+A: 太 好 了{le} ！ 你 的 努力 终于 得到 认可 了{le} 。 | Super! Endlich werden deine Anstrengungen anerkannt.
+B: 是 啊 ， 为了 这个 方案 ， 我 花 了{le} 不少 工夫 。 | Ja, ich habe eine Menge Zeit und Mühe in diesen Plan gesteckt.
+A: 我们 经理 很 愿意 倾听 员工 的 想法 。 | Unser Manager hört sich die Ideen der Mitarbeiter wirklich gern an.
+B: 对 ， 他 还 承诺 给 我们 配备 新 电脑 呢 。 | Stimmt, er hat uns sogar neue Computer zugesagt.
+Q Was ist mit B's Vorschlag passiert? | Er wurde angenommen. | Er wurde abgelehnt. | Er wird erst nächstes Jahr besprochen.
+Q Was hat der Manager vor seiner Entscheidung getan? | die Meinung aller eingeholt | allein entschieden | einen Berater gefragt
+Q Was hat der Manager versprochen? | neue Computer | ein höheres Gehalt | mehr Urlaub
+
+# Lektion 13
+S 当选 | 小 张 当选 了{le} 今年 的 优秀 员工 。 | Xiao Zhang wurde dieses Jahr zur besten Mitarbeiterin gewählt.
+S 细致 | 她 工作 很 细致 ， 几乎 没 出 过{guo} 错 。 | Sie arbeitet sehr sorgfältig und hat fast nie einen Fehler gemacht.
+S 定位 | 找 工作 以前 ， 要 先 给 自己 定位 。 | Bevor man Arbeit sucht, sollte man sich erst klar positionieren.
+S 正规 | 找 兼职 一定 要 找 正规 的 公司 。 | Bei der Suche nach einem Nebenjob sollte man unbedingt eine seriöse, ordentlich angemeldete Firma wählen.
+S 前景 | 这个 行业 的 发展 前景 很 好 。 | Diese Branche hat sehr gute Entwicklungsaussichten.
+
+# Lektion 14
+S 选拔 | 公司 每 年 从 员工 中 选拔 优秀 人才 。 | Die Firma wählt jedes Jahr unter den Mitarbeitern besonders begabte Leute aus.
+S 精致 | 公司 送 给 客户 的 礼物 很 精致 。 | Die Geschenke der Firma an die Kunden sind sehr fein gearbeitet.
+S 机遇 | 这 次 调动 对 你 来说 是 一 个 很 好 的 机遇 。 | Diese Versetzung ist eine sehr gute Chance für dich.
+S 回报 | 付出 了{le} 努力 ， 总 会 有 回报 。 | Wer sich anstrengt, wird am Ende auch etwas dafür zurückbekommen.
+S 人事 | 请 把 简历 交 给 人事 部门 。 | Bitte reichen Sie Ihren Lebenslauf bei der Personalabteilung ein.
+
+# Lektion 15
+S 入选 | 他 的 设计 入选 了{le} 这 次 展览 。 | Sein Entwurf wurde für diese Ausstellung ausgewählt.
+S 用人 | 我们 公司 用人 很 重视 实际 能力 。 | Beim Einsatz von Personal achtet unsere Firma sehr auf praktische Fähigkeiten.
+S 时机 | 现在 不 是 谈 薪水 的 好 时机 。 | Jetzt ist kein guter Zeitpunkt, um über das Gehalt zu sprechen.
+S 顾问 | 公司 请 了{le} 一 位 法律 顾问 。 | Die Firma hat einen Rechtsberater engagiert.
+S 人士 | 很多 专业 人士 参加 了{le} 这 次 会议 。 | Viele Fachleute haben an dieser Konferenz teilgenommen.
+
+# Lektion 16
+S 评选 | 公司 年终 要 评选 优秀 员工 。 | Am Jahresende kürt die Firma ihre besten Mitarbeiter.
+S 会计 | 她 在 一 家 小 公司 做 会计{kuàijì} 。 | Sie arbeitet als Buchhalterin in einer kleinen Firma.
+S 储存 | 这个 仓库 用来 储存 公司 的 产品 。 | In diesem Lagerhaus werden die Produkte der Firma gelagert.
+S 财务 | 这 笔 钱 要 找 财务 部门 报销 。 | Dieses Geld musst du dir von der Finanzabteilung erstatten lassen.
+
+# Lektion 17
+S 文档 | 我 把 文档 发 到 你 的 邮箱 了{le} 。 | Ich habe dir das Dokument an dein E-Mail-Postfach geschickt.
+S 传真 | 请 把 合同 传真 给 我们 。 | Bitte faxen Sie uns den Vertrag.
+S 扫描 | 你 能 帮 我 扫描 一下 这 张 证书 吗 ？ | Kannst du mir dieses Zeugnis einscannen?
+S 存储 | 这些 数据 都 存储 在 公司 的 电脑 里 。 | Diese Daten sind alle auf den Computern der Firma gespeichert.
+
+D Bei der Bewerbung
+A: 您好 ， 我 想 应聘 会计{kuàijì} 这个 职位 。 | Guten Tag, ich möchte mich auf die Stelle in der Buchhaltung bewerben.
+B: 好 的 。 请 把 简历 交 给 人事 部门 。 | Gern. Bitte geben Sie Ihren Lebenslauf bei der Personalabteilung ab.
+A: 我 可以 发 电子版 的 文档 吗 ？ | Kann ich auch eine elektronische Datei schicken?
+B: 可以 ， 证书 也 请 扫描 一下 ， 一起 发 过来 。 | Ja, scannen Sie bitte auch Ihre Zeugnisse ein und schicken Sie alles zusammen.
+A: 请问 ， 这个 职位 的 发展 前景 怎么样 ？ | Darf ich fragen, wie die Aussichten bei dieser Stelle sind?
+B: 很 好 。 我们 用人 很 重视 能力 ， 有 潜力 的 人 机遇 很多 。 | Sehr gut. Wir achten beim Personal sehr auf Fähigkeiten, und wer Potenzial hat, bekommt viele Chancen.
+Q Worauf bewirbt sich A? | auf eine Stelle in der Buchhaltung | auf eine Stelle als Rechtsberater | auf eine Stelle als Assistent
+Q Was soll A mit den Zeugnissen tun? | sie einscannen und mitschicken | sie per Fax senden | sie erst zum Gespräch mitbringen
+Q Worauf achtet die Firma besonders? | auf die Fähigkeiten | auf das Alter | auf den Wohnort

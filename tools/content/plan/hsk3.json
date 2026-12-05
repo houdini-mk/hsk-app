@@ -1,0 +1,1089 @@
+{
+ "level": 3,
+ "chapters": [
+  {
+   "task": "T01",
+   "title": "Über mich und andere",
+   "cando": "Du kannst Herkunft, Aussehen und Interessen von dir und anderen beschreiben und vergleichen.",
+   "words": [
+    "来自",
+    "国家",
+    "比较",
+    "年轻",
+    "老",
+    "男人",
+    "女人",
+    "挺",
+    "胖",
+    "瘦",
+    "身高",
+    "更",
+    "矮",
+    "一样",
+    "像",
+    "头发",
+    "脸",
+    "嘴",
+    "耳朵",
+    "可爱",
+    "出生",
+    "以前",
+    "特别",
+    "号码",
+    "爱人",
+    "兴趣",
+    "语言",
+    "留学",
+    "感兴趣"
+   ],
+   "grammar": [
+    {
+     "title": "Wie sehr? 比较, 挺, 特别",
+     "refs": [
+      "S3-16"
+     ],
+     "focus": "Gradadverbien 比较, 挺, 特别, 更, 还, 有些, 极 und 越 vor Adjektiven und Verben einordnen."
+    },
+    {
+     "title": "Mehr als und nicht mehr als: 比 und 不比",
+     "refs": [
+      "S3-73",
+      "S3-76"
+     ],
+     "focus": "A 比 B 更/还 + Adjektiv sowie A 不比 B + Adjektiv."
+    },
+    {
+     "title": "Genauso wie: 跟……一样",
+     "refs": [
+      "S3-74",
+      "S3-75"
+     ],
+     "focus": "A 跟 B 一样 und A 跟 B 一样 + Adjektiv."
+    }
+   ]
+  },
+  {
+   "task": "T03",
+   "title": "Besuch und Begegnungen",
+   "cando": "Du kannst Gäste begrüßen, jemanden einladen und von zufälligen Begegnungen erzählen.",
+   "words": [
+    "欢迎",
+    "阿姨",
+    "叔叔",
+    "好久",
+    "不见",
+    "咱们",
+    "邻居",
+    "客人",
+    "热情",
+    "见面",
+    "带",
+    "礼物",
+    "当然",
+    "做客",
+    "接",
+    "别人",
+    "聊",
+    "行#908",
+    "遇到",
+    "刚才",
+    "可是",
+    "请客",
+    "愿意",
+    "一块儿",
+    "忘记",
+    "聊天儿"
+   ],
+   "grammar": [
+    {
+     "title": "Nachfragen mit Nachdruck: 不是……吗？ und 什么啊",
+     "refs": [
+      "S3-66",
+      "S3-51"
+     ],
+     "focus": "Rhetorische Frage 不是……吗 zur Betonung und X什么(啊) als höfliches oder abwehrendes Zurückweisen."
+    }
+   ]
+  },
+  {
+   "task": "T04",
+   "title": "Essen und Trinken",
+   "cando": "Du kannst sagen, ob du Hunger oder Durst hast, etwas bestellen und über den Geschmack sprechen.",
+   "words": [
+    "饿",
+    "菜单",
+    "饮料",
+    "渴",
+    "尝",
+    "或者",
+    "啤酒",
+    "矿泉水",
+    "甜",
+    "饱",
+    "新鲜",
+    "西瓜",
+    "香蕉",
+    "蛋糕",
+    "好多",
+    "冰",
+    "外卖",
+    "瓶子",
+    "方便面",
+    "鸡",
+    "酒",
+    "冰激凌",
+    "或"
+   ],
+   "grammar": [
+    {
+     "title": "Oder in Aussagen: 或者 und 或",
+     "refs": [
+      "S3-29",
+      "S3-83"
+     ],
+     "focus": "或者/或 in Aussagesätzen (nicht 还是) und das Muster 或者……，或者……."
+    },
+    {
+     "title": "Überhaupt nicht: 一点儿也不 und 一……也不",
+     "refs": [
+      "S3-47",
+      "S3-48"
+     ],
+     "focus": "一点儿也不 + Adjektiv/Verb sowie 一 + Zählwort + Nomen + 也/都 + 不/没."
+    }
+   ]
+  },
+  {
+   "task": "T06",
+   "title": "Kleidung und Einkaufen",
+   "cando": "Du kannst Kleidung anprobieren, Größe, Farbe und Menge angeben und sagen, ob dir etwas passt.",
+   "words": [
+    "衬衫",
+    "裙子",
+    "合适",
+    "试",
+    "双",
+    "鞋",
+    "大小",
+    "张",
+    "短",
+    "一共",
+    "蓝",
+    "大衣",
+    "种#984",
+    "选",
+    "只#975",
+    "黄色",
+    "上衣",
+    "别的",
+    "公斤",
+    "怎样",
+    "把",
+    "满意",
+    "短裤",
+    "斤",
+    "毛",
+    "角"
+   ],
+   "grammar": [
+    {
+     "title": "Das richtige Zählwort: 双, 张, 把, 种",
+     "refs": [
+      "S3-12"
+     ],
+     "focus": "Spezielle Nomen-Zählwörter sowie Gewichts-, Geld- und Maßeinheiten (公斤, 斤, 角, 毛, 米)."
+    },
+    {
+     "title": "Jedes einzelne, eins nach dem anderen",
+     "refs": [
+      "S3-15",
+      "S3-34"
+     ],
+     "focus": "Verdoppelte Zählwörter (个个, 张张) und 一件一件 / 一个一个."
+    },
+    {
+     "title": "Wie ist es? 怎样 und 不怎么样",
+     "refs": [
+      "S3-07",
+      "S3-65",
+      "S3-43"
+     ],
+     "focus": "怎样 und 怎样 + Verb als Frage nach der Art und Weise, 不怎么样 als Antwort „nicht besonders“."
+    }
+   ]
+  },
+  {
+   "task": "T02",
+   "title": "Alltag erledigen",
+   "cando": "Du kannst Dinge bei Bank und Post regeln und sagen, was du zuerst und danach tun musst.",
+   "words": [
+    "需要",
+    "办",
+    "银行",
+    "先",
+    "卡",
+    "应该",
+    "查",
+    "邮件",
+    "发",
+    "然后",
+    "得#587",
+    "换",
+    "护照",
+    "马上",
+    "办法",
+    "借",
+    "丢",
+    "银行卡",
+    "不用",
+    "邮箱",
+    "还#678",
+    "该#635",
+    "信",
+    "刚",
+    "封",
+    "开机",
+    "收"
+   ],
+   "grammar": [
+    {
+     "title": "Müssen, sollen, nicht nötig: 需要, 应该, 该……了",
+     "refs": [
+      "S3-04",
+      "S3-23",
+      "S3-52"
+     ],
+     "focus": "需要, 该, 应该, 愿意, 得 (děi), 不用/不必 für „nicht nötig“ und 该……了 „es wird Zeit“."
+    },
+    {
+     "title": "Zuerst, gleich, dann: 先……然后",
+     "refs": [
+      "S3-18",
+      "S3-36",
+      "S3-82"
+     ],
+     "focus": "Zeitadverbien 先, 马上, 刚, 一直, 不一会儿 und die Abfolge 先……，再/然后……."
+    }
+   ]
+  },
+  {
+   "task": "T05",
+   "title": "Unterwegs",
+   "cando": "Du kannst nach dem Weg fragen, Richtungen beschreiben und über Zug- und Flugreisen sprechen.",
+   "words": [
+    "东",
+    "南",
+    "西",
+    "北",
+    "向",
+    "汽车",
+    "辆",
+    "一直",
+    "司机",
+    "中间",
+    "骑",
+    "自行车",
+    "路口",
+    "红绿灯",
+    "方向",
+    "地图",
+    "马路",
+    "经过",
+    "大概",
+    "高铁",
+    "出发",
+    "行李",
+    "起飞",
+    "箱子",
+    "刚刚",
+    "晚点",
+    "差不多",
+    "检票",
+    "船",
+    "几乎"
+   ],
+   "grammar": [
+    {
+     "title": "Richtungen: 向东走",
+     "refs": [
+      "S3-03",
+      "S3-25"
+     ],
+     "focus": "Himmelsrichtungen (东, 南, 西, 北, 中间, 北方 ...) und 向 + Richtung + Verb."
+    },
+    {
+     "title": "Ungefähr: 大概, 差不多, 三四个",
+     "refs": [
+      "S3-21",
+      "S3-95",
+      "S3-96"
+     ],
+     "focus": "Adverbien 大概, 差不多, 几乎, 好像, 一定, 必须 sowie ungefähre Zahlen mit 大概 oder zwei Nachbarzahlen."
+    }
+   ]
+  },
+  {
+   "task": "T09",
+   "title": "Wohnen",
+   "cando": "Du kannst deine Wohnung beschreiben, vom Umzug erzählen und sagen, wohin etwas gestellt werden soll.",
+   "words": [
+    "房子",
+    "干净",
+    "灯",
+    "放",
+    "层",
+    "电梯",
+    "沙发",
+    "搬",
+    "空调",
+    "脏",
+    "冰箱",
+    "卫生间",
+    "关",
+    "安静",
+    "旧",
+    "洗衣机",
+    "打扫",
+    "小区",
+    "方便",
+    "电",
+    "搬家",
+    "屋子",
+    "楼梯",
+    "花园",
+    "扫",
+    "室"
+   ],
+   "grammar": [
+    {
+     "title": "Etwas wohin tun: der 把-Satz",
+     "refs": [
+      "S3-67",
+      "S3-68"
+     ],
+     "focus": "Subjekt + 把 + Objekt + Verb + 在/到 + Ort sowie 把 + Sache + Verb (+给) + Person."
+    },
+    {
+     "title": "Mit Ergebnis: 关上, 拿走, 搬到",
+     "refs": [
+      "S3-57",
+      "S3-69"
+     ],
+     "focus": "Ergebnisergänzungen 到, 住, 走, 上 und 把-Sätze mit Ergebnis- oder Richtungsergänzung."
+    }
+   ]
+  },
+  {
+   "task": "T10",
+   "title": "Gewohnheiten und Familie",
+   "cando": "Du kannst deinen Tagesablauf und deine Gewohnheiten beschreiben und über Beziehungen in der Familie sprechen.",
+   "words": [
+    "生活",
+    "习惯",
+    "常常",
+    "起",
+    "洗澡",
+    "刷",
+    "牙",
+    "一边",
+    "总是",
+    "周末",
+    "牙刷",
+    "又",
+    "平时",
+    "老人",
+    "照顾",
+    "夫妻",
+    "结婚",
+    "关系",
+    "离开",
+    "常",
+    "关心",
+    "姐妹",
+    "分开",
+    "养",
+    "总",
+    "干#640"
+   ],
+   "grammar": [
+    {
+     "title": "Trennbare Verben: 洗个澡, 离不开",
+     "refs": [
+      "S3-05",
+      "S3-06",
+      "S3-33"
+     ],
+     "focus": "Verb-Objekt-Verben (放假, 见面, 结婚, 洗澡) und Verb-Ergebnis-Verben (离开, 完成, 分开) richtig trennen."
+    },
+    {
+     "title": "Immer wieder: 总是, 常常, 又",
+     "refs": [
+      "S3-19",
+      "S3-85",
+      "S3-84"
+     ],
+     "focus": "Häufigkeitsadverbien 总, 总是, 常常, 又 sowie die Muster 又……又…… und 一会儿……一会儿……."
+    },
+    {
+     "title": "Zwei Dinge zugleich: 一边……一边 und 着",
+     "refs": [
+      "S3-20",
+      "S3-86",
+      "S3-72"
+     ],
+     "focus": "一边……一边…… für gleichzeitige Handlungen und Verb 1 + 着 + Verb 2 für die begleitende Haltung."
+    }
+   ]
+  },
+  {
+   "task": "T07",
+   "title": "Beim Arzt und gesund bleiben",
+   "cando": "Du kannst Beschwerden schildern, dich krankmelden und Ratschläge zur Gesundheit verstehen.",
+   "words": [
+    "感冒",
+    "发烧",
+    "健康",
+    "检查",
+    "最好",
+    "病人",
+    "脚",
+    "必须",
+    "注意",
+    "担心",
+    "腿",
+    "请假",
+    "住院",
+    "极",
+    "放心",
+    "感到",
+    "锻炼",
+    "心里",
+    "久",
+    "难过",
+    "出院",
+    "一定",
+    "不久"
+   ],
+   "grammar": [
+    {
+     "title": "Sehr stark: ……得很, ……极了, ……坏了",
+     "refs": [
+      "S3-62",
+      "S3-63"
+     ],
+     "focus": "Gradergänzungen nach Adjektiv oder Verb: 得很, 极了, 坏了."
+    },
+    {
+     "title": "Wie lange ist es her? 出院三天了",
+     "refs": [
+      "S3-64"
+     ],
+     "focus": "Zeitdauer nach dem Verb für den Abstand seit dem Ende einer Handlung."
+    }
+   ]
+  },
+  {
+   "task": "T08",
+   "title": "Freizeit und Ausflüge",
+   "cando": "Du kannst Pläne für freie Tage machen und von Ausflügen, Tieren und Fotos erzählen.",
+   "words": [
+    "公园",
+    "动物",
+    "照片",
+    "休假",
+    "游客",
+    "动物园",
+    "拍照",
+    "爬",
+    "山",
+    "除了",
+    "大熊猫",
+    "相机",
+    "海",
+    "宾馆",
+    "以外",
+    "游戏",
+    "假期",
+    "照相",
+    "到处",
+    "外地",
+    "站#966"
+   ],
+   "grammar": [
+    {
+     "title": "Fragewörter, die nicht fragen: 什么都, 谁……谁",
+     "refs": [
+      "S3-08",
+      "S3-09"
+     ],
+     "focus": "Fragewort + 都, doppeltes Fragewort und unbestimmtes „irgendwas, irgendwo“."
+    },
+    {
+     "title": "Außer: 除了……以外",
+     "refs": [
+      "S3-44"
+     ],
+     "focus": "除了……(以外)，……还/也/都…… für „außer“ und „neben“."
+    }
+   ]
+  },
+  {
+   "task": "T16",
+   "title": "Wetter und Natur",
+   "cando": "Du kannst Jahreszeiten, Wetter und Landschaft beschreiben und Veränderungen ausdrücken.",
+   "words": [
+    "春天",
+    "夏天",
+    "秋天",
+    "冬天",
+    "季节",
+    "风",
+    "刮",
+    "凉快",
+    "太阳",
+    "越",
+    "树",
+    "草",
+    "开花",
+    "看来",
+    "伞",
+    "河",
+    "雨衣",
+    "变",
+    "四季",
+    "照",
+    "草地",
+    "长#968",
+    "季"
+   ],
+   "grammar": [
+    {
+     "title": "Immer mehr: 越来越 und 越……越……",
+     "refs": [
+      "S3-39",
+      "S3-49"
+     ],
+     "focus": "越来越 + Adjektiv und 越……越…… „je … desto“."
+    },
+    {
+     "title": "Es sieht so aus: 看起来, 看上去, 看来",
+     "refs": [
+      "S3-37",
+      "S3-40",
+      "S3-41"
+     ],
+     "focus": "Eindrücke und Schlussfolgerungen mit 看起来, 看上去 und 看来."
+    }
+   ]
+  },
+  {
+   "task": "T11",
+   "title": "Lernen und Üben",
+   "cando": "Du kannst über dein Lernen sprechen, nach Erklärungen fragen und sagen, was du verstehst und was nicht.",
+   "words": [
+    "复习",
+    "课本",
+    "难",
+    "遍",
+    "记",
+    "课文",
+    "容易",
+    "页",
+    "句子",
+    "明白",
+    "练习",
+    "成绩",
+    "词典",
+    "认真",
+    "清楚",
+    "笔记",
+    "回答",
+    "简单",
+    "段",
+    "难题",
+    "笔记本",
+    "字典",
+    "句",
+    "练"
+   ],
+   "grammar": [
+    {
+     "title": "Wie oft getan: 一遍, 一回, 一声",
+     "refs": [
+      "S3-14"
+     ],
+     "focus": "Verbzählwörter 口, 回, 遍, 声 nach dem Verb."
+    },
+    {
+     "title": "Schaffen oder nicht: 看得懂, 听不清楚",
+     "refs": [
+      "S3-61"
+     ],
+     "focus": "Möglichkeitsergänzung: Verb + 得/不 + Verb oder Adjektiv."
+    },
+    {
+     "title": "Verb doppelt nennen: 说汉语说得很好",
+     "refs": [
+      "S3-81"
+     ],
+     "focus": "Subjekt + Verb + Objekt + dasselbe Verb + Ergänzung."
+    },
+    {
+     "title": "Herauskommen: 想出, 想起, 记下",
+     "refs": [
+      "S3-58"
+     ],
+     "focus": "出, 起 und 下 nach dem Verb in übertragener Bedeutung für ein erreichtes Ergebnis."
+    }
+   ]
+  },
+  {
+   "task": "T12",
+   "title": "Leben an der Schule",
+   "cando": "Du kannst Stundenplan, Fächer und Ereignisse an der Schule beschreiben.",
+   "words": [
+    "班级",
+    "校园",
+    "节",
+    "数学",
+    "迟到",
+    "年级",
+    "图书馆",
+    "历史",
+    "才#544",
+    "放学",
+    "学期",
+    "作业",
+    "铅笔",
+    "终于",
+    "参加",
+    "纸",
+    "放假",
+    "刻",
+    "结束",
+    "以后",
+    "初中",
+    "黑板",
+    "校长",
+    "男生",
+    "女生",
+    "运动会"
+   ],
+   "grammar": [
+    {
+     "title": "Erst oder schon: 才, 就, 终于",
+     "refs": [
+      "S3-22",
+      "S3-94"
+     ],
+     "focus": "才 „erst“, 就 „schon“, 终于 „endlich“ und das Muster ……了……就…… „sobald erledigt, dann“."
+    },
+    {
+     "title": "Vorher, nachher, ab dann: 以前, 以后, 从……起",
+     "refs": [
+      "S3-50",
+      "S3-45"
+     ],
+     "focus": "(在)……以前/以后/前/后 und 从……起 „ab“."
+    }
+   ]
+  },
+  {
+   "task": "T14",
+   "title": "Im Büro",
+   "cando": "Du kannst Termine und Aufgaben im Büro besprechen und sagen, was passiert ist.",
+   "words": [
+    "办公室",
+    "同事",
+    "开会",
+    "经理",
+    "如果",
+    "完成",
+    "着急",
+    "的话",
+    "工作日",
+    "被",
+    "会议",
+    "加",
+    "最后",
+    "过去#660",
+    "关机",
+    "会#683",
+    "急",
+    "用",
+    "后来",
+    "帮助",
+    "后天",
+    "前天",
+    "后年",
+    "前年"
+   ],
+   "grammar": [
+    {
+     "title": "Wenn, dann: 如果……就, ……的话",
+     "refs": [
+      "S3-31",
+      "S3-89",
+      "S3-90"
+     ],
+     "focus": "Bedingungssätze mit 如果……，就…… und ……的话，就……."
+    },
+    {
+     "title": "Etwas wurde getan: der 被-Satz",
+     "refs": [
+      "S3-27",
+      "S3-70",
+      "S3-71"
+     ],
+     "focus": "被 mit oder ohne Handelnden + Verb + Ergänzung, im Gegensatz zum 把-Satz."
+    }
+   ]
+  },
+  {
+   "task": "T20",
+   "title": "Sport und Wettkampf",
+   "cando": "Du kannst über Sportarten, Spiele und Ergebnisse berichten.",
+   "words": [
+    "比赛",
+    "体育",
+    "网球",
+    "运动员",
+    "跳",
+    "羽毛球",
+    "球场",
+    "坚持",
+    "得分",
+    "突然",
+    "体育馆",
+    "得#583",
+    "差",
+    "世界",
+    "半天",
+    "得到",
+    "名单",
+    "最近"
+   ],
+   "grammar": [
+    {
+     "title": "Früher, später, mehr: 比他早到十分钟",
+     "refs": [
+      "S3-77"
+     ],
+     "focus": "A 比 B + 多/少/早/晚 + Verb + Mengenangabe."
+    },
+    {
+     "title": "Anfangen und weitermachen: 起来, 下去",
+     "refs": [
+      "S3-59",
+      "S3-60"
+     ],
+     "focus": "起来/上 für den Beginn, 下去/下来 für das Fortdauern einer Handlung."
+    }
+   ]
+  },
+  {
+   "task": "T21",
+   "title": "Chinesische Küche und Essgeschirr",
+   "cando": "Du kannst typisch chinesisches Essen und Geschirr benennen und regionale Unterschiede beschreiben.",
+   "words": [
+    "筷子",
+    "碗",
+    "米",
+    "不但",
+    "而且",
+    "勺子",
+    "盘子",
+    "南方",
+    "糖",
+    "北方",
+    "常见",
+    "牛",
+    "地方#591",
+    "比如",
+    "面前",
+    "不同",
+    "常用"
+   ],
+   "grammar": [
+    {
+     "title": "Eine Schale Reis: Gefäße als Zählwörter",
+     "refs": [
+      "S3-13"
+     ],
+     "focus": "碗, 盘 und andere Gefäße als geliehene Zählwörter."
+    },
+    {
+     "title": "Nicht nur, sondern auch: 不但……而且",
+     "refs": [
+      "S3-30",
+      "S3-87"
+     ],
+     "focus": "不但……，而且…… zur Steigerung zwischen zwei Teilsätzen."
+    }
+   ]
+  },
+  {
+   "task": "T22",
+   "title": "Feste und Bräuche",
+   "cando": "Du kannst erklären, wie in China Feste gefeiert werden, und sie mit deinen Bräuchen vergleichen.",
+   "words": [
+    "节日",
+    "新年",
+    "过节",
+    "文化",
+    "了解",
+    "东方",
+    "马",
+    "西方",
+    "月亮",
+    "有关",
+    "羊",
+    "身边",
+    "打算",
+    "好像",
+    "只能"
+   ],
+   "grammar": [
+    {
+     "title": "Weder zu viel noch zu wenig: 不大不小",
+     "refs": [
+      "S3-35"
+     ],
+     "focus": "Die Vierergruppe 不A不B, zum Beispiel 不大不小 oder 不多不少."
+    }
+   ]
+  },
+  {
+   "task": "T19",
+   "title": "Kunst und Veranstaltungen",
+   "cando": "Du kannst von Aufführungen und Musik erzählen und deine Meinung dazu äußern.",
+   "words": [
+    "节目",
+    "表演",
+    "音乐",
+    "声音",
+    "晚会",
+    "耳机",
+    "难听",
+    "名人",
+    "开心",
+    "奇怪",
+    "声",
+    "难看",
+    "喜爱",
+    "对话",
+    "直到",
+    "可"
+   ],
+   "grammar": [
+    {
+     "title": "So sehe ich das: 是……的",
+     "refs": [
+      "S3-80"
+     ],
+     "focus": "是……的 betont die Ansicht oder Haltung der sprechenden Person."
+    },
+    {
+     "title": "Zwar, aber: 虽然……可是",
+     "refs": [
+      "S3-88"
+     ],
+     "focus": "虽然……，可是…… für Gegensätze."
+    }
+   ]
+  },
+  {
+   "task": "T17",
+   "title": "Orte und Umwelt",
+   "cando": "Du kannst eine Stadt oder Region, ihre Lage und Veränderungen ihrer Umwelt beschreiben.",
+   "words": [
+    "城市",
+    "环境",
+    "市",
+    "影响",
+    "园",
+    "东北",
+    "东南",
+    "西南",
+    "西北",
+    "发展",
+    "地点",
+    "变成",
+    "发现",
+    "中#981",
+    "路边",
+    "街",
+    "地#589",
+    "变化",
+    "安全",
+    "附近",
+    "小心"
+   ],
+   "grammar": [
+    {
+     "title": "Im Bereich von: 在……上/下/中",
+     "refs": [
+      "S3-53"
+     ],
+     "focus": "在……上/下/中 für übertragene Bereiche und Umstände."
+    },
+    {
+     "title": "Etwas taucht auf oder verschwindet",
+     "refs": [
+      "S3-78",
+      "S3-79"
+     ],
+     "focus": "Ort + Verb + Ergänzung (+了) + Zahlwort + Person oder Sache."
+    },
+    {
+     "title": "Viele Angaben vor dem Nomen",
+     "refs": [
+      "S3-56",
+      "S3-32"
+     ],
+     "focus": "Reihenfolge mehrerer Attribute und nebeneinandergestellte Bezeichnungen wie 首都北京."
+    }
+   ]
+  },
+  {
+   "task": "T13",
+   "title": "Erziehung in der Familie",
+   "cando": "Du kannst über Erwartungen, Gefühle und Entscheidungen in der Erziehung sprechen.",
+   "words": [
+    "要求",
+    "认为",
+    "哭",
+    "大人",
+    "生气",
+    "害怕",
+    "聪明",
+    "相信",
+    "决定",
+    "只要",
+    "讲",
+    "故事",
+    "懂得",
+    "其实",
+    "以为",
+    "怕",
+    "努力",
+    "同意",
+    "怎么办",
+    "只有",
+    "不行",
+    "有用",
+    "一般",
+    "只是"
+   ],
+   "grammar": [
+    {
+     "title": "Aus meiner Sicht: 对……来说, 在……看来",
+     "refs": [
+      "S3-46",
+      "S3-38",
+      "S3-42"
+     ],
+     "focus": "Standpunkte mit 对……来说, 在……看来 und 一般来说 einleiten."
+    },
+    {
+     "title": "Nur wenn und solange: 只有……才, 只要……就",
+     "refs": [
+      "S3-91",
+      "S3-92"
+     ],
+     "focus": "Notwendige und ausreichende Bedingung unterscheiden."
+    },
+    {
+     "title": "Eine Handlung als Subjekt",
+     "refs": [
+      "S3-54",
+      "S3-55"
+     ],
+     "focus": "Verbgruppen, Adjektivgruppen und ganze Teilsätze als Subjekt."
+    }
+   ]
+  },
+  {
+   "task": "T15",
+   "title": "Berufe",
+   "cando": "Du kannst Berufe benennen und erklären, warum du eine bestimmte Arbeit anstrebst.",
+   "words": [
+    "画家",
+    "员",
+    "子",
+    "服务",
+    "为了",
+    "外语",
+    "选择",
+    "机会",
+    "主要",
+    "为#875",
+    "水平",
+    "提高",
+    "方法",
+    "重要",
+    "留学生",
+    "有名"
+   ],
+   "grammar": [
+    {
+     "title": "Wortbausteine: 老—, —家, —员, —子",
+     "refs": [
+      "S3-01",
+      "S3-02"
+     ],
+     "focus": "Die Vorsilbe 老 und die Nachsilben 家, 员 und 子 erkennen und nutzen."
+    },
+    {
+     "title": "Wozu und für wen: 为了 und 为",
+     "refs": [
+      "S3-26",
+      "S3-93"
+     ],
+     "focus": "为了 und 为 für Ziel und Grund, auch am Satzanfang."
+    }
+   ]
+  },
+  {
+   "task": "T18",
+   "title": "Nachrichten und Gesellschaft",
+   "cando": "Du kannst über Meldungen aus Zeitung und Internet sprechen und deine Quellen nennen.",
+   "words": [
+    "新闻",
+    "报纸",
+    "关于",
+    "电子书",
+    "网站",
+    "根据",
+    "听说",
+    "发生",
+    "关注",
+    "解决",
+    "受到",
+    "其他",
+    "以上",
+    "以下",
+    "信用卡",
+    "认得",
+    "收到",
+    "遇见",
+    "受"
+   ],
+   "grammar": [
+    {
+     "title": "Worüber und wonach: 关于, 根据, 向, 为",
+     "refs": [
+      "S3-24",
+      "S3-28"
+     ],
+     "focus": "Präpositionen 关于, 根据, 向 und 为 vor dem Bezugswort."
+    }
+   ]
+  }
+ ],
+ "coveredByWords": [
+  "S3-10",
+  "S3-11",
+  "S3-17"
+ ]
+}

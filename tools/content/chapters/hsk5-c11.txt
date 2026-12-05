@@ -1,0 +1,147 @@
+# HSK 5, Kapitel 11: Arbeit und Berufserfahrung
+N 王{Wáng} 上海{Shànghǎi} 广州{Guǎngzhōu} 北京{Běijīng}
+
+# Lektion 1
+S 员工 | 我们 公司 一共 有 五十 个 员工 。 | Unsere Firma hat insgesamt fünfzig Mitarbeiter.
+S 老板 | 我们 老板 对 大家 很 客气 。 | Unser Chef ist zu allen sehr höflich.
+S 秘书 | 她 是 经理 的 秘书 ， 每 天 都 很 忙 。 | Sie ist die Sekretärin des Managers und hat jeden Tag viel zu tun.
+S 主任 | 王 主任 正在 开会 ， 请 您 等 一下 。 | Abteilungsleiter Wang ist gerade in einer Besprechung, bitte warten Sie einen Moment.
+S 简历 | 我 昨天 把 简历 发 给 那 家 公司 了{le} 。 | Ich habe gestern meinen Lebenslauf an die Firma geschickt.
+
+# Lektion 2
+S 职工 | 这个 厂 有 两百 多 个 职工 。 | Diese Fabrik hat über zweihundert Angestellte.
+S 聘请 | 公司 聘请 了{le} 一 位 有 经验 的 律师 。 | Die Firma hat einen erfahrenen Anwalt engagiert.
+S 实习 | 暑假 我 在 一 家 银行 实习 。 | In den Sommerferien mache ich ein Praktikum bei einer Bank.
+S 从事 | 我 爸爸 从事 教育 工作 三十 年 了{le} 。 | Mein Vater ist seit dreißig Jahren im Bildungsbereich tätig.
+S 担任 | 她 在 公司 担任 经理 。 | Sie ist in der Firma als Managerin tätig.
+
+# Lektion 3
+S 业务 | 他 刚 来 公司 ， 对 业务 还 不 太 熟悉 。 | Er ist neu in der Firma und mit den Aufgaben noch nicht so vertraut.
+S 团队 | 我们 的 团队 很 年轻 。 | Unser Team ist sehr jung.
+S 项目 | 这个 项目 下 个 月 开始 。 | Dieses Projekt beginnt nächsten Monat.
+S 职场 | 刚 进入 职场 的 年轻 人 要 多 学习 。 | Wer neu in der Arbeitswelt ist, muss viel dazulernen.
+S 辞职 | 他 上 个 月 辞职 了{le} ， 想 自己 开 一 家 咖啡 店 。 | Er hat letzten Monat gekündigt und will ein eigenes Café eröffnen.
+
+# Lektion 4
+S 离职 | 离职 以前 ， 要 把 工作 交 给 新 同事 。 | Bevor man ausscheidet, muss man seine Arbeit an den neuen Kollegen übergeben.
+S 退休 | 我 妈妈 明年 就 要 退休 了{le} 。 | Meine Mutter geht nächstes Jahr in Rente.
+S 就业 | 今年 大学生 就业 的 压力 很 大 。 | Dieses Jahr stehen die Hochschulabsolventen bei der Jobsuche unter großem Druck.
+S 待遇 | 这 家 公司 的 待遇 很 不错 。 | Bezahlung und Leistungen dieser Firma sind ziemlich gut.
+S 挣 | 他 一 个 月 挣 八千 块 钱 。 | Er verdient 8000 Yuan im Monat.
+
+G 1 | Hin und her, am Ende doch: A来A去
+rule: Setze dasselbe Verb vor 来 und vor 去, wenn etwas immer wieder getan wird. Danach steht oft das Ergebnis: Mit 还是, 都是 oder 就是 sagst du, dass am Ende doch alles beim Gleichen bleibt.
+pattern: [VERB] + 来 + [VERB] + 去 ， 还是 / 都是 / 就是 + [ERGEBNIS]
+trap: 来 und 去 bedeuten hier nicht „kommen“ und „gehen“. 想来想去 heißt „hin und her überlegen“.
+more: Typisch sind 想来想去 (hin und her überlegen), 说来说去 (man kann es drehen, wie man will), 改来改去 (ständig ändern), 找来找去 (überall suchen). Das Verb ist meist nur eine Silbe lang. 都是 betont, dass alle Ergebnisse gleich sind. 就是 nennt den einen Punkt, auf den alles hinausläuft.
+E 他们 讨论 [来] 讨论 去 。 | Sie diskutieren hin und her.
+E 老板 总是 改 [来] 改 去 ， 员工 很 累 。 | Der Chef ändert ständig alles wieder, das ist für die Mitarbeiter anstrengend.
+E 我 想 [来] 想 去 ， 还是 决定 辞职 。 | Ich habe hin und her überlegt und mich am Ende doch entschieden zu kündigen.
+E 说 [来] 说 去 ， 就是 待遇 不 好 。 | Man kann es drehen, wie man will: Die Bezahlung ist einfach schlecht.
+E 他 找 [来] 找 去 ， 找 到 的 都是 差不多 的 工作 。 | Er hat überall gesucht, aber alles, was er fand, waren ähnliche Jobs.
+X 来 | 了 过 着 得
+
+D Kündigen oder bleiben?
+A: 听说 你 要 辞职 了{le} ？ | Ich habe gehört, du willst kündigen?
+B: 对 ， 我 想 来 想 去 ， 还是 决定 走 。 | Ja, ich habe lange hin und her überlegt und mich entschieden zu gehen.
+A: 为什么 ？ 这里 的 待遇 不错 啊{a} 。 | Warum? Die Bezahlung hier ist doch gut.
+B: 钱 挣 得{de} 不少 ， 可是 天天 加班 ， 太 累 了{le} 。 | Ich verdiene nicht schlecht, aber ständig Überstunden, das ist zu anstrengend.
+A: 老板 知道 吗 ？ | Weiß der Chef Bescheid?
+B: 还 不 知道 。 我 想 做 完 这个 项目 再 告诉 他 。 | Noch nicht. Ich will erst dieses Projekt abschließen und es ihm dann sagen.
+A: 那 你 以后 打算 做 什么 ？ | Und was hast du danach vor?
+B: 我 想 去 一 家 小 公司 工作 。 | Ich möchte bei einer kleinen Firma arbeiten.
+A: 好 ， 别 忘 了{le} 先 准备 一下 简历 。 | Gut, vergiss nicht, vorher deinen Lebenslauf vorzubereiten.
+Q Warum will B kündigen? | wegen der ständigen Überstunden | wegen der schlechten Bezahlung | wegen eines Umzugs
+Q Wann will B es dem Chef sagen? | nach Abschluss des Projekts | noch heute | nach dem Urlaub
+Q Was soll B vorher vorbereiten? | den Lebenslauf | einen Vertrag | eine Rede
+
+# Lektion 5
+S 失业 | 公司 关 门 以后 ， 他 失业 了{le} 半 年 。 | Nachdem die Firma dichtgemacht hatte, war er ein halbes Jahr arbeitslos.
+S 新人 | 我 是 新人 ， 以后 请 大家 多 帮忙 。 | Ich bin neu hier, ich bitte euch alle künftig um eure Unterstützung.
+S 本领 | 他 修 电脑 的 本领 很 大 。 | Er ist sehr geschickt darin, Computer zu reparieren.
+S 培训 | 新 员工 要 参加 一 个 星期 的 培训 。 | Neue Mitarbeiter müssen an einer einwöchigen Schulung teilnehmen.
+S 指导 | 在 师傅 的 指导 下 ， 我 进步 得{de} 很 快 。 | Unter Anleitung meines Meisters habe ich schnell Fortschritte gemacht.
+
+# Lektion 6
+S 才#2083 | 他 很 有 才{cái} ， 又 会 写 又 会 画 。 | Er ist sehr begabt, er kann sowohl schreiben als auch malen.
+S 劳动 | 每 个 人 的 劳动 都 应该 受到 尊重 。 | Die Arbeit jedes Menschen verdient Respekt.
+S 方案 | 我们 还 需要 讨论 一下 这个 方案 。 | Wir müssen über dieses Konzept noch sprechen.
+S 修改 | 请 你 把 报告 再 修改 一下 。 | Bitte überarbeite den Bericht noch einmal.
+S 批准 | 经理 批准 了{le} 我们 的 计划 。 | Der Manager hat unseren Plan genehmigt.
+
+# Lektion 7
+S 提交 | 请 在 星期 五 以前 提交 报告 。 | Bitte reichen Sie den Bericht bis Freitag ein.
+S 签订 | 两 家 公司 昨天 签订 了{le} 合同 。 | Die beiden Firmen haben gestern einen Vertrag unterzeichnet.
+S 合同 | 在 合同 上 签字 以前 ， 一定 要 看 清楚 。 | Bevor man einen Vertrag unterschreibt, muss man ihn unbedingt genau lesen.
+S 派 | 公司 派 我 去 上海 出差 。 | Die Firma schickt mich auf Dienstreise nach Shanghai.
+S 客户 | 下午 我 要 去 见 一 位 重要 的 客户 。 | Am Nachmittag treffe ich einen wichtigen Kunden.
+
+# Lektion 8
+S 批#2826 | 我 请 的 假 ， 老板 已经 批{pī} 了{le} 。 | Meinen Urlaubsantrag hat der Chef schon genehmigt.
+S 调#2284 | 他 被 调{diào} 到 北京 工作 了{le} 。 | Er wurde zum Arbeiten nach Peking versetzt.
+S 商务 | 他 经常 去 国外 参加 商务 活动 。 | Er nimmt oft im Ausland an geschäftlichen Veranstaltungen teil.
+S 执行 | 计划 很 好 ， 关键 是 怎么 执行 。 | Der Plan ist gut, entscheidend ist, wie man ihn umsetzt.
+S 承担 | 我 是 负责人 ， 应该 承担 责任 。 | Ich bin verantwortlich, also sollte ich auch die Verantwortung übernehmen.
+
+G 2 | Zwei Verben mit innerem Zusammenhang
+rule: Stelle zwei Handlungen direkt hintereinander, ohne Verbindungswort. Die erste nennt einen Grund, eine Bedingung oder etwas, das zur zweiten im Gegensatz steht. Sehr häufig beginnt die Kette mit 有.
+pattern: [WER] + [有 + WAS] + [TUT / TUT NICHT]
+trap: Du brauchst hier kein 因为, 如果 oder 但是. Der Zusammenhang ergibt sich aus der Reihenfolge, im Deutschen ergänzt du „weil“, „wenn“ oder „aber“.
+more: Grund: 有事不能来 (kann nicht kommen, weil etwas dazwischengekommen ist). Bedingung: 有问题可以问我 (wenn du Fragen hast, frag mich). Gegensatz: 有话不敢说 (etwas zu sagen haben, sich aber nicht trauen). Bei Verneinung steht 不 oder 没 meist vor der zweiten Handlung.
+E 他 [有] 事 不 能 来 。 | Er kann nicht kommen, weil er verhindert ist.
+E 我 [有] 事 先 走 了{le} 。 | Ich habe noch was zu erledigen und gehe schon mal.
+E [有] 问题 可以 随时 问 我 。 | Wenn du Fragen hast, kannst du mich jederzeit fragen.
+E 他 [有] 话 不 敢 跟 老板 说 。 | Er hat etwas auf dem Herzen, traut sich aber nicht, es dem Chef zu sagen.
+E 我 昨天 [有] 事 没 去 参加 培训 。 | Gestern war ich verhindert und habe nicht an der Schulung teilgenommen.
+X 有 | 是 在 把 被
+
+D Nach der Schulung
+A: 这 次 培训 怎么样 ？ | Wie war die Schulung?
+B: 很 有用 。 在 主任 的 指导 下 ， 我们 学 了{le} 很 多 东西 。 | Sehr nützlich. Unter Anleitung des Abteilungsleiters haben wir viel gelernt.
+A: 你 的 方案 提交 了{le} 吗 ？ | Hast du dein Konzept eingereicht?
+B: 提交 了{le} ， 可是 经理 让 我 再 修改 一下 。 | Ja, aber der Manager will, dass ich es noch einmal überarbeite.
+A: 客户 那边 呢 ？ | Und beim Kunden?
+B: 客户 很 满意 ， 下 个 星期 就 签订 合同 。 | Der Kunde ist sehr zufrieden, nächste Woche wird der Vertrag unterzeichnet.
+A: 太 好 了{le} ！ 那 你 可以 休息 几 天 了{le} 。 | Super! Dann kannst du ja ein paar Tage ausruhen.
+B: 休息 不 了{liǎo} ， 公司 要 派 我 去 广州 出差 。 | Daraus wird nichts, die Firma schickt mich auf Dienstreise nach Guangzhou.
+Q Was soll B mit dem Konzept machen? | es noch einmal überarbeiten | es dem Kunden schicken | es verwerfen
+Q Was passiert nächste Woche? | Der Vertrag wird unterzeichnet. | Die Schulung beginnt. | B hat Urlaub.
+Q Warum kann B sich nicht ausruhen? | B muss auf Dienstreise. | B ist bei einer Schulung. | Der Kunde ist unzufrieden.
+
+# Lektion 9
+S 应当 | 员工 应当 按时 上班 。 | Mitarbeiter sollen pünktlich zur Arbeit kommen.
+S 必 | 王 经理 每 天 早上 必 喝 一 杯 咖啡 。 | Manager Wang trinkt jeden Morgen unbedingt eine Tasse Kaffee.
+S 打断 | 别人 说话 的 时候 ， 不要 打断 他 。 | Wenn jemand spricht, soll man ihn nicht unterbrechen.
+S 反复 | 这个 方案 我们 反复 修改 了{le} 很 多 次 。 | Wir haben dieses Konzept immer wieder und viele Male überarbeitet.
+
+# Lektion 10
+S 能干 | 新 来 的 秘书 很 能干 。 | Die neue Sekretärin ist sehr tüchtig.
+S 负担 | 最近 工作 太 多 ， 他 的 负担 很 重{zhòng} 。 | In letzter Zeit gibt es zu viel Arbeit, er ist stark belastet.
+S 谨慎 | 他 做 事 很 谨慎 ， 很 少 出 错 。 | Er arbeitet sehr sorgfältig und vorsichtig und macht selten Fehler.
+S 人才 | 公司 需要 更 多 的 技术 人才 。 | Die Firma braucht mehr technische Fachkräfte.
+
+# Lektion 11
+S 资格 | 他 还 没有 当 律师 的 资格 。 | Er hat noch nicht die Zulassung, als Anwalt zu arbeiten.
+S 前途 | 我 觉得 这个 工作 很 有 前途 。 | Ich finde, diese Arbeit hat gute Zukunftsaussichten.
+S 事业 | 她 的 事业 很 成功 。 | Sie ist beruflich sehr erfolgreich.
+S 公务员 | 他 大学 毕业 以后 考 上 了{le} 公务员 。 | Nach dem Studium hat er die Beamtenprüfung bestanden.
+
+# Lektion 12
+S 工程师 | 我 哥哥 是 一 名 工程师 。 | Mein älterer Bruder ist Ingenieur.
+S 复制 | 请 把 这个 文件 复制 一下 。 | Bitte kopiere diese Datei einmal.
+S 处#2179 | 我 跟 同事 们 处{chǔ} 得{de} 很 好 。 | Ich komme mit meinen Kollegen sehr gut aus.
+S 全体 | 明天 上午 全体 员工 开会 。 | Morgen Vormittag haben alle Mitarbeiter eine Versammlung.
+
+D Der neue Job als Ingenieur
+A: 听说 你 当 上 工程师 了{le} ， 祝贺 你 ！ | Ich habe gehört, du bist jetzt Ingenieur. Glückwunsch!
+B: 谢谢 ！ 不过 负担 也 比 以前 重{zhòng} 了{le} 。 | Danke! Allerdings ist die Belastung auch größer als früher.
+A: 新 公司 怎么样 ？ | Wie ist die neue Firma?
+B: 很 有 前途 。 同事 们 都 很 能干 ， 大家 处{chǔ} 得{de} 也 很 好 。 | Sie hat gute Aussichten. Die Kollegen sind alle tüchtig, und wir kommen gut miteinander aus.
+A: 工作 难 不 难 ？ | Ist die Arbeit schwer?
+B: 有点儿 难 。 一 个 方案 常常 要 反复 修改 。 | Ein bisschen. Ein Konzept muss oft immer wieder überarbeitet werden.
+A: 你 做 事 一直 很 谨慎 ， 一定 没 问题 。 | Du arbeitest doch immer sehr sorgfältig, das schaffst du bestimmt.
+B: 希望 吧 。 对 了{le} ， 你 呢 ？ 还 想 考 公务员 吗 ？ | Hoffentlich. Ach ja, und du? Willst du immer noch Beamter werden?
+A: 想 啊{a} ， 我 正在 准备 考试 呢 。 | Ja, ich bereite mich gerade auf die Prüfung vor.
+Q Was ist B jetzt von Beruf? | Ingenieur | Anwalt | Sekretär
+Q Wie sind die Kollegen? | sehr tüchtig | ziemlich unfreundlich | alle neu
+Q Worauf bereitet sich A vor? | auf die Beamtenprüfung | auf eine Dienstreise | auf ein Praktikum

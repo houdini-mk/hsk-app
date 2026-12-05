@@ -1,0 +1,112 @@
+# HSK 5, Kapitel 16: Literatur, Film und Kunst
+
+# Lektion 1
+S 文学 | 她 在 大学 学 的 是 中国 文学 。 | An der Uni hat sie chinesische Literatur studiert.
+S 写作 | 多 阅读 可以 提高 写作 能力 。 | Viel zu lesen verbessert die Fähigkeit zu schreiben.
+S 歌曲 | 这 首 歌曲 在 年轻人 中 很 流行 。 | Dieses Lied ist bei jungen Leuten sehr beliebt.
+S 歌词 | 这 首 歌 的 歌词 写 得{de} 很 美 。 | Der Liedtext dieses Songs ist sehr schön geschrieben.
+S 角色 | 他 在 这 部 电影 里 演 的 角色 很 有意思 。 | Die Rolle, die er in diesem Film spielt, ist sehr interessant.
+
+# Lektion 2
+S 创作 | 这 首 歌 是 她 自己 创作 的 。 | Dieses Lied hat sie selbst geschaffen.
+S 戏剧 | 我 从小 就 对 戏剧 很 感兴趣 。 | Ich interessiere mich schon seit meiner Kindheit sehr fürs Theater.
+S 导演 | 这 部 电影 的 导演 才 二十五 岁 。 | Der Regisseur dieses Films ist erst 25 Jahre alt.
+S 情景 | 电影 里 他们 第一 次 见面 的 情景 让 人 难忘 。 | Die Szene im Film, in der sie sich zum ersten Mal begegnen, ist unvergesslich.
+S 明星 | 很多 观众 是 为了 看 明星 才 来 的 。 | Viele Zuschauer sind nur gekommen, um die Stars zu sehen.
+
+# Lektion 3
+S 纪录片 | 我 最近 在 看 一 部 关于 海洋 的 纪录片 。 | Ich sehe mir gerade einen Dokumentarfilm über das Meer an.
+S 图画 | 这 本 儿童 书 里 有 很多 漂亮 的 图画 。 | In diesem Kinderbuch gibt es viele hübsche Bilder.
+S 剧场 | 剧场 里 坐 满 了{le} 观众 。 | Das Theater war voll besetzt mit Zuschauern.
+S 风格 | 这 两 位 作家 的 风格 完全 不同 。 | Der Stil dieser beiden Schriftsteller ist völlig verschieden.
+S 色彩 | 这 幅 画 的 色彩 很 丰富 。 | Die Farben dieses Gemäldes sind sehr vielfältig.
+
+# Lektion 4
+S 形式 | 这 次 活动 的 形式 很 特别 ， 大家 都 喜欢 。 | Die Form dieser Veranstaltung ist besonders, alle mögen sie.
+S 主题 | 这 部 小说 的 主题 是 爱情 和 友情 。 | Das Thema dieses Romans sind Liebe und Freundschaft.
+S 标题 | 这 篇 文章 的 标题 很 吸引 人 。 | Die Überschrift dieses Artikels macht sehr neugierig.
+S 组合 | 京剧 和 流行 音乐 的 组合 很 有意思 。 | Die Kombination aus Peking-Oper und Popmusik ist sehr interessant.
+S 出版 | 他 的 第一 本 小说 去年 出版 了{le} 。 | Sein erster Roman ist letztes Jahr erschienen.
+
+# Lektion 5
+S 发表 | 她 在 杂志 上 发表 过{guo} 很多 文章 。 | Sie hat schon viele Artikel in Zeitschriften veröffentlicht.
+S 集 | 这 部 电视剧 一共 有 四十 集 。 | Diese Fernsehserie hat insgesamt 40 Folgen.
+S 电视台 | 我 哥哥 在 电视台 工作 。 | Mein älterer Bruder arbeitet bei einem Fernsehsender.
+S 动人 | 这 是 一 个 非常 动人 的 爱情 故事 。 | Das ist eine sehr rührende Liebesgeschichte.
+S 深刻 | 这 本 书 的 内容 很 深刻 ， 值得 多 看 几 遍 。 | Der Inhalt dieses Buches ist tiefgründig, man sollte es ruhig mehrmals lesen.
+
+# Lektion 6
+S 生动 | 老师 讲 故事 讲 得{de} 很 生动 。 | Der Lehrer erzählt Geschichten sehr lebendig.
+S 模糊 | 这 张 老 照片 已经 很 模糊 了{le} 。 | Dieses alte Foto ist schon ganz verschwommen.
+S 完整 | 我 还 没 完整 地{de} 看 过{guo} 这 部 电影 。 | Ich habe diesen Film noch nie vollständig gesehen.
+S 知名 | 他 是 一 位 很 知名 的 导演 。 | Er ist ein sehr bekannter Regisseur.
+S 展出 | 博物馆 正在 展出 他 的 作品 。 | Das Museum stellt gerade seine Werke aus.
+
+G 1 | Als ob: 仿佛, 似乎 und 似的
+rule: 似乎 (scheinbar) und 仿佛 (als ob) stehen vor dem, was jemand tut oder wie etwas ist. 似的 steht am Ende eines Vergleichs, oft zusammen mit 像 oder 仿佛.
+pattern: [WER] + 似乎 / 仿佛 + [TUT/IST]  /  [WER] + 像 / 仿佛 + [VERGLEICH] + 似的
+trap: Deutsches „als ob“ steht in einem eigenen Nebensatz. 似乎 und 仿佛 stehen dagegen mitten im Satz, meist direkt nach der Person oder Sache. 似的 kommt erst ganz hinten.
+more: 似乎 drückt eine vorsichtige Vermutung aus, wie „anscheinend“. 仿佛 klingt bildhafter und schriftlicher: Etwas fühlt sich so an, ist aber vielleicht nicht so. 似的 liest man hier „shìde“. Beim Sprechen hört man oft 好像……似的.
+E 他 [似乎] 很 累 。 | Er scheint sehr müde zu sein.
+E 天 [似乎] 要 下雨 了{le} 。 | Anscheinend fängt es gleich an zu regnen.
+E 他 高兴 得{de} 像 个 孩子 [似的] 。 | Er freut sich wie ein Kind.
+E 看 着{zhe} 这 张 照片 ， 我 [仿佛] 回到 了{le} 童年 。 | Beim Anblick dieses Fotos ist mir, als wäre ich wieder ein Kind.
+E 晚上 安静 极了 ， 整 个 城市 [仿佛] 睡 着{zháo} 了{le} [似的] 。 | Der Abend war vollkommen still, als ob die ganze Stadt eingeschlafen wäre.
+X 似乎 | 把 被 吗 得
+
+D Ein Dokumentarfilm
+A: 昨天 晚上 电视台 播放 的 那 部 纪录片 ， 你 看 了{le} 吗 ？ | Hast du den Dokumentarfilm gesehen, den der Sender gestern Abend gezeigt hat?
+B: 看 了{le} ， 是 关于 海洋 的 那 部 吧 ？ | Ja. Du meinst den über das Meer, oder?
+A: 对 ， 画面 的 色彩 特别 美 。 | Genau, die Farben der Bilder waren besonders schön.
+B: 而且 内容 很 生动 ， 主题 也 很 深刻 。 | Außerdem war er sehr anschaulich, und das Thema hatte Tiefgang.
+A: 听说 导演 为了 拍 这 部 纪录片 ， 在 海边 住 了{le} 三 年 。 | Ich habe gehört, der Regisseur hat für diesen Film drei Jahre am Meer gelebt.
+B: 三 年 ！ 真 不 容易 。 | Drei Jahre! Das ist wirklich nicht leicht.
+A: 可惜 我 只{zhǐ} 看 了{le} 一半 ， 没 看到 完整 的 。 | Leider habe ich nur die Hälfte gesehen, nicht den ganzen Film.
+B: 没关系 ， 电视台 的 网站 上 可以 看 ， 一共 有 五 集 。 | Kein Problem, man kann ihn auf der Website des Senders ansehen. Es sind insgesamt fünf Folgen.
+Q Worum geht es in dem Dokumentarfilm? | um das Meer | um die Berge | um eine alte Stadt
+Q Wie viele Folgen gibt es? | fünf | drei | zehn
+
+# Lektion 7
+S 魅力 | 京剧 有 一 种{zhǒng} 特别 的 魅力 。 | Die Peking-Oper hat einen ganz besonderen Reiz.
+S 签名 | 演出 结束 后 ， 很多 观众 排队 请 他 签名 。 | Nach der Aufführung standen viele Zuschauer an, um ein Autogramm von ihm zu bekommen.
+S 主持 | 今天 的 晚会 由 她 来 主持 。 | Den heutigen Abend moderiert sie.
+S 作出 | 经过 认真 考虑 ， 她 作出 了{le} 决定 ： 以后 专门 从事 写作 。 | Nach reiflicher Überlegung hat sie entschieden, sich künftig ganz dem Schreiben zu widmen.
+S 描述 | 作者 把 家乡 的 风景 描述 得{de} 很 美 。 | Der Autor beschreibt die Landschaft seiner Heimat sehr schön.
+
+# Lektion 8
+S 展览 | 这个 周末 有 一 个 摄影 展览 ， 你 想 去 吗 ？ | Dieses Wochenende gibt es eine Fotoausstellung. Möchtest du hingehen?
+S 比喻 | 他 把 人生 比喻 成 一 次 旅行 。 | Er vergleicht das Leben mit einer Reise.
+S 表达 | 画家 想 通过 这 幅 画 表达 对 家乡 的 想念 。 | Der Maler möchte mit diesem Bild seine Sehnsucht nach der Heimat ausdrücken.
+S 情感 | 音乐 能 表达 很多 复杂 的 情感 。 | Musik kann viele vielschichtige Gefühle ausdrücken.
+S 评 | 大家 来 评 一 评 ， 哪 幅 画 最 好 ？ | Bewertet doch mal alle: Welches Bild ist das beste?
+
+# Lektion 9
+S 展示 | 这 次 展览 展示 了{le} 一百 多 幅 作品 。 | Diese Ausstellung zeigt über hundert Werke.
+S 讲述 | 这 部 电影 讲述 了{le} 一 对 母女 的 故事 。 | Dieser Film erzählt die Geschichte einer Mutter und ihrer Tochter.
+S 提起 | 一 提起 这 位 导演 ， 大家 就 会 想到 他 的 纪录片 。 | Sobald dieser Regisseur erwähnt wird, denken alle an seine Dokumentarfilme.
+S 想象 | 故事 的 结果 跟 我 想象 的 完全 不 一样 。 | Der Ausgang der Geschichte war ganz anders, als ich ihn mir vorgestellt hatte.
+
+# Lektion 10
+S 仿佛 | 听 着{zhe} 这 首 歌 ， 我 仿佛 回到 了{le} 童年 。 | Wenn ich dieses Lied höre, ist mir, als wäre ich wieder ein Kind.
+S 评价 | 观众 对 这 部 电影 的 评价 很 高 。 | Die Zuschauer bewerten diesen Film sehr gut.
+S 灵活 | 他 写作 的 方式 很 灵活 ， 从来 不 受 形式 的 限制 。 | Seine Art zu schreiben ist sehr flexibel, er lässt sich nie von Formen einschränken.
+S 似的 | 画 上 的 花 像 真 的 似的 。 | Die Blumen auf dem Bild sehen aus wie echt.
+
+# Lektion 11
+S 独特 | 这 位 画家 的 风格 很 独特 。 | Der Stil dieses Malers ist einzigartig.
+S 富有 | 她 的 文章 富有 情感 ， 很 动人 。 | Ihre Texte sind sehr gefühlvoll und bewegend.
+S 如同 | 他 对 我 很 好 ， 如同 亲 哥哥 一样 。 | Er ist sehr gut zu mir, wie ein leiblicher großer Bruder.
+S 一代 | 这些 老 歌 是 我 父母 那 一代 人 最 喜欢 的 。 | Diese alten Lieder liebt die Generation meiner Eltern am meisten.
+
+D Eine Ausstellung
+A: 周末 我 去 看 了{le} 一 个 展览 ， 展出 的 都 是 年轻 画家 的 作品 。 | Am Wochenende war ich in einer Ausstellung. Gezeigt wurden nur Werke junger Maler.
+B: 怎么样 ？ 你 评价 一下 。 | Und wie war es? Sag mal, wie du es findest.
+A: 风格 很 独特 ， 色彩 也 富有 变化 。 | Der Stil ist einzigartig, und die Farben sind sehr abwechslungsreich.
+B: 有 没有 让 你 印象 深刻 的 ？ | Gab es etwas, das dich besonders beeindruckt hat?
+A: 有 一 幅 画 ， 画 的 是 一 位 母亲 抱 着{zhe} 孩子 ， 情感 表达 得{de} 特别 动人 。 | Ein Bild zeigt eine Mutter mit ihrem Kind im Arm. Die Gefühle sind besonders bewegend ausgedrückt.
+B: 听 你 这么 一 描述 ， 我 都 想 去 看看 了{le} 。 | Wenn du das so beschreibst, möchte ich es mir auch ansehen.
+A: 星期天 画家 还 会 在 现场 给 观众 签名 呢 。 | Am Sonntag signieren die Maler sogar vor Ort für die Besucher.
+B: 那 我们 星期天 一起 去 吧 ！ | Dann gehen wir doch am Sonntag zusammen hin!
+Q Von wem stammen die ausgestellten Werke? | von jungen Malern | von einem berühmten Regisseur | von Kindern
+Q Was zeigt das Bild, das A beeindruckt hat? | eine Mutter mit ihrem Kind | eine Landschaft in der Heimat | eine Szene am Meer
+Q Wann wollen die beiden hingehen? | am Sonntag | am Samstag | am Montag

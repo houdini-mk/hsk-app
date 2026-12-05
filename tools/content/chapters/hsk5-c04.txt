@@ -1,0 +1,175 @@
+# HSK 5, Kapitel 4: Einkaufen und Reklamieren
+
+# Lektion 1
+S 便利店 | 我 家 楼下 有 一 家 便利店 ， 二十四 小时 营业 。 | Unten bei mir im Haus ist ein Späti, der rund um die Uhr geöffnet hat.
+S 商家 | 很 多 商家 周末 都 打折 。 | Viele Geschäfte geben am Wochenende Rabatt.
+S 出售 | 这 家 商店 出售 各种 茶叶 。 | Dieses Geschäft verkauft alle möglichen Teesorten.
+S 挑 | 妈妈 很 会 挑 西瓜 。 | Mama versteht es sehr gut, Wassermelonen auszuwählen.
+S 合理 | 我 觉得 这个 价格 很 合理 。 | Ich finde diesen Preis sehr vernünftig.
+
+# Lektion 2
+S 服装 | 这 家 服装 店 的 衣服 很 好看 。 | Die Sachen in diesem Bekleidungsgeschäft sind sehr schön.
+S 促销 | 超市 今天 有 促销 活动 ， 很 多 东西 都 打折 。 | Heute läuft im Supermarkt eine Aktion, vieles ist reduziert.
+S 优惠 | 会员 买 东西 有 优惠 。 | Mitglieder bekommen beim Einkaufen Vergünstigungen.
+S 售价 | 这 件 大衣 的 售价 是 八百 元 。 | Der Verkaufspreis dieses Mantels beträgt 800 Yuan.
+S 样式 | 这 双 鞋 的 样式 很 好看 。 | Das Design dieser Schuhe ist sehr schön.
+
+# Lektion 3
+S 西装 | 他 穿 西装 去 面试 。 | Er geht im Anzug zum Vorstellungsgespräch.
+S 牛仔裤 | 周末 我 喜欢 穿 牛仔裤 。 | Am Wochenende trage ich gern Jeans.
+S 领带 | 爸爸 每 天 上班 都 打 领带 。 | Papa bindet sich jeden Tag zur Arbeit eine Krawatte um.
+S 折扣 | 现在 买 两 件 还 有 折扣 。 | Wenn du jetzt zwei Stück kaufst, gibt es sogar Rabatt.
+S 实用 | 这个 包 又 好看 又 实用 。 | Diese Tasche ist schön und praktisch zugleich.
+
+# Lektion 4
+S 围巾 | 天气 冷 了{le} ， 出门 别 忘 了{le} 戴 围巾 。 | Es ist kalt geworden, vergiss nicht, einen Schal umzulegen, wenn du rausgehst.
+S 手套 | 外面 很 冷 ， 你 戴 上 手套 吧 。 | Draußen ist es sehr kalt, zieh Handschuhe an.
+S 副#2369 | 我 想 买 一 副 手套 。 | Ich möchte ein Paar Handschuhe kaufen.
+S 配 | 这 条 领带 跟 你 的 西装 很 配 。 | Diese Krawatte passt sehr gut zu deinem Anzug.
+S 挑选 | 她 正在 商店 里 挑选 生日 礼物 。 | Sie sucht gerade im Laden ein Geburtstagsgeschenk aus.
+
+G 1 | Passende Zählwörter: 副, 束, 朵, 批
+rule: Zwischen Zahl und Nomen steht ein Zählwort, das zur Sache passt: 副 für Paare und Sets, 朵 für einzelne Blüten, 束 für Sträuße, 批 für eine Lieferung oder Gruppe. 看一眼 heißt „kurz einen Blick darauf werfen“.
+pattern: [ZAHL] + 副 / 朵 / 束 / 批 + [NOMEN]  /  看 + 一眼
+trap: Nicht alles mit 个 zählen. Und „ein Paar“ ist nicht immer 副: Schuhe und Socken zählt man mit 双, Handschuhe und Brillen mit 副.
+more: Weitere Zählwörter: 册 (Buchbände), 匹 (Pferde), 架 (Flugzeuge, Klaviere), 群 (Gruppen, Herden), 支 (Stifte), 根 (lange, dünne Dinge), 颗 (kleine runde Dinge, Sterne), 行 (Zeilen, gelesen háng), 集 (Folgen einer Serie), 届 (Jahrgänge), 周 (Runden, Wochen). 眼 zählt keine Dinge, sondern Blicke.
+E 我 买 了{le} 一 [副] 手套 。 | Ich habe ein Paar Handschuhe gekauft.
+E 这 [朵] 花 真 漂亮 ！ | Diese Blüte ist wirklich schön!
+E 他 送 了{le} 她 一 [束] 鲜花 。 | Er hat ihr einen Strauß frische Blumen geschenkt.
+E 商店 里 来 了{le} 一 [批] 新 服装 。 | Im Laden ist eine neue Lieferung Kleidung eingetroffen.
+E 这 条 领带 很 特别 ， 你 来 看 一 [眼] 。 | Diese Krawatte ist besonders, komm und wirf mal einen Blick darauf.
+X 副 | 朵 束 本 匹
+
+# Lektion 5
+S 彩色 | 这 本 书 里 有 很 多 彩色 图片 。 | In diesem Buch sind viele farbige Bilder.
+S 灰色 | 他 今天 穿 了{le} 一 件 灰色 的 毛衣 。 | Er trägt heute einen grauen Pullover.
+S 紫 | 这 种 葡萄 是 紫 的 。 | Diese Traubensorte ist violett.
+S 红 | 她 今天 穿 了{le} 一 件 红 毛衣 。 | Sie trägt heute einen roten Pullover.
+S 品牌 | 这个 品牌 的 鞋 很 受 大家 欢迎 。 | Die Schuhe dieser Marke sind bei allen sehr beliebt.
+
+D Ein Anzug fürs Vorstellungsgespräch
+A: 您 好 ， 您 想 看看 什么 ？ | Guten Tag, was möchten Sie sich ansehen?
+B: 我 下 个 星期 面试 ， 想 买 西装 。 | Ich habe nächste Woche ein Vorstellungsgespräch und möchte einen Anzug kaufen.
+A: 这 件 灰色 的 怎么样 ？ 样式 很 好看 。 | Wie wäre dieser graue? Der Schnitt ist sehr schön.
+B: 不错 。 售价 是 多少 ？ | Nicht schlecht. Was kostet er?
+A: 一千 二百 元 ， 今天 有 优惠 ， 只要 九百 。 | 1200 Yuan, aber heute gibt es Rabatt, nur 900.
+B: 这个 价格 很 合理 。 配 什么 领带 好 呢 ？ | Der Preis ist fair. Welche Krawatte passt am besten dazu?
+A: 您 看 这 条 红 的 ， 跟 灰色 很 配 。 | Schauen Sie, diese rote passt sehr gut zu Grau.
+B: 好 ， 那 我 都 要 了{le} 。 | Gut, dann nehme ich beides.
+Q Warum möchte B einen Anzug kaufen? | wegen eines Vorstellungsgesprächs | wegen einer Hochzeit | als Geschenk für den Vater
+Q Was kostet der Anzug heute? | 900 Yuan | 1200 Yuan | 200 Yuan
+Q Welche Krawatte wird empfohlen? | eine rote | eine graue | eine schwarze
+
+# Lektion 6
+S 黑 | 他 常常 穿 黑 衣服 。 | Er trägt oft schwarze Kleidung.
+S 白 | 她 穿 了{le} 一 条 白 裙子 。 | Sie trägt ein weißes Kleid.
+S 青 | 这些 苹果 还是 青 的 ， 不 太 甜 。 | Diese Äpfel sind noch grün und nicht besonders süß.
+S 名牌 | 他 从来 不 买 名牌 。 | Er kauft nie Markenartikel.
+S 高档 | 这 是 一 家 很 高档 的 餐厅 。 | Das ist ein sehr gehobenes Restaurant.
+
+# Lektion 7
+S 灰 | 窗台 上 都 是 灰 。 | Die Fensterbank ist voller Staub.
+S 品质 | 这个 品牌 很 重视 商品 的 品质 。 | Diese Marke legt großen Wert auf die Qualität ihrer Waren.
+S 退 | 这 件 衣服 太 小 了{le} ， 我 想 退 了{le} 。 | Dieses Kleidungsstück ist zu klein, ich möchte es zurückgeben.
+S 赔 | 要是 东西 坏 了{le} ， 我们 会 赔 您 钱 。 | Wenn etwas kaputtgeht, erstatten wir Ihnen den Schaden in Geld.
+S 欠 | 我 还 欠 你 五十 块 钱 呢 。 | Ich schulde dir noch 50 Yuan.
+
+G 2 | Überraschung und Bestätigung: 居然, 果然, 毕竟
+rule: Diese Wörter zeigen deine Haltung und stehen vor dem Verb oder der Eigenschaft: 居然 = „tatsächlich, wer hätte das gedacht“, 果然 = „wie erwartet“, 毕竟 = „schließlich, immerhin“ (nennt einen Grund, den man bedenken soll).
+pattern: [WER/WAS] + 居然 / 果然 / 毕竟 + [TUT/IST]
+trap: 居然 und 果然 sind Gegenteile: überraschend oder wie vermutet. 毕竟 ist nie „am Ende“ im zeitlichen Sinn, sondern „man darf nicht vergessen, dass“.
+more: Ähnliche Wörter: 反正 („sowieso“), 简直 („geradezu“, übertreibend), 的确 („in der Tat“), 白 („umsonst, vergeblich“: 白去了, umsonst hingegangen), 刚好 („genau passend, zufällig gerade“). 果然 kann auch am Anfang des zweiten Satzteils vor dem Verb stehen, wenn „wer“ schon klar ist.
+E 他 [居然] 忘 了{le} 我 的 生日 。 | Er hat tatsächlich meinen Geburtstag vergessen.
+E 他 说 今天 会 下雨 ， [果然] 下雨 了{le} 。 | Er hat gesagt, dass es heute regnet, und tatsächlich hat es geregnet.
+E 别 生气 了{le} ， 他 [毕竟] 还是 个 孩子 。 | Sei nicht mehr böse, er ist schließlich noch ein Kind.
+E 这么 贵 的 西装 ， 质量 [居然] 这么 差 。 | So ein teurer Anzug, und die Qualität ist tatsächlich so schlecht.
+E 朋友 都 说 这 家 店 很 好 ， 我 去 了{le} 一 看 ， [果然] 不错 。 | Meine Freunde sagen alle, der Laden sei gut. Ich bin hingegangen, und er ist wirklich so gut wie gesagt.
+X 居然 | 很 吗 比 把
+
+# Lektion 8
+S 优质 | 我们 只{zhǐ} 出售 优质 水果 。 | Wir verkaufen nur hochwertiges Obst.
+S 押金 | 租 房子 一般 要 先 付 押金 。 | Wenn man eine Wohnung mietet, muss man meist zuerst eine Kaution zahlen.
+S 赠送 | 买 两 件 衣服 ， 商家 赠送 一 双 袜子 。 | Wer zwei Kleidungsstücke kauft, bekommt vom Geschäft ein Paar Socken geschenkt.
+S 运费 | 买 满 一百 元 就 不用 付 运费 了{le} 。 | Ab einem Einkauf von 100 Yuan muss man keine Versandkosten mehr zahlen.
+S 客服 | 有 问题 可以 联系 客服 。 | Bei Problemen kannst du den Kundendienst kontaktieren.
+
+# Lektion 9
+S 配送 | 这 家 超市 提供 免费 配送 服务 。 | Dieser Supermarkt bietet kostenlose Lieferung an.
+S 好评 | 如果 您 满意 ， 请 给 我们 一 个 好评 。 | Wenn Sie zufrieden sind, geben Sie uns bitte eine positive Bewertung.
+S 称#2132 | 麻烦 您 帮 我 称{chēng} 一下 这些 葡萄 。 | Könnten Sie mir bitte diese Trauben abwiegen?
+S 品种 | 这 家 超市 的 水果 品种 很 多 。 | Dieser Supermarkt hat viele Obstsorten.
+S 退还 | 商家 已经 把 钱 退还 给 我 了{le} 。 | Der Händler hat mir das Geld schon zurückerstattet.
+
+# Lektion 10
+S 赠 | 这 种 牛奶 现在 买 一 赠 一 。 | Bei dieser Milch gibt es gerade zwei zum Preis von einem.
+S 日用品 | 我 去 超市 买 了{le} 一些 日用品 。 | Ich war im Supermarkt und habe ein paar Dinge für den Alltag gekauft.
+S 物品 | 下车 的 时候 ， 请 不要 忘记 您 的 物品 。 | Bitte vergessen Sie beim Aussteigen Ihre Sachen nicht.
+S 电器 | 这 家 店 的 电器 质量 很 好 。 | Die Elektrogeräte in diesem Geschäft haben eine gute Qualität.
+S 二手 | 我 在 网上 买 了{le} 一 辆 二手 自行车 。 | Ich habe online ein gebrauchtes Fahrrad gekauft.
+
+D Anruf beim Kundendienst
+A: 您 好 ， 这里 是 客服 ， 请 问 有 什么 问题 ？ | Guten Tag, hier ist der Kundendienst. Womit kann ich helfen?
+B: 我 买 的 白 毛衣 ， 送 来 的 是 黑 的 。 | Ich habe einen weißen Pullover bestellt, geliefert wurde ein schwarzer.
+A: 真 对不起 ！ 您 想 换 一 件 还是 退 了{le} ？ | Das tut mir wirklich leid! Möchten Sie ihn umtauschen oder zurückgeben?
+B: 我 想 退 了{le} 。 而且 品质 也 不 太 好 。 | Ich möchte ihn zurückgeben. Außerdem ist die Qualität auch nicht besonders gut.
+A: 好 的 。 运费 我们 付 ， 您 不用 付钱 。 | In Ordnung. Die Versandkosten übernehmen wir, Sie zahlen nichts.
+B: 钱 什么 时候 退还 给 我 ？ | Wann bekomme ich mein Geld zurück?
+A: 收 到 毛衣 以后 ， 三 天 内 退还 。 | Innerhalb von drei Tagen, nachdem der Pullover bei uns angekommen ist.
+B: 好 ， 你们 的 服务 很 好 ， 我 会 给 好评 的 。 | Gut, Ihr Service ist sehr gut, ich werde eine positive Bewertung geben.
+Q Welches Problem hat B? | Die Farbe ist falsch. | Das Paket ist nicht angekommen. | Der Preis war zu hoch.
+Q Wer bezahlt die Versandkosten für die Rückgabe? | das Geschäft | die Kundin oder der Kunde | beide je zur Hälfte
+Q Wann wird das Geld erstattet? | innerhalb von drei Tagen nach Eingang | sofort am Telefon | erst in einem Monat
+
+# Lektion 11
+S 种类 | 这 家 书店 的 书 种类 很 多 。 | Diese Buchhandlung hat viele Arten von Büchern.
+S 用品 | 超市 二 楼 出售 学习 用品 。 | Im zweiten Stock des Supermarkts wird Lernbedarf verkauft.
+S 家电 | 这个 周末 很 多 家电 都 打折 。 | Dieses Wochenende sind viele Haushaltsgeräte reduziert.
+S 试用 | 会员 可以 免费 试用 七 天 。 | Mitglieder können es sieben Tage kostenlos ausprobieren.
+S 薄 | 这 件 衣服 太 薄{báo} 了{le} ， 冬天 穿 会 很 冷 。 | Dieses Kleidungsstück ist zu dünn, im Winter würde man darin frieren.
+
+G 3 | Um wie viel mehr: 贵十块钱
+rule: Den Unterschied nennst du nach der Eigenschaft: A 比 B 贵十块钱. In der Umgangssprache geht es auch kurz ohne 比: A, dann die Eigenschaft, dann B, dann die Menge.
+pattern: [A] + [EIGENSCHAFT] + [B] + [MENGE]  oder  [A] + 比 + [B] + [EIGENSCHAFT] + [MENGE]
+trap: Die Menge steht nie vor der Eigenschaft. „Zwei Jahre älter“ ist 大两岁, nicht 两岁大.
+more: Die kurze Form ohne 比 verwendet man vor allem mit einfachen Wörtern wie 大, 小, 高, 贵, 便宜, 多 und 少. Sie braucht immer eine Mengenangabe: 他大我两岁 ist richtig, 他大我 allein sagt man so nicht. 高我一头 bedeutet „einen Kopf größer als ich“.
+E 这 件 比 那 件 [贵] 十 块 钱 。 | Dieses Stück ist zehn Yuan teurer als jenes.
+E 他 [大] 我 两 岁 。 | Er ist zwei Jahre älter als ich.
+E 这 件 [贵] 那 件 十 块 钱 。 | Dieses Stück ist zehn Yuan teurer als jenes.
+E 我 哥哥 [高] 我 一 头 。 | Mein großer Bruder ist einen Kopf größer als ich.
+E 这 条 牛仔裤 [便宜] 那 条 五十 块 钱 。 | Diese Jeans ist 50 Yuan billiger als jene.
+X 贵 | 很 太 的 把
+
+# Lektion 12
+S 类 | 这 类 衣服 很 适合 上班 的 时候 穿 。 | Diese Art von Kleidung eignet sich gut für die Arbeit.
+S 紧 | 这 条 牛仔裤 有点儿 紧 。 | Diese Jeans ist ein bisschen eng.
+S 丑 | 这 双 鞋 太 丑 了{le} ， 我 不 想 买 。 | Diese Schuhe sind zu hässlich, ich will sie nicht kaufen.
+S 身材 | 她 每 天 锻炼 ， 身材 很 好 。 | Sie trainiert jeden Tag und hat eine sehr gute Figur.
+S 显得 | 穿 黑 衣服 显得 瘦 。 | In schwarzer Kleidung wirkt man schlank.
+
+# Lektion 13
+S 外观 | 这个 手机 的 外观 很 漂亮 。 | Dieses Handy sieht äußerlich sehr schön aus.
+S 套 | 为了 面试 ， 他 买 了{le} 一 套 西装 。 | Für das Vorstellungsgespräch hat er sich einen Anzug gekauft.
+S 口袋 | 我 把 钥匙 放 在 口袋 里 了{le} 。 | Ich habe den Schlüssel in die Tasche gesteckt.
+S 别#2066 | 她 在 衣服 上 别{bié} 了{le} 一 朵 花 。 | Sie hat sich eine Blume an die Kleidung gesteckt.
+S 系#2539 | 你 会 系{jì} 领带 吗 ？ | Kannst du eine Krawatte binden?
+
+# Lektion 14
+S 较 | 这 家 店 的 价格 较 低 。 | Die Preise in diesem Geschäft sind vergleichsweise niedrig.
+S 包装 | 这个 礼物 的 包装 很 漂亮 。 | Die Verpackung dieses Geschenks ist sehr schön.
+S 居然 | 这么 小 的 包 居然 要 一千 块 ！ | So eine kleine Tasche kostet tatsächlich 1000 Yuan!
+S 果然 | 朋友 说 这 家 的 蛋糕 好吃 ， 我 吃 了{le} 以后 觉得 果然 不错 。 | Eine Freundin meinte, der Kuchen hier sei lecker, und nach dem Probieren fand ich: tatsächlich gut.
+S 关闭 | 这 家 超市 晚上 十 点 关闭 。 | Dieser Supermarkt schließt abends um zehn.
+
+D Die Hose wird umgetauscht
+A: 您 好 ， 这 条 裤子 我 想 换 一下 。 | Guten Tag, ich möchte diese Hose umtauschen.
+B: 请 问 有 什么 问题 ？ | Darf ich fragen, was nicht stimmt?
+A: 太 紧 了{le} ， 而且 口袋 也 破 了{le} 。 | Sie ist zu eng, und außerdem ist die Tasche kaputt.
+B: 对不起 。 包装 还 在 吗 ？ | Das tut mir leid. Haben Sie die Verpackung noch?
+A: 在 ， 我 带来 了{le} 。 | Ja, ich habe sie mitgebracht.
+B: 您 试试 这 条 大 一 号 的 ， 样式 一样 。 | Probieren Sie diese eine Nummer größer, der Schnitt ist derselbe.
+A: 这 条 果然 舒服 多 了{le} ， 也 显得 腿 比较 长{cháng} 。 | Die ist wirklich viel bequemer, und die Beine wirken auch länger.
+B: 这 条 比 那 条 贵 二十 块 ， 不过 这 二十 块 不用 您 付 。 | Diese ist 20 Yuan teurer als die andere, aber die 20 Yuan müssen Sie nicht zahlen.
+A: 太 好 了{le} ， 谢谢 ！ | Wunderbar, danke!
+Q Warum möchte A die Hose umtauschen? | Sie ist zu eng und eine Tasche ist kaputt. | Die Farbe gefällt A nicht. | Sie ist zu lang.
+Q Wonach fragt B? | nach der Verpackung | nach der Kreditkarte | nach einem Ausweis
+Q Muss A den Preisunterschied bezahlen? | nein | ja, 20 Yuan | ja, die Hälfte

@@ -1,0 +1,64 @@
+# HSK 4, Kapitel 21: Traditionelle Esskultur
+N 王明{Wáng Míng} 安娜{Ānnà} 成都{Chéngdū} 四川{Sìchuān} 北京{Běijīng} 上海{Shànghǎi}
+
+# Lektion 1
+S 美食 | 成都 有 很 多 有名 的 美食 。 | In Chengdu gibt es viele berühmte Spezialitäten.
+S 道 | 这 道 菜 真 好吃 ！ | Dieses Gericht ist wirklich lecker!
+S 特点 | 四川 菜 的 特点 是 很 辣 。 | Typisch für die Küche von Sichuan ist, dass sie sehr scharf ist.
+S 丰富 | 今天 的 晚餐 很 丰富 。 | Das Abendessen heute ist sehr reichhaltig.
+S 倒#1139 | 我 给 您 倒{dào} 一点儿 茶 吧 。 | Ich schenke Ihnen etwas Tee ein.
+
+# Lektion 2
+S 茶叶 | 这 种 茶叶 很 香 。 | Diese Teeblätter duften sehr gut.
+S 味 | 这 个 汤 是 什么 味 的 ？ | Nach was schmeckt diese Suppe?
+S 白酒 | 爷爷 过节 的 时候 喜欢 喝 一点儿 白酒 。 | An Festtagen trinkt Opa gern ein wenig Baijiu.
+S 许多 | 中国 有 许多 种 茶 。 | In China gibt es viele Teesorten.
+S 用来 | 这 个 大 盘子 是 用来 放 鱼 的 。 | Dieser große Teller ist für den Fisch da.
+
+# Lektion 3
+S 聚餐 | 这个 周末 我们 公司 聚餐 。 | Dieses Wochenende geht unsere Firma gemeinsam essen.
+S 有着 | 中国 茶 有着 很 长{cháng} 的 历史 。 | Chinesischer Tee hat eine lange Geschichte.
+S 做法 | 这 道 菜 的 做法 很 简单 。 | Die Zubereitung dieses Gerichts ist sehr einfach.
+S 葡萄酒 | 她 不 喝 白酒 ， 只{zhǐ} 喝 葡萄酒 。 | Sie trinkt keinen Baijiu, nur Wein.
+S 起到 | 喝 茶 能 起到 放松 心情 的 作用 。 | Tee zu trinken wirkt entspannend.
+
+G 1 | Vier-Silben-Muster: 一…一…, 有…有…, 无…无…
+rule: 一A一B zählt zwei Dinge auf oder zeigt ein Hin und Her. 有A有B heißt „es gibt A und B“. 无A无B heißt „ohne A und ohne B“. A und B sind meist nur je eine Silbe.
+pattern: 一 + [A] + 一 + [B]  /  有 + [A] + 有 + [B]  /  无 + [A] + 无 + [B]
+trap: Übersetze nicht jedes Zeichen einzeln. 有说有笑 heißt nicht „es gibt Reden“, sondern „fröhlich plaudernd und lachend“.
+more: Viele dieser Muster sind feste Wendungen, die du als Ganzes lernst, etwa 无边无际 („grenzenlos, so weit das Auge reicht“). Erfinde anfangs keine eigenen. 一问一答 beschreibt, dass einer fragt und der andere antwortet. 一山一水 meint jeden Berg und jeden Fluss, also die ganze Landschaft.
+E 他 [一] 口 菜 [一] 口 酒 ， 吃 得{de} 很 开心 。 | Mal ein Bissen, mal ein Schluck, er lässt es sich schmecken.
+E 这 顿 饭 [有] 鱼 [有] 肉 ， 很 丰富 。 | Bei diesem Essen gibt es Fisch und Fleisch, sehr reichhaltig.
+E 这个 地方 [有] 山 [有] 水 ， 很 美 。 | Diese Gegend hat Berge und Wasser, sie ist sehr schön.
+E 他们 [一] 问 [一] 答 ， 聊 得{de} 很 开心 。 | Einer fragt, der andere antwortet, und sie unterhalten sich bestens.
+E 眼前 的 森林 [无] 边 [无] 际 。 | Der Wald vor uns erstreckt sich endlos.
+X 有 | 在 很 把 被
+
+# Lektion 4
+S 厚 | 这 本 菜单 很 厚 。 | Diese Speisekarte ist sehr dick.
+S 作用 | 运动 对 健康 的 作用 很 大 。 | Sport wirkt sich stark auf die Gesundheit aus.
+S 等#1147 | 北京 、 上海 等{děng} 城市 有 很 多 好吃 的 。 | In Städten wie Peking und Shanghai gibt es viel Leckeres.
+S 大量 | 夏天 要 喝 大量 的 水 。 | Im Sommer muss man viel Wasser trinken.
+
+# Lektion 5
+S 气 | 这 瓶 汽水 没有 气 了{le} 。 | In dieser Limoflasche ist keine Kohlensäure mehr.
+S 细 | 这 种 面条 很 细 。 | Diese Nudeln sind sehr dünn.
+S 食品 | 超市 里 有 很 多 外国 食品 。 | Im Supermarkt gibt es viele ausländische Lebensmittel.
+S 全都 | 菜 全都 吃 完 了{le} 。 | Die Gerichte sind alle aufgegessen.
+
+# Lektion 6
+S 剩 | 还{hái} 剩 很 多 菜 ， 我们 带走 吧 。 | Es ist noch viel übrig, nehmen wir es mit.
+S 少量 | 做 这 道 菜 只要 放 少量 的 盐 。 | Für dieses Gericht braucht man nur wenig Salz.
+S 粗 | 我 喜欢 吃 粗 一点儿 的 面条 。 | Ich esse lieber etwas dickere Nudeln.
+S 从中 | 她 喜欢 做饭 ， 从中 得到 了{le} 很 多 快乐 。 | Sie kocht gern und hat viel Freude daran.
+
+D Essen mit Freunden
+A: 安娜 ， 今天 我们 聚餐 ， 你 想 吃 什么 ？ | Anna, heute essen wir zusammen. Worauf hast du Lust?
+B: 我 想 尝 一下 四川 美食 。 | Ich möchte Spezialitäten aus Sichuan probieren.
+A: 四川 菜 的 特点 是 辣 ， 你 行 吗 ？ | Typisch für Sichuan ist die Schärfe. Verträgst du das?
+B: 没 问题 ！ 这 道 菜 是 什么 味 的 ？ | Kein Problem! Wonach schmeckt dieses Gericht?
+A: 又 辣 又 香 。 我 给 你 倒{dào} 一点儿 茶 。 | Scharf und aromatisch. Ich schenke dir etwas Tee ein.
+B: 谢谢 。 菜 太 丰富 了{le} ， 我们 吃 不 完 吧 ？ | Danke. Das ist so viel, das schaffen wir doch nicht, oder?
+A: 剩 的 菜 可以 带走 。 | Was übrig bleibt, können wir mitnehmen.
+Q Was möchte Anna probieren? | Spezialitäten aus Sichuan | Spezialitäten aus Peking | verschiedene Weine
+Q Was passiert mit dem Essen, das übrig bleibt? | Man kann es mitnehmen. | Es wird weggeworfen. | Die Nachbarn bekommen es.

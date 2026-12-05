@@ -1,0 +1,185 @@
+# HSK 6, Kapitel 6: Über das Lernen sprechen
+N 小林{Xiǎo Lín} 王{Wáng}
+
+# Lektion 1
+S 因 | 他 因 病 请假 ， 没 来 上课 。 | Er hat sich wegen Krankheit abgemeldet und ist nicht zum Unterricht gekommen.
+S 下功夫 | 要 学 好 汉语 ， 就 得{děi} 下功夫 。 | Wenn man gut Chinesisch lernen will, muss man sich richtig Mühe geben.
+S 难点 | 发音 是 我 学 汉语 的 一 个 难点 。 | Die Aussprache ist für mich eine Schwierigkeit beim Chinesischlernen.
+S 虽 | 房间 虽 小 ， 却 很 干净 。 | Das Zimmer ist zwar klein, aber sehr sauber.
+S 不曾 | 这样 的 问题 ， 我 以前 不曾 想 过{guo} 。 | Über so eine Frage hatte ich früher noch nie nachgedacht.
+
+# Lektion 2
+S 用心 | 只要 用心 学 ， 你 一定 能 学会 。 | Wenn du nur mit ganzem Herzen lernst, schaffst du es bestimmt.
+S 除 | 除 周末 外 ， 他 每 天 都 练习 发音 。 | Außer am Wochenende übt er jeden Tag die Aussprache.
+S 要点 | 上课 的 时候 ， 我 把 要点 记 在 本子 上 。 | Im Unterricht schreibe ich die Kernpunkte ins Heft.
+S 专注 | 他 学习 的 时候 很 专注 ， 从不 看 手机 。 | Beim Lernen ist er sehr konzentriert und schaut nie aufs Handy.
+S 勉强 | 我 现在 只{zhǐ} 能 勉强 看 懂 中文 菜单 。 | Im Moment kann ich chinesische Speisekarten nur mit Mühe verstehen.
+
+# Lektion 3
+S 用功 | 她 学习 很 用功 ， 每 天 都 去 图书馆 。 | Sie lernt sehr fleißig und geht jeden Tag in die Bibliothek.
+S 马虎 | 你 太 马虎 了{le} ， 又 写 错 了{le} 两 个 字 。 | Du bist zu nachlässig, du hast schon wieder zwei Zeichen falsch geschrieben.
+S 枯燥 | 只{zhǐ} 背{bèi} 生词 太 枯燥 了{le} ， 我们 玩 个 游戏 吧 。 | Nur Vokabeln zu pauken ist zu langweilig, lass uns ein Spiel spielen.
+S 灰心 | 一 次 没 考 好 ， 不要 灰心 。 | Lass dich nicht entmutigen, nur weil eine Prüfung nicht gut lief.
+S 挫折 | 遇到 挫折 的 时候 ， 朋友 的 鼓励 很 重要 。 | Bei Rückschlägen ist der Zuspruch von Freunden sehr wichtig.
+
+# Lektion 4
+S 愁 | 别 愁 了{le} ， 总 会 有 办法 的 。 | Mach dir keine Sorgen mehr, es wird sich schon ein Weg finden.
+S 不安 | 考试 前 一天 晚上 ， 我 心里 很 不安 。 | Am Abend vor der Prüfung war ich innerlich sehr unruhig.
+S 念书 | 她 从小 就 喜欢 念书 。 | Sie hat schon als Kind gern gelernt.
+S 白白 | 别 让 这么 好 的 机会 白白 浪费 了{le} 。 | Lass so eine gute Gelegenheit nicht ungenutzt verstreichen.
+S 入门 | 汉语 入门 并 不 难 ， 难 的 是 坚持 。 | Der Einstieg ins Chinesische ist gar nicht schwer, schwer ist das Dranbleiben.
+
+# Lektion 5
+S 发愁 | 他 正在 为 下 个 星期 的 考试 发愁 。 | Er macht sich gerade Sorgen wegen der Prüfung nächste Woche.
+S 担忧 | 很 多 父母 为 孩子 的 学习 担忧 。 | Viele Eltern sorgen sich um die schulischen Leistungen ihrer Kinder.
+S 补 | 周末 我 得{děi} 把 落{là} 下 的 课 补 上 。 | Am Wochenende muss ich den versäumten Stoff nachholen.
+S 辅导 | 王 老师 每 个 星期三 下午 辅导 我们 写作 。 | Lehrerin Wang betreut uns jeden Mittwochnachmittag beim Schreiben.
+S 解 | 这 道 题 太 难 了{le} ， 我 解 了{le} 半天 也 没 解 出来 。 | Diese Aufgabe ist so schwer, ich habe ewig daran gesessen und sie nicht gelöst.
+
+# Lektion 6
+S 提示 | 老师 给 了{le} 我 一 个 提示 ， 我 马上 就 明白 了{le} 。 | Die Lehrerin gab mir einen Hinweis, und ich habe es sofort verstanden.
+S 巩固 | 每 天 复习 能 巩固 学 过{guo} 的 内容 。 | Tägliches Wiederholen festigt den gelernten Stoff.
+S 补习 | 他 周末 去 补习 数学 。 | Er nimmt am Wochenende Nachhilfe in Mathe.
+S 辅助 | 手机 软件 可以 辅助 我们 练习 发音 。 | Handy-Apps können uns beim Üben der Aussprache unterstützen.
+S 解答 | 老师 耐心 地 解答 了{le} 大家 的 问题 。 | Der Lehrer hat geduldig die Fragen aller beantwortet.
+
+G 1 | Zwar …, aber: 虽……但/可/却/也
+rule: 虽 heißt „zwar“ oder „obwohl“ und steht im ersten Satzteil. Der zweite Satzteil bekommt 但, 可, 却 oder 也. Das klingt knapper und etwas gehobener als 虽然.
+pattern: [WER/WAS] + 虽 + [WIE] ， 但 / 可 + [GEGENSATZ]  /  [WER/WAS] + 虽 + [WIE] ， [WER] + 却 / 也 + [GEGENSATZ]
+trap: Im Deutschen sagt man nach „obwohl“ kein „aber“. Im Chinesischen bleibt das zweite Wort trotzdem stehen. 却 und 也 kommen nach der Person, nie davor.
+more: 虽 steht meist nach der Person oder Sache, um die es geht: 天气虽冷. 但 und 可 bedeuten „aber“ und stehen am Anfang des zweiten Satzteils. 却 bedeutet „dagegen, doch“ und betont die Überraschung. 也 bedeutet hier „trotzdem“. Du findest dieses Muster vor allem in geschriebenen Texten.
+E 天气 [虽] 冷 ， 但 空气 很 好 。 | Es ist zwar kalt, aber die Luft ist sehr gut.
+E 汉字 [虽] 难 ， 可 很 有意思 。 | Die Schriftzeichen sind zwar schwer, aber sehr interessant.
+E 他 年纪 [虽] 小 ， 却 很 用功 。 | Obwohl er noch jung ist, ist er sehr fleißig.
+E 工作 [虽] 忙 ， 我 也 要 每 天 复习 一会儿 。 | Die Arbeit hält mich zwar auf Trab, trotzdem will ich jeden Tag ein bisschen wiederholen.
+E 她 [虽] 遇到 了{le} 不少 挫折 ， 但 从来 没有 灰心 。 | Obwohl sie viele Rückschläge erlebt hat, hat sie sich nie entmutigen lassen.
+X 虽 | 因 除 趁
+
+D Sorgen vor der Prüfung
+A: 小林 ， 你 怎么 了{le} ？ 为什么 这么 发愁 ？ | Xiao Lin, was ist los? Warum machst du dir solche Sorgen?
+B: 下 个 月 要 考试 了{le} ， 可是 我 的 发音 还是 不 好 。 | Nächsten Monat ist Prüfung, aber meine Aussprache ist immer noch nicht gut.
+A: 别 灰心 。 发音 虽 难 ， 但 多 练习 就 会 进步 。 | Lass dich nicht entmutigen. Die Aussprache ist zwar schwer, aber mit viel Übung wirst du besser.
+B: 我 每 天 都 练习 ， 可是 别人 还是 只{zhǐ} 能 勉强 听 懂 。 | Ich übe jeden Tag, aber die anderen verstehen mich immer noch nur mit Mühe.
+A: 你 可以 请 王 老师 辅导 一下 ， 她 很 有 耐心 。 | Du kannst Lehrerin Wang um Hilfe bitten, sie ist sehr geduldig.
+B: 好 主意 。 我 还 想 用 手机 软件 辅助 练习 。 | Gute Idee. Außerdem will ich eine Handy-App zum Üben dazunehmen.
+A: 对 ， 只要 每 天 用心 听 、 用心 说 ， 一定 没 问题 。 | Genau. Wenn du jeden Tag aufmerksam hörst und sprichst, klappt das bestimmt.
+B: 谢谢 你 ， 我 现在 没 那么 担忧 了{le} 。 | Danke, jetzt mache ich mir nicht mehr so große Sorgen.
+Q Was macht B Sorgen? | die Aussprache | die Schriftzeichen | die Grammatik
+Q Was rät A? | Lehrerin Wang um Hilfe zu bitten | die Prüfung zu verschieben | weniger zu üben
+Q Was will B zusätzlich nutzen? | eine Handy-App | ein neues Lehrbuch | Filme
+
+# Lektion 7
+S 强化 | 考试 前 ， 我们 要 强化 听力 训练 。 | Vor der Prüfung müssen wir das Hörtraining verstärken.
+S 进度 | 老师 讲课 的 进度 太 快 了{le} ， 我 有点儿 跟 不 上 。 | Der Lehrer geht den Stoff zu schnell durch, ich komme nicht ganz mit.
+S 补课 | 他 病 了{le} 一 个 星期 ， 周末 得{děi} 去 补课 。 | Er war eine Woche krank und muss am Wochenende den Unterricht nachholen.
+S 勇于 | 学 外语 要 勇于 开口 ， 别 怕 说 错 。 | Beim Sprachenlernen muss man sich trauen zu sprechen, hab keine Angst vor Fehlern.
+S 渴望 | 很 多 孩子 渴望 了解 外面 的 世界 。 | Viele Kinder sehnen sich danach, die Welt da draußen kennenzulernen.
+
+# Lektion 8
+S 讲解 | 王 老师 讲解 得{de} 很 清楚 。 | Lehrerin Wang erklärt sehr verständlich.
+S 进展 | 你 的 论文 进展 得{de} 怎么样 ？ | Wie kommst du mit deiner Abschlussarbeit voran?
+S 弥补 | 他 想 利用 周末 弥补 自己 的 不足 。 | Er will die Wochenenden nutzen, um seine Schwächen auszugleichen.
+S 乐于 | 她 很 乐于 帮助 同学 。 | Sie hilft ihren Mitschülern sehr gern.
+S 寻求 | 遇到 困难 的 时候 ， 要 学会 向 别人 寻求 帮助 。 | Wenn man auf Schwierigkeiten stößt, sollte man lernen, andere um Hilfe zu bitten.
+
+# Lektion 9
+S 吸取 | 我们 应该 从 这 次 失败 中 吸取 经验 。 | Wir sollten aus diesem Misserfolg lernen.
+S 上进 | 他 很 上进 ， 下班 以后 还 去 上课 。 | Er ist sehr ehrgeizig und geht nach Feierabend noch zum Unterricht.
+S 借鉴 | 你 可以 借鉴 一下 别人 的 学习 方法 。 | Du kannst dir die Lernmethoden anderer zum Vorbild nehmen.
+S 模仿 | 小 孩子 喜欢 模仿 大人 说话 。 | Kleine Kinder ahmen gern nach, wie Erwachsene sprechen.
+S 搜集 | 为了 写 论文 ， 她 搜集 了{le} 很 多 资料 。 | Für ihre Abschlussarbeit hat sie viel Material gesammelt.
+
+# Lektion 10
+S 好学 | 她 从小 就 很 好学{hàoxué} ， 什么 都 想 知道 。 | Schon als Kind war sie sehr lernbegierig und wollte alles wissen.
+S 科目 | 这 次 考试 一共 有 五 个 科目 。 | Diese Prüfung umfasst insgesamt fünf Fächer.
+S 章 | 这 本 书 一共 有 十二 章 ， 我 刚 看 完 第一 章 。 | Das Buch hat zwölf Kapitel, ich habe gerade das erste zu Ende gelesen.
+S 卷#4354 | 考试 时间 到 了{le} ， 请 大家 交 卷{juàn} 。 | Die Prüfungszeit ist um, bitte geben Sie alle Ihre Bögen ab.
+S 稿子 | 稿子 写 好 了{le} ， 你 帮 我 看看 吧 。 | Der Entwurf ist fertig, schau ihn dir bitte für mich an.
+
+# Lektion 11
+S 学问 | 王 教授 很 有 学问 ， 可是 一点儿 也 不 骄傲 。 | Professor Wang ist sehr gelehrt, aber überhaupt nicht eingebildet.
+S 目录 | 你 先 看看 目录 ， 再 决定 买 不 买 这 本 书 。 | Schau dir erst das Inhaltsverzeichnis an und entscheide dann, ob du das Buch kaufst.
+S 粘贴 | 你 把 这 段 话 复制 一下 ， 粘贴 到 邮件 里 。 | Kopier diesen Absatz und füg ihn in die E-Mail ein.
+S 思路 | 你 一 打断 我 ， 我 的 思路 就 乱 了{le} 。 | Sobald du mich unterbrichst, gerät mein Gedankengang durcheinander.
+S 稿件 | 他 每 天 要 看 很 多 稿件 。 | Er muss jeden Tag viele Manuskripte lesen.
+
+# Lektion 12
+S 猜测 | 这 只是 我 的 猜测 ， 不 一定 对 。 | Das ist nur eine Vermutung von mir, sie muss nicht stimmen.
+S 假设 | 假设 你 有 一 年 的 时间 ， 你 最 想 学 什么 ？ | Angenommen, du hättest ein Jahr Zeit, was würdest du am liebsten lernen?
+S 粘 | 邮票 没 粘{zhān} 好 ， 掉 了{le} 。 | Die Briefmarke war nicht richtig aufgeklebt und ist abgefallen.
+S 精通 | 她 精通 三 门 外语 。 | Sie beherrscht drei Fremdsprachen hervorragend.
+S 试图 | 他 试图 用 汉语 解释 这个 问题 。 | Er versucht, das Problem auf Chinesisch zu erklären.
+
+G 2 | 因 und 除: kurze Wörter für „wegen“ und „außer“
+rule: 因 plus Grund heißt „wegen“ und steht vor dem, was passiert. Bei 除 … 外 achte auf den zweiten Satzteil: Mit 都 ist etwas ausgenommen („außer“). Mit 还 oder 也 kommt etwas dazu („neben“).
+pattern: [WER/WAS] + 因 + [GRUND] + [FOLGE]  /  除 + [X] + 外 ， [WER] + 都 / 还 / 也 + [TUT]
+trap: Deutsches „außer“ klingt nach Ausnahme. Im Chinesischen entscheidet erst 都 oder 还 und 也, ob X ausgenommen ist oder mitzählt.
+more: 因 und 除 sind die kurzen Formen von 因为 und 除了. Du liest sie oft in Mitteilungen, auf Schildern und in Nachrichten. Im Alltagsgespräch hört man häufiger die langen Formen. Statt 外 kann auch 以外 stehen. Nach 因 reicht manchmal ein einziges Wort, zum Beispiel 因病 (wegen Krankheit).
+E 比赛 [因] 大雨 延期 了{le} 。 | Das Spiel wurde wegen starken Regens verschoben.
+E [除] 他 外 ， 大家 都 到 了{le} 。 | Außer ihm sind alle da.
+E [除] 汉语 外 ， 她 还 会 说 法语 。 | Neben Chinesisch spricht sie auch Französisch.
+E 他 [因] 工作 太 忙 ， 没 能 参加 补习 。 | Wegen seiner vielen Arbeit konnte er nicht an der Nachhilfe teilnehmen.
+E [除] 念书 以外 ， 他 也 喜欢 搜集 邮票 。 | Neben dem Lernen sammelt er auch gern Briefmarken.
+X 因 | 虽 肯 很
+
+D Die Abschlussarbeit
+A: 你 的 论文 进展 得{de} 怎么样 了{le} ？ | Wie kommst du mit deiner Abschlussarbeit voran?
+B: 别 提 了{le} ， 我 搜集 了{le} 很 多 资料 ， 可是 思路 还 很 乱 。 | Frag lieber nicht. Ich habe viel Material gesammelt, aber meine Gedanken sind noch ziemlich durcheinander.
+A: 你 可以 先 写 一 个 目录 ， 把 要点 写 出来 。 | Du kannst erst ein Inhaltsverzeichnis schreiben und die Kernpunkte notieren.
+B: 目录 写 好 了{le} ， 可是 除 第一 章 外 ， 别的 都 还 没 写 。 | Das Verzeichnis ist fertig, aber außer dem ersten Kapitel ist noch nichts geschrieben.
+A: 那 你 借鉴 一下 别人 的 论文 吧 ， 不过 不 能 复制 粘贴 。 | Dann nimm dir doch andere Arbeiten zum Vorbild, aber nicht kopieren und einfügen.
+B: 当然 。 我 只是 想 知道 人家 是 怎么 讲解 难点 的 。 | Natürlich. Ich will nur wissen, wie andere die schwierigen Punkte erklären.
+A: 王 教授 很 有 学问 ， 也 乐于 帮助 学生 ， 你 可以 去 请教 他 。 | Professor Wang weiß sehr viel und hilft Studierenden gern, du kannst ihn um Rat fragen.
+B: 好 主意 ！ 我 明天 就 带 着{zhe} 稿子 去 找 他 。 | Gute Idee! Gleich morgen gehe ich mit meinem Entwurf zu ihm.
+Q Was ist Bs Problem? | Die Gedanken sind noch ungeordnet. | Es fehlt an Material. | Der Professor hat keine Zeit.
+Q Wie viel ist schon geschrieben? | das Verzeichnis und das erste Kapitel | die ganze Arbeit | noch gar nichts
+Q Was will B morgen tun? | mit dem Entwurf zu Professor Wang gehen | ein Buch kaufen | eine Prüfung schreiben
+
+# Lektion 13
+S 推测 | 我 推测 ， 这 次 考试 不 会 太 难 。 | Ich vermute, dass diese Prüfung nicht allzu schwer wird.
+S 设想 | 请 你 设想 一下 ， 十 年 以后 你 在 做 什么 。 | Stell dir einmal vor, was du in zehn Jahren machst.
+S 特长 | 请问 ， 你 有 什么 特长 ？ | Darf ich fragen, was deine besonderen Stärken sind?
+S 才能 | 他 在 音乐 方面 很 有 才能 。 | Er ist musikalisch sehr begabt.
+S 考验 | 学 一 门 外语 是 对 耐心 的 考验 。 | Eine Fremdsprache zu lernen stellt die Geduld auf die Probe.
+
+# Lektion 14
+S 衡量 | 考试 成绩 不 是 衡量 学生 的 唯一 标准 。 | Prüfungsnoten sind nicht der einzige Maßstab, um Schüler zu beurteilen.
+S 区分 | 很 多 学生 很 难 区分 这 两 个 词 。 | Vielen Schülern fällt es schwer, diese beiden Wörter zu unterscheiden.
+S 忽略 | 复习 的 时候 ， 不要 忽略 这些 小 问题 。 | Übersieh beim Wiederholen diese kleinen Probleme nicht.
+S 误 | 快 走 吧 ， 别 误 了{le} 上课 时间 。 | Los, beeil dich, damit du den Unterrichtsbeginn nicht verpasst.
+S 检验 | 考试 可以 检验 我们 的 学习 效果 。 | Eine Prüfung kann testen, wie erfolgreich wir gelernt haben.
+
+# Lektion 15
+S 预料 | 谁 也 没 预料 到 她 进步 得{de} 这么 快 。 | Niemand hatte vorhergesehen, dass sie so schnell Fortschritte macht.
+S 概率 | 只{zhǐ} 靠 猜 ， 答 对 的 概率 很 低 。 | Wenn man nur rät, ist die Wahrscheinlichkeit einer richtigen Antwort gering.
+S 倍增 | 看到 自己 的 进步 ， 他 信心 倍增 。 | Als er seine Fortschritte sah, verdoppelte sich sein Selbstvertrauen.
+S 成效 | 这个 方法 很 有 成效 ， 你 可以 试试 。 | Diese Methode ist sehr wirksam, du kannst sie ausprobieren.
+S 验证 | 你 的 猜测 对 不 对 ， 还 需要 验证 一下 。 | Ob deine Vermutung stimmt, muss noch überprüft werden.
+
+# Lektion 16
+S 料#4451 | 果然 不 出 我 所 料 ， 他 考 了{le} 第一 名 。 | Wie ich es erwartet hatte, wurde er in der Prüfung Erster.
+S 再三 | 老师 再三 提醒 我们 不要 马虎 。 | Der Lehrer hat uns immer wieder ermahnt, nicht schlampig zu sein.
+S 异常 | 考试 那天 ， 他 异常 紧张 。 | Am Prüfungstag war er ungewöhnlich nervös.
+S 加倍 | 为了 赶上 进度 ， 他 决定 加倍 努力 。 | Um den Stoff aufzuholen, beschloss er, sich doppelt anzustrengen.
+S 较为 | 这 本 教材 较为 简单 ， 适合 入门 。 | Dieses Lehrbuch ist vergleichsweise einfach und eignet sich für den Einstieg.
+
+# Lektion 17
+S 一口气 | 他 一口气 看 完 了{le} 三 章 。 | Er hat drei Kapitel in einem Zug gelesen.
+S 一再 | 因为 工作 忙 ， 他 一再 推迟 考试 时间 。 | Wegen der vielen Arbeit hat er den Prüfungstermin immer wieder verschoben.
+S 从未 | 我 从未 见 过{guo} 这么 用功 的 学生 。 | Ich habe noch nie einen so fleißigen Schüler gesehen.
+S 起初 | 起初 我 觉得 汉字 很 难 ， 现在 越 来 越 喜欢 了{le} 。 | Anfangs fand ich die Schriftzeichen schwer, jetzt mag ich sie immer mehr.
+
+D Prüfung bestanden
+A: 听说 你 通过 了{le} 汉语 考试 ， 恭喜 你 ！ | Ich habe gehört, du hast die Chinesischprüfung bestanden. Glückwunsch!
+B: 谢谢 ！ 我 自己 也 没 预料 到 。 | Danke! Ich hatte selbst nicht damit gerechnet.
+A: 起初 你 不 是 常常 灰心 吗 ？ | Warst du am Anfang nicht oft entmutigt?
+B: 是 啊 ， 那 时候 很 多 词 我 都 区分 不 了{liǎo} 。 | Ja, damals konnte ich viele Wörter nicht auseinanderhalten.
+A: 后来 呢 ？ | Und dann?
+B: 老师 再三 告诉 我 不要 忽略 复习 ， 我 就 加倍 努力 。 | Die Lehrerin hat mir immer wieder gesagt, ich solle das Wiederholen nicht vernachlässigen, also habe ich mich doppelt angestrengt.
+A: 看来 这个 方法 很 有 成效 。 | Die Methode hat anscheinend viel gebracht.
+B: 对 ， 看到 进步 以后 我 信心 倍增 ， 上 个 周末 还 一口气 看 完 了{le} 一 本 中文 书 。 | Ja. Als ich die Fortschritte sah, wuchs mein Selbstvertrauen enorm, und letztes Wochenende habe ich sogar ein chinesisches Buch in einem Zug gelesen.
+A: 太 厉害 了{le} ！ 我 从未 做到 过{guo} 。 | Stark! Das habe ich noch nie geschafft.
+B: 你 也 行{xíng} ， 先 从 较为 简单 的 书 开始 吧 。 | Du kannst das auch. Fang einfach mit einem vergleichsweise leichten Buch an.
+Q Was hat B geschafft? | die Chinesischprüfung bestanden | eine Arbeit abgegeben | eine Stelle gefunden
+Q Was fiel B am Anfang schwer? | viele Wörter zu unterscheiden | früh aufzustehen | Schriftzeichen zu schreiben
+Q Was rät B? | mit einem leichteren Buch anzufangen | mehr Prüfungen zu schreiben | nur Vokabeln zu lernen

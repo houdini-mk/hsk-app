@@ -1,0 +1,48 @@
+# HSK 1, Kapitel 12: Unterwegs
+N 安娜{Ānnà} 王明{Wáng Míng} 北京{Běijīng}
+
+# Wörter 1
+S 车 | 这 是 谁 的 车 ？ | Wessen Auto ist das?
+S 坐 | 请 坐 ！ | Bitte setz dich!
+S 开 | 你 会 开 车 吗 ？ | Kannst du Auto fahren?
+S 到 | 我 到 家 了 。 | Ich bin zu Hause angekommen.
+S 飞机 | 我们 坐 飞机 去 中国 。 | Wir fliegen nach China.
+
+# Wörter 2
+S 回 | 你 几 点 回 家 ？ | Um wie viel Uhr kommst du nach Hause?
+S 火车 | 我 喜欢 坐 火车 。 | Ich fahre gern Zug.
+S 分钟 | 火车 五 分钟 后 到 。 | Der Zug kommt in fünf Minuten an.
+S 不要 | 请 不要 说话 。 | Bitte nicht reden.
+
+G 1 | Womit und wozu: zwei Tunwörter hintereinander
+rule: Reihe die Handlungen einfach aneinander, ohne Bindewort. Zuerst kommt, womit du fährst: 坐火车去. Beim Zweck kommt zuerst das Hingehen, dann, was du dort tust: 去超市买东西.
+pattern: [WER] + 坐 + [FAHRZEUG] + 去 + ([ORT]) ／ [WER] + 去 + [ORT] + [TUT]
+trap: Im Deutschen kann „mit dem Zug“ an verschiedenen Stellen stehen. Im Chinesischen steht 坐火车 vor 去, nicht dahinter. Auch ein Wort für „um … zu“ brauchst du nicht.
+more: Beides lässt sich verbinden: 我坐车去超市买东西 – erst womit, dann wohin, dann wozu. Wörter wie 想, 会 oder 不 stehen vor dem ersten Tunwort: 我不想坐飞机去 – Ich möchte nicht hinfliegen.
+E 我 [去] 超市 买 东西 。 | Ich gehe im Supermarkt einkaufen.
+E 他 [坐] 火车 去 。 | Er fährt mit dem Zug hin.
+E 我们 [坐] 车 回 家 。 | Wir fahren mit dem Auto nach Hause.
+E 你 想 [去] 书店 买 书 吗 ？ | Möchtest du in die Buchhandlung gehen und Bücher kaufen?
+E 她 [坐] 飞机 去 中国 工作 。 | Sie fliegt nach China, um dort zu arbeiten.
+X 坐 | 很 太 个 吗
+
+# Wörter 3
+S 时间 | 你 明天 有 时间 吗 ？ | Hast du morgen Zeit?
+S 开车 | 爸爸 开车 去 上班 。 | Papa fährt mit dem Auto zur Arbeit.
+S 出租车 | 我们 坐 出租车 去 吧 。 | Lass uns mit dem Taxi hinfahren.
+S 小时 | 坐 火车 要 三 个 小时 。 | Mit dem Zug dauert es drei Stunden.
+
+D Mit dem Zug nach Beijing
+A: 王明 ， 你 明天 去 哪儿 ？ | Wang Ming, wo fährst du morgen hin?
+B: 我 去 北京 ， 我 爸爸 妈妈 在 那儿 。 | Nach Beijing, meine Eltern sind dort.
+A: 你 怎么 去 ？ 坐 飞机 吗 ？ | Wie kommst du hin? Fliegst du?
+B: 不 ， 我 坐 火车 去 。 | Nein, ich fahre mit dem Zug.
+A: 坐 火车 要 几 个 小时 ？ | Wie viele Stunden dauert das mit dem Zug?
+B: 五 个 小时 。 | Fünf Stunden.
+A: 你 什么 时间 回 学校 ？ | Wann kommst du zurück an die Uni?
+B: 星期天 晚上 回 。 | Am Sonntagabend.
+A: 好 ， 到 北京 后 给 我 打电话 。 | Gut. Ruf mich an, wenn du in Beijing angekommen bist.
+B: 好 的 ， 安娜 ， 再见 ！ | Mache ich. Tschüss, Anna!
+Q Wie fährt Wang Ming nach Beijing? | mit dem Zug | mit dem Flugzeug | mit dem Auto
+Q Wie lange dauert die Fahrt? | fünf Stunden | drei Stunden | zehn Stunden
+Q Was soll Wang Ming nach der Ankunft tun? | Anna anrufen | ein Taxi nehmen | für Anna ein Buch kaufen

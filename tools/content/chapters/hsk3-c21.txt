@@ -1,0 +1,63 @@
+# HSK 3, Kapitel 21: Berufe
+N 王{Wáng} 德国{Déguó}
+
+# Lektion 1
+S 画家 | 我 妈妈 的 朋友 是 画家 。 | Die Freundin meiner Mutter ist Malerin.
+S 员 | 这个 饭馆 的 服务 员 很 热情 。 | Die Bedienung in diesem Restaurant ist sehr herzlich.
+S 子 | 请 把 椅 子 搬 过来 。 | Bring bitte den Stuhl herüber.
+S 服务 | 这个 酒店 的 服务 很 好 。 | Der Service in diesem Hotel ist sehr gut.
+
+# Lektion 2
+S 为了 | 为了 找 一 个 好 工作 ， 他 每 天 都 很 努力 。 | Um eine gute Stelle zu finden, strengt er sich jeden Tag sehr an.
+S 外语 | 你 会 说 几 门 外语 ？ | Wie viele Fremdsprachen sprichst du?
+S 选择 | 我 选择 了{le} 这个 工作 ， 因为 很 有意思 。 | Ich habe diese Arbeit gewählt, weil sie sehr interessant ist.
+S 机会 | 做 这个 工作 ， 有 很 多 出国 的 机会 。 | Bei dieser Arbeit hat man viele Gelegenheiten, ins Ausland zu reisen.
+
+G 1 | Wortbausteine: 老—, —家, —员, —子
+rule: 老 steht vor manchen Wörtern, etwa vor Familiennamen, und heißt dann nicht „alt“. Hinten macht 家 jemanden zum Könner eines Fachs, 员 zu jemandem mit einer Aufgabe. 子 hängt an vielen Dingwörtern und hat keine eigene Bedeutung.
+pattern: 老 + [NAME / WORT]  /  [FACH] + 家  /  [TÄTIGKEIT] + 员  /  [WORT] + 子
+trap: 老师 ist kein „alter Meister“ und 老王 nicht unbedingt alt. Außerdem kannst du nicht jedes Wort frei mit diesen Bausteinen bilden, lerne die fertigen Wörter.
+more: 画 (malen) + 家 ergibt 画家, den Maler. 服务 (Service) + 员 ergibt 服务员, die Bedienung. 运动 (Sport) + 员 ergibt 运动员. Das 子 in 桌子, 椅子 oder 房子 wird leicht und ohne Ton gesprochen: zi. 老王 ist eine vertraute Anrede unter Bekannten und Kollegen.
+E [老] 王 是 司机 。 | Kollege Wang ist Fahrer.
+E 请 坐 在 椅 [子] 上 。 | Setz dich bitte auf den Stuhl.
+E 他 爷爷 是 一 位 画 [家] 。 | Sein Opa ist Maler.
+E 我 姐姐 是 一 个 很 好 的 运动 [员] 。 | Meine ältere Schwester ist eine sehr gute Sportlerin.
+E 我们 去 问 一下 那个 服务 [员] 吧 。 | Fragen wir doch mal die Bedienung dort.
+X 家 | 员 子 老
+
+# Lektion 3
+S 主要 | 我 的 工作 主要 是 帮助 客人 。 | Meine Arbeit besteht hauptsächlich darin, den Gästen zu helfen.
+S 为#875 | 爸爸 妈妈 都 为 我 高兴 。 | Mama und Papa freuen sich beide für mich.
+S 水平 | 他 的 汉语 水平 很 高 。 | Sein Chinesisch hat ein hohes Niveau.
+S 提高 | 我 想 提高 自己 的 外语 水平 。 | Ich möchte meine Fremdsprachenkenntnisse verbessern.
+
+G 2 | Wozu und für wen: 为了 und 为
+rule: 为了 nennt das Ziel: Wozu tut jemand etwas? 为了 + Ziel steht meist am Satzanfang, danach folgt, was man dafür tut. 为 nennt, für wen oder weswegen etwas geschieht, und steht vor dem Tun oder Fühlen.
+pattern: 为了 + [ZIEL] ， [WER] + [TUT WAS]  /  [WER] + 为 + [PERSON / GRUND] + [TUT / FÜHLT]
+trap: Im Deutschen steht „um … zu“ oder „für dich“ oft hinten. Im Chinesischen kommt 为了 meist ganz nach vorn und 为 + Person vor das Tun.
+more: 为 spricht man hier wèi, im 4. Ton. Du kennst es schon aus 为什么 („warum“, wörtlich „für was“). Häufige Verbindungen sind 为你高兴 (sich für dich freuen) und 为您服务 (für Sie da sein), das du oft in Geschäften und Hotels hörst.
+E 妈妈 [为] 我们 做饭{zuòfàn} 。 | Mama kocht für uns.
+E 大家 都 [为] 他 高兴 。 | Alle freuen sich für ihn.
+E 很 高兴 [为] 您 服务 。 | Es freut mich, Ihnen behilflich zu sein.
+E [为了] 学 汉语 ， 我 买 了{le} 一 本 词典 。 | Um Chinesisch zu lernen, habe ich ein Wörterbuch gekauft.
+E [为了] 提高 汉语 水平 ， 他 常常 跟 中国 朋友 聊天儿 。 | Um sein Chinesisch zu verbessern, unterhält er sich oft mit chinesischen Freunden.
+X 为了 | 把 从 离
+
+# Lektion 4
+S 方法 | 这 是 学 外语 的 好 方法 。 | Das ist eine gute Methode, Fremdsprachen zu lernen.
+S 重要 | 找 一 个 自己 喜欢 的 工作 很 重要 。 | Es ist wichtig, eine Arbeit zu finden, die man selbst mag.
+S 留学生 | 他 是 来自 德国 的 留学生 。 | Er ist ein internationaler Student aus Deutschland.
+S 有名 | 这 位 画家 在 中国 很 有名 。 | Dieser Maler ist in China sehr berühmt.
+
+D Was willst du werden?
+A: 你 为什么 想 做 老师 ？ | Warum möchtest du Lehrerin werden?
+B: 因为 我 喜欢 帮助 别人 ， 也 喜欢 小孩儿 。 | Weil ich gern anderen helfe und Kinder mag.
+B: 我 想 教 外语 。 为了 提高 汉语 水平 ， 我 常常 跟 中国 留学生 聊天儿 。 | Ich möchte Fremdsprachen unterrichten. Um mein Chinesisch zu verbessern, unterhalte ich mich oft mit Studierenden aus China, die hier studieren.
+A: 这个 方法 很 不错 。 | Diese Methode ist richtig gut.
+B: 你 呢 ？ 你 想 做 什么 工作 ？ | Und du? Welchen Beruf möchtest du ergreifen?
+A: 我 从小 就 喜欢 画 画 ， 所以 想 做 画家 。 | Ich male schon von klein auf gern, deshalb möchte ich Maler werden.
+B: 做 一 个 有名 的 画家 可 不 容易 。 | Ein berühmter Maler zu werden, ist aber gar nicht leicht.
+A: 有名 不 重要 ， 主要 是 我 喜欢 。 | Berühmt zu sein ist nicht wichtig, die Hauptsache ist, dass ich es gern tue.
+Q Warum möchte B unterrichten? | B hilft gern anderen und mag Kinder. | B möchte berühmt werden. | B möchte viel Geld verdienen.
+Q Wie verbessert B das eigene Chinesisch? | durch Gespräche mit Studierenden aus China | durch eine Reise nach China | durch das Lesen von Büchern
+Q Was ist A beim Malen am wichtigsten? | dass A es gern tut | dass A berühmt wird | dass die Arbeit leicht ist

@@ -1,0 +1,118 @@
+N 王明{Wáng Míng} 安娜{Ānnà} 李华{Lǐ Huá} 张丽{Zhāng Lì}
+S 贸易 | 两 国 之间 的 贸易 发展 得 很 快 。 | Der Handel zwischen den beiden Ländern entwickelt sich sehr schnell.
+S 金融 | 她 在 大学 学 的 是 金融 。 | Sie hat an der Universität Finanzwesen studiert.
+S 货币 | 人民币 是 中国 的 货币 。 | Der Renminbi ist die Währung Chinas.
+S 股票 | 他 去年 买 了 一些 股票 。 | Er hat letztes Jahr ein paar Aktien gekauft.
+S 投资 | 我 想 把 一部分 钱 用来 投资 。 | Ich möchte einen Teil des Geldes investieren.
+S 理财 | 年轻人 也 应该 学习 理财 。 | Auch junge Leute sollten lernen, mit Geld umzugehen.
+S 基金 | 我 每个 月 花 五百 元 买 基金 。 | Ich kaufe jeden Monat für fünfhundert Yuan Fondsanteile.
+S 储蓄 | 他们 家 每个 月 都 有 一些 储蓄 。 | Ihre Familie legt jeden Monat etwas zurück.
+S 股市 | 最近 股市 的 变化 很 大 。 | In letzter Zeit schwankt der Aktienmarkt stark.
+S 利息 | 现在 银行 的 利息 很 低 。 | Die Zinsen bei den Banken sind zurzeit sehr niedrig.
+S 贷款 | 他们 向 银行 贷款 买 了 房子 。 | Sie haben bei der Bank einen Kredit aufgenommen und ein Haus gekauft.
+S 财产 | 这些 房子 都 是 他 的 个人 财产 。 | Diese Häuser sind alle sein Privateigentum.
+S 金钱 | 健康 是 金钱 买 不 到 的 。 | Gesundheit kann man sich mit Geld nicht kaufen.
+S 炒股 | 我 叔叔 退休 以后 开始 炒股 了 。 | Mein Onkel hat nach seiner Pensionierung angefangen, mit Aktien zu spekulieren.
+S 贵重 | 贵重 物品 请 自己 保管 好 。 | Bitte bewahren Sie Wertsachen selbst sicher auf.
+S 不止 | 他 投资 的 公司 不止 一 家 。 | Er hat in mehr als eine Firma investiert.
+S 财富 | 对 我 来说 ， 健康 是 最 大 的 财富 。 | Für mich ist Gesundheit der größte Reichtum.
+S 持有 | 她 持有 这 家 公司 百分之十 的 股票 。 | Sie hält zehn Prozent der Aktien dieser Firma.
+S 占据 | 这个 品牌 占据 了 很 大 的 市场 。 | Diese Marke hat einen großen Teil des Marktes erobert.
+S 转让 | 老板 打算 把 这 家 店 转让 给 别人 。 | Der Inhaber will den Laden an jemand anderen abtreten.
+S 赋予 | 公司 赋予 了 经理 很 大 的 权力 。 | Die Firma hat dem Manager große Befugnisse übertragen.
+S 财物 | 游泳 的 时候 ， 请 保管 好 自己 的 财物 。 | Bitte passen Sie beim Schwimmen gut auf Ihr Hab und Gut auf.
+S 发放 | 公司 每个 月 十 号 发放 工资 。 | Die Firma zahlt jeden Monat am Zehnten die Gehälter aus.
+S 占有 | 我们 的 产品 在 市场 上 占有 重要 地位 。 | Unsere Produkte nehmen auf dem Markt eine wichtige Stellung ein.
+S 免 | 在 本 店 买 满 一百 元 免 运费 。 | Ab hundert Yuan Einkaufswert entfallen bei uns die Versandkosten.
+S 流通 | 这 种 旧 钱 现在 已经 不 在 市场 上 流通 了 。 | Dieses alte Geld ist heute nicht mehr im Umlauf.
+S 活跃 | 今天 股市 的 交易 很 活跃 。 | Der Handel an der Börse ist heute sehr lebhaft.
+S 循环 | 收入 增加 ， 消费 也 会 增加 ， 这 是 一 个 良好 的 循环 。 | Steigt das Einkommen, steigt auch der Konsum, das ist ein positiver Kreislauf.
+S 周期 | 这 种 产品 的 生产 周期 比较 长 。 | Der Produktionszyklus dieser Ware ist recht lang.
+S 上旬 | 新 产品 预计 六月 上旬 上市 。 | Das neue Produkt soll voraussichtlich Anfang Juni auf den Markt kommen.
+
+D Beratung in der Bank
+A: 您 好 ， 我 想 了解 一下 怎么 理财 。 | Guten Tag, ich möchte mich über Geldanlage informieren.
+B: 好 的 。 您 以前 买 过{guo} 股票 吗 ？ | Gern. Haben Sie schon einmal Aktien gekauft?
+A: 没有 ， 我 觉得{juéde} 股市 的 风险 太 大 了 。 | Nein, ich finde den Aktienmarkt zu riskant.
+B: 那 您 可以 考虑 基金 ， 每个 月 投资 一点儿 。 | Dann könnten Sie an Fonds denken und jeden Monat ein wenig investieren.
+A: 比 把 钱 存 在 银行 好 吗 ？ | Ist das besser, als das Geld auf der Bank zu lassen?
+B: 现在 利息 很 低 ， 不过 基金 也 有 风险 。 | Die Zinsen sind zurzeit niedrig, aber auch Fonds haben ein Risiko.
+A: 我 明白 了 ， 我 回去 想想 。 | Verstanden, ich überlege es mir zu Hause.
+Q Was hält A vom Aktienmarkt? | Er ist ihr zu riskant. | Er ist völlig sicher. | Sie kennt ihn sehr gut.
+Q Was empfiehlt B? | jeden Monat etwas in Fonds anzulegen | einen Kredit aufzunehmen | sofort viele Aktien zu kaufen
+
+S 流动 | 这个 城市 的 流动 人口 很 多 。 | In dieser Stadt leben viele Zugezogene, die dort nicht fest gemeldet sind.
+S 中旬 | 我们 打算 七月 中旬 去 旅游 。 | Wir wollen Mitte Juli verreisen.
+S 下旬 | 这里 九月 下旬 就 开始 变 冷 了 。 | Hier wird es schon Ende September kalt.
+S 历年 | 今年 的 销量 是 历年 最 高 的 。 | Der Absatz in diesem Jahr ist der höchste aller bisherigen Jahre.
+S 成 | 几 年 以后 ， 他 成 了 一 位 银行 经理 。 | Ein paar Jahre später wurde er Bankdirektor.
+S 流入 | 大量 资金 流入 了 股市 。 | Große Mengen Kapital sind in den Aktienmarkt geflossen.
+S 以往 | 跟 以往 一样 ， 会议 九 点 开始 。 | Wie früher auch beginnt die Sitzung um neun Uhr.
+S 日后 | 现在 多 储蓄 一点儿 ， 日后 用得着 。 | Wenn du jetzt etwas mehr sparst, kannst du es künftig gut gebrauchen.
+S 当初 | 当初 要是 听 你 的话 就 好 了 。 | Hätte ich damals doch nur auf dich gehört.
+S 此刻 | 此刻 我 的 心情 很 激动 。 | In diesem Moment bin ich sehr aufgeregt.
+S 百分点 | 银行 的 利息 下降 了 一 个 百分点 。 | Der Zinssatz der Bank ist um einen Prozentpunkt gesunken.
+S 往年 | 今年 冬天 比 往年 暖和 。 | Dieser Winter ist wärmer als in früheren Jahren.
+S 日前 | 日前 ， 两 家 公司 签订 了 合同 。 | Vor einigen Tagen haben die beiden Firmen einen Vertrag unterzeichnet.
+S 原本 | 我 原本 打算 买 股票 ， 后来 改变 了 主意 。 | Ursprünglich wollte ich Aktien kaufen, dann habe ich es mir anders überlegt.
+S 过后 | 他 当时 很 生气 ， 过后 就 忘 了 。 | Er war in dem Moment sehr wütend, aber danach hatte er es schnell vergessen.
+S 当天 | 上午 下单 的话 ， 当天 就 能 收到 。 | Wenn man vormittags bestellt, bekommt man die Ware noch am selben Tag.
+S 房价 | 大城市 的 房价 比较 高 。 | In Großstädten sind die Wohnungspreise ziemlich hoch.
+S 比重 | 网上 销售 的 比重 越来越 大 。 | Der Anteil des Online-Verkaufs wird immer größer.
+S 率 | 今年 的 失业 率 下降 了 。 | Die Arbeitslosenquote ist dieses Jahr gesunken.
+S 往后 | 往后 的 日子 会 越来越 好 。 | Künftig wird das Leben immer besser werden.
+S 人均 | 这个 地区 的 人均 收入 提高 了 很多 。 | Das Pro-Kopf-Einkommen in dieser Region ist stark gestiegen.
+S 幅度 | 这次 价格 上涨 的 幅度 不 大 。 | Der Preisanstieg fällt diesmal nicht groß aus.
+S 占比 | 在 我们 的 支出 中 ， 房租 的 占比 最 高 。 | Bei unseren Ausgaben hat die Miete den höchsten Anteil.
+S 飞速 | 近年来 ， 这个 城市 的 经济 飞速 发展 。 | In den letzten Jahren hat sich die Wirtschaft dieser Stadt rasant entwickelt.
+S 事后 | 事后 他 才 发现 自己 上当 了 。 | Erst hinterher merkte er, dass er hereingelegt worden war.
+S 显著 | 改革 以后 ， 公司 的 效率 有 了 显著 提高 。 | Nach der Reform ist die Effizienz der Firma bemerkenswert gestiegen.
+S 大幅 | 今年 公司 的 利润 大幅 增长 。 | Der Gewinn der Firma ist dieses Jahr erheblich gewachsen.
+S 惊人 | 这个 行业 的 发展 速度 十分 惊人 。 | Das Entwicklungstempo dieser Branche ist wirklich erstaunlich.
+S 密集 | 这个 地区 人口 很 密集 。 | Diese Gegend ist sehr dicht besiedelt.
+S 短缺 | 有些 地方 水 资源 短缺 。 | In manchen Gegenden herrscht Wasserknappheit.
+
+D Wohnen in der Stadt
+A: 你 不 是 打算 买 房子 吗 ？ | Wolltest du nicht eine Wohnung kaufen?
+B: 原本 打算 今年 买 ， 可是 房价 上涨 的 幅度 太 大 了 。 | Eigentlich wollte ich dieses Jahr kaufen, aber die Wohnungspreise sind zu stark gestiegen.
+A: 是 啊 ， 比 往年 高 多 了 。 | Ja, sie sind viel höher als in früheren Jahren.
+B: 当初 要是 早 一点儿 买 就 好 了 。 | Hätte ich doch damals früher gekauft.
+A: 听说 下 个 月 贷款 利息 会 下降 一 个 百分点 。 | Ich habe gehört, dass die Kreditzinsen nächsten Monat um einen Prozentpunkt sinken.
+B: 真 的 吗 ？ 那 我 下 个 月 中旬 再 去 银行 问 一下 。 | Wirklich? Dann frage ich Mitte nächsten Monats noch einmal bei der Bank nach.
+Q Warum hat B noch nicht gekauft? | Die Wohnungspreise sind stark gestiegen. | B hat kein Interesse mehr. | Die Bank hat geschlossen.
+Q Was soll nächsten Monat sinken? | die Kreditzinsen | die Wohnungspreise | die Gehälter
+
+S 剩余 | 剩余 的 钱 我 打算 存 起来 。 | Das restliche Geld will ich sparen.
+S 庞大 | 这个 国家 有 一 个 庞大 的 市场 。 | Dieses Land hat einen riesigen Markt.
+S 微小 | 两 种 产品 的 差别 很 微小 。 | Der Unterschied zwischen den beiden Produkten ist winzig.
+S 密度 | 这个 城市 的 人口 密度 很 高 。 | Die Bevölkerungsdichte dieser Stadt ist sehr hoch.
+S 跌 | 今天 股市 跌 得 很 厉害 。 | Die Aktienkurse sind heute heftig gefallen.
+S 多余 | 把 多余 的 钱 存 进 银行 吧 。 | Bring das überschüssige Geld doch zur Bank.
+S 宏大 | 公司 有 一 个 宏大 的 发展 计划 。 | Die Firma hat einen großartigen Entwicklungsplan.
+S 广阔 | 这个 行业 的 发展 前景 十分 广阔 。 | Diese Branche hat sehr weite Entwicklungsperspektiven.
+S 动态 | 做 投资 要 经常 关注 市场 动态 。 | Wer investiert, sollte regelmäßig die Entwicklungen am Markt verfolgen.
+S 危机 | 那 次 金融 危机 影响 了 很多 国家 。 | Die damalige Finanzkrise hat viele Länder getroffen.
+S 冲击 | 网上 购物 对 传统 商店 的 冲击 很 大 。 | Der Online-Handel trifft die traditionellen Läden hart.
+S 引发 | 这条 新闻 引发 了 热烈 的 讨论 。 | Diese Nachricht hat eine lebhafte Diskussion ausgelöst.
+S 效应 | 明星 效应 让 这个 品牌 的 销量 大幅 增长 。 | Der Promi-Effekt hat den Absatz dieser Marke stark steigen lassen.
+S 形态 | 随着 网络 的 发展 ， 出现 了 新 的 经济 形态 。 | Mit der Entwicklung des Internets sind neue Wirtschaftsformen entstanden.
+S 途径 | 学习 理财 知识 的 途径 有 很多 。 | Es gibt viele Wege, sich Wissen über Geldanlage anzueignen.
+S 加剧 | 两 家 公司 之间 的 竞争 加剧 了 。 | Der Wettbewerb zwischen den beiden Firmen hat sich verschärft.
+S 打击 | 这次 失败 对 他 的 打击 很 大 。 | Dieser Misserfolg war ein schwerer Schlag für ihn.
+S 转移 | 很多 工厂 把 生产 转移 到 了 别的 地区 。 | Viele Fabriken haben ihre Produktion in andere Regionen verlagert.
+S 分散 | 投资 的 时候 要 注意 分散 风险 。 | Beim Investieren sollte man darauf achten, das Risiko zu streuen.
+S 渠道 | 我们 通过 网络 渠道 销售 产品 。 | Wir verkaufen unsere Produkte über das Internet.
+S 劳动力 | 农村 的 很多 劳动力 到 城市 工作 。 | Viele Arbeitskräfte vom Land arbeiten in den Städten.
+S 看似 | 这个 看似 简单 的 问题 其实 很 复杂 。 | Diese scheinbar einfache Frage ist in Wirklichkeit sehr kompliziert.
+S 算是 | 这个 价格 在 北京 算是 便宜 的 了 。 | Dieser Preis gilt in Peking schon als günstig.
+
+D Nachrichten aus der Wirtschaft
+A: 各位 观众 好 ， 下面 是 今天 的 经济 新闻 。 | Guten Abend, liebe Zuschauer, hier sind die Wirtschaftsnachrichten von heute.
+A: 受 金融 危机 的 冲击 ， 今天 股市 跌 得 很 厉害 。 | Unter dem Eindruck der Finanzkrise ist die Börse heute stark gefallen.
+A: 专家 认为 ， 市场 竞争 也 在 加剧 。 | Fachleute meinen, dass sich auch der Wettbewerb am Markt verschärft.
+A: 很 多 工厂 因为 劳动力 短缺 ， 把 生产 转移 到 了 别的 地区 。 | Viele Fabriken haben wegen Arbeitskräftemangels ihre Produktion in andere Regionen verlagert.
+A: 专家 建议 大家 通过 不同 的 途径 分散 投资 风险 。 | Fachleute raten, das Anlagerisiko auf verschiedenen Wegen zu streuen.
+A: 看似 微小 的 变化 ， 也 可能 引发 很 大 的 问题 。 | Auch scheinbar winzige Veränderungen können große Probleme auslösen.
+Q Was ist heute an der Börse passiert? | Die Kurse sind stark gefallen. | Die Kurse sind stark gestiegen. | Die Börse blieb geschlossen.
+Q Warum wurde die Produktion verlagert? | weil Arbeitskräfte fehlen | weil die Mieten sinken | weil es zu wenig Wasser gibt
+Q Was raten die Fachleute? | das Risiko beim Anlegen zu streuen | alles Geld in eine Aktie zu stecken | einen Kredit aufzunehmen

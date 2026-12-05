@@ -1,0 +1,71 @@
+# HSK 3, Kapitel 3: Essen und Trinken
+
+# Lektion 1
+S 饿 | 我 很 饿 ， 咱们 去 吃 饭 吧 。 | Ich habe großen Hunger, lass uns essen gehen.
+S 菜单 | 请 给 我 看 一下 菜单 。 | Zeigen Sie mir bitte die Speisekarte.
+S 饮料 | 你 想 喝 什么 饮料 ？ | Was für ein Getränk möchtest du?
+S 渴 | 我 渴 了 ， 想 喝 水 。 | Ich habe Durst und möchte Wasser trinken.
+S 尝 | 你 尝 一下 这个 菜 。 | Probier mal dieses Gericht.
+
+# Lektion 2
+S 或者 | 晚上 我 看 书 或者 看 电影 。 | Abends lese ich oder sehe einen Film.
+S 啤酒 | 我 爸爸 喜欢 喝 啤酒 。 | Mein Papa trinkt gern Bier.
+S 矿泉水 | 你 喝 矿泉水 还是 茶 ？ | Trinkst du Mineralwasser oder Tee?
+S 甜 | 这个 菜 有点儿 甜 。 | Dieses Gericht ist etwas süß.
+S 饱 | 我 吃 饱 了 ， 谢谢 。 | Ich bin satt, danke.
+
+G 1 | Oder in Aussagen: 或者 und 或
+rule: In Aussagesätzen heißt „oder“ 或者 (kürzer: 或). Bei Fragen, in denen man wählen soll, nimmst du dagegen 还是. 或者……，或者…… heißt „entweder … oder …“.
+pattern: [A] + 或者 + [B]  oder  或者 + [A] ， 或者 + [B]
+trap: Deutsch hat nur ein „oder“, Chinesisch zwei. In einer Aussage steht nicht 还是: „Ich trinke Tee oder Kaffee“ heißt 我喝茶或者咖啡.
+more: 或 bedeutet dasselbe wie 或者, klingt aber knapper und steht oft in geschriebenen Texten. Vergleiche: 你喝茶还是咖啡？ (Tee oder Kaffee, was möchtest du?) und 茶或者咖啡都可以 (Tee oder Kaffee, beides ist in Ordnung). 都 heißt hier „beides“.
+E 我 每 天 早上 喝 茶 [或者] 咖啡 。 | Ich trinke jeden Morgen Tee oder Kaffee.
+E 我们 星期 六 [或者] 星期天 见面 吧 。 | Lass uns am Samstag oder Sonntag treffen.
+E 你 可以 喝 啤酒 [或者] 矿泉水 。 | Du kannst Bier oder Mineralwasser trinken.
+E 晚上 我 [或者] 看 书 ， [或者] 看 电视 。 | Abends lese ich entweder, oder ich sehe fern.
+E [或者] 你 来 我 家 ， [或者] 我 去 你 家 。 | Entweder du kommst zu mir, oder ich gehe zu dir.
+X 或者 | 还是 吗 很 太
+
+# Lektion 3
+S 新鲜 | 这儿 的 鱼 很 新鲜 。 | Der Fisch hier ist sehr frisch.
+S 西瓜 | 天气 热 的 时候 ， 我 喜欢 吃 西瓜 。 | Wenn es heiß ist, esse ich gern Wassermelone.
+S 香蕉 | 我 每 天 早上 吃 一 个 香蕉 。 | Ich esse jeden Morgen eine Banane.
+S 蛋糕 | 这 是 你 的 生日 蛋糕 。 | Das ist dein Geburtstagskuchen.
+S 好多 | 商场 里 有 好多 人 。 | Im Einkaufszentrum sind sehr viele Leute.
+
+# Lektion 4
+S 冰 | 杯子 里 有 很 多 冰 。 | Im Glas ist viel Eis.
+S 外卖 | 今天 太 累 了 ， 咱们 叫 外卖 吧 。 | Heute bin ich zu müde, lass uns Essen bestellen.
+S 瓶子 | 这个 瓶子 里 是 什么 ？ | Was ist in dieser Flasche?
+S 方便面 | 他 经常 吃 方便面 。 | Er isst oft Instantnudeln.
+
+G 2 | Überhaupt nicht: 一点儿也不 und 一……也不
+rule: „Gar nicht“: 一点儿也不 steht vor der Eigenschaft oder dem Verb. „Kein einziges“: 一 + Zählwort + Ding, dann 也 oder 都, dann 不 oder 没.
+pattern: [WER] + 一点儿也不 + [WIE/TUT]  oder  一 + [ZÄHLWORT] + [DING] + 也 / 都 + 不 / 没 + [TUT]
+trap: Im Deutschen steht „gar nicht“ als ein Block. Im Chinesischen darf 也 nicht fehlen, und 一点儿 steht vor 不, nie am Satzende.
+more: Mit 没 sprichst du über etwas, das nicht passiert ist: 我一个也没买 (ich habe kein einziges gekauft). Auch 没有 ist möglich: 一个人也没有 (kein einziger Mensch ist da). 都 kann hier 也 ersetzen, die Bedeutung bleibt gleich.
+E 我 一点儿 [也] 不 饿 。 | Ich habe überhaupt keinen Hunger.
+E 这个 西瓜 一点儿 [也] 不 甜 。 | Diese Wassermelone ist gar nicht süß.
+E 今天 我 一点儿 东西 [也] 没 吃 。 | Ich habe heute überhaupt nichts gegessen.
+E 他 一 个 香蕉 [也] 不 想 吃 。 | Er will keine einzige Banane essen.
+E 家 里 一 瓶{píng} 啤酒 [也] 没有 。 | Zu Hause ist keine einzige Flasche Bier.
+X 也 | 回 吗 太 和
+
+# Lektion 5
+S 鸡 | 奶奶 家 有 很 多 鸡 。 | Bei Oma gibt es viele Hühner.
+S 酒 | 对不起 ， 我 不 会 喝 酒 。 | Entschuldigung, ich trinke keinen Alkohol.
+S 冰激凌 | 小孩儿 都 喜欢 吃 冰激凌 。 | Alle Kinder essen gern Eis.
+S 或 | 午饭 或 晚饭 都 可以 。 | Mittagessen oder Abendessen, beides geht.
+
+D Im Restaurant
+A: 你 好{hǎo} ， 请 给 我们 看 一下 菜单 。 | Hallo, bitte zeigen Sie uns die Speisekarte.
+B: 好{hǎo} 的 。 两 位 想 喝 什么 饮料 ？ | Gern. Was möchten Sie beide trinken?
+A: 我 很 渴 ， 要 一 瓶{píng} 啤酒 。 | Ich habe großen Durst, ich nehme eine Flasche Bier.
+C: 我 喝 矿泉水 吧 。 | Ich nehme lieber ein Mineralwasser.
+B: 尝 一下 我们 的 鱼 吧 ， 很 新鲜 。 | Probieren Sie doch unseren Fisch, er ist ganz frisch.
+A: 行{xíng} ， 我 今天 一点儿 东西 也 没 吃 ， 太 饿 了 。 | Gut, ich habe heute noch gar nichts gegessen und bin sehr hungrig.
+B: 吃 好{hǎo} 了 吗 ？ 还{hái} 想 要 蛋糕 或者 冰激凌 吗 ？ | Sind Sie fertig? Möchten Sie noch Kuchen oder Eis?
+C: 不 要 了 ， 我们 太 饱 了 。 | Nein danke, wir sind zu satt.
+Q Was trinkt die Person, die großen Durst hat? | Bier | Mineralwasser | Tee
+Q Was empfiehlt die Bedienung? | den Fisch | das Huhn | die Instantnudeln
+Q Nehmen die Gäste einen Nachtisch? | Nein, sie sind zu satt. | Ja, einen Kuchen. | Ja, ein Eis.

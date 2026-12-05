@@ -1,0 +1,82 @@
+# HSK 3, Kapitel 19: Orte und Umwelt
+N 安娜{Ānnà} 王明{Wáng Míng} 德国{Déguó} 北京{Běijīng} 上海{Shànghǎi} 哈尔滨{Hā'ěrbīn} 云南{Yúnnán} 福建{Fújiàn} 新疆{Xīnjiāng}
+
+# Lektion 1
+S 城市 | 上海 是 一 个 很 大 的 城市 。 | Shanghai ist eine sehr große Stadt.
+S 环境 | 我们 学校 的 环境 很 好 。 | Die Umgebung an unserer Schule ist sehr schön.
+S 市 | 请问 ， 你 家 在 哪个 市 ？ | Darf ich fragen, in welcher Stadt du wohnst?
+S 影响 | 上网 太 久 会 影响 学习 。 | Zu langes Surfen im Internet beeinträchtigt das Lernen.
+S 园 | 春天 到 了 ， 园 里 的 花 都 开 了 。 | Der Frühling ist da, alle Blumen im Garten sind aufgeblüht.
+
+# Lektion 2
+S 东北 | 哈尔滨 在 中国 的 东北 ， 冬天 很 冷 。 | Harbin liegt im Nordosten Chinas, der Winter ist sehr kalt.
+S 东南 | 福建 在 中国 的 东南 。 | Fujian liegt im Südosten Chinas.
+S 西南 | 云南 在 中国 的 西南 ， 很 漂亮 。 | Yunnan liegt im Südwesten Chinas und ist sehr schön.
+S 西北 | 新疆 在 中国 的 西北 ， 离 北京 很 远 。 | Xinjiang liegt im Nordwesten Chinas, weit weg von Peking.
+
+G 1 | Im Bereich von: 在……上/下/中
+rule: 在 + Nomen + 上, 下 oder 中 meint oft keinen echten Ort. 上 heißt „was … angeht“, 下 „unter (Umständen, mit Hilfe)“, 中 „im Verlauf von“ oder „in“.
+pattern: 在 + [BEREICH / UMSTAND] + 上 / 下 / 中，+ [SATZ]
+trap: Das schließende Wort 上, 下 oder 中 darf nicht fehlen, auch wenn es im Deutschen nur „in“ oder „bei“ heißt. 在 allein genügt nicht.
+more: Typische Wendungen sind 在学习上 (beim Lernen), 在工作上 (beruflich), 在生活中 (im Alltag), 在我心中 (für mich, in meinem Herzen) und 在老师的帮助下 (mit Hilfe der Lehrkraft). 中 liest man hier zhōng.
+E [在] 学习 [上] ， 他 常常 帮助 我 。 | Beim Lernen hilft er mir oft.
+E [在] 工作 [上] ， 她 很 认真 。 | Bei der Arbeit ist sie sehr gewissenhaft.
+E [在] 生活 [中] ， 我们 常常 用 到 手机 。 | Im Alltag benutzen wir oft das Handy.
+E [在] 老师 的 帮助 [下] ， 我 的 中文 越 来 越 好 了 。 | Mit Hilfe meiner Lehrkraft ist mein Chinesisch immer besser geworden.
+E [在] 我 心 [中{zhōng}] ， 这 是 世界 上 最 漂亮 的 城市 。 | Für mich ist das die schönste Stadt der Welt.
+X 在…上 | 把…上 被…下 向…中 和…下
+
+# Lektion 3
+S 发展 | 这个 城市 发展 得{de} 很 快 。 | Diese Stadt entwickelt sich sehr schnell.
+S 地点 | 请 告诉 我 开会 的 时间 和 地点 。 | Bitte sag mir Zeit und Ort der Besprechung.
+S 变成 | 以前 的 草地 现在 变成 了 公园 。 | Die frühere Wiese ist jetzt ein Park geworden.
+S 发现 | 我 发现 这里 的 环境 很 不错 。 | Ich habe festgestellt, dass die Umgebung hier recht gut ist.
+
+G 2 | Etwas taucht auf oder verschwindet
+rule: Soll gesagt werden, dass irgendwo jemand auftaucht oder verschwindet, beginnt der Satz mit dem Ort. Dann folgen das Verb (oft mit Ergebnis oder Richtung), meist 了, und zuletzt Zahl, Zählwort und Person oder Sache.
+pattern: [ORT] + [VERB (+ 来 / 出 / 走 / 掉)] + 了 + [ZAHL + ZÄHLWORT] + [WER/WAS]
+trap: Im Deutschen sagst du „Ein Gast ist gekommen“. Im Chinesischen kommt das Neue oder Verschwundene ans Ende: 家里来了一个客人, nicht mit 一个客人 am Anfang.
+more: Auftauchen: 来了 (gekommen), 开了 (eröffnet), 走过来 (herübergelaufen). Verschwinden: 走了 (gegangen), 少了 (jetzt fehlt etwas), 搬走了 (weggezogen). Die Person oder Sache ist meist noch unbekannt, deshalb steht 一个, 几个 oder 两位 davor und nicht 这个.
+E 我们 家 [来了] 一 个 客人 。 | Zu uns ist ein Gast gekommen.
+E 我们 班 [走了] 两 个 同学 。 | Aus unserer Klasse sind zwei Mitschüler weggegangen.
+E 楼 里 [搬走了] 一 家 人 。 | Aus dem Haus ist eine Familie weggezogen.
+E 前面 [开过来了] 一 辆 公交车 。 | Von vorne ist ein Bus herangefahren.
+E 学校 旁边 [开了] 一 个 很 大 的 商场 。 | Neben der Schule hat ein großes Kaufhaus eröffnet.
+X 来了 | 在 很 吗 把
+
+# Lektion 4
+S 中#981 | 在 这些 城市 中{zhōng} ， 我 最 喜欢 北京 。 | Unter diesen Städten mag ich Peking am liebsten.
+S 路边 | 路边 开 了 很 多 花 。 | Am Straßenrand blühen viele Blumen.
+S 街 | 这 条 街 上 有 很 多 饭馆 。 | In dieser Straße gibt es viele Restaurants.
+S 地#589 | 别 坐 在 地{dì} 上 ， 地{dì} 上 很 脏 。 | Setz dich nicht auf den Boden, der Boden ist sehr schmutzig.
+
+G 3 | Viele Angaben vor dem Nomen
+rule: Alle Angaben stehen vor dem Nomen, meist so: Wessen + dies/jenes + Zahl und Zählwort + wie (mit 的) + Art + Nomen. Zwei Bezeichnungen für dasselbe stehen einfach nebeneinander: 首都北京.
+pattern: [WESSEN] + [这/那] + [ZAHL + ZÄHLWORT] + [WIE + 的] + [ART] + [NOMEN]
+trap: Im Deutschen steht Zusätzliches oft hinter dem Nomen („das Buch von meiner Schwester“). Im Chinesischen gehört alles davor: 我姐姐的书.
+more: Zahl und Zählwort kommen vor die Eigenschaft: 一件漂亮的红色大衣 (ein schöner roter Mantel). Nebeneinander ohne 的 und ohne Komma stehen zum Beispiel 首都北京 (die Hauptstadt Peking), 我们两个 (wir zwei) oder 王明同学 (Mitschüler Wang Ming). So benennt der zweite Teil dasselbe wie der erste noch einmal.
+E 这 是 我 [的] 中文 书 。 | Das ist mein Chinesischbuch.
+E 她 买 了 一 件 漂亮 [的] 红色 大衣 。 | Sie hat einen schönen roten Mantel gekauft.
+E 我 哥哥 [的] 那 辆 黑色 汽车 很 贵 。 | Das schwarze Auto da, das meinem Bruder gehört, ist sehr teuer.
+E 首都 北京 是 一 个 很 大 的 城市 。 | Die Hauptstadt Peking ist eine sehr große Stadt.
+E 我们 两 个 都 住 在 那 条 很 安静 [的] 小 街 上 。 | Wir beide wohnen in der kleinen, sehr ruhigen Straße dort.
+X 的 | 了 吗 在 把
+
+# Lektion 5
+S 变化 | 这 几 年 ， 北京 的 变化 很 大 。 | In den letzten Jahren hat sich Peking sehr verändert.
+S 安全 | 晚上 一 个 人 走路 安全 吗 ？ | Ist es sicher, abends allein zu Fuß unterwegs zu sein?
+S 附近 | 我 家 附近 有 一 个 公园 。 | In der Nähe meiner Wohnung gibt es einen Park.
+S 小心 | 过 马路 的 时候 要 小心 。 | Sei vorsichtig, wenn du über die Straße gehst.
+
+D Zu Besuch in der Heimat
+A: 王明 ， 你 过年 回 家 了 吧 ？ | Wang Ming, du warst doch zum Neujahrsfest zu Hause, oder?
+B: 对 ， 我们 那个 城市 变化 很 大 。 | Ja, unsere Stadt hat sich sehr verändert.
+A: 有 什么 变化 ？ | Was hat sich denn verändert?
+B: 我 家 附近 开 了 一 个 大 商场 ， 街 上 的 人 也 多 了 。 | In der Nähe unserer Wohnung hat ein großes Kaufhaus eröffnet, und auf den Straßen sind auch mehr Menschen.
+A: 环境 怎么样 ？ | Und wie ist die Umwelt dort?
+B: 比 以前 好 多 了 。 路边 有 很 多 树 和 花 。 | Viel besser als früher. Am Straßenrand stehen viele Bäume und Blumen.
+A: 看来 那个 城市 发展 得{de} 很 好 。 | Eure Stadt entwickelt sich anscheinend sehr gut.
+B: 是 啊 ， 可是 车 很 多 ， 过 马路 要 小心 。 | Ja, aber es gibt viele Autos, man muss beim Überqueren der Straße aufpassen.
+Q Was hat in der Nähe von Wang Mings Wohnung eröffnet? | ein großes Kaufhaus | ein Park | eine Schule
+Q Wie ist die Umwelt dort jetzt? | viel besser als früher | schlechter als früher | genau wie früher
+Q Worauf muss man dort achten? | auf die vielen Autos beim Überqueren der Straße | auf den schmutzigen Boden | auf das schlechte Wetter

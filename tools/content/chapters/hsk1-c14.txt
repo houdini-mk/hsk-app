@@ -1,0 +1,48 @@
+# HSK 1, Kapitel 14: Krank sein und Krankenbesuch
+N 王明{Wáng Míng} 安娜{Ānnà}
+
+# Wörter 1
+S 医生 | 我 妈妈 是 医生 。 | Meine Mutter ist Ärztin.
+S 病 | 他 病 了 。 | Er ist krank.
+S 儿子 | 我 儿子 今年 三 岁 。 | Mein Sohn ist dieses Jahr drei Jahre alt.
+S 医院 | 她 在 医院 工作 。 | Sie arbeitet im Krankenhaus.
+S 睡 | 孩子 还 在 睡 呢 。 | Das Kind schläft noch.
+
+# Wörter 2
+S 女儿 | 他们 的 女儿 是 大学生 。 | Ihre Tochter ist Studentin.
+S 生病 | 我 女儿 生病 了 。 | Meine Tochter ist krank geworden.
+S 休息 | 你 在 家 休息 一下 吧 。 | Ruh dich doch zu Hause ein bisschen aus.
+S 起床 | 你 几 点 起床 ？ | Um wie viel Uhr stehst du auf?
+S 时候 | 你 什么 时候 去 医院 ？ | Wann gehst du ins Krankenhaus?
+
+G 1 | Trennbare Verben: 睡觉, 看病, 上课
+rule: Manche Tunwörter bestehen aus zwei Teilen: einer Handlung und einer Sache, etwa 睡 + 觉 („schlafen“ + „Schlaf“). Meist stehen sie zusammen. Wörter wie 了, 个 oder eine Dauer können aber dazwischen rücken.
+pattern: [HANDLUNG] + (了) + (个 / 什么 / DAUER) + [SACHE]
+trap: Hänge 了 oder die Dauer nicht einfach hinten an. Statt 睡觉了八个小时 sagt man 睡了八个小时觉.
+more: Beispiele für solche Paare sind 睡觉 (schlafen), 看病 (zum Arzt gehen), 生病 (krank werden), 上课 (Unterricht haben), 下班 (Feierabend machen) und 说话 (reden). Auch im Deutschen können Verben auseinanderrücken, wie bei „aufstehen“: Ich stehe früh auf.
+E 我 想 睡觉 。 | Ich möchte schlafen.
+E 你 去 睡 个 [觉{jiào}] 吧 。 | Geh doch eine Runde schlafen.
+E 他 生 了 什么 [病] ？ | Was für eine Krankheit hat er?
+E 你 下 了 [课] 做 什么 ？ | Was machst du nach dem Unterricht?
+E 昨天 我 睡 了 八 个 小时 [觉{jiào}] 。 | Gestern habe ich acht Stunden geschlafen.
+X 觉 | 觉 病 课 话
+
+# Wörter 3
+S 睡觉 | 我 晚上 十一 点 睡觉 。 | Ich gehe abends um elf Uhr schlafen.
+S 看病 | 我 明天 去 医院 看病 。 | Morgen gehe ich ins Krankenhaus zum Arzt.
+S 没事 | 没事 ， 我 很 好 。 | Alles in Ordnung, mir geht es gut.
+S 晚 | 现在 太 晚 了 。 | Jetzt ist es zu spät.
+
+D Besuch bei der kranken Anna
+A: 安娜 ， 你 怎么 了 ？ | Anna, was ist los mit dir?
+B: 我 生病 了 ， 有点儿 冷 。 | Ich bin krank, und mir ist etwas kalt.
+A: 你 去 看病 了 吗 ？ | Warst du beim Arzt?
+B: 去 了 。 医生 说 没事 ， 要 多 休息 。 | Ja. Der Arzt sagt, es ist nichts Schlimmes, ich soll mich viel ausruhen.
+A: 那 你 多 喝 水 ， 早 一点儿 睡觉 。 | Dann trink viel Wasser und geh früher schlafen.
+B: 好 。 现在 几 点 了 ？ | Mache ich. Wie spät ist es jetzt?
+A: 九 点 半 了 ， 太 晚 了 ， 我 回 家 了 。 | Schon halb zehn, es ist spät. Ich gehe nach Hause.
+B: 王明 ， 谢谢 你 来 看 我 。 | Danke, dass du mich besucht hast, Wang Ming.
+A: 不客气 。 明天 见 ！ | Gern. Bis morgen!
+Q Was ist mit Anna los? | Sie ist krank. | Sie hat zu viel Arbeit. | Sie hat ihr Handy verloren.
+Q Was hat der Arzt gesagt? | Es ist nichts Schlimmes, sie soll viel ruhen. | Sie muss im Krankenhaus bleiben. | Sie soll früher aufstehen.
+Q Warum bricht Wang Ming auf? | Es ist schon spät. | Er muss zur Arbeit. | Er ist selbst krank.

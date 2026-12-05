@@ -1,0 +1,126 @@
+# HSK 6, Kapitel 17: Umweltprobleme
+
+# Lektion 1
+S 生态 | 我们 应该 保护 这里 的 生态 环境 。 | Wir sollten die ökologische Umwelt hier schützen.
+S 低碳 | 现在 越来越 多 的 人 选择 低碳 生活 。 | Heute entscheiden sich immer mehr Menschen für ein kohlenstoffarmes Leben.
+S 节能 | 这 种{zhǒng} 灯 很 节能 ， 用 的 时间 也 长{cháng} 。 | Diese Art Lampe spart Energie und hält außerdem lange.
+S 排放 | 我们 应该 减少 汽车 的 废气 排放 。 | Wir sollten den Ausstoß von Autoabgasen verringern.
+S 污水 | 污水 经过 处理 以后 才 能 流 到 河 里 。 | Abwasser darf erst nach der Aufbereitung in den Fluss fließen.
+
+# Lektion 2
+S 治理 | 经过 几 年 的 治理 ， 这 条 河 变 清 了{le} 。 | Nach mehreren Jahren Sanierung ist dieser Fluss wieder sauber.
+S 二氧化碳 | 树木 能 吸收 二氧化碳 。 | Bäume können Kohlendioxid aufnehmen.
+S 监测 | 科学家 每 天 监测 这里 的 空气 质量 。 | Fachleute messen hier jeden Tag die Luftqualität.
+S 消耗 | 夏天 开 空调 要 消耗 很 多 电 。 | Im Sommer verbraucht die Klimaanlage viel Strom.
+S 罕见 | 这么 热 的 天气 在 这里 很 罕见 。 | So heißes Wetter ist hier sehr selten.
+
+# Lektion 3
+S 太阳能 | 我们 家 的 热水器 用 的 是 太阳能 。 | Unser Warmwasserboiler läuft mit Solarenergie.
+S 再生 | 风力 是 一 种{zhǒng} 可 再生 能源 。 | Windkraft ist eine erneuerbare Energiequelle.
+S 检测 | 工作人员 定期 检测 饮用水 的 质量 。 | Die Mitarbeiter prüfen regelmäßig die Qualität des Trinkwassers.
+S 发电 | 沿海 地区 很 适合 利用 风力 发电 。 | Küstengebiete eignen sich gut dafür, mit Windkraft Strom zu erzeugen.
+S 输送 | 火车 每 天 向 全国 各地 输送 大量 的 煤 。 | Züge befördern täglich große Mengen Kohle in alle Landesteile.
+
+# Lektion 4
+S 新能源 | 现在 买 新能源 车 的 人 越来越 多 。 | Immer mehr Menschen kaufen heute Autos mit alternativem Antrieb (neuen Energien).
+S 管道 | 天然气 通过 管道 送 到 我们 家里 。 | Das Erdgas kommt durch Rohrleitungen zu uns nach Hause.
+S 排除 | 工人 检查 了{le} 管道 ， 排除 了{le} 漏 水 的 可能 。 | Der Arbeiter überprüfte die Rohre und konnte ein Wasserleck ausschließen.
+S 电力 | 夏天 用 电 的 人 多 ， 电力 有时候 不 够 用 。 | Im Sommer verbrauchen viele Leute Strom, manchmal reicht die Stromversorgung nicht aus.
+S 脚印 | 沙子 上 留 下 了{le} 一 串 脚印 。 | Im Sand ist eine Reihe von Fußabdrücken zurückgeblieben.
+
+D Grün leben
+A: 你 怎么 骑 车 来 了{le} ？ 你 的 汽车 呢 ？ | Wieso kommst du mit dem Rad? Wo ist dein Auto?
+B: 我 现在 想 过 低碳 生活 ， 少 开车 。 | Ich will jetzt kohlenstoffarm leben und weniger Auto fahren.
+A: 开车 的确 会 排放 很 多 二氧化碳 。 | Beim Autofahren wird wirklich viel Kohlendioxid ausgestoßen.
+B: 我 家里 的 灯 也 都 换 成 节能 灯 了{le} 。 | Zu Hause habe ich auch alle Lampen gegen Energiesparlampen getauscht.
+A: 我 家 上 个 月 装 了{le} 太阳能 热水器 。 | Wir haben letzten Monat einen Solar-Warmwasserboiler eingebaut.
+B: 不错 啊 ！ 以后 买 车 ， 你 也 可以 考虑 新能源 车 。 | Nicht schlecht! Beim nächsten Autokauf könntest du auch an ein Auto mit alternativem Antrieb denken.
+Q Warum kommt B mit dem Rad? | B möchte kohlenstoffarm leben | Bs Auto ist kaputt | B hat keinen Führerschein
+Q Was hat A zu Hause einbauen lassen? | einen Solar-Warmwasserboiler | eine Klimaanlage | neue Fenster
+
+# Lektion 5
+S 消灭 | 夏天 一 到 ， 大家 就 想 办法 消灭 蚊子 。 | Sobald der Sommer kommt, versuchen alle, die Mücken zu vernichten.
+S 爆 | 天气 太 热 ， 气球 一下子 就 爆 了{le} 。 | Es ist so heiß, dass der Luftballon im Nu geplatzt ist.
+S 炸#5255 | 别 把 打火机 放 在 车 里 ， 天气 热 的 时候 可能 会 炸{zhà} 。 | Lass das Feuerzeug nicht im Auto liegen, bei Hitze kann es explodieren.
+S 喷 | 她 往 花 上 喷 了{le} 一点儿 水 。 | Sie sprühte etwas Wasser auf die Blumen.
+S 泼 | 请 不要 把 脏 水 泼 在 路 上 。 | Bitte schüttet kein schmutziges Wasser auf die Straße.
+
+# Lektion 6
+S 消除 | 要 消除 污染 ， 需要 大家 一起 努力 。 | Um die Verschmutzung zu beseitigen, müssen sich alle gemeinsam anstrengen.
+S 散发 | 这些 垃圾 散发 着{zhe} 很 臭 的 气味 。 | Dieser Müll verströmt einen sehr üblen Geruch.
+S 爆炸 | 天然气 漏 了{le} 很 容易 引起 爆炸 。 | Austretendes Erdgas kann leicht eine Explosion verursachen.
+S 释放 | 汽车 行驶 的 时候 会 释放 二氧化碳 。 | Fahrende Autos setzen Kohlendioxid frei.
+S 飘 | 空中 飘 着{zhe} 很 多 气球 。 | In der Luft schweben viele Luftballons.
+
+G 1 | Warum nicht das Naheliegende? 放着X不Y
+rule: Mit 放着 + Sache + 不 + Tun kritisierst du, dass jemand etwas Gutes direkt vor der Nase hat und es nicht nutzt. Danach folgt oft eine Frage oder ein Kommentar.
+pattern: [WER] + 放着 + [GUTE MÖGLICHKEIT] + 不 + [NUTZEN] ， [FRAGE/KOMMENTAR]
+trap: Das 不 steht erst nach der Sache, direkt vor dem Tun: 放着电梯不坐. Wörtlich heißt 放着 „liegen lassen“, gemeint ist „statt … zu nutzen“.
+more: Der Ton ist vorwurfsvoll oder verwundert, ähnlich wie „Da hast du schon … und nimmst es nicht!“. Oft steht davor noch 好好儿的 („ein völlig gutes …“), zum Beispiel 放着好好儿的饭不吃. Unter Freunden und in der Familie ist das ganz alltäglich.
+E 你 [放 着{zhe}] 电梯 不 坐 ， 为什么 要 走 楼梯 ？ | Warum nimmst du die Treppe, wo es doch einen Aufzug gibt?
+E 他 [放 着{zhe}] 这么 好 的 饭 不 吃 ， 一定 要 吃 雪糕 。 | Statt das gute Essen zu essen, will er unbedingt ein Eis.
+E 你 [放 着{zhe}] 公共汽车 不 坐 ， 每 天 开车 ， 多 浪费 啊 ！ | Es gibt den Bus, und du fährst jeden Tag Auto, was für eine Verschwendung!
+E [放 着{zhe}] 这么 好 的 太阳能 不 用 ， 太 可惜 了{le} 。 | So gute Solarenergie nicht zu nutzen, ist wirklich schade.
+E 有些 人 [放 着{zhe}] 节能 灯 不 用 ， 还 在 用 费 电 的 旧 灯 。 | Manche Leute benutzen noch alte Stromfresser, statt Energiesparlampen zu nehmen.
+X 放着 | 对于 按照 关于 除了
+
+# Lektion 7
+S 结#4281 | 今年 这 棵 树 结{jiē} 了{le} 很 多 梨 。 | Dieses Jahr trägt der Baum viele Birnen.
+S 散#4728 | 会议 一 结束 ， 大家 就 散{sàn} 了{le} 。 | Kaum war die Sitzung zu Ende, gingen alle auseinander.
+S 沉重 | 看 到 河 被 污染 成 这样 ， 他 的 心情 很 沉重 。 | Als er sah, wie stark der Fluss verschmutzt ist, wurde ihm schwer ums Herz.
+S 蜜蜂 | 花园 里 有 很 多 蜜蜂 。 | Im Garten sind viele Bienen.
+S 漂 | 水面 上 漂 着{zhe} 很 多 塑料 瓶子 。 | Auf dem Wasser treiben viele Plastikflaschen.
+
+# Lektion 8
+S 蚂蚁 | 一 群 蚂蚁 正在 搬 东西 。 | Eine Schar Ameisen trägt gerade etwas fort.
+S 老鼠 | 昨天 厨房 里 发现 了{le} 一 只{zhī} 老鼠 。 | Gestern wurde in der Küche eine Maus entdeckt.
+S 乌龟 | 乌龟 爬 得{de} 很 慢 ， 可是 能 活 很 久 。 | Schildkröten kriechen sehr langsam, aber sie können sehr alt werden.
+S 鲨鱼 | 很 多 种{zhǒng} 鲨鱼 都 面临 消失 的 危险 。 | Viele Haiarten sind vom Aussterben bedroht.
+S 浮 | 一 只{zhī} 乌龟 浮 在 水面 上 。 | Eine Schildkröte treibt an der Wasseroberfläche.
+
+D Am See
+A: 你 看 ， 水面 上 漂 着{zhe} 好 多 垃圾 。 | Schau, auf dem Wasser treibt so viel Müll.
+B: 那 边 还 有 一 只{zhī} 乌龟 浮 在 水 上 呢 。 | Und dort drüben treibt sogar eine Schildkröte.
+A: 它 会 不 会 把 塑料 当成 吃 的 ？ | Ob sie das Plastik für etwas zu fressen hält?
+B: 很 有 可能 ， 听说 很 多 动物 都 是 这样 死 的 。 | Gut möglich, viele Tiere sterben angeblich genau so.
+A: 想 到 这些 ， 心情 真 沉重 。 | Wenn ich daran denke, wird mir ganz schwer ums Herz.
+B: 那 我们 别 只{zhǐ} 是 看 了{le} ， 动手 捡 垃圾 吧 。 | Dann schauen wir nicht nur zu, sondern sammeln den Müll auf.
+A: 好 ， 小心 点儿 ， 花 上 有 蜜蜂 。 | Gut. Pass auf, auf den Blumen sitzen Bienen.
+Q Was sehen die beiden auf dem Wasser? | viel Müll und eine Schildkröte | einen Hai | viele Boote
+Q Was beschließen sie? | den Müll aufzusammeln | die Schildkröte mit nach Hause zu nehmen | schwimmen zu gehen
+
+# Lektion 9
+S 狼 | 这个 地区 现在 很 少 能 看 到 狼 了{le} 。 | In dieser Gegend sieht man heute nur noch selten Wölfe.
+S 狮子 | 动物园 里 的 狮子 正在 睡觉 。 | Der Löwe im Zoo schläft gerade.
+S 散#4726 | 包裹 没 包 好 ， 在 路 上 散{sǎn} 了{le} 。 | Das Paket war schlecht gepackt und ist unterwegs aufgegangen.
+S 野 | 路 边 开 满 了{le} 野 花 。 | Am Wegrand blühen überall wilde Blumen.
+S 毫无 | 他 对 看 电视 毫无 兴趣 。 | Er hat überhaupt kein Interesse am Fernsehen.
+
+# Lektion 10
+S 灰尘 | 桌子 上 有 一 层 灰尘 。 | Auf dem Tisch liegt eine Staubschicht.
+S 同类 | 蚂蚁 能 通过 气味 认 出 同类 。 | Ameisen können ihre Artgenossen am Geruch erkennen.
+S 花朵 | 蜜蜂 在 花朵 上 飞 来 飞 去 。 | Die Bienen fliegen zwischen den Blüten hin und her.
+S 只顾 | 有些 人 只顾 赚钱 ， 不 管 环境 。 | Manche Leute denken nur ans Geldverdienen und scheren sich nicht um die Umwelt.
+S 不已 | 听 到 这个 好 消息 ， 大家 兴奋 不已 。 | Als sie die gute Nachricht hörten, waren alle außer sich vor Freude.
+
+# Lektion 11
+S 丧失 | 由于 环境 污染 ， 很 多 动物 丧失 了{le} 家园 。 | Durch die Umweltverschmutzung haben viele Tiere ihren Lebensraum verloren.
+S 阻碍 | 污染 问题 阻碍 了{le} 当地 经济 的 发展 。 | Das Verschmutzungsproblem hat die wirtschaftliche Entwicklung der Region behindert.
+S 处处 | 春天 的 公园 里 处处 都 是 花朵 。 | Im Frühling sind im Park überall Blüten.
+S 警告 | 科学家 警告 说 ， 地球 的 气温 还 会 上升 。 | Forscher warnen, dass die Temperatur der Erde weiter steigen wird.
+
+# Lektion 12
+S 不顾 | 他 不顾 大家 的 反对 ， 把 树 砍 了{le} 。 | Ungeachtet aller Einwände hat er den Baum gefällt.
+S 只得 | 因为 河水 被 污染 了{le} ， 大家 只得 去 很 远 的 地方{dìfang} 打 水 。 | Weil das Flusswasser verschmutzt war, mussten alle weit weg Wasser holen gehen.
+S 无疑 | 保护 环境 无疑 是 每 个 人 的 责任 。 | Die Umwelt zu schützen, ist zweifellos die Verantwortung jedes Einzelnen.
+S 遍地 | 节日 过后 ， 广场 上 遍地 都 是 垃圾 。 | Nach dem Feiertag lag auf dem Platz überall Müll.
+
+D Nach dem Fest
+A: 你 看 ， 公园 里 遍地 都 是 垃圾 。 | Schau mal, im Park liegt überall Müll.
+B: 有些 人 只顾 自己 玩 得{de} 开心 ， 毫无 环保 意识 。 | Manche denken nur an ihren eigenen Spaß und haben keinerlei Umweltbewusstsein.
+A: 那 边 不 是 有 垃圾 桶 吗 ？ 放 着{zhe} 垃圾 桶 不 用 ， 真 让 人 生气 。 | Dort drüben stehen doch Mülleimer! Es macht mich echt wütend, dass die keiner benutzt.
+B: 不顾 别人 的 感受 ， 这样 做 无疑 是 不 对 的 。 | So rücksichtslos gegenüber anderen zu handeln, ist zweifellos falsch.
+A: 公园 门口 应该 放 一 个 警告 标志 。 | Am Parkeingang sollte ein Warnschild stehen.
+B: 工作人员 不 够 ， 我们 帮 他们 打扫 一下 吧 。 | Es gibt nicht genug Personal, helfen wir ihnen doch beim Saubermachen.
+Q Was ärgert A besonders? | dass die Mülleimer nicht benutzt werden | dass der Park geschlossen ist | dass es keine Blumen gibt
+Q Was schlägt B am Ende vor? | beim Saubermachen zu helfen | die Polizei zu rufen | nach Hause zu gehen

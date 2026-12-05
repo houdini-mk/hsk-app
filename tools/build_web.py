@@ -16,9 +16,10 @@ if SITE.exists():
 shutil.copytree(WEB, SITE)
 DATA = SITE / "data"
 DATA.mkdir()
-for name in ("words.json", "chars.json", "radicals.json", "course.json"):
+for name in ("words.json", "chars.json", "radicals.json"):
     shutil.copy2(ASSETS / name, DATA / name)
-shutil.copytree(ASSETS / "strokes", DATA / "strokes")
+for folder in ("strokes", "path", "audio"):
+    shutil.copytree(ASSETS / folder, DATA / folder)
 (SITE / ".nojekyll").write_text("")
 size = sum(f.stat().st_size for f in SITE.rglob("*") if f.is_file())
 print(f"site/ fertig: {sum(1 for _ in SITE.rglob('*') if _.is_file())} Dateien, {size / 1e6:.1f} MB")

@@ -1,0 +1,94 @@
+# HSK 4, Kapitel 12: Leben auf dem Campus
+N 王{Wáng} 王明{Wáng Míng} 安娜{Ānnà}
+
+# Lektion 1
+S 教师 | 我 妈妈 是 一 位 汉语 教师 。 | Meine Mutter ist Chinesischlehrerin.
+S 报名 | 我 想 报名 参加 汉语 比赛 。 | Ich möchte mich für den Chinesischwettbewerb anmelden.
+S 对于 | 对于 我 来说 ， 听力 比 口语 难 。 | Für mich ist Hörverstehen schwieriger als Sprechen.
+S 与 | 他 喜欢 与 同学 聊天儿 。 | Er plaudert gern mit seinen Kommilitonen.
+S 活动 | 周末 学校 有 很多 活动 。 | Am Wochenende gibt es an der Uni viele Veranstaltungen.
+
+# Lektion 2
+S 学院 | 我们 学院 有 很多 留学生 。 | An unserer Fakultät gibt es viele ausländische Studierende.
+S 自习 | 晚上 我 常常 去 图书馆 自习 。 | Abends gehe ich oft zum Selbststudium in die Bibliothek.
+S 操场 | 下课 以后 ， 很多 学生 在 操场 上 锻炼 。 | Nach dem Unterricht treiben viele Studierende auf dem Sportplatz Sport.
+S 交流 | 我 喜欢 跟 中国 同学 交流 。 | Ich tausche mich gern mit chinesischen Kommilitonen aus.
+S 加入 | 欢迎 你 加入 我们 ！ | Wir freuen uns, dass du bei uns mitmachst!
+
+# Lektion 3
+S 教授 | 王 教授 的 课 很 有意思 。 | Der Unterricht von Professor Wang ist sehr interessant.
+S 毕业 | 毕业 以后 你 打算 做 什么 ？ | Was hast du nach dem Abschluss vor?
+S 点名 | 上课 以前 ， 老师 要 点名 。 | Vor dem Unterricht ruft die Lehrerin die Namen auf.
+S 暑假 | 暑假 你 打算 去 哪儿 ？ | Wohin willst du in den Sommerferien fahren?
+S 通过 | 他 通过 了{le} 这 次 考试 。 | Er hat diese Prüfung bestanden.
+
+# Lektion 4
+S 本科 | 我 哥哥 在 北京 读 本科 。 | Mein älterer Bruder macht in Peking seinen Bachelor.
+S 学费 | 这个 学校 的 学费 不 贵 。 | Die Studiengebühren an dieser Schule sind nicht hoch.
+S 专业 | 你 的 专业 是 什么 ？ | Was ist dein Studienfach?
+S 寒假 | 寒假 我 要 回家 过 新年 。 | In den Winterferien fahre ich nach Hause, um Neujahr zu feiern.
+S 会员 | 他 是 健身房 的 会员 。 | Er ist Mitglied im Fitnessstudio.
+
+G 1 | Bezug nehmen mit 对于 und 与
+rule: 对于 nennt das Thema, zu dem du etwas sagst („was … betrifft“). 与 nennt den Partner, mit dem man etwas tut („mit“). Der Teil mit 与 steht immer vor der Tätigkeit.
+pattern: 对于 + [THEMA] ， [AUSSAGE]  /  [WER] + 与 + [PARTNER] + [TUN]
+trap: Im Deutschen sagst du oft „Ich spreche mit ihm“, mit „mit ihm“ hinten. Im Chinesischen kommt 与 mit der Person vor die Tätigkeit: 我与他交流.
+more: 与 klingt etwas förmlicher als 跟 und bedeutet auch „und“. 对于 kann am Satzanfang oder nach dem „wer“ stehen. Mit 对于……来说 sagst du „für jemanden“, zum Beispiel 对于我来说.
+E [对于] 这 件 事 ， 你 有 什么 意见 ？ | Was meinst du zu dieser Sache?
+E 我 想 [与] 你 交流 一下 。 | Ich möchte mich kurz mit dir austauschen.
+E [对于] 学生 来说 ， 学费 很 重要 。 | Für Studierende sind die Studiengebühren sehr wichtig.
+E 他 常常 [与] 中国 同学 一起 自习 。 | Er lernt oft zusammen mit chinesischen Kommilitonen.
+E [对于] 我 来说 ， [与] 教授 说话 有点儿 难 。 | Für mich ist es etwas schwierig, mit Professoren zu sprechen.
+X 对于 | 吗 很 呢 个
+
+D Beim Infostand
+A: 你 好 ！ 我 想 报名 参加 你们 的 活动 。 | Hallo! Ich möchte mich für eure Veranstaltung anmelden.
+B: 欢迎 ！ 你 是 哪个 学院 的 ？ | Willkommen! Von welcher Fakultät bist du?
+A: 我 是 外语 学院 的 ， 现在 读 本科 。 | Ich bin von der Fremdsprachenfakultät und mache gerade meinen Bachelor.
+B: 你 的 专业 是 什么 ？ | Was ist dein Studienfach?
+A: 我 的 专业 是 汉语 。 我 想 与 中国 同学 交流 。 | Mein Fach ist Chinesisch. Ich möchte mich mit chinesischen Studierenden austauschen.
+B: 太 好 了{le} ！ 我们 星期六 下午 在 操场 见面 。 | Super! Wir treffen uns am Samstagnachmittag auf dem Sportplatz.
+A: 参加 活动 要 钱 吗 ？ | Kostet die Teilnahme etwas?
+B: 不用 ， 会员 都 是 免费 的 。 | Nein, für Mitglieder ist alles kostenlos.
+Q Was möchte A? | sich für eine Veranstaltung anmelden | eine Prüfung ablegen | ein Buch ausleihen
+Q Was ist das Studienfach von A? | Chinesisch | Mathematik | Geschichte
+Q Wo trifft man sich am Samstag? | auf dem Sportplatz | in der Bibliothek | in der Mensa
+
+# Lektion 5
+S 硕士 | 毕业 以后 ， 我 想 读 硕士 。 | Nach dem Abschluss möchte ich einen Master machen.
+S 奖学金 | 她 学习 很 努力 ， 得到 了{le} 奖学金 。 | Sie hat fleißig gelernt und ein Stipendium bekommen.
+S 期末 | 快 到 期末 了{le} ， 大家 都 在 复习 。 | Das Semesterende naht, alle wiederholen den Stoff.
+S 打工 | 他 周末 在 餐厅 打工 。 | Am Wochenende jobbt er in einem Restaurant.
+S 师生 | 晚会 上 ， 师生 一起 唱歌 。 | Auf der Abendfeier singen Lehrkräfte und Studierende gemeinsam.
+
+# Lektion 6
+S 博士 | 他 姐姐 是 数学 博士 。 | Seine ältere Schwester hat einen Doktor in Mathematik.
+S 毕业生 | 很多 公司 欢迎 我们 学院 的 毕业生 。 | Viele Firmen nehmen gern Absolventen unserer Hochschule.
+S 期中 | 下 个 星期 有 期中 考试 。 | Nächste Woche ist die Prüfung zur Semestermitte.
+S 聚会 | 周末 我们 班 有 一 个 聚会 。 | Am Wochenende hat unser Kurs ein Treffen.
+S 背#1020 | 他 每天 背{bēi} 着{zhe} 书包 去 上课 。 | Er geht jeden Tag mit der Schultasche auf dem Rücken zum Unterricht.
+
+# Lektion 7
+S 研究生 | 她 现在 是 研究生 了{le} 。 | Sie ist jetzt Masterstudentin.
+S 笔试 | 上午 是 笔试 ， 下午 是 口语 考试 。 | Vormittags ist die schriftliche Prüfung, nachmittags die mündliche.
+S 时间表 | 这 是 我们 这个 学期 的 时间表 。 | Das ist unser Zeitplan für dieses Semester.
+S 背包 | 我 的 背包 里 有 电脑 和 课本 。 | In meinem Rucksack sind ein Computer und ein Lehrbuch.
+
+# Lektion 8
+S 杂志 | 我 在 图书馆 看 了{le} 一 本 杂志 。 | Ich habe in der Bibliothek eine Zeitschrift gelesen.
+S 院长 | 院长 欢迎 我们 来 学院 学习 。 | Die Dekanin heißt uns zum Studium an der Fakultät willkommen.
+S 入学 | 他 今年 九月 入学 。 | Er beginnt diesen September sein Studium.
+S 日记 | 我 每天 晚上 写 日记 。 | Ich schreibe jeden Abend Tagebuch.
+
+D Kurz vor dem Semesterende
+A: 王明 ， 快 期末 了{le} ， 你 忙 不 忙 ？ | Wang Ming, bald ist Semesterende. Hast du viel zu tun?
+B: 很 忙 。 你 看 ， 这 是 我 的 时间表 。 | Sehr viel. Schau, das ist mein Zeitplan.
+A: 星期一 笔试 ， 晚上 还 要 打工 ？ | Montag schriftliche Prüfung, und abends musst du auch noch jobben?
+B: 是 啊{a} 。 要是 能 得到 奖学金 ， 我 就 不用 打工 了{le} 。 | Ja. Wenn ich ein Stipendium bekäme, müsste ich nicht mehr jobben.
+A: 你 毕业 以后 想 读 硕士 吗 ？ | Willst du nach dem Abschluss einen Master machen?
+B: 想 ， 我 很 想 继续 学习 。 | Ja, ich möchte sehr gern weiterstudieren.
+A: 考试 以后 有 一 个 聚会 ， 你 来 吗 ？ | Nach den Prüfungen gibt es eine Party. Kommst du?
+B: 当然 来 ！ | Na klar komme ich!
+Q Was zeigt B? | seinen Zeitplan | sein Tagebuch | seinen Rucksack
+Q Wann müsste B nicht mehr jobben? | wenn er ein Stipendium bekommt | wenn die Ferien beginnen | wenn er seinen Abschluss hat
+Q Was findet nach den Prüfungen statt? | eine Party | ein Sportfest | eine Reise

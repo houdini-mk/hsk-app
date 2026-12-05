@@ -1,0 +1,88 @@
+# HSK 3, Kapitel 4: Kleidung und Einkaufen
+
+# Lektion 1
+S 衬衫 | 这 件 衬衫 多少 钱 ？ | Wie viel kostet dieses Hemd?
+S 裙子 | 你 的 裙子 很 好看 。 | Dein Rock ist sehr hübsch.
+S 合适 | 这 件 衬衫 你 穿 很 合适 。 | Dieses Hemd steht dir und passt gut.
+S 试 | 我 可以 试 一下 吗 ？ | Darf ich es mal anprobieren?
+S 双 | 这 双 很 好看 ， 我 可以 试 一下 吗 ？ | Dieses Paar ist schön, darf ich es anprobieren?
+
+# Lektion 2
+S 鞋 | 这 双 鞋 太 小 了 。 | Diese Schuhe sind zu klein.
+S 大小 | 这 双 鞋 大小 很 合适 。 | Die Größe dieser Schuhe passt genau.
+S 张 | 我 买 了 两 张{zhāng} 电影 票 。 | Ich habe zwei Kinokarten gekauft.
+S 短 | 这 条 裤子 太 短 了 。 | Diese Hose ist zu kurz.
+S 一共 | 请问 ， 一共 多少 钱 ？ | Entschuldigung, wie viel kostet das zusammen?
+
+G 1 | Das richtige Zählwort: 双, 张, 把, 种
+rule: Zwischen Zahl und Ding steht ein Zählwort: 双 für Paare (Schuhe), 张 für Flaches (Karten, auch Betten und Tische), 把 für Stühle und Dinge mit Griff, 种 für „eine Sorte“.
+pattern: [ZAHL / 这 / 那] + [双 / 张 / 把 / 种] + [DING]
+trap: Das Zählwort darf nicht fehlen, und vor ihm steht für „zwei“ 两, nicht 二: „zwei Karten“ heißt 两张票.
+more: Maße und Geld funktionieren wie Zählwörter: 公斤 (Kilo), 斤 (500 Gramm), 米 (Meter), 块 (Yuan), 毛 oder 角 (0,1 Yuan; 毛 sagt man, 角 schreibt man). Beispiele: 两斤苹果 (ein Kilo Äpfel), 一米八 (1,80 Meter), 五块钱 (5 Yuan).
+E 我 想 买 一 [双] 鞋 。 | Ich möchte ein Paar Schuhe kaufen.
+E 我 要 两 [张{zhāng}] 电影 票 。 | Ich hätte gern zwei Kinokarten.
+E 房间 里 有 一 [张{zhāng}] 床 和 两 [把{bǎ}] 椅子 。 | Im Zimmer stehen ein Bett und zwei Stühle.
+E 这 [种{zhǒng}] 鞋 很 舒服 。 | Diese Sorte Schuhe ist sehr bequem.
+E 这 [种{zhǒng}] 裤子 一共 有 三 [种{zhǒng}] 颜色 。 | Diese Art Hose gibt es in insgesamt drei Farben.
+X 双 | 本 位 次 岁
+
+# Lektion 3
+S 蓝 | 今天 的 天 很 蓝 。 | Der Himmel ist heute sehr blau.
+S 大衣 | 天气 很 冷 ， 穿 上 大衣 吧 。 | Es ist sehr kalt, zieh den Mantel an.
+S 种#984 | 你 喜欢 哪 种{zhǒng} 颜色 ？ | Welche Farbe magst du?
+S 选 | 你 帮 我 选 一下 吧 。 | Hilf mir doch beim Aussuchen.
+
+G 2 | Jedes einzelne, eins nach dem anderen
+rule: Ein doppeltes Zählwort heißt „jedes einzelne“: 件件 = jedes Kleidungsstück, danach oft 都. 一件一件 oder 一个一个 heißt „eins nach dem anderen“ und steht vor dem Verb.
+pattern: [ZÄHLWORT] + [ZÄHLWORT] + 都 + [WIE]  oder  一 + [ZÄHLWORT] + 一 + [ZÄHLWORT] + [TUT]
+trap: Setze nicht zusätzlich 每 davor: Entweder 每件 oder 件件, aber nicht beides zusammen.
+more: Bei 一件一件 passt das Zählwort zum Ding: Kleidung 件, Menschen und vieles andere 个. Vor dem Verb kann 地 stehen: 一件一件地试 (ein Stück nach dem anderen anprobieren). 个个 benutzt man vor allem für Menschen und runde Sachen wie Obst.
+E 他们 [个] [个] 都 很 高 。 | Sie sind alle groß, jeder einzelne.
+E 这儿 的 衬衫 [件] [件] 都 很 好看 。 | Die Hemden hier sind eins wie das andere hübsch.
+E 这些 票 [张{zhāng}] [张{zhāng}] 都 很 贵 。 | Von diesen Karten ist jede einzelne teuer.
+E 请 一 [个] 一 [个] 进来 。 | Bitte kommen Sie einzeln herein.
+E 她 一 [件] 一 [件] 地{de} 试 。 | Sie probiert ein Stück nach dem anderen an.
+X 个…个 | 很…很 吗…吗 和…和 呢…呢
+
+# Lektion 4
+S 只#975 | 我 只{zhǐ} 有 十 块 钱 。 | Ich habe nur zehn Yuan.
+S 黄色 | 她 喜欢 黄色 的 裙子 。 | Sie mag gelbe Röcke.
+S 上衣 | 这 件 上衣 有 大 一点儿 的 吗 ？ | Gibt es dieses Oberteil auch etwas größer?
+S 别的 | 还{hái} 有 别的 颜色 吗 ？ | Gibt es noch andere Farben?
+
+# Lektion 5
+S 公斤 | 我 买 了 两 公斤 苹果 。 | Ich habe zwei Kilo Äpfel gekauft.
+S 怎样 | 你 觉得 这 条 裙子 怎样 ？ | Wie findest du diesen Rock?
+S 把 | 请 把{bǎ} 那 件 大衣 给 我 。 | Gib mir bitte den Mantel dort.
+S 满意 | 我 对 这 件 大衣 很 满意 。 | Mit diesem Mantel bin ich sehr zufrieden.
+
+G 3 | Wie ist es? 怎样 und 不怎么样
+rule: 怎样 heißt „wie“. Am Satzende fragt es nach deiner Meinung, vor einem Verb nach der Art und Weise. Die Antwort 不怎么样 bedeutet „nicht besonders“.
+pattern: [WAS] + 怎样？  oder  [WER] + 怎样 + [TUT]？  Antwort: [WAS] + 不怎么样
+trap: Das Fragewort steht nicht automatisch am Satzanfang wie im Deutschen. Es steht dort, wo die Antwort stehen würde: 这件大衣怎样？
+more: In der Alltagssprache hörst du öfter 怎么样 und 怎么, 怎样 klingt etwas gewählter. 不怎么样 ist eine feste Wendung: Damit sagst du vorsichtig, dass etwas mittelmäßig oder sogar eher schlecht ist.
+E 这 件 大衣 [怎样] ？ | Wie ist dieser Mantel?
+E 你 觉得 那 个 酒店 [怎样] ？ | Wie findest du das Hotel dort?
+E 你 是 [怎样] 学习 汉语 的 ？ | Wie hast du Chinesisch gelernt?
+E 这个 商场 不 [怎么样] ， 衣服 很 少 。 | Dieses Einkaufszentrum ist nicht besonders, es gibt wenig Kleidung.
+E 那 个 酒店 很 贵 ， 可是 不 [怎么样] 。 | Das Hotel dort ist teuer, aber nicht besonders gut.
+X 怎样 | 和 本 位 岁
+
+# Lektion 6
+S 短裤 | 天气 太 热 了 ， 我 想 穿 短裤 。 | Es ist zu heiß, ich möchte eine kurze Hose anziehen.
+S 斤 | 苹果 多少 钱 一 斤 ？ | Wie viel kostet ein Pfund Äpfel?
+S 毛 | 一共 三 块 五 毛{máo} 。 | Das macht zusammen drei Yuan fünfzig.
+S 角 | 这 张{zhāng} 是 五 角 的 。 | Das ist ein Fünf-Jiao-Schein.
+
+D Im Kleidergeschäft
+A: 你 好{hǎo} ， 我 想 试 一下 这 件 衬衫 。 | Hallo, ich möchte dieses Hemd anprobieren.
+B: 好{hǎo} 的 。 大小 合适 吗 ？ | Gern. Passt die Größe?
+A: 有点儿 短 ， 有 大 一点儿 的 吗 ？ | Es ist etwas kurz. Haben Sie es größer?
+B: 有 。 还{hái} 有 别的 颜色 ， 您 选 一下 吧 。 | Ja. Wir haben auch andere Farben, suchen Sie sich eine aus.
+A: 蓝 的 不错 。 您 觉得 这 条 裙子 怎样 ？ | Das blaue ist nicht schlecht. Wie finden Sie diesen Rock?
+B: 很 合适 ！ 这 种{zhǒng} 裙子 很 多 人 喜欢 。 | Er passt sehr gut! Diese Art Rock mögen viele.
+A: 行{xíng} ， 我 很 满意 。 一共 多少 钱 ？ | Gut, ich bin sehr zufrieden. Wie viel kostet das zusammen?
+B: 衬衫 一百 ， 裙子 两百 ， 一共 三百 块 。 | Das Hemd hundert, der Rock zweihundert, zusammen dreihundert Yuan.
+Q Was stimmt mit dem ersten Hemd nicht? | Es ist etwas zu kurz. | Die Farbe ist hässlich. | Es ist zu teuer.
+Q Welche Farbe gefällt der Kundin oder dem Kunden? | Blau | Gelb | Schwarz
+Q Wie viel kostet alles zusammen? | 300 Yuan | 200 Yuan | 100 Yuan

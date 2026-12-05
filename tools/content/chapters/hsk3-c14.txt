@@ -1,0 +1,71 @@
+# HSK 3, Kapitel 14: Im Büro
+N 小王{Xiǎo Wáng} 王{Wáng} 北京{Běijīng}
+
+# Lektion 1
+S 办公室 | 我们 的 办公室 在 三 楼 。 | Unser Büro ist im zweiten Stock.
+S 同事 | 我 的 新 同事 很 热情 。 | Mein neuer Kollege ist sehr herzlich.
+S 开会 | 我们 下午 三 点 开会 。 | Wir haben um drei Uhr nachmittags eine Sitzung.
+S 经理 | 王 经理 现在 不 在 办公室 。 | Manager Wang ist gerade nicht im Büro.
+S 如果 | 如果 你 有 时间 ， 请 来 我 办公室 一下 。 | Wenn du Zeit hast, komm bitte kurz in mein Büro.
+
+# Lektion 2
+S 完成 | 今天 的 工作 我 已经 完成 了{le} 。 | Die Arbeit für heute habe ich schon erledigt.
+S 着急 | 别 着急 ， 我们 还{hái} 有 时间 。 | Keine Hektik, wir haben noch Zeit.
+S 的话 | 你 忙 的话 ， 我们 明天 再 说 吧 。 | Wenn du beschäftigt bist, reden wir eben morgen darüber.
+S 工作日 | 工作日 我 很 忙 ， 周末 才 有 时间 。 | An Werktagen bin ich sehr beschäftigt, erst am Wochenende habe ich Zeit.
+S 被 | 我 的 笔 被 同事 拿 走 了{le} 。 | Mein Stift wurde von einem Kollegen mitgenommen.
+
+G 1 | Wenn, dann: 如果……就, ……的话
+rule: Für „wenn …, dann …“ setzt du 如果 in den ersten Satzteil, vor die Bedingung. Im zweiten Teil steht oft 就. Du kannst auch 的话 ans Ende der Bedingung hängen, mit oder ohne 如果.
+pattern: 如果 + [BEDINGUNG] + (的话) ， [WER] + 就 + [TUT]
+trap: 就 steht nicht vor der Person, sondern nach ihr: 我就去, nicht 就我去. Auch rutscht im zweiten Teil das Verb nicht nach vorn wie im Deutschen.
+more: 的话 klingt locker und ist in Gesprächen sehr häufig. 如果 nennt etwas, das vielleicht passiert. Meinst du dagegen den Zeitpunkt („während“, „als“), benutzt du 的时候: 开会的时候 heißt „während der Sitzung“.
+E [如果] 下雨 ， 我们 [就] 不 去 了{le} 。 | Wenn es regnet, gehen wir nicht.
+E 你 忙 [的话] ， 我 一会儿 再 来 。 | Wenn du beschäftigt bist, komme ich später wieder.
+E [如果] 你 有 问题 ， [就] 问 我 吧 。 | Wenn du Fragen hast, dann frag mich.
+E 有 时间 [的话] ， 我们 一起 吃 饭 吧 。 | Wenn du Zeit hast, lass uns zusammen essen.
+E [如果] 明天 不 开会 [的话] ， 我 [就] 去 看 你 。 | Falls morgen keine Sitzung ist, besuche ich dich.
+X 就 | 吗 个 把 很
+
+# Lektion 3
+S 会议 | 下午 的 会议 几 点 开始 ？ | Um wie viel Uhr beginnt die Sitzung am Nachmittag?
+S 加 | 请 把 我 的 名字 也 加 上 。 | Füg bitte auch meinen Namen hinzu.
+S 最后 | 他 是 最后 一 个 离开 办公室 的 人 。 | Er war der Letzte, der das Büro verlassen hat.
+S 过去#660 | 过去 他 是 老师 ， 现在 是 经理 。 | Früher war er Lehrer, jetzt ist er Manager.
+S 关机 | 开会 的 时候 请 关机 。 | Bitte schaltet während der Sitzung eure Geräte aus.
+
+# Lektion 4
+S 会#683 | 我 下午 有 一 个 会 。 | Ich habe am Nachmittag eine Besprechung.
+S 急 | 这个 事情 很 急 ， 今天 必须 完成 。 | Die Sache ist sehr eilig, sie muss heute erledigt werden.
+S 用 | 我 可以 用 一下 你 的 电脑 吗 ？ | Darf ich kurz deinen Computer benutzen?
+S 后来 | 他 在 这里 工作 了{le} 两 年 ， 后来 去 了{le} 北京 。 | Er hat hier zwei Jahre gearbeitet und ist später nach Peking gegangen.
+S 帮助 | 谢谢 你 的 帮助 ！ | Danke für deine Hilfe!
+
+G 2 | Etwas wurde getan: der 被-Satz
+rule: Nenne zuerst, wem etwas passiert, dann 被, dann (wenn du willst) wer es tut. Danach kommt das Tun-Wort mit einem Zusatz, der das Ergebnis zeigt, zum Beispiel 了 oder 走了.
+pattern: [WEN ES TRIFFT] + 被 + ([VON WEM]) + [TUN] + [ERGEBNIS / 了]
+trap: Das Tun-Wort darf nicht allein am Ende stehen: nicht 蛋糕被他吃, sondern 蛋糕被他吃了.
+more: Mit 把 steht der Handelnde vorn: 弟弟把蛋糕吃了 („Der Bruder hat den Kuchen gegessen“). Mit 被 steht die betroffene Sache vorn: 蛋糕被弟弟吃了. 被 benutzt man oft für Dinge, die ärgerlich sind. Zum Verneinen setzt du 没 vor 被: 我的笔没被拿走 („Mein Stift wurde nicht mitgenommen“).
+E 蛋糕 [被] 弟弟 吃 了{le} 。 | Der Kuchen wurde vom kleinen Bruder aufgegessen.
+E 我 的 手机 [被] 他 拿 走 了{le} 。 | Mein Handy wurde von ihm mitgenommen.
+E 我 的 自行车 [被] 借 走 了{le} 。 | Mein Fahrrad ist ausgeliehen worden.
+E 杯子 [被] 我 打 坏 了{le} 。 | Die Tasse habe ich leider kaputtgemacht.
+E 我们 说 的 ， 都 [被] 经理 听见 了{le} 。 | Alles, was wir gesagt haben, hat der Manager gehört.
+X 被 | 把 在 很 吗
+
+# Lektion 5
+S 后天 | 后天 是 星期 六 ， 我们 不 上班 。 | Übermorgen ist Samstag, da arbeiten wir nicht.
+S 前天 | 前天 经理 请 大家 吃 饭 了{le} 。 | Vorgestern hat der Manager alle zum Essen eingeladen.
+S 后年 | 后年 我 想 去 中国 工作 。 | Übernächstes Jahr möchte ich in China arbeiten.
+S 前年 | 他 是 前年 来 这里 工作 的 。 | Er hat vorletztes Jahr hier angefangen zu arbeiten.
+
+D Vor der Sitzung
+A: 王 经理 ， 下午 的 会议 几 点 开始 ？ | Herr Wang, um wie viel Uhr beginnt die Sitzung heute Nachmittag?
+B: 三 点 。 你 的 工作 完成 了{le} 吗 ？ | Um drei. Bist du mit deiner Arbeit fertig?
+A: 还{hái} 没有 。 我 的 电脑 被 小王 拿 走 了{le} 。 | Noch nicht. Xiao Wang hat meinen Computer mitgenommen.
+B: 别 着急 ， 你 可以 用 我 的 。 | Keine Sorge, du kannst meinen benutzen.
+A: 太 好 了{le} ， 谢谢 您 的 帮助 ！ | Super, danke für Ihre Hilfe!
+B: 如果 三 点 以前 完成 不 了{liǎo} ， 就 告诉 我 。 | Wenn du es bis drei nicht schaffst, sag mir Bescheid.
+A: 好 的 。 如果 没有 问题 的话 ， 我 两 点 就 能 完成 。 | In Ordnung. Wenn alles glattgeht, bin ich schon um zwei fertig.
+Q Wann beginnt die Sitzung? | um drei Uhr | um zwei Uhr | um fünf Uhr
+Q Warum ist A noch nicht fertig? | Xiao Wang hat den Computer mitgenommen | A war in einer anderen Sitzung | A ist zu spät gekommen

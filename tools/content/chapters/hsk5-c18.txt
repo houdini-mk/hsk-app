@@ -1,0 +1,111 @@
+# HSK 5, Kapitel 18: Gesellschaft und aktuelle Themen
+
+# Lektion 1
+S 趋势 | 网上 购物 已经 成为 一 种 趋势 。 | Online-Shopping ist inzwischen ein Trend.
+S 事实 | 事实 证明 ， 他 的 看法 是 对 的 。 | Die Tatsachen haben gezeigt, dass seine Ansicht richtig ist.
+S 话题 | 环保 是 大家 都 很 关心 的 话题 。 | Umweltschutz ist ein Gesprächsthema, das allen am Herzen liegt.
+S 报道 | 很 多 报纸 都 报道 了{le} 这 件 事 。 | Viele Zeitungen haben über diese Sache berichtet.
+S 记录 | 请 你 把 今天 会议 的 内容 记录 下来 。 | Bitte halte den Inhalt der heutigen Besprechung schriftlich fest.
+
+# Lektion 2
+S 采访 | 记者 正在 采访 一 位 老人 。 | Ein Journalist interviewt gerade einen alten Menschen.
+S 当前 | 当前 最 重要 的 问题 是 什么 ？ | Was ist gegenwärtig das wichtigste Problem?
+S 人群 | 我 在 人群 中 看见 了{le} 我 的 老师 。 | Ich habe in der Menschenmenge meinen Lehrer gesehen.
+S 大众 | 这 个 节目 很 受 大众 欢迎 。 | Diese Sendung ist bei der breiten Masse sehr beliebt.
+S 人口 | 这 个 城市 有 多少 人口 ？ | Wie viele Einwohner hat diese Stadt?
+
+# Lektion 3
+S 群体 | 老年 人 是 一 个 需要 关心 的 群体 。 | Ältere Menschen sind eine Gruppe, um die man sich kümmern muss.
+S 比例 | 现在 网购 的 比例 越 来 越 高 。 | Der Anteil der Onlinekäufe wird heute immer höher.
+S 统计 | 根据 统计 ， 来 这里 旅游 的 人 每 年 都 在 增加 。 | Laut Statistik kommen jedes Jahr mehr Touristen hierher.
+S 总数 | 参赛 人员 的 总数 超过 了{le} 三百 。 | Die Gesamtzahl der Wettbewerbsteilnehmer hat dreihundert überschritten.
+S 平均 | 我 平均 每 天 睡 七 个 小时 。 | Ich schlafe durchschnittlich sieben Stunden am Tag.
+
+# Lektion 4
+S 大多 | 来 这里 锻炼 的 大多 是 老年 人 。 | Wer hier Sport treibt, ist größtenteils schon älter.
+S 纷纷 | 听 到 这 个 消息 ， 大家 纷纷 向 他 表示 祝贺 。 | Als sie die Nachricht hörten, gratulierte ihm einer nach dem anderen.
+S 陆续 | 客人 陆续 都 到 了{le} 。 | Die Gäste sind nach und nach alle eingetroffen.
+S 相对 | 这里 的 房租 相对 比较 低 。 | Die Miete ist hier relativ niedrig.
+S 妇女 | 她 的 工作 是 帮助 农村 妇女 。 | Ihre Arbeit besteht darin, Frauen auf dem Land zu unterstützen.
+
+# Lektion 5
+S 总共 | 这 次 旅行 我们 总共 花 了{le} 五千 块 钱 。 | Für diese Reise haben wir insgesamt 5000 Yuan ausgegeben.
+S 显然 | 他 显然 还 不 知道 这 件 事 。 | Er weiß offensichtlich noch nichts davon.
+S 男子 | 一 名 男子 在 路上 捡 到 了{le} 一 个 手机 。 | Ein Mann hat unterwegs ein Handy gefunden.
+S 年纪 | 您 这么 大 年纪 了{le} ， 身体 还 这么 好 ！ | In Ihrem Alter sind Sie noch so fit!
+S 明显 | 锻炼 了{le} 一 个 月 ， 他 的 身体 明显 比 以前 好 了{le} 。 | Nach einem Monat Training ist er deutlich fitter als früher.
+
+# Lektion 6
+S 女子 | 一 名 年轻 女子 帮 老人 找 到 了{le} 回 家 的 路 。 | Eine junge Frau half einem alten Menschen, den Heimweg zu finden.
+S 违法 | 他 不 知道 这样 做 是 违法 的 。 | Er wusste nicht, dass so etwas illegal ist.
+S 法院 | 她 姐姐 在 法院 工作 。 | Ihre ältere Schwester arbeitet beim Gericht.
+S 证据 | 你 这么 说 ， 有 什么 证据 吗 ？ | Du sagst das so, hast du irgendeinen Beweis?
+S 骗 | 他 在 网上 被 人 骗 了{le} 。 | Er ist im Internet betrogen worden.
+
+G 1 | Mehrere Angaben vor dem Verb richtig ordnen
+rule: Mehrere Angaben stehen alle vor der Handlung, meist in dieser Reihenfolge: wann, wo, wie, mit wem. Erst danach kommt das Verb.
+pattern: [WER] + [WANN] + 在 [WO] + [WIE] 地 + 跟 [WEM] + [TUN]
+trap: Im Deutschen darf vieles hinter dem Verb stehen („Ich rede mit ihm im Büro“). Im Chinesischen kommen Zeit, Ort und Person vor das Verb.
+more: Die Zeit kann auch ganz vorne vor der Person stehen: 昨天我…… Die Angabe „wie“ bekommt oft 地, zum Beispiel 认真地 (ernsthaft). Statt 跟 (mit) können auch 给 (für, an) oder 向 (zu) die Person einleiten. Die Reihenfolge ist üblich, aber nicht völlig starr. Wie lange etwas dauert, steht dagegen hinter dem Verb: 聊了很久.
+E 我 晚上 [跟] 朋友 聊 天 。 | Ich plaudere am Abend mit Freunden.
+E 我 昨天 在 学校 [跟] 老师 见面 了{le} 。 | Ich habe gestern in der Schule den Lehrer getroffen.
+E 他 每 天 晚上 在 公园 [跟] 邻居 一起 散步 。 | Er geht jeden Abend mit dem Nachbarn im Park spazieren.
+E 我 昨天 在 电话 里 高兴 地 [跟] 妈妈 聊 了{le} 很 久 。 | Ich habe gestern am Telefon fröhlich lange mit Mama geplaudert.
+E 记者 上午 在 法院 认真 地 [跟] 那 名 男子 谈 了{le} 半 个 小时 。 | Der Journalist sprach am Vormittag im Gericht eine halbe Stunde lang ernsthaft mit dem Mann.
+X 跟 | 把 被 比 从
+
+D Ein Bericht über Sport
+A: 你 看 了{le} 今天 的 报道 吗 ？ | Hast du den Bericht von heute gesehen?
+B: 还 没有 。 是 关于 什么 的 ？ | Noch nicht. Worum geht es?
+A: 是 关于 运动 的 。 记者 采访 了{le} 很 多 人 。 | Um Sport. Journalisten haben viele Leute interviewt.
+B: 结果 怎么样 ？ | Und was ist das Ergebnis?
+A: 根据 统计 ， 年轻 人 平均 每 天 运动 不 到 半 个 小时 。 | Laut Statistik bewegen sich junge Leute im Durchschnitt keine halbe Stunde am Tag.
+B: 那 老年 人 呢 ？ | Und die älteren Leute?
+A: 老年 人 运动 的 比例 明显 更 高 ， 他们 大多 早上 去 公园 锻炼 。 | Bei ihnen ist der Anteil derer, die Sport treiben, deutlich höher. Sie gehen meist morgens zum Training in den Park.
+B: 看来 我 也 应该 多 运动 了{le} 。 | Anscheinend sollte ich mich auch mehr bewegen.
+Q Wer wurde befragt? | viele Menschen, zum Thema Sport | nur Sportlehrer | nur Kinder
+Q Was sagt die Statistik über junge Leute? | Sie bewegen sich im Schnitt weniger als eine halbe Stunde täglich. | Sie gehen jeden Morgen in den Park. | Sie treiben mehr Sport als ältere Leute.
+
+# Lektion 7
+S 合法 | 这 家 公司 的 做法 完全 合法 。 | Das Vorgehen dieser Firma ist völlig legal.
+S 罚款 | 他 因为 超速 被 罚款 了{le} 。 | Er musste wegen zu schnellen Fahrens eine Geldstrafe zahlen.
+S 行为 | 乱 扔 垃圾 是 一 种 很 不 好 的 行为 。 | Müll einfach wegzuwerfen ist ein sehr schlechtes Verhalten.
+S 现实 | 梦想 和 现实 之间 总是 有 距离 的 。 | Zwischen Traum und Realität liegt immer ein Abstand.
+S 心理 | 考试 前 感到 紧张 是 很 正常 的 心理 。 | Vor einer Prüfung nervös zu sein, ist psychisch ganz normal.
+
+# Lektion 8
+S 情绪 | 他 今天 情绪 不 太 好 。 | Er ist heute nicht gut gestimmt.
+S 乐观 | 她 是 一 个 很 乐观 的 人 。 | Sie ist ein sehr optimistischer Mensch.
+S 人际 | 他 很 会 处理 人际 关系 。 | Er kann gut mit zwischenmenschlichen Beziehungen umgehen.
+S 交换 | 见面 以后 ， 我们 交换 了{le} 名片 。 | Nach der Begrüßung haben wir Visitenkarten ausgetauscht.
+S 依然 | 爷爷 退休 以后 依然 每 天 看 书 学习 。 | Opa liest und lernt auch im Ruhestand immer noch jeden Tag.
+
+# Lektion 9
+S 消极 | 遇到 困难 的 时候 ， 不要 太 消极 。 | Sei bei Schwierigkeiten nicht zu negativ.
+S 即将 | 新 的 一 年 即将 到来 。 | Bald beginnt ein neues Jahr.
+S 时代 | 现在 是 互联网 时代 。 | Wir leben jetzt im Zeitalter des Internets.
+S 权 | 每 个 人 都 有 权 说 出 自己 的 看法 。 | Jeder hat das Recht, seine Meinung zu äußern.
+S 利益 | 我们 不 能 只{zhǐ} 考虑 自己 的 利益 。 | Wir dürfen nicht nur an unsere eigenen Interessen denken.
+
+# Lektion 10
+S 幸运 | 能 认识 你 ， 我 很 幸运 。 | Ich habe Glück, dass ich dich kennenlernen durfte.
+S 不幸 | 很 不幸 ， 我们 队 输 了{le} 比赛 。 | Leider hat unsere Mannschaft das Spiel verloren.
+S 遗憾 | 很 遗憾 ， 我 不 能 参加 你 的 婚礼 。 | Schade, ich kann nicht zu deiner Hochzeit kommen.
+S 无奈 | 雨 太 大 了{le} ， 我们 很 无奈 ， 只好 取消 了{le} 活动 。 | Der Regen war zu stark, notgedrungen mussten wir die Veranstaltung absagen.
+
+# Lektion 11
+S 各行各业 | 现在 各行各业 都 离 不 开 互联网 。 | Heute kommt keine Branche mehr ohne Internet aus.
+S 权利 | 受 教育 是 每 个 人 的 权利 。 | Bildung ist ein Recht jedes Menschen.
+S 意外 | 在 这里 见 到 你 ， 我 很 意外 。 | Ich bin überrascht, dich hier zu sehen.
+S 要不是 | 要不是 你 提醒 我 ， 我 早 就 忘 了{le} 。 | Wenn du mich nicht erinnert hättest, hätte ich es längst vergessen.
+
+D Ein Strafzettel
+A: 你 今天 怎么 情绪 不 太 好 ？ | Warum bist du heute so schlecht gelaunt?
+B: 别 提 了{le} ， 我 开车 超速 ， 被 罚款 了{le} 。 | Frag nicht. Ich bin zu schnell gefahren und musste Strafe zahlen.
+A: 那 真 不幸 。 不过 开车 太 快 是 很 危险 的 行为 。 | So ein Pech. Aber zu schnell zu fahren ist wirklich gefährlich.
+B: 我 知道 。 可是 当时 我 上班 快要 迟到 了{le} ， 心里 很 着急 。 | Ich weiß. Aber ich wäre fast zu spät zur Arbeit gekommen und war in Eile.
+A: 没 发生 意外 ， 你 已经 很 幸运 了{le} 。 | Du hast schon Glück gehabt, dass kein Unfall passiert ist.
+B: 你 说 得{de} 对 。 要不是 被 罚款 ， 我 以后 可能 还 会 开 那么 快 。 | Du hast recht. Ohne die Strafe würde ich vielleicht auch künftig so schnell fahren.
+A: 看 ， 你 现在 乐观 多 了{le} ！ | Siehst du, jetzt siehst du es schon viel positiver!
+Q Warum ist B schlecht gelaunt? | wegen einer Geldstrafe für zu schnelles Fahren | wegen eines Unfalls | weil B die Arbeit verloren hat
+Q Warum fuhr B so schnell? | B wäre fast zu spät zur Arbeit gekommen. | B wollte einen Freund abholen. | B hatte ein neues Auto.

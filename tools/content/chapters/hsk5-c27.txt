@@ -1,0 +1,104 @@
+# HSK 5, Kapitel 27: Denken und traditionelle Kunst
+N 王明{Wáng Míng} 安娜{Ānnà} 孔子{Kǒngzǐ} 论语{Lúnyǔ} 李白{Lǐ Bái} 北京{Běijīng} 唐朝{Tángcháo}
+
+# Lektion 1
+S 思想 | 孔子 的 思想 对 中国 影响 很 大 。 | Das Denken von Konfuzius hat China stark beeinflusst.
+S 哲学 | 她 在 大学 学习 哲学 。 | Sie studiert an der Universität Philosophie.
+S 精神 | 爷爷 七十 岁 了{le} ， 看起来 还是 很 精神 。 | Opa ist siebzig, sieht aber immer noch sehr munter aus.
+S 追求 | 每 个 人 都{dōu} 在 追求 自己 的 幸福 。 | Jeder Mensch strebt nach seinem eigenen Glück.
+S 道理 | 你 说 得{de} 很 有 道理 。 | Was du sagst, ist sehr vernünftig.
+
+# Lektion 2
+S 书法 | 爷爷 每 天 早上 都{dōu} 练习 书法 。 | Opa übt jeden Morgen Kalligraphie.
+S 毛笔 | 写 书法 要 用 毛笔 。 | Für Kalligraphie braucht man einen Schreibpinsel.
+S 国画 | 这 幅 国画 画{huà} 的 是 山 和 水 。 | Dieses traditionelle Gemälde zeigt Berge und Wasser.
+S 武术 | 很 多 外国 人 来 中国 学习 武术 。 | Viele Ausländer kommen nach China, um Kampfkunst zu lernen.
+S 经典 | 《 论语 》 是 一 本 很 经典 的 书 。 | Die „Gespräche des Konfuzius“ (Lunyu) sind ein echter Klassiker.
+
+# Lektion 3
+S 诗 | 他 很 喜欢 读 唐朝 的 诗 。 | Er liest sehr gern Gedichte aus der Tang-Zeit.
+S 深厚 | 中国 书法 有着 深厚 的 文化 基础 。 | Die chinesische Kalligraphie hat ein tiefes kulturelles Fundament.
+S 完美 | 世界 上 没有 完美 的 人 。 | Es gibt keinen perfekten Menschen auf der Welt.
+S 体现 | 这 幅 国画 体现 了{le} 作者 对 大自然 的 热爱 。 | Dieses Gemälde bringt die Liebe des Künstlers zur Natur zum Ausdruck.
+S 观点 | 我 同意 你 的 观点 。 | Ich stimme deinem Standpunkt zu.
+
+# Lektion 4
+S 诗人 | 李白 是 中国 最 有名 的 诗人 之 一 。 | Li Bai ist einer der berühmtesten Dichter Chinas.
+S 理论 | 只{zhǐ} 懂 理论 是 不 够 的 ， 还 要 多 练习 。 | Nur die Theorie zu verstehen reicht nicht, man muss auch viel üben.
+S 思考 | 这个 问题 值得 我们 好好 思考 。 | Über diese Frage sollten wir gründlich nachdenken.
+S 原则 | 诚实 是 我 做 事 的 原则 。 | Ehrlichkeit ist das Prinzip, nach dem ich handle.
+S 本质 | 这 两 个 问题 看起来 不同 ， 本质 上 是 一样 的 。 | Die beiden Probleme sehen verschieden aus, sind aber ihrem Wesen nach gleich.
+
+# Lektion 5
+S 观念 | 年轻 人 和 老年 人 的 观念 常常 不 一样 。 | Junge und alte Menschen haben oft verschiedene Vorstellungen.
+S 矛盾 | 他 说 的 话 前后 矛盾 。 | Was er sagt, widerspricht sich.
+S 提倡 | 现在 很 多 城市 都{dōu} 提倡 环保 。 | Heute fördern viele Städte den Umweltschutz.
+S 概念 | 这个 概念 很 难 ， 你 能 举 个 例子 吗 ？ | Dieser Begriff ist schwierig, kannst du ein Beispiel nennen?
+S 逻辑 | 他 这 篇 文章 的 逻辑 很 清楚 。 | Die Logik seines Artikels ist sehr klar.
+
+G 1 | Einen Standpunkt einleiten: 从……来看, 不管怎样说
+rule: Mit 从……来看 sagst du, aus welcher Sicht du urteilst: „aus … Sicht“. Mit 不管怎样说 bleibst du trotz aller Einwände bei deiner Meinung: „wie man es auch sieht“. Beides steht meist am Satzanfang.
+pattern: 从 + [BLICKWINKEL] + 来看 ， + [URTEIL]  /  不管怎样说 ， + [FESTE AUSSAGE]
+trap: Im Deutschen reicht „aus meiner Sicht“. Im Chinesischen brauchst du beide Teile: 从 vorne und 来看 hinten.
+more: Nach 不管怎样说 folgt oft 都 oder 还是 („trotzdem“). Davor steht meist ein Einwand oder eine Diskussion, die du damit abschließt.
+E 从 这 一点 [来看] ， 你 是 对 的 。 | So gesehen hast du recht.
+E [不管] 怎样 说 ， 他 都{dōu} 是 我 的 朋友 。 | Wie man es auch sieht, er ist mein Freund.
+E 从 我 的 角度 [来看] ， 这个 观点 很 有 道理 。 | Aus meiner Sicht ist dieser Standpunkt sehr vernünftig.
+E [不管] 怎样 说 ， 练习 书法 对 孩子 有 好处 。 | Wie man es auch dreht, Kalligraphie zu üben tut Kindern gut.
+E 从 历史 [来看] ， 孔子 的 思想 对 中国 的 影响 非常 大 。 | Historisch gesehen hat das Denken von Konfuzius China enorm beeinflusst.
+X 来看 | 虽然 因为 如果
+
+D Der Kalligraphiekurs
+A: 王明 ， 你 为什么 开始 学 书法 了{le} ？ | Wang Ming, warum hast du angefangen, Kalligraphie zu lernen?
+B: 我 爷爷 说 ， 写 毛笔 字 能 让 人 安静 下来 。 | Mein Opa sagt, mit dem Pinsel zu schreiben macht einen ruhig.
+A: 从 我 的 角度 来看 ， 现在 用 电脑 写 字 方便 多 了{le} 。 | Aus meiner Sicht ist Schreiben am Computer heute viel praktischer.
+B: 你 说 得{de} 有 道理 ， 可是 书法 不 只{zhǐ} 是 写 字 。 | Da ist was dran, aber Kalligraphie ist mehr als nur Schreiben.
+A: 那 它 还 是 什么 ？ | Und was ist sie noch?
+B: 它 体现 了{le} 一 个 人 的 性格 和 追求 。 | Sie zeigt den Charakter eines Menschen und wonach er strebt.
+A: 这个 观点 很 有 意思 。 我 也 想 试 一下 。 | Ein interessanter Standpunkt. Ich möchte es auch mal probieren.
+B: 好 啊{a} ， 不管 怎样 说 ， 试 一 次 没有 坏处 。 | Gern, einmal zu probieren schadet auf keinen Fall.
+Q Wie findet A das Schreiben am Computer? | viel praktischer | sehr langweilig | schwieriger als mit dem Pinsel
+Q Was zeigt Kalligraphie laut B? | Charakter und Streben eines Menschen | wie reich jemand ist | wie alt jemand ist
+
+# Lektion 6
+S 思维 | 学习 外语 可以 改变 我们 的 思维 方式 。 | Eine Fremdsprache zu lernen kann unsere Denkweise verändern.
+S 象征 | 在 中国 ， 红色 象征 着{zhe} 幸福 和 好运 。 | In China symbolisiert Rot Glück und gutes Gelingen.
+S 意识 | 现在 大家 的 环保 意识 比 以前 强 多 了{le} 。 | Das Umweltbewusstsein ist heute viel stärker als früher.
+S 心态 | 遇到 困难 的 时候 ， 要 保持 好 的 心态 。 | Bei Schwierigkeiten sollte man eine positive Einstellung bewahren.
+S 意义 | 这个 礼物 对 我 有 特别 的 意义 。 | Dieses Geschenk hat für mich eine besondere Bedeutung.
+
+# Lektion 7
+S 虚心 | 他 很 虚心 ， 常常 向 别人 请教 。 | Er ist sehr bescheiden und fragt oft andere um Rat.
+S 勤奋 | 她 学习 很 勤奋 ， 每 天 很 早 就 起床 。 | Sie lernt sehr fleißig und steht jeden Tag früh auf.
+S 真诚 | 谢谢 你 真诚 的 建议 。 | Danke für deinen aufrichtigen Rat.
+S 善良 | 我 奶奶 是 一 个 很 善良 的 人 。 | Meine Oma ist ein sehr gutherziger Mensch.
+S 尊敬 | 学生 都{dōu} 很 尊敬 这 位 老师 。 | Alle Schüler haben großen Respekt vor diesem Lehrer.
+
+# Lektion 8
+S 讲究 | 中国 菜 很 讲究 颜色 和 味道 。 | Die chinesische Küche legt großen Wert auf Farbe und Geschmack.
+S 学者 | 很 多 学者 都{dōu} 研究 过{guo} 这 本 书 。 | Viele Gelehrte haben dieses Buch erforscht.
+S 认 | 你 认 一下 ， 这 是 什么 字 ？ | Schau mal, ob du es erkennst: Welches Zeichen ist das?
+S 说服 | 我 怎么 也 说服 不 了{liǎo} 他 。 | Ich kann ihn einfach nicht überzeugen.
+
+# Lektion 9
+S 结合 | 这个 作品 把 传统 和 现代 结合 在 一起 。 | Dieses Werk verbindet Tradition und Moderne.
+S 反 | 你 把 衣服 穿 反{fǎn} 了{le} 。 | Du hast deine Kleidung verkehrt herum an.
+S 突出 | 他 在 书法 方面 的 成就 很 突出 。 | Seine Leistungen in der Kalligraphie sind herausragend.
+S 视为 | 很 多 中国 人 把 红色 视为{wéi} 幸运 的 颜色 。 | Viele Chinesen betrachten Rot als Glücksfarbe.
+
+# Lektion 10
+S 无限 | 孩子 的 想象 力 是 无限 的 。 | Die Fantasie von Kindern ist grenzenlos.
+S 酸甜苦辣 | 他 这 一生 经历 过{guo} 各种 酸甜苦辣 。 | Er hat in seinem Leben alle Höhen und Tiefen erlebt.
+S 合 | 请 大家 把 书 合 上 。 | Bitte klappt alle eure Bücher zu.
+S 看作 | 他 一直 把 我 看作 自己 的 孩子 。 | Er hat mich immer wie sein eigenes Kind betrachtet.
+
+D Der alte Lehrer
+A: 安娜 ， 你 的 武术 老师 是 一 个 什么 样 的 人 ？ | Anna, was für ein Mensch ist dein Kampfkunstlehrer?
+B: 他 很 善良 ， 对 学生 也 很 真诚 ， 大家 都{dōu} 很 尊敬 他 。 | Er ist sehr gutherzig und aufrichtig zu uns Schülern, alle respektieren ihn.
+A: 他 上课 很 严格 吗 ？ | Ist er im Unterricht sehr streng?
+B: 很 严格 。 他 常常 说 ， 学 武术 要 勤奋 ， 也 要 虚心 。 | Sehr. Er sagt oft, beim Lernen von Kampfkunst müsse man fleißig und auch bescheiden sein.
+A: 你 觉得{de} 学 武术 的 意义 是 什么 ？ | Was ist für dich der Sinn der Kampfkunst?
+B: 不 只{zhǐ} 是 锻炼 身体 ， 更 重要 的 是 培养 好 的 心态 。 | Nicht nur Sport zu treiben, wichtiger ist, die richtige Einstellung zu entwickeln.
+A: 听 你 这么 一 说 ， 我 也 想 去 看 一下 了{le} 。 | Wenn du das so sagst, möchte ich auch mal hingehen und es mir ansehen.
+Q Wie ist der Lehrer zu seinen Schülern? | aufrichtig und gutherzig | gleichgültig | ungeduldig
+Q Was ist für B am wichtigsten? | eine gute Einstellung zu entwickeln | Wettkämpfe zu gewinnen | berühmt zu werden
