@@ -24,7 +24,7 @@ S 号召 | 学校 号召 大家 节约 用 水 。 | Die Schule ruft alle dazu a
 
 # Lektion 4
 S 后代 | 我们 要 为 后代 保护 好 环境 。 | Wir müssen die Umwelt für unsere Nachkommen gut schützen.
-S 历经 | 这 座 古老 的 建筑 历经 几百 年 ， 至今 仍旧 很 完整 。 | Dieses alte Gebäude hat Jahrhunderte überstanden und ist bis heute gut erhalten.
+S 历经 | 这 座 古老 的 建筑 历经 几百 年 ， 至今 仍旧 保存 得{de} 很 完整 。 | Dieses alte Gebäude hat Jahrhunderte überstanden und ist bis heute gut erhalten.
 S 漫长 | 在 漫长 的 历史 中 ， 汉字 发生 了{le} 很 大 的 变化 。 | Im Lauf der langen Geschichte haben sich die chinesischen Schriftzeichen stark verändert.
 S 持久 | 人们 都 希望 能 有 持久 的 和平 。 | Alle Menschen hoffen auf einen dauerhaften Frieden.
 S 前期 | 这个 朝代 前期 非常 强大 。 | In ihrer Frühphase war diese Dynastie sehr mächtig.
@@ -45,7 +45,7 @@ A: 历经 这么 长{cháng} 的 岁月 ， 能 保存 下来 真 不 容易 。
 B: 听说 是 在 一 个 古代 遗址 里 发现 的 。 | Es soll in einer alten Ausgrabungsstätte gefunden worden sein.
 A: 不 知道 后人 看到 我们 的 手机 会 怎么 想 。 | Was unsere Nachfahren wohl denken, wenn sie unsere Handys sehen?
 Q Welche Zeit sehen sich die beiden zuerst an? | die Tang-Dynastie | die Qing-Dynastie | die Gegenwart
-Q Wem gehörte der Gegenstand, den A zeigt? | einer Prinzessin | einem Minister | einem König
+Q Wer hat den Gegenstand benutzt, den A zeigt? | eine Prinzessin | ein Minister | ein König
 
 # Lektion 6
 S 后期 | 到 了{le} 这个 朝代 的 后期 ， 国家 越来越 弱 。 | In der späten Phase dieser Dynastie wurde das Land immer schwächer.

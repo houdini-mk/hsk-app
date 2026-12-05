@@ -13,14 +13,14 @@ S 助理 | 王 经理 的 助理 会 给 您 打 电话 。 | Der Assistent von 
 S 兼职 | 很多 大学生 周末 做 兼职 。 | Viele Studierende haben am Wochenende einen Nebenjob.
 S 主管 | 这 件 事 你 得{děi} 先 问问 主管 。 | In dieser Sache musst du zuerst die Leiterin fragen.
 S 上级 | 这个 问题 我 需要 向 上级 报告 。 | Dieses Problem muss ich meinem Vorgesetzten melden.
-S 得以 | 在 大家 的 帮助 下 ， 问题 得以 顺利 解决 。 | Dank der Hilfe aller konnte das Problem problemlos gelöst werden.
+S 得以 | 在 大家 的 帮助 下 ， 问题 得以 顺利 解决 。 | Dank der Hilfe aller konnte das Problem reibungslos gelöst werden.
 
 # Lektion 3
 S 助手 | 他 是 我 工作 上 最 好 的 助手 。 | Er ist bei der Arbeit mein bester Helfer.
 S 职位 | 你 想 申请 什么 职位 ？ | Auf welche Stelle möchtest du dich bewerben?
 S 高层 | 公司 高层 下 周 要 开会 讨论 这个 计划 。 | Die Führungsebene der Firma trifft sich nächste Woche, um diesen Plan zu besprechen.
 S 总裁 | 公司 的 总裁 今天 来 我们 部门 了{le} 。 | Der Vorstandsvorsitzende der Firma ist heute in unsere Abteilung gekommen.
-S 值班 | 今天 晚上 我 值班 ， 不 能 和 你们 吃饭 了{le} 。 | Heute Abend habe ich Dienst und kann nicht mit euch essen.
+S 值班 | 今天 晚上 我 值班 ， 不 能 和 你们 一起 吃饭 了{le} 。 | Heute Abend habe ich Dienst und kann nicht mit euch essen.
 
 # Lektion 4
 S 从业 | 他 在 医疗 行业 从业 二十 年 了{le} 。 | Er ist seit zwanzig Jahren im Gesundheitswesen tätig.
@@ -53,7 +53,7 @@ B: 薪水 还 可以 ， 公司 还 给 交通 补贴 。 | Das Gehalt ist ganz 
 A: 听 起来 不错 ， 比 我 的 兼职 好多 了{le} 。 | Klingt gut, viel besser als mein Nebenjob.
 Q Welche Stelle hat B bekommen? | Assistentin des Managers | Leiterin einer Abteilung | Angestellte bei einer Bank
 Q Was bekommt B zusätzlich zum Gehalt? | einen Fahrtkostenzuschuss | eine Wohnung | ein Mittagessen
-Q Was hat A? | einen Nebenjob | eine neue Stelle als Manager | gerade Urlaub
+Q Was erfährt man über A? | A hat einen Nebenjob. | A ist selbst Manager. | A hat gerade Urlaub.
 
 # Lektion 7
 S 配备 | 每 个 办公室 都 配备 了{le} 电脑 和 打印机 。 | Jedes Büro ist mit Computern und Druckern ausgestattet.
@@ -82,18 +82,18 @@ pattern: [WER] + 所 + [VERB] + 的 (+ [SACHE])  /  为 + [WER] + 所 + [VERB]
 trap: Im Deutschen steht ein „was“ oder „das“ am Anfang. 所 ist kein Fragewort und steht nicht am Satzanfang, sondern nach der Person und direkt vor dem Verb.
 more: Ohne 所 bleibt der Sinn oft gleich: 我知道的 und 我所知道的 bedeuten beide „was ich weiß“. Mit 所 klingt es förmlicher. Häufige feste Wendungen sind 据我所知 (soweit ich weiß), 大家所说的 (wovon alle sprechen) und 为人所知 (den Leuten bekannt).
 E 我 [所] 知道 的 不 多 。 | Was ich weiß, ist nicht viel.
-E 据 我 [所] 知 ， 他 已经 离职 了{le} 。 | Soweit ich weiß, hat er schon gekündigt.
-E 你 [所] 说 的 情况 ， 我们 会 认真 考虑 。 | Die Lage, die du schilderst, werden wir sorgfältig prüfen.
+E 据 我 [所] 知 ， 他 已经 离职 了{le} 。 | Soweit ich weiß, hat er die Firma schon verlassen.
+E 你 [所] 说 的 情况 ， 我们 会 认真 考虑 。 | Die Situation, die du schilderst, werden wir sorgfältig prüfen.
 E 这 就 是 大家 [所] 关心 的 问题 。 | Das ist die Frage, die alle beschäftigt.
 E 这 家 公司 的 产品 早已 为{wéi} 人们 [所] 熟悉 。 | Die Produkte dieser Firma sind den Leuten längst vertraut.
-X 所 | 被 把 得 地
+X 所 | 把 地 着 了
 
 # Lektion 10
 S 听取 | 经理 很 愿意 听取 员工 的 意见 。 | Der Manager hört sich gern die Meinungen der Mitarbeiter an.
 S 素质 | 这 家 公司 很 重视 员工 的 素质 。 | Diese Firma legt großen Wert auf die Qualitäten ihrer Mitarbeiter.
 S 高手 | 说到 电脑 ， 小 王 可 是 个 高手 。 | Wenn es um Computer geht, ist Xiao Wang ein echtes Ass.
 S 潜力 | 这个 年轻人 很 有 潜力 。 | Dieser junge Mensch hat großes Potenzial.
-S 认同 | 我 很 认同 你 的 看法 。 | Ich teile deine Ansicht voll und ganz.
+S 认同 | 我 很 认同 你 的 看法 。 | Ich teile deine Ansicht.
 
 # Lektion 11
 S 倾听 | 好 的 领导 懂得 倾听 别人 的 想法 。 | Eine gute Führungskraft versteht es, den Ideen anderer zuzuhören.
@@ -105,7 +105,7 @@ S 工夫 | 他 花 了{le} 很多 工夫 准备 面试 。 | Er hat viel Zeit un
 # Lektion 12
 S 杰出 | 她 是 一 位 杰出 的 工程师 。 | Sie ist eine herausragende Ingenieurin.
 S 精心 | 为了 这 次 展览 ， 团队 做 了{le} 精心 的 准备 。 | Das Team hat sich sorgfältig auf diese Ausstellung vorbereitet.
-S 高超 | 这 位 医生 的 手术 水平 很 高超 。 | Diese Ärztin operiert hervorragend.
+S 高超 | 这 位 医生 的 手术 技术 很 高超 。 | Diese Ärztin operiert hervorragend.
 S 艰辛 | 只有 他 自己 知道 创业 的 艰辛 。 | Nur er selbst weiß, wie mühsam die Firmengründung war.
 S 调动 | 他 下 个 月 要 调动{diàodòng} 到 北京 工作 。 | Er wird nächsten Monat nach Peking versetzt.
 
@@ -113,7 +113,7 @@ D Ein Vorschlag im Team
 A: 经理 采纳 你 的 建议 了{le} 吗 ？ | Hat der Manager deinen Vorschlag angenommen?
 B: 采纳 了{le} 。 他 先 征求 了{le} 大家 的 意见 ， 很多 人 都 赞同 。 | Ja. Er hat erst die Meinung aller eingeholt, und viele waren dafür.
 A: 太 好 了{le} ！ 你 的 努力 终于 得到 认可 了{le} 。 | Super! Endlich werden deine Anstrengungen anerkannt.
-B: 是 啊 ， 为了 这个 方案 ， 我 花 了{le} 不少 工夫 。 | Ja, ich habe eine Menge Zeit und Mühe in diesen Plan gesteckt.
+B: 是 啊 ， 为了 这个 方案 ， 我 花 了{le} 不少 工夫 。 | Ja, ich habe eine Menge Zeit und Mühe in dieses Konzept gesteckt.
 A: 我们 经理 很 愿意 倾听 员工 的 想法 。 | Unser Manager hört sich die Ideen der Mitarbeiter wirklich gern an.
 B: 对 ， 他 还 承诺 给 我们 配备 新 电脑 呢 。 | Stimmt, er hat uns sogar neue Computer zugesagt.
 Q Was ist mit B's Vorschlag passiert? | Er wurde angenommen. | Er wurde abgelehnt. | Er wird erst nächstes Jahr besprochen.
@@ -124,7 +124,7 @@ Q Was hat der Manager versprochen? | neue Computer | ein höheres Gehalt | mehr 
 S 当选 | 小 张 当选 了{le} 今年 的 优秀 员工 。 | Xiao Zhang wurde dieses Jahr zur besten Mitarbeiterin gewählt.
 S 细致 | 她 工作 很 细致 ， 几乎 没 出 过{guo} 错 。 | Sie arbeitet sehr sorgfältig und hat fast nie einen Fehler gemacht.
 S 定位 | 找 工作 以前 ， 要 先 给 自己 定位 。 | Bevor man Arbeit sucht, sollte man sich erst klar positionieren.
-S 正规 | 找 兼职 一定 要 找 正规 的 公司 。 | Bei der Suche nach einem Nebenjob sollte man unbedingt eine seriöse, ordentlich angemeldete Firma wählen.
+S 正规 | 找 兼职 一定 要 找 正规 的 公司 。 | Für einen Nebenjob sollte man sich unbedingt eine seriöse Firma suchen.
 S 前景 | 这个 行业 的 发展 前景 很 好 。 | Diese Branche hat sehr gute Entwicklungsaussichten.
 
 # Lektion 14

@@ -38,7 +38,7 @@ S 夜市 | 这个 夜市 的 小吃 又 多 又 便宜 。 | Auf diesem Nachtmar
 
 # Lektion 6
 S 戏 | 爷爷 很 喜欢 看 戏 。 | Opa geht sehr gern ins Theater.
-S 舞蹈 | 她 从 小 就 学习 舞蹈 。 | Sie lernt seit ihrer Kindheit Tanz.
+S 舞蹈 | 她 从 小 就 学习 舞蹈 。 | Sie lernt schon seit ihrer Kindheit tanzen.
 S 传 | 这个 故事 是 一代 一代 传 下来 的 。 | Diese Geschichte wurde von Generation zu Generation weitergegeben.
 S 神话 | 很 多 中国 神话 都 很 有意思 。 | Viele chinesische Mythen sind sehr interessant.
 S 故乡 | 每 到 过节 ， 我 就 特别 想念 我 的 故乡 。 | Immer wenn ein Fest ansteht, vermisse ich meine Heimat besonders.
@@ -93,7 +93,7 @@ B: 你 可以 先 去 博物馆 看 一 看 ， 然后 去 胡同 走 一 走 �
 A: 胡同 有 什么 特色 ？ | Was ist das Besondere an den Hutongs?
 B: 那里 很 静 ， 还 保留 着 很 多 古老 的 房子 。 | Dort ist es sehr ruhig, und viele uralte Häuser sind noch erhalten.
 A: 那些 房子 是 什么 时候 修建 的 ？ | Wann wurden diese Häuser gebaut?
-B: 有的 已经 有 五百 年 了 ， 还 有 很 多 有意思 的 传说 呢 。 | Manche sind schon fünfhundert Jahre alt, und es gibt viele spannende Legenden dazu.
+B: 有的 已经 有 一百 多 年 了 ， 还 有 很 多 有意思 的 传说 呢 。 | Manche sind schon über hundert Jahre alt, und es gibt viele spannende Legenden dazu.
 A: 太 好 了 ！ 那 晚上 呢 ？ | Toll! Und abends?
 B: 晚上 可以 去 夜市 ， 那儿 的 小吃 丰富多彩 。 | Abends kannst du auf den Nachtmarkt gehen, dort gibt es allerlei Snacks.
 Q Was soll man laut B zuerst besuchen? | das Museum | den Nachtmarkt | die Große Mauer

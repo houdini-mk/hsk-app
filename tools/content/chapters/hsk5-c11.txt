@@ -13,7 +13,7 @@ S 职工 | 这个 厂 有 两百 多 个 职工 。 | Diese Fabrik hat über zwe
 S 聘请 | 公司 聘请 了{le} 一 位 有 经验 的 律师 。 | Die Firma hat einen erfahrenen Anwalt engagiert.
 S 实习 | 暑假 我 在 一 家 银行 实习 。 | In den Sommerferien mache ich ein Praktikum bei einer Bank.
 S 从事 | 我 爸爸 从事 教育 工作 三十 年 了{le} 。 | Mein Vater ist seit dreißig Jahren im Bildungsbereich tätig.
-S 担任 | 她 在 公司 担任 经理 。 | Sie ist in der Firma als Managerin tätig.
+S 担任 | 她 在 公司 担任 经理 。 | Sie hat in der Firma den Posten der Managerin inne.
 
 # Lektion 3
 S 业务 | 他 刚 来 公司 ， 对 业务 还 不 太 熟悉 。 | Er ist neu in der Firma und mit den Aufgaben noch nicht so vertraut.
@@ -30,10 +30,10 @@ S 待遇 | 这 家 公司 的 待遇 很 不错 。 | Bezahlung und Leistungen d
 S 挣 | 他 一 个 月 挣 八千 块 钱 。 | Er verdient 8000 Yuan im Monat.
 
 G 1 | Hin und her, am Ende doch: A来A去
-rule: Setze dasselbe Verb vor 来 und vor 去, wenn etwas immer wieder getan wird. Danach steht oft das Ergebnis: Mit 还是, 都是 oder 就是 sagst du, dass am Ende doch alles beim Gleichen bleibt.
+rule: Setze dasselbe Verb vor 来 und vor 去, wenn etwas immer wieder getan wird. Danach steht oft, was am Ende herauskommt, eingeleitet mit 还是, 都是 oder 就是.
 pattern: [VERB] + 来 + [VERB] + 去 ， 还是 / 都是 / 就是 + [ERGEBNIS]
 trap: 来 und 去 bedeuten hier nicht „kommen“ und „gehen“. 想来想去 heißt „hin und her überlegen“.
-more: Typisch sind 想来想去 (hin und her überlegen), 说来说去 (man kann es drehen, wie man will), 改来改去 (ständig ändern), 找来找去 (überall suchen). Das Verb ist meist nur eine Silbe lang. 都是 betont, dass alle Ergebnisse gleich sind. 就是 nennt den einen Punkt, auf den alles hinausläuft.
+more: Typisch sind 想来想去 (hin und her überlegen), 说来说去 (man kann es drehen, wie man will), 改来改去 (ständig ändern), 找来找去 (überall suchen). Das Verb ist meist nur eine Silbe lang. 还是 heißt hier „am Ende doch“. 都是 betont, dass alle Ergebnisse gleich sind. 就是 nennt den einen Punkt, auf den alles hinausläuft.
 E 他们 讨论 [来] 讨论 去 。 | Sie diskutieren hin und her.
 E 老板 总是 改 [来] 改 去 ， 员工 很 累 。 | Der Chef ändert ständig alles wieder, das ist für die Mitarbeiter anstrengend.
 E 我 想 [来] 想 去 ， 还是 决定 辞职 。 | Ich habe hin und her überlegt und mich am Ende doch entschieden zu kündigen.
@@ -102,7 +102,7 @@ A: 你 的 方案 提交 了{le} 吗 ？ | Hast du dein Konzept eingereicht?
 B: 提交 了{le} ， 可是 经理 让 我 再 修改 一下 。 | Ja, aber der Manager will, dass ich es noch einmal überarbeite.
 A: 客户 那边 呢 ？ | Und beim Kunden?
 B: 客户 很 满意 ， 下 个 星期 就 签订 合同 。 | Der Kunde ist sehr zufrieden, nächste Woche wird der Vertrag unterzeichnet.
-A: 太 好 了{le} ！ 那 你 可以 休息 几 天 了{le} 。 | Super! Dann kannst du ja ein paar Tage ausruhen.
+A: 太 好 了{le} ！ 那 你 可以 休息 几 天 了{le} 。 | Super! Dann kannst du dich ja ein paar Tage ausruhen.
 B: 休息 不 了{liǎo} ， 公司 要 派 我 去 广州 出差 。 | Daraus wird nichts, die Firma schickt mich auf Dienstreise nach Guangzhou.
 Q Was soll B mit dem Konzept machen? | es noch einmal überarbeiten | es dem Kunden schicken | es verwerfen
 Q Was passiert nächste Woche? | Der Vertrag wird unterzeichnet. | Die Schulung beginnt. | B hat Urlaub.
@@ -110,9 +110,9 @@ Q Warum kann B sich nicht ausruhen? | B muss auf Dienstreise. | B ist bei einer 
 
 # Lektion 9
 S 应当 | 员工 应当 按时 上班 。 | Mitarbeiter sollen pünktlich zur Arbeit kommen.
-S 必 | 王 经理 每 天 早上 必 喝 一 杯 咖啡 。 | Manager Wang trinkt jeden Morgen unbedingt eine Tasse Kaffee.
+S 必 | 王 经理 每 天 早上 必 喝 一 杯 咖啡 。 | Manager Wang trinkt ausnahmslos jeden Morgen eine Tasse Kaffee.
 S 打断 | 别人 说话 的 时候 ， 不要 打断 他 。 | Wenn jemand spricht, soll man ihn nicht unterbrechen.
-S 反复 | 这个 方案 我们 反复 修改 了{le} 很 多 次 。 | Wir haben dieses Konzept immer wieder und viele Male überarbeitet.
+S 反复 | 这个 方案 我们 反复 修改 了{le} 很 多 次 。 | Wir haben dieses Konzept immer wieder überarbeitet, sehr oft sogar.
 
 # Lektion 10
 S 能干 | 新 来 的 秘书 很 能干 。 | Die neue Sekretärin ist sehr tüchtig.

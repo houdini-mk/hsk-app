@@ -10,7 +10,7 @@ S 要么 | 要么 吃 米饭 ， 要么 吃 面条 ， 你 选 吧 。 | Entwede
 # Lektion 2
 S 端 | 服务员 端 来 了 两 碗 热 汤 。 | Die Bedienung brachte zwei Schalen heiße Suppe herbei.
 S 醋 | 我 吃 饺子 喜欢 放 一点儿 醋 。 | Zu Teigtaschen nehme ich gern ein bisschen Essig.
-S 盘 | 这 盘 菜 特 好吃 ， 你 尝尝 。 | Dieser Teller hier schmeckt besonders gut, probier mal.
+S 盘 | 这 盘 菜 特 好吃 ， 你 尝尝 。 | Das Gericht auf diesem Teller ist besonders lecker, probier mal.
 S 品尝 | 欢迎 大家 品尝 我们 的 特色 菜 。 | Wir laden alle ein, unsere Spezialitäten zu probieren.
 S 脆 | 这个 苹果 又 脆 又 甜 。 | Dieser Apfel ist knackig und süß.
 
@@ -19,7 +19,7 @@ S 辣椒 | 我 不 能 吃 辣 ， 请 别 放 辣椒 。 | Ich vertrage nichts 
 S 酱 | 这 种{zhǒng} 酱 又 香 又 辣 ， 配 面条 特 好吃 。 | Diese Soße ist aromatisch und scharf, zu Nudeln schmeckt sie besonders gut.
 S 烫 | 汤 很 烫 ， 小心 一点儿 。 | Die Suppe ist sehr heiß, sei vorsichtig.
 S 胃口 | 天气 太 热 了 ， 我 一点儿 胃口 也 没有 。 | Es ist so heiß, ich habe überhaupt keinen Appetit.
-S 冲#3779 | 这 瓶 醋 的 味道 很 冲{chòng} 。 | Dieser Essig riecht und schmeckt sehr stechend.
+S 冲#3779 | 这 瓶 醋 的 味道 很 冲{chòng} 。 | Dieser Essig hat einen sehr stechenden Geruch.
 
 # Lektion 4
 S 罐 | 冰箱 里 还{hái} 有 两 罐 啤酒 。 | Im Kühlschrank sind noch zwei Dosen Bier.
@@ -39,7 +39,7 @@ G 1 | Entweder … oder: 要么……要么……
 rule: Stelle 要么 vor jede der beiden Möglichkeiten: „entweder das eine oder das andere“. Es passt, wenn man zwischen zwei Wegen wählen muss, oft bei Vorschlägen und Plänen.
 pattern: 要么 + [MÖGLICHKEIT 1] ， 要么 + [MÖGLICHKEIT 2]
 trap: Im Deutschen reicht „oder“ in der Mitte. Im Chinesischen steht 要么 normalerweise zweimal, auch vor der ersten Möglichkeit.
-more: Wer die Handlung ausführt, kann vor oder nach 要么 stehen: 要么你来 (entweder kommst du), 我们要么看电影 (wir sehen entweder einen Film). Für eine echte Frage „A oder B?“ nimmt man dagegen 还是: 你喝茶还是喝水？
+more: Wechselt die handelnde Person, steht sie nach 要么: 要么你来，要么我去. Bleibt sie dieselbe, steht sie meist einmal davor: 我们要么看电影，要么去公园. Für eine echte Frage „A oder B?“ nimmt man dagegen 还是: 你喝茶还是喝水？
 E [要么] 你 来 ， [要么] 我 去 。 | Entweder du kommst, oder ich gehe zu dir.
 E [要么] 喝 茶 ， [要么] 喝 粥 ， 你 选 吧 。 | Entweder Tee oder Reisbrei, du hast die Wahl.
 E 周末 我们 [要么] 看 电影 ， [要么] 去 公园 。 | Am Wochenende gehen wir entweder ins Kino oder in den Park.
@@ -78,7 +78,7 @@ S 吞 | 慢慢 吃 ， 不要 一 口 吞 下去 。 | Iss langsam und schluck e
 S 滴 | 在 汤 里 滴 几 滴 醋 ， 味道 更 好 。 | Träufle ein paar Tropfen Essig in die Suppe, dann schmeckt sie noch besser.
 S 串 | 我们 点 了 二十 串 羊肉 。 | Wir haben zwanzig Lammfleischspieße bestellt.
 S 粒 | 他 吃 得{de} 很 干净 ， 碗 里 一 粒 米 也 没 剩 。 | Er hat alles aufgegessen, kein einziges Reiskorn ist in der Schale geblieben.
-S 夹 | 妈妈 给 我 夹{jiā} 了 一 块 鱼 。 | Mama hat mir mit den Stäbchen ein Stück Fisch gereicht.
+S 夹 | 妈妈 给 我 夹{jiā} 了 一 块 鱼 。 | Mama hat mir mit den Stäbchen ein Stück Fisch in die Schale gelegt.
 S 吐#4933 | 他 尝 了 一 口 ， 马上 就 吐{tǔ} 了 出来 。 | Er probierte einen Bissen und spuckte ihn sofort wieder aus.
 
 # Lektion 9
@@ -99,7 +99,7 @@ G 2 | Abwechselnd und verstreut: 你一口我一口, 东一A西一A
 rule: „A 一 + Zählwort, B 一 + Zählwort“ heißt: zwei oder mehr wechseln sich ab. „东一 …, 西一 …“ heißt: etwas liegt oder passiert ungeordnet, mal hier, mal dort.
 pattern: 你 + 一 + [ZÄHLWORT] + 我 + 一 + [ZÄHLWORT]  oder  东 + 一 + [ZÄHLWORT] + (DING) + 西 + 一 + [ZÄHLWORT] + (DING)
 trap: 你 und 我 meinen hier nicht nur „du“ und „ich“, sondern „der eine … der andere“. 东 und 西 meinen nicht wirklich Osten und Westen.
-more: Ein Zählwort ist das kleine Wort zwischen Zahl und Ding, zum Beispiel 个, 口 (Bissen), 句 (Satz) oder 串 (Spieß). Danach folgt oft, was dabei passiert: 大家你一句我一句地聊了起来 (alle redeten durcheinander los).
+more: Ein Zählwort ist das kleine Wort zwischen Zahl und Ding, zum Beispiel 个, 口 (Bissen), 句 (Satz) oder 串 (Spieß). Danach folgt oft, was dabei passiert: 大家你一句我一句地聊了起来 (alle fingen an zu plaudern, einer nach dem anderen warf etwas ein).
 E 你 [一] 口 我 [一] 口 ， 蛋糕 很 快 就 吃 完 了 。 | Abwechselnd nahm jeder einen Bissen, und der Kuchen war schnell weg.
 E 大家 你 [一] 串 我 [一] 串 ， 吃 得{de} 很 开心 。 | Alle griffen sich Spieß um Spieß und aßen vergnügt.
 E 朋友们 你 [一] 句 我 [一] 句 地{de} 聊 了 起来 。 | Die Freunde fingen an zu plaudern, ein Wort gab das andere.
@@ -143,7 +143,7 @@ S 肥 | 这 块 肉 太 肥 了 ， 我 不 想 吃 。 | Dieses Stück Fleisch 
 
 # Lektion 14
 S 有机 | 超市 里 的 有机 蔬菜 比较 贵 。 | Das Biogemüse im Supermarkt ist ziemlich teuer.
-S 适宜 | 香蕉 不 适宜 放 在 冰箱 里 。 | Bananen sind nicht dafür geeignet, im Kühlschrank zu liegen.
+S 适宜 | 香蕉 不 适宜 放 在 冰箱 里 。 | Der Kühlschrank ist zum Aufbewahren von Bananen nicht geeignet.
 S 气味 | 冰箱 里 有 一 种{zhǒng} 奇怪 的 气味 。 | Im Kühlschrank riecht es irgendwie seltsam.
 S 粉 | 菜 里 放 点儿 辣椒 粉 ， 味道 更 香 。 | Mit etwas Chilipulver schmeckt das Gericht noch aromatischer.
 
@@ -161,7 +161,7 @@ B: 米饭 、 蔬菜 和 鸡蛋 ， 维生素 和 蛋白质 都 有 了 。 | Re
 A: 你 买 有机 蔬菜 吗 ？ 听说 价格 很 昂贵 。 | Kaufst du Biogemüse? Ich habe gehört, es ist sehr teuer.
 B: 有时候 买 ， 不过 普通 的 蔬菜 更 实惠 。 | Manchmal, aber normales Gemüse ist preiswerter.
 A: 我 工作 太 忙 ， 没有 时间 做饭 。 | Ich habe bei der Arbeit zu viel zu tun und keine Zeit zum Kochen.
-B: 用 电饭锅 很 方便 ， 晚上 放 好 米 和 水 ， 早上 就 能 喝 粥 了 。 | Mit dem Reiskocher ist es ganz bequem: Abends Reis und Wasser hinein, und morgens gibt es Reisbrei.
+B: 用 电饭锅 很 方便 ， 晚上 放 好 米 和 水 ， 预约 一下 ， 早上 就 能 喝 粥 了 。 | Mit dem Reiskocher ist es ganz bequem: Abends Reis und Wasser hinein, den Timer stellen, und morgens gibt es Reisbrei.
 A: 听 起来 不错 ， 我 也 试试 。 | Klingt gut, das probiere ich auch.
 Q Warum kocht B selbst? | Das Essen auswärts hat zu viel Fett. | B hat gerade Urlaub. | Die Restaurants sind zu weit weg.
 Q Was findet B preiswerter? | normales Gemüse | Biogemüse | Essen im Restaurant

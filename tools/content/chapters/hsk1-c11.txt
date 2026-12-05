@@ -6,7 +6,7 @@ S 工作 | 你 在 哪儿 工作 ？ | Wo arbeitest du?
 S 公司 | 我 爸爸 在 一 个 大 公司 工作 。 | Mein Vater arbeitet in einer großen Firma.
 S 上班 | 我 早上 九 点 上班 。 | Ich fange morgens um neun Uhr mit der Arbeit an.
 S 打电话 | 他 正在 打电话 呢 。 | Er telefoniert gerade.
-S 喂#218 | 喂 ， 是 妈妈 吗 ？ | Hallo, Mama, bist du's?
+S 喂#218 | 喂{wéi} ， 是 妈妈 吗 ？ | Hallo, Mama, bist du's?
 
 # Wörter 2
 S 忙 | 你 今天 忙 吗 ？ | Hast du heute viel zu tun?
@@ -21,7 +21,7 @@ S 少 | 今天 商店 里 的 人 很 少 。 | Heute sind nur wenige Leute im L
 S 见 | 明天 见 ！ | Bis morgen!
 
 D Ein Anruf bei Anna
-A: 喂 ， 安娜 吗 ？ 我 是 王明 。 | Hallo, Anna? Hier ist Wang Ming.
+A: 喂{wéi} ， 安娜 吗 ？ 我 是 王明 。 | Hallo, Anna? Hier ist Wang Ming.
 B: 王明 ， 你 好 ！ | Hallo, Wang Ming!
 A: 你 现在 忙 吗 ？ | Hast du gerade viel zu tun?
 B: 很 忙 ， 我 还 在 公司 上班 呢 。 | Ja, sehr. Ich bin noch bei der Arbeit in der Firma.

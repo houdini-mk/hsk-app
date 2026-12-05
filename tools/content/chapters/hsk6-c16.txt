@@ -12,7 +12,7 @@ S 本土 | 这 是 一 个 本土 品牌 ， 在 当地 很 受 欢迎 。 | Das
 S 地形 | 这里 的 地形 很 复杂 ， 开车 要 小心 。 | Das Gelände hier ist sehr unübersichtlich, beim Fahren muss man aufpassen.
 S 州 | 你 哥哥 在 美国 的 哪 个 州 上学 ？ | In welchem US-Bundesstaat studiert dein älterer Bruder?
 S 岸 | 小 船 慢慢 地{de} 靠 岸 了{le} 。 | Das kleine Boot legte langsam am Ufer an.
-S 沿海 | 沿海 城市 的 天气 一般 比较 湿 。 | In den Städten an der Küste ist die Luft meist eher feucht.
+S 沿海 | 沿海 城市 的 空气 一般 比较 湿 。 | In den Städten an der Küste ist die Luft meist eher feucht.
 S 风雨 | 这么 多 年 ， 他们 一起 经历 了{le} 很 多 风雨 。 | In all den Jahren haben sie gemeinsam viele schwere Zeiten durchgestanden.
 
 # Lektion 3
@@ -30,7 +30,7 @@ S 海拔 | 这 座 山 海拔 三千 多 米 。 | Dieser Berg ist über dreitau
 S 草原 | 夏天 的 草原 一 眼 看 不 到 边 。 | Die Steppe im Sommer reicht, so weit das Auge blickt.
 
 # Lektion 5
-S 地方#3892 | 我 爷爷 最 爱 看 地方{dìfāng} 戏 。 | Mein Opa sieht am liebsten die örtliche Oper.
+S 地方#3892 | 我 爷爷 最 爱 看 地方{dìfāng} 戏 。 | Mein Opa sieht am liebsten die Opern aus unserer Region.
 S 南极洲 | 南极洲 是 世界 上 最 冷 的 地方{dìfang} 。 | Die Antarktis ist der kälteste Ort der Welt.
 S 山顶 | 我们 终于 爬 到 了{le} 山顶 。 | Endlich haben wir den Berggipfel erreicht.
 S 海域 | 这 片 海域 有 很 多 种{zhǒng} 鱼 。 | In diesem Meeresgebiet gibt es viele Fischarten.
@@ -57,7 +57,7 @@ A: 山坡 上 还 开 满 了{le} 花 。 | Und der Berghang ist voller Blumen.
 B: 远处 的 山峰 上 还 有 雪 呢 。 | Auf den fernen Gipfeln liegt sogar noch Schnee.
 A: 这里 海拔 多少 米 ？ | Wie hoch sind wir hier eigentlich?
 B: 两千 多 米 ， 所以 有点儿 冷 。 | Über zweitausend Meter, deshalb ist es etwas kalt.
-A: 住 在 这里 比 住 在 都市 里 舒服 多 了{le} 。 | Hier zu wohnen ist viel angenehmer als in der Großstadt.
+A: 冷 一点儿 没关系 ， 这里 比 都市 里 舒服 多 了{le} 。 | Das bisschen Kälte macht nichts, hier ist es viel angenehmer als in der Großstadt.
 Q Wo sind A und B gerade? | auf einem Berggipfel | an der Küste | in einer Großstadt
 Q Warum ist es dort etwas kalt? | weil sie über zweitausend Meter hoch sind | weil es Winter ist | weil es stark regnet
 
@@ -90,7 +90,7 @@ more: Auch die Person, die selbst etwas tut oder fühlt, kann nach 把 stehen: �
 E 这 件 事 [把] 我 高兴 坏 了{le} 。 | Diese Sache hat mich riesig gefreut.
 E 这 场 雨 [把] 我 的 衣服 淋 湿 了{le} 。 | Der Regen hat meine Kleidung völlig durchnässt.
 E 连续 的 干旱 [把] 农民 急 坏 了{le} 。 | Die anhaltende Dürre hat die Bauern in große Sorge gestürzt.
-E 炎热 的 天气 [把] 大家 热 得{de} 睡 不 着{zháo} 觉{jiào} 。 | Die brütende Hitze lässt alle vor Wärme nicht schlafen.
+E 炎热 的 天气 [把] 大家 热 得{de} 睡 不 着{zháo} 觉{jiào} 。 | Bei dieser brütenden Hitze kann einfach niemand schlafen.
 E 这个 好 消息 [把] 他 高兴 得{de} 一 个 晚上 都 没 睡 好 。 | Über die gute Nachricht hat er sich so gefreut, dass er die ganze Nacht schlecht geschlafen hat.
 X 把 | 被 从 向 跟
 
@@ -120,7 +120,7 @@ A: 你 听 ， 外面 打雷 了{le} 。 | Hör mal, draußen donnert es.
 B: 刚才 还 有 一 道 闪电 ， 好 亮 啊 ！ | Gerade war auch ein Blitz da, richtig hell!
 A: 天气 预报 说 台风 要 来 了{le} 。 | Laut Wetterbericht kommt ein Taifun.
 B: 那 明天 我们 还 能 去 海 边 吗 ？ | Können wir dann morgen noch ans Meer?
-A: 别 去 了{le} ， 太 险 了{le} ， 听说 有些 地方{dìfang} 已经 发 洪水 了{le} 。 | Lieber nicht, das ist zu gefährlich. Mancherorts soll es schon Hochwasser geben.
+A: 别 去 了{le} ， 太 危险 了{le} ， 听说 有些 地方{dìfang} 已经 发 洪水 了{le} 。 | Lieber nicht, das ist zu gefährlich. Mancherorts soll es schon Hochwasser geben.
 B: 好 吧 ， 那 我们 在 家 看 电影 。 | Na gut, dann schauen wir zu Hause einen Film.
 A: 希望 雨 停 了{le} 以后 能 看 到 彩虹 。 | Hoffentlich sehen wir einen Regenbogen, wenn der Regen aufhört.
 Q Was soll laut Wetterbericht kommen? | ein Taifun | eine Dürre | starker Schneefall
@@ -136,7 +136,7 @@ S 田 | 爷爷 每 天 早上 都 去 田 里 看 一 看 。 | Opa geht jeden M
 # Lektion 15
 S 清 | 河水 很 清 ， 能 看见 里面 的 小 鱼 。 | Das Flusswasser ist so klar, dass man die kleinen Fische darin sehen kann.
 S 灾害 | 提前 做 好 准备 ， 可以 减少 自然 灾害 带来 的 损失 。 | Wer sich rechtzeitig vorbereitet, kann die Schäden durch Naturkatastrophen verringern.
-S 土壤 | 这 种{zhǒng} 植物 适合 在 湿 的 土壤 里 生长 。 | Diese Pflanze wächst am besten in feuchter Erde.
+S 土壤 | 这 种{zhǒng} 植物 适合 在 潮湿 的 土壤 里 生长 。 | Diese Pflanze wächst am besten in feuchter Erde.
 S 种地 | 我 爸爸 妈妈 在 老家 种地 。 | Meine Eltern bestellen in unserem Heimatort das Land.
 S 农田 | 村庄 周围 都 是 农田 。 | Rund um das Dorf liegt nur Ackerland.
 

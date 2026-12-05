@@ -20,7 +20,7 @@ S 名额 | 夏令营 的 名额 有限 ， 你 快 报名 吧 。 | Die Plätze 
 S 必修 | 汉语 是 我们 的 必修 课 。 | Chinesisch ist für uns ein Pflichtfach.
 S 开设 | 学校 今年 开设 了{le} 一 门 新 课 。 | Die Uni bietet dieses Jahr einen neuen Kurs an.
 S 课题 | 我们 小组 正在 研究 一 个 新 课题 。 | Unsere Gruppe arbeitet gerade an einem neuen Forschungsthema.
-S 招收 | 这个 专业 每 年 只{zhǐ} 招收 三十 名 学生 。 | Dieses Studienfach nimmt jedes Jahr nur dreißig Studierende auf.
+S 招收 | 这个 专业 每 年 只{zhǐ} 招收 三十 名 学生 。 | Dieser Studiengang nimmt jedes Jahr nur dreißig Studierende auf.
 
 # Lektion 4
 S 跟随 | 新 同学 跟随 老师 参观 了{le} 学校 。 | Die neuen Studierenden folgten dem Lehrer und besichtigten die Uni.
@@ -48,7 +48,7 @@ S 空闲 | 空闲 的 时候 ， 我 喜欢 去 图书馆 看书 。 | In meiner
 S 处罚 | 违反 纪律 的 学生 会 受到 处罚 。 | Studierende, die gegen die Disziplin verstoßen, werden bestraft.
 S 严厉 | 王 老师 看起来 很 严厉 ， 其实 很 亲切 。 | Lehrer Wang wirkt sehr streng, ist aber eigentlich sehr herzlich.
 S 不许 | 宿舍 里 不许 养 宠物 。 | Im Wohnheim sind keine Haustiere erlaubt.
-S 打卡 | 我 每 天 背{bèi} 完 生词 都 要 打卡 。 | Jeden Tag, nachdem ich meine Vokabeln gelernt habe, checke ich ein.
+S 打卡 | 我 每 天 背{bèi} 完 生词 都 要 打卡 。 | Jeden Tag, wenn ich meine Vokabeln gelernt habe, checke ich in der App ein.
 
 G 1 | Haltung ausdrücken: 恰好, 倒是, 干脆, 明明, 总算
 rule: Diese Wörter stehen vor der Handlung oder Eigenschaft. 恰好: zufällig passend. 倒是: dagegen, allerdings. 干脆: dann einfach. 明明: doch ganz offensichtlich. 总算: endlich, zum Glück.
@@ -68,11 +68,11 @@ B: 我 还 没 想 好 。 摄影 社 倒是 挺 有意思 的 。 | Ich weiß e
 A: 我 恰好 是 摄影 社 的 成员 。 | Zufällig bin ich Mitglied im Fotoverein.
 B: 真的 吗 ？ 你们 还 招收 新 成员 吗 ？ | Wirklich? Nehmt ihr noch neue Mitglieder auf?
 A: 招收 ， 不过 名额 不 多 了{le} 。 | Ja, aber es gibt nicht mehr viele Plätze.
-B: 可是 我 这个 学期 必修 课 很 多 ， 空闲 时间 很 少 。 | Aber ich habe dieses Semester viele Pflichtkurse und kaum freie Zeit.
+B: 我 也 想 参加 ， 可是 我 这个 学期 必修 课 很 多 ， 空闲 时间 很 少 。 | Ich würde gern mitmachen, aber ich habe dieses Semester viele Pflichtkurse und kaum freie Zeit.
 A: 没关系 ， 我们 周末 才 活动 ， 纪律 也 不 严 。 | Kein Problem, wir treffen uns nur am Wochenende, und die Regeln sind auch nicht streng.
 B: 那 太 好 了{le} ， 我 干脆 今天 就 报名 。 | Super, dann melde ich mich einfach heute noch an.
 Q Warum kann A gut Auskunft geben? | A ist selbst Mitglied im Fotoverein. | A unterrichtet Fotografie. | A hat den Verein gerade verlassen.
-Q Was spricht für B zunächst dagegen? | B hat viele Pflichtkurse und wenig Zeit. | B hat keine Kamera. | Der Verein ist zu teuer.
+Q Welches Bedenken hat B zunächst? | B hat viele Pflichtkurse und wenig Zeit. | B hat keine Kamera. | Der Verein ist zu teuer.
 
 # Lektion 8
 S 考核 | 课程 结束 的 时候 ， 老师 会 对 学员 进行 考核 。 | Am Ende des Kurses prüft der Lehrer die Teilnehmer.
@@ -103,7 +103,7 @@ S 青春 | 大学 生活 是 我们 青春 中 最 美好 的 回忆 。 | Das S
 S 冲动 | 别 冲动 ， 先 想 清楚 再 决定 。 | Handle nicht impulsiv, überleg erst genau und entscheide dann.
 
 # Lektion 12
-S 寂寞 | 刚 到 国外 的 时候 ， 我 感到 很 寂寞 。 | Als ich gerade im Ausland angekommen war, fühlte ich mich sehr einsam.
+S 寂寞 | 刚 到 国外 的 时候 ， 我 感到 很 寂寞 。 | Kurz nach meiner Ankunft im Ausland fühlte ich mich sehr einsam.
 S 悲伤 | 这 首 歌 听起来 很 悲伤 。 | Dieses Lied klingt sehr traurig.
 S 怀念 | 毕业 以后 ， 我 很 怀念 学校 的 生活 。 | Seit dem Abschluss sehne ich mich nach dem Unileben zurück.
 S 青春期 | 青春期 的 孩子 常常 不 愿意 跟 父母 聊天儿 。 | Kinder in der Pubertät wollen oft nicht mit ihren Eltern reden.
@@ -128,15 +128,15 @@ E 不 看 不 知道 ， [一] 看 吓 一 跳 。 | Man ahnt es nicht, bis man 
 E 不 算 不 知道 ， [一] 算 吓 一 跳 ， 这个 月 我 花 了{le} 这么 多 钱 ！ | Erst beim Nachrechnen habe ich mit Schrecken gemerkt, wie viel Geld ich diesen Monat ausgegeben habe!
 X 就 | 很 太 吗 呢
 
-D Heimweh im Wohnheim
+D Neu und einsam
 A: 大明 ， 你 最近 怎么 不 太 高兴 ？ | Daming, warum bist du in letzter Zeit so bedrückt?
 B: 刚 来 这儿 ， 朋友 很 少 ， 有点儿 寂寞 。 | Ich bin neu hier, habe wenige Freunde und fühle mich etwas einsam.
 A: 我 刚 来 的 时候 也 很 孤独 ， 天天 思念 家人 。 | Als ich neu war, war ich auch einsam und habe jeden Tag meine Familie vermisst.
-B: 那 你 后来 怎么办 了{le} ？ | Und was hast du dann gemacht?
+B: 那 你 后来 怎么办 的 ？ | Und was hast du dann gemacht?
 A: 我 参加 了{le} 动漫 俱乐部 ， 在 那儿 认识 了{le} 很 多 同伴 。 | Ich bin dem Anime-Klub beigetreten und habe dort viele Gleichgesinnte kennengelernt.
 B: 我 也 喜欢 动漫 ， 可是 我 汉语 不 好 ， 怕 别人 嘲笑 我 。 | Ich mag Anime auch, aber mein Chinesisch ist schlecht, und ich habe Angst, ausgelacht zu werden.
-A: 不会 的 ！ 大家 都 很 温柔 ， 没有 人 看不起 新人 。 | Ach was! Alle sind sehr nett, niemand sieht auf Neue herab.
-B: 好 ， 那 这个 周末 我 跟 你 一同 去 。 | Gut, dann komme ich dieses Wochenende mit dir mit.
+A: 不会 的 ！ 大家 都 很 热情 ， 没有 人 看不起 新人 。 | Ach was! Alle sind sehr herzlich, niemand sieht auf Neue herab.
+B: 好 ， 那 这个 周末 我 跟 你 一同 去 。 | Gut, dann komme ich dieses Wochenende mit.
 A: 太 好 了{le} ， 你 一定 会 度过 一 段 快乐 的 时光 。 | Prima, du wirst sicher eine schöne Zeit haben.
 Q Warum ist B bedrückt? | B ist neu und fühlt sich einsam. | B hat eine Prüfung nicht bestanden. | B hat Streit mit A.
 Q Wovor hat B Angst? | wegen seines Chinesisch ausgelacht zu werden | zu viel Geld auszugeben | den Weg nicht zu finden
@@ -165,9 +165,9 @@ S 吓 | 你 突然 叫 我 ， 吓 了{le} 我 一 跳 。 | Du hast mich plötz
 
 # Lektion 17
 S 瞧 | 你 瞧 ， 那 就是 我们 的 新 图书馆 。 | Schau mal, das da ist unsere neue Bibliothek.
-S 仰 | 他 仰 着{zhe} 头{tóu} 看 天上 的 星星 。 | Er schaut mit erhobenem Kopf zu den Sternen am Himmel auf.
+S 仰 | 他 仰 着{zhe} 头{tóu} 看 天上 的 星星 。 | Er legt den Kopf in den Nacken und schaut zu den Sternen am Himmel.
 S 蹲 | 他 蹲 在 地{dì} 上 看 虫子 。 | Er hockt auf dem Boden und beobachtet die Insekten.
-S 逃跑 | 小狗 一 看见 要 洗澡 ， 马上 就 逃跑 了{le} 。 | Sobald der kleine Hund merkt, dass er gebadet werden soll, läuft er sofort weg.
+S 逃跑 | 小狗 一 知道 要 洗澡 ， 马上 就 逃跑 了{le} 。 | Sobald der kleine Hund merkt, dass er gebadet werden soll, läuft er sofort weg.
 
 # Lektion 18
 S 跪 | 他 跪 在 地{dì} 上 ， 在 床 下面 找 钥匙 。 | Er kniet auf dem Boden und sucht unter dem Bett nach dem Schlüssel.
@@ -186,10 +186,10 @@ A: 小雨 ， 你 怎么 全身 都 湿 了{le} ？ | Xiaoyu, warum bist du denn
 B: 别 提 了{le} ， 回 宿舍 的 路 上 突然 下 了{le} 一 场 阵雨 。 | Frag nicht, auf dem Weg ins Wohnheim kam plötzlich ein Regenschauer.
 A: 你 没 带 伞 吗 ？ | Hattest du keinen Schirm dabei?
 B: 没有 。 我 一路 奔跑 ， 还是 淋 湿 了{le} 。 | Nein. Ich bin den ganzen Weg gerannt und trotzdem nass geworden.
-A: 快 换 衣服 吧 ， 先 披 上 我 的 羽绒服 。 | Zieh dich schnell um, und häng dir erst mal meine Daunenjacke um.
+A: 快 披 上 我 的 羽绒服 ， 然后 去 换 衣服 。 | Häng dir schnell meine Daunenjacke um und zieh dich dann um.
 B: 谢谢 ！ 你 瞧 ， 我 新 买 的 漫画 也 湿 了{le} 。 | Danke! Schau mal, mein neu gekaufter Comic ist auch nass.
-A: 湿 了{le} 就 湿 了{le} ， 别 感冒 才 重要 。 | Nass ist nass, wichtig ist, dass du dich nicht erkältest.
-B: 你 说 话 真 像 我 妈妈 。 | Du redest wirklich wie meine Mutter.
+A: 湿 了{le} 就 湿 了{le} ， 你 别 感冒 最 重要 。 | Nass ist nass, wichtig ist, dass du dich nicht erkältest.
+B: 你 说话 真 像 我 妈妈 。 | Du redest wirklich wie meine Mutter.
 Q Warum ist B nass? | B ist in einen Regenschauer geraten. | B war schwimmen. | B hat Wasser verschüttet.
 Q Was bietet A an? | die eigene Daunenjacke | einen Regenschirm | einen heißen Tee
 Q Was ist außerdem nass geworden? | ein neuer Comic | das Handy | die Hausaufgaben

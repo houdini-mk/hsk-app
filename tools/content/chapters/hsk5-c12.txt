@@ -33,13 +33,13 @@ G 1 | Im Gegenteil: 不但不……, 反而……
 rule: Nach 不但不 oder 不但没有 steht, was man erwartet, aber nicht passiert. 反而 nennt dann das Gegenteil. Mit 不是……, 还…… sagst du: Statt das eine zu tun, tut jemand auch noch etwas Unpassendes.
 pattern: [WER] + 不但不 / 不但没有 + [ERWARTETES]，反而 + [GEGENTEIL]  /  不是 + [A]，还 + [B]
 trap: 反而 ist nicht einfach „sondern auch“. Es folgt etwas, das der Erwartung widerspricht. Für eine normale Steigerung nimmst du 不但……而且…….
-more: 不但没有 benutzt du, wenn etwas schon passiert oder nicht passiert ist, 不但不 eher für Gewohnheiten und Haltungen. Das Subjekt steht meist vor 不但. 反而 steht vor dem Tätigkeits- oder Eigenschaftswort. 还是 kann auch „trotzdem“ bedeuten.
+more: 不但没有 benutzt du eher für etwas, das nicht geschehen ist, 不但不 eher für Gewohnheiten und Haltungen. Wer etwas tut, steht meist vor 不但. 反而 steht vor dem Tätigkeits- oder Eigenschaftswort. Statt 还 sieht man auch 还是.
 E 他 不但 不 生气 ， [反而] 笑 了{le} 。 | Er war nicht etwa verärgert, sondern hat im Gegenteil gelacht.
-E 吃 了{le} 药 以后 ， 我 不但 没有 好 ， [反而] 更 难受 了{le} 。 | Nach der Medizin ging es mir nicht besser, sondern sogar schlechter.
-E 你 不 是 帮 我 ， [还] 笑 我 ！ | Statt mir zu helfen, lachst du mich auch noch aus!
+E 吃 了{le} 药 以后 ， 我 不但 没有 好 ， [反而] 更 难受 了{le} 。 | Nachdem ich die Medizin genommen hatte, ging es mir nicht besser, sondern sogar schlechter.
+E 你 不 是 帮忙 ， [还] 笑 我 ！ | Statt zu helfen, lachst du mich auch noch aus!
 E 弟弟 不 是 帮 我 打扫 ， [还] 把 房间 弄 得 更 乱 了{le} 。 | Statt mir beim Putzen zu helfen, hat mein kleiner Bruder das Zimmer auch noch unordentlicher gemacht.
 E 父母 管 得 太 多 ， 孩子 不但 不 听话 ， [反而] 更 不 愿意 学习 了{le} 。 | Wenn Eltern zu viel kontrollieren, gehorcht das Kind nicht etwa, sondern will erst recht nicht mehr lernen.
-X 反而 | 所以 因为 虽然 如果
+X 反而 | 因为 虽然 如果 否则
 
 # Lektion 5
 S 成人 | 这个 节目 儿童 和 成人 都 喜欢 看 。 | Diese Sendung sehen sowohl Kinder als auch Erwachsene gern.
@@ -52,7 +52,7 @@ D Eine Umfrage zur Erziehung
 A: 你 的 论文 写 得 怎么样 了{le} ？ | Wie läuft es mit deiner Abschlussarbeit?
 B: 我 正在 做 调研 ， 研究 父母 怎么 培养 孩子 。 | Ich forsche gerade dazu, wie Eltern ihre Kinder fördern.
 A: 我 能 帮 什么 忙 吗 ？ | Kann ich irgendwie helfen?
-B: 请 你 填写 一下 这 份 问卷 吧 。 | Füll bitte diesen Fragebogen aus.
+B: 你 帮 我 填写 一下 这 份 问卷 吧 。 | Füll doch bitte diesen Fragebogen für mich aus.
 A: 好 。 我 觉得 父母 应该 多 称赞 孩子 ， 少 批评 。 | Gern. Ich finde, Eltern sollten ihre Kinder mehr loben und weniger kritisieren.
 B: 为什么 呢 ？ | Warum?
 A: 老是 批评 ， 孩子 不但 不 改正 ， 反而 没有 信心 了{le} 。 | Wenn man ständig kritisiert, bessert sich das Kind nicht, sondern verliert sogar das Selbstvertrauen.
@@ -84,7 +84,7 @@ E 他 努力 学 汉语 ， [为的是] 去 中国 工作 。 | Er lernt fleißi
 E 妈妈 很 早 起床 ， [为的是] 给 我们 做 早餐 。 | Mama steht sehr früh auf, um uns Frühstück zu machen.
 E 爸爸 周末 不 加班 ， [为的是] 有 时间 陪 孩子 。 | Papa macht am Wochenende keine Überstunden, um Zeit für die Kinder zu haben.
 E 学校 限制 学生 用 手机 ， [为的是] 让 他们 专心 上课 。 | Die Schule beschränkt die Handynutzung, damit die Schüler sich im Unterricht konzentrieren.
-X 为的是 | 反而 虽然 不但 否则
+X 为的是 | 虽然 不但 否则 比如
 
 # Lektion 8
 S 过于 | 父母 不要 过于 担心 孩子 的 成绩 。 | Eltern sollten sich nicht allzu große Sorgen um die Noten ihrer Kinder machen.

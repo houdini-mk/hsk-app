@@ -11,7 +11,7 @@ S 机动车 | 这 条 路 禁止 机动车 通行 。 | Auf dieser Straße sind 
 # Lektion 2
 S 拐 | 你 走 到 前面 的 路口 往 左 拐 就 到 了{le} 。 | Geh bis zur Kreuzung vorne und bieg links ab, dann bist du da.
 S 起点 | 这个 公园 的 南 门 是 我们 今天 步行 的 起点 。 | Das Südtor dieses Parks ist der Ausgangspunkt unserer heutigen Wanderung.
-S 路程 | 从 我 家 到 公司 路程 不 远 ， 步行 十 分钟 就 到 了{le} 。 | Der Weg von mir zur Firma ist nicht weit, zu Fuß ist man in zehn Minuten da.
+S 路程 | 从 我 家 到 公司 路程 不 远 ， 步行 十 分钟 就 到 了{le} 。 | Von mir zu Hause bis zur Firma ist es nicht weit, zu Fuß ist man in zehn Minuten da.
 S 好不 | 节日 的 广场 上 人 来 人 往 ， 好不 热闹 ！ | An Festtagen herrscht auf dem Platz ein Kommen und Gehen, was für ein Trubel!
 S 繁忙 | 这 是 全 国 最 繁忙 的 铁路 线路 之 一 。 | Das ist eine der meistbefahrenen Bahnstrecken des Landes.
 
@@ -20,7 +20,7 @@ S 拥挤 | 早上 的 地铁 非常 拥挤 ， 我 差点儿 没 挤 上去 。 
 S 出入 | 晚上 十 点 以后 ， 请 从 南 门 出入 。 | Nach 22 Uhr bitte durch das Südtor ein- und ausgehen.
 S 摩托车 | 他 每 天 骑 摩托车 上班 。 | Er fährt jeden Tag mit dem Motorrad zur Arbeit.
 S 终点 | 这 路 公交车 的 终点 是 火车 站 。 | Die Endstation dieser Buslinie ist der Bahnhof.
-S 高峰 | 上下班 高峰 的 时候 ， 路上 堵 得{de} 特别 厉害 。 | Im Berufsverkehr zur Stoßzeit sind die Straßen besonders verstopft.
+S 高峰 | 上下班 高峰 的 时候 ， 路上 堵 得{de} 特别 厉害 。 | In der Stoßzeit des Berufsverkehrs sind die Straßen besonders verstopft.
 
 # Lektion 4
 S 拐弯 | 汽车 拐弯 的 时候 一定 要 慢 一点儿 。 | Beim Abbiegen muss man mit dem Auto unbedingt langsamer fahren.
@@ -30,8 +30,8 @@ S 路面 | 下雨 以后 路面 很 滑 ， 开车 要 小心 。 | Nach dem Reg
 S 畅通 | 今天 路上 很 畅通 ， 我们 二十 分钟 就 到 了{le} 。 | Heute waren die Straßen frei, wir waren in zwanzig Minuten da.
 
 # Lektion 5
-S 时速 | 这 种{zhǒng} 高铁 的 时速 可以 达到 三百五十 公里 。 | Dieser Schnellzug kann eine Geschwindigkeit von 350 km/h erreichen.
-S 地道 | 这里 车 太 多 ， 过{guò} 马路 请 走 地道{dìdào} 。 | Hier fahren sehr viele Autos, bitte nimm zum Überqueren der Straße den Tunnel.
+S 时速 | 这 种{zhǒng} 高铁 的 时速 可以 达到 三百五十 公里 。 | Dieser Schnellzugtyp kann eine Geschwindigkeit von 350 km/h erreichen.
+S 地道 | 这里 车 太 多 ， 过{guò} 马路 请 走 地道{dìdào} 。 | Hier fahren sehr viele Autos, bitte nimm zum Überqueren der Straße den Fußgängertunnel.
 S 货车 | 前面 有 一 辆 大 货车 ， 我们 开 慢 一点儿 吧 。 | Vor uns fährt ein großer Lastwagen, lass uns etwas langsamer fahren.
 S 路况 | 出发 以前 最好 在 手机 上 查 一下 路况 。 | Vor der Abfahrt prüft man am besten auf dem Handy den Straßenzustand.
 S 晕 | 车 开 得{de} 太 快 了{le} ， 我 头{tóu} 有点儿 晕 。 | Das Auto fährt zu schnell, mir ist etwas schwindlig.
@@ -41,12 +41,12 @@ S 钟头 | 我们 等 了{le} 一 个 钟头 ， 车 还{hái} 没 来 。 | Wir
 S 轮船 | 以前 很 多 人 坐 轮船 去 国 外 。 | Früher sind viele Menschen mit dem Dampfer ins Ausland gefahren.
 S 倒车 | 倒车{dàochē} 的 时候 一定 要 注意 后面 。 | Beim Rückwärtsfahren muss man unbedingt nach hinten aufpassen.
 S 码头 | 很 多 人 在 码头 等 船 。 | Viele Menschen warten am Anleger auf das Schiff.
-S 艘 | 码头 旁边 停 着{zhe} 一 艘 很 大 的 轮船 。 | Neben dem Kai liegt ein sehr großes Schiff.
+S 艘 | 码头 旁边 停 着{zhe} 一 艘 很 大 的 轮船 。 | Am Kai liegt ein sehr großes Schiff.
 
 G 1 | 于 für Ort und Zeit in der Schriftsprache
-rule: 于 bedeutet wie 在 „in, an, um“, klingt aber förmlich. Du liest es in Ansagen, Nachrichten und Lebensläufen. Eine Zeit mit 于 steht meist vor dem Verb, ein Ort mit 于 danach.
+rule: 于 bedeutet wie 在 „in, an, um“, klingt aber förmlich, wie in Ansagen, Nachrichten und Lebensläufen. Mit einer Zeit steht es oft vor dem Verb (于三点开始). Nach Verben wie 出生 oder 建 folgt 于 mit Ort oder Zeit hinter dem Verb.
 pattern: 于 + [WANN] + [TUT]  /  [TUT] + 于 + [WO/WANN]
-trap: Im Alltagsgespräch klingt 于 steif. Sag zu Freunden 我在上海出生, nicht 我出生于上海.
+trap: Im Alltagsgespräch klingt 于 steif. Sag zu Freunden 我是在上海出生的, nicht 我出生于上海.
 more: Nach einigen Verben steht 于 fest dahinter: 出生于 (geboren in/am), 位于 (liegen in), 建于 (erbaut in/im Jahr). Dort kommt nach 于 einfach der Ort oder die Zeit, ein zusätzliches 在 braucht man nicht.
 E 他 出生 [于] 上海 。 | Er wurde in Shanghai geboren.
 E 会议 [于] 下午 两 点 开始 。 | Die Besprechung beginnt um 14 Uhr.
@@ -62,9 +62,9 @@ A: 太 好{hǎo} 了{le} ， 我们 的 轮船 十 点 出发 。 | Sehr gut, un
 B: 放心 吧 ， 现在 不 是 高峰 时间 。 | Keine Sorge, jetzt ist keine Stoßzeit.
 A: 您 能 开 慢 一点儿 吗 ？ 我 有点儿 晕 。 | Könnten Sie etwas langsamer fahren? Mir ist ein bisschen schwindlig.
 B: 没 问题 。 前面 一 拐弯 就 是 码头 了{le} 。 | Kein Problem. Vorne um die Ecke ist schon der Anleger.
-A: 好{hǎo} ， 我 就 在 人行道 旁边 下 车 吧 。 | Gut, dann steige ich gleich am Gehweg aus.
+A: 好{hǎo} ， 您 在 人行道 旁边 停 就 行{xíng} 了{le} 。 | Gut, halten Sie einfach neben dem Gehweg.
 Q Wohin möchte A fahren? | zum Anleger | zum Bahnhof | zum Flughafen
-Q Warum soll der Fahrer langsamer fahren? | A ist schwindlig. | Die Fahrbahn ist glatt. | A hat noch viel Zeit zum Reden.
+Q Warum soll der Fahrer langsamer fahren? | A ist schwindlig. | Die Fahrbahn ist glatt. | A möchte die Aussicht genießen.
 
 # Lektion 7
 S 渡 | 我们 坐 船 渡 过{guò} 了{le} 这 条 河 。 | Wir haben den Fluss mit dem Boot überquert.
@@ -91,7 +91,7 @@ S 拖 | 他 拖 着{zhe} 一 个 很 重{zhòng} 的 箱子 走 进 了{le} 机�
 S 旅途 | 在 旅途 中{zhōng} ， 我们 认识 了{le} 很 多 朋友 。 | Auf der Reise haben wir viele Freunde kennengelernt.
 S 入境 | 入境 以前 ， 请 先 填 好{hǎo} 这 张 表 。 | Bitte füllen Sie vor der Einreise dieses Formular aus.
 S 退税 | 外国 游客 可以 在 机场 办理 退税 。 | Ausländische Touristen können am Flughafen die Steuerrückerstattung beantragen.
-S 观光 | 每 年 都 有 很 多 游客 来 这儿 观光 。 | Jedes Jahr kommen viele Touristen zum Besichtigen hierher.
+S 观光 | 每 年 都 有 很 多 游客 来 这儿 观光 。 | Jedes Jahr kommen viele Touristen hierher, um sich die Sehenswürdigkeiten anzusehen.
 S 民宿 | 这 次 我们 不 住 酒店 ， 住 民宿 。 | Diesmal wohnen wir nicht im Hotel, sondern in einer Pension.
 
 # Lektion 11
@@ -112,19 +112,19 @@ G 2 | Mit Müh und Not: 好(不)容易
 rule: 好不容易 und 好容易 bedeuten beide „endlich, nach großer Mühe“. Stell eines davon vor das, was schwer zu schaffen war, und meist 才 direkt vor das Verb.
 pattern: [WER] + 好不容易 / 好容易 + 才 + [GESCHAFFT]
 trap: Das 不 verneint hier nichts: 好容易 und 好不容易 meinen dasselbe. 很容易 dagegen heißt „sehr leicht“, also das Gegenteil.
-more: Vor einem Nomen oder in 好不容易有…… betont man, wie wertvoll etwas ist: 好不容易有个假期 heißt „Endlich hat man mal Urlaub“. Dann steht oft kein 才, und es folgt ein Vorschlag oder ein Bedauern.
+more: In 好不容易有…… („endlich mal … haben“) betont man, wie wertvoll etwas ist: 好不容易有个假期 heißt „Endlich hat man mal Urlaub“. Dann steht oft kein 才, und es folgt ein Vorschlag oder ein Bedauern.
 E 我 [好不容易] 才 买 到 票 。 | Ich habe nur mit Mühe eine Karte bekommen.
 E 我们 [好容易] 才 找 到 那 家 民宿 。 | Wir haben die Pension erst nach langem Suchen gefunden.
-E 他 等 了{le} 一 个 钟头 ， [好不容易] 才 上 了{le} 车 。 | Er wartete eine Stunde, bis er endlich mit Müh und Not in den Bus kam.
+E 他 等 了{le} 一 个 钟头 ， [好不容易] 才 上 了{le} 车 。 | Er wartete eine Stunde und kam dann endlich mit Müh und Not in den Bus.
 E 路上 非常 拥挤 ， 我们 [好容易] 才 抵达 机场 。 | Die Straßen waren völlig überfüllt, nur mit großer Mühe kamen wir zum Flughafen.
 E [好不容易] 有 个 假期 ， 我们 去 郊外 走 走 吧 。 | Endlich haben wir mal frei, lass uns einen Spaziergang im Umland machen.
 X 好不容易 | 很容易 不容易 好处 好吃
 
 D Der Ausflug ans Meer
 A: 听说 你 上 个 星期 出游 了{le} ？ | Ich habe gehört, du hast letzte Woche einen Ausflug gemacht?
-B: 是 啊{a} ， 我们 去 海 边 观光 了{le} ， 那里 的 风光 特别 迷人 。 | Ja, wir haben uns am Meer umgesehen. Die Landschaft dort ist bezaubernd.
+B: 是 啊{a} ， 我们 去 海 边 观光 了{le} ， 那里 的 风光 特别 迷人 。 | Ja, wir haben eine Besichtigungstour ans Meer gemacht. Die Landschaft dort ist bezaubernd.
 A: 你们 住 在 哪儿 ？ | Wo habt ihr gewohnt?
-B: 住 在 郊外 的 一 家 民宿 。 游人 太 多 了{le} ， 我们 好不容易 才 预定 到 。 | In einer Pension außerhalb. Es waren so viele Touristen da, dass wir sie nur mit Mühe buchen konnten.
+B: 住 在 郊外 的 一 家 民宿 。 游人 太 多 了{le} ， 我们 好不容易 才 订 到 。 | In einer Pension außerhalb. Es waren so viele Touristen da, dass wir sie nur mit Mühe buchen konnten.
 A: 旅途 顺利 吗 ？ | Verlief die Reise gut?
 B: 去 的 时候 我 晕车 了{le} ， 不过 一 看 到 大 海 就 好{hǎo} 了{le} 。 | Auf der Hinfahrt wurde mir schlecht, aber als ich das Meer sah, ging es mir wieder gut.
 A: 下 次 带 我 一起 去 吧 ！ | Nimm mich nächstes Mal mit!
@@ -140,7 +140,7 @@ S 闯 | 开车 的 时候 千万 不 能 闯 红 灯 。 | Beim Autofahren darf 
 
 # Lektion 14
 S 拦 | 他 在 路边 拦 了{le} 一 辆 出租车 。 | Er hat am Straßenrand ein Taxi angehalten.
-S 间隔 | 早上 高峰 时 ， 地铁 的 间隔 只{zhǐ} 有 两 分钟 。 | In der morgendlichen Stoßzeit fährt die U-Bahn im Abstand von nur zwei Minuten.
+S 间隔 | 早上 高峰 时 ， 地铁 的 发车 间隔 只{zhǐ} 有 两 分钟 。 | In der morgendlichen Stoßzeit fährt die U-Bahn im Abstand von nur zwei Minuten.
 S 轮 | 我 的 自行车 后 轮 坏 了{le} 。 | Das Hinterrad meines Fahrrads ist kaputt.
 S 踩 | 对不起 ， 我 踩 到 你 的 脚 了{le} 。 | Entschuldigung, ich bin dir auf den Fuß getreten.
 S 有序 | 请 大家 排队 ， 有序 上 车 。 | Bitte stellt euch an und steigt geordnet ein.
@@ -154,7 +154,7 @@ S 延伸 | 这 条 小 路 一直 延伸 到 湖 边 。 | Dieser kleine Weg zie
 
 # Lektion 16
 S 中断 | 因为 下 大 雪 ， 山区 的 交通 中断 了{le} 。 | Wegen starken Schneefalls ist der Verkehr in der Bergregion unterbrochen.
-S 便捷 | 坐 高铁 旅行 又 舒服 又 便捷 。 | Mit dem Schnellzug zu reisen ist bequem und schnell.
+S 便捷 | 坐 高铁 旅行 又 舒服 又 便捷 。 | Mit dem Schnellzug reist man angenehm, bequem und schnell.
 S 凌晨 | 我们 的 飞机 凌晨 两 点 才 落地 。 | Unser Flugzeug ist erst um zwei Uhr nachts gelandet.
 S 相连 | 这 两 个 城市 由 一 座 大 桥 相连 。 | Die beiden Städte sind durch eine große Brücke verbunden.
 
@@ -174,10 +174,10 @@ D Eine lange Nacht am Flughafen
 A: 你 怎么 看 起来 这么 累 ？ | Warum siehst du so müde aus?
 B: 别 提 了{le} ， 因为 大 雨 ， 我 的 飞机 凌晨 三 点 才 落地 。 | Frag nicht. Wegen des starken Regens ist mein Flugzeug erst um drei Uhr nachts gelandet.
 A: 那么 晚 ！ 还{hái} 有 地铁 吗 ？ | So spät! Fuhr da noch eine U-Bahn?
-B: 没有 了{le} 。 我 在 机场 外面 等 了{le} 很 久 ， 好不容易 才 拦 到 一 辆 出租车 。 | Nein. Ich habe draußen lange gewartet und nur mit Mühe ein Taxi anhalten können.
+B: 没有 了{le} 。 我 在 机场 外面 等 了{le} 很 久 ， 好不容易 才 拦 到 一 辆 出租车 。 | Nein. Ich habe lange vor dem Flughafen gewartet und nur mit Mühe ein Taxi anhalten können.
 A: 深夜 打车 确实 不 太 方便 。 | Spät in der Nacht ein Taxi zu bekommen, ist wirklich nicht so einfach.
-B: 下 次 我 一定 要 避 开 晚上 的 飞机 。 | Nächstes Mal vermeide ich auf jeden Fall Abendflüge.
-A: 或者 坐 高铁 吧 ， 又 便捷 又 舒服 。 | Oder nimm den Schnellzug, das ist schnell und bequem.
+B: 下 次 我 一定 要 避 开 晚上 的 航班 。 | Nächstes Mal vermeide ich auf jeden Fall Abendflüge.
+A: 要不 坐 高铁 吧 ， 又 便捷 又 舒服 。 | Oder nimm den Schnellzug, das ist schnell und bequem.
 Q Wann ist B gelandet? | um drei Uhr nachts | um drei Uhr nachmittags | um Mitternacht
 Q Wie kam B vom Flughafen weg? | mit dem Taxi | mit der U-Bahn | mit dem Fernbus
 Q Was schlägt A vor? | den Schnellzug zu nehmen | früher zum Flughafen zu fahren | am Flughafen zu übernachten

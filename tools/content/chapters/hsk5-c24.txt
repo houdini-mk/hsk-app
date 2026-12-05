@@ -11,12 +11,12 @@ S 分析 | 请 你 帮 我 分析 一下 这个 问题 。 | Bitte hilf mir, die
 S 试验 | 这 种 新 技术 还 需要 多 次 试验 。 | Diese neue Technik braucht noch viele Tests.
 S 实验室 | 她 每 天 在 实验室 工作 到 很 晚 。 | Sie arbeitet jeden Tag bis spät im Labor.
 S 科研 | 他 大学 毕业 以后 一直 从事 科研 工作 。 | Seit seinem Studienabschluss arbeitet er in der Forschung.
-S 性质 | 这 两 种 东西 看起来 很 像 ， 性质 却 完全 不同 。 | Diese beiden Stoffe sehen sehr ähnlich aus, sind aber von ganz anderer Beschaffenheit.
+S 性质 | 这 两 种 东西 看起来 很 像 ， 性质 却 完全 不同 。 | Diese beiden Stoffe sehen sehr ähnlich aus, haben aber eine völlig unterschiedliche Beschaffenheit.
 S 物质 | 水 是 一 种 很 常见 的 物质 。 | Wasser ist ein sehr häufiger Stoff.
 
 # Lektion 3
 S 研制 | 他们 正在 研制 一 种 新 药 。 | Sie entwickeln gerade ein neues Medikament.
-S 成分 | 买 食品 以前 ， 我 常常 看看 里面 有 什么 成分 。 | Bevor ich Lebensmittel kaufe, schaue ich oft nach, welche Bestandteile drin sind.
+S 成分 | 买 食品 的 时候 ， 我 常常 看看 里面 有 什么 成分 。 | Wenn ich Lebensmittel kaufe, schaue ich oft nach, welche Bestandteile drin sind.
 S 因素 | 天气 是 影响 实验 结果 的 一 个 重要 因素 。 | Das Wetter ist ein wichtiger Faktor, der die Versuchsergebnisse beeinflusst.
 S 生物 | 海洋 里 有 很 多 我们 不 认识 的 生物 。 | Im Meer gibt es viele Lebewesen, die wir nicht kennen.
 S 现象 | 冬天 窗户 上 有 水 ， 这 是 一 种 很 常见 的 现象 。 | Wasser an den Fenstern ist im Winter ein sehr häufiges Phänomen.
@@ -31,14 +31,14 @@ S 呼吸 | 到 了 山 上 ， 我们 可以 呼吸 新鲜 的 空气 。 | Oben
 # Lektion 5
 S 消化 | 吃 得 太 快 ， 不 容易 消化 。 | Wenn man zu schnell isst, ist das schwer zu verdauen.
 S 吸收 | 植物 从 土 里 吸收 水分 。 | Pflanzen nehmen Wasser aus der Erde auf.
-S 水分 | 夏天 出汗 多 ， 要 及时 补充 水分 。 | Im Sommer schwitzt man viel und sollte rechtzeitig Flüssigkeit nachfüllen.
+S 水分 | 夏天 出汗 多 ， 要 及时 补充 水分 。 | Im Sommer schwitzt man viel und sollte den Flüssigkeitsverlust rechtzeitig ausgleichen.
 S 空间 | 这个 房间 很 小 ， 空间 不够 用 。 | Dieses Zimmer ist klein, der Platz reicht nicht.
 S 表面 | 月亮 的 表面 并 不 平 。 | Die Oberfläche des Mondes ist keineswegs eben.
 
 D Spät im Labor
 A: 你 怎么 还 在 实验室 ？ | Warum bist du noch im Labor?
 B: 今天 的 化学 实验 结果 有点儿 奇怪 ， 我 正在 分析 原因 。 | Das Ergebnis des Chemieexperiments heute ist etwas seltsam, ich analysiere gerade die Ursache.
-A: 是 不 是 温度 的 因素 ？ | Liegt es vielleicht an der Temperatur?
+A: 温度 是 不 是 一 个 因素 ？ | Ist vielleicht die Temperatur ein Faktor?
 B: 有 可能 。 这 两 种 物质 的 反应 跟 温度 有 很 大 关系 。 | Möglich. Wie diese beiden Stoffe reagieren, hängt stark von der Temperatur ab.
 A: 你 吃 晚饭 了 吗 ？ | Hast du schon zu Abend gegessen?
 B: 还 没有 呢 。 | Noch nicht.
@@ -55,7 +55,7 @@ S 转变 | 他 对 科学 的 态度 有 了 很 大 的 转变 。 | Seine Eins
 S 化 | 太阳 一 出来 ， 雪 就 化{huà} 了 。 | Sobald die Sonne herauskam, schmolz der Schnee.
 
 # Lektion 7
-S 反而 | 吃 了 药 以后 ， 他 的 头{tóu} 反而 更 疼 了 。 | Nach der Tablette tat ihm der Kopf stattdessen noch mehr weh.
+S 反而 | 吃 了 药 以后 ， 他 的 头{tóu} 反而 更 疼 了 。 | Nach der Medizin wurden seine Kopfschmerzen sogar noch schlimmer.
 S 头#3149 | 盒子 里 头{tou} 有 什么 ？ | Was ist in der Schachtel drin?
 S 洒 | 小心 ， 别 把 水 洒 在 电脑 上 。 | Pass auf, verschütte kein Wasser auf den Computer.
 S 滚 | 球 从 桌子 上 滚 下来 了 。 | Der Ball ist vom Tisch gerollt.

@@ -4,11 +4,11 @@
 S 文学 | 她 在 大学 学 的 是 中国 文学 。 | An der Uni hat sie chinesische Literatur studiert.
 S 写作 | 多 阅读 可以 提高 写作 能力 。 | Viel zu lesen verbessert die Fähigkeit zu schreiben.
 S 歌曲 | 这 首 歌曲 在 年轻人 中 很 流行 。 | Dieses Lied ist bei jungen Leuten sehr beliebt.
-S 歌词 | 这 首 歌 的 歌词 写 得{de} 很 美 。 | Der Liedtext dieses Songs ist sehr schön geschrieben.
+S 歌词 | 这 首 歌 的 歌词 写 得{de} 很 美 。 | Der Text dieses Liedes ist sehr schön geschrieben.
 S 角色 | 他 在 这 部 电影 里 演 的 角色 很 有意思 。 | Die Rolle, die er in diesem Film spielt, ist sehr interessant.
 
 # Lektion 2
-S 创作 | 这 首 歌 是 她 自己 创作 的 。 | Dieses Lied hat sie selbst geschaffen.
+S 创作 | 这 首 歌 是 她 自己 创作 的 。 | Dieses Lied hat sie selbst geschrieben.
 S 戏剧 | 我 从小 就 对 戏剧 很 感兴趣 。 | Ich interessiere mich schon seit meiner Kindheit sehr fürs Theater.
 S 导演 | 这 部 电影 的 导演 才 二十五 岁 。 | Der Regisseur dieses Films ist erst 25 Jahre alt.
 S 情景 | 电影 里 他们 第一 次 见面 的 情景 让 人 难忘 。 | Die Szene im Film, in der sie sich zum ersten Mal begegnen, ist unvergesslich.
@@ -22,7 +22,7 @@ S 风格 | 这 两 位 作家 的 风格 完全 不同 。 | Der Stil dieser bei
 S 色彩 | 这 幅 画 的 色彩 很 丰富 。 | Die Farben dieses Gemäldes sind sehr vielfältig.
 
 # Lektion 4
-S 形式 | 这 次 活动 的 形式 很 特别 ， 大家 都 喜欢 。 | Die Form dieser Veranstaltung ist besonders, alle mögen sie.
+S 形式 | 这 次 活动 的 形式 很 特别 ， 大家 都 喜欢 。 | Die Form dieser Veranstaltung ist etwas Besonderes und gefällt allen.
 S 主题 | 这 部 小说 的 主题 是 爱情 和 友情 。 | Das Thema dieses Romans sind Liebe und Freundschaft.
 S 标题 | 这 篇 文章 的 标题 很 吸引 人 。 | Die Überschrift dieses Artikels macht sehr neugierig.
 S 组合 | 京剧 和 流行 音乐 的 组合 很 有意思 。 | Die Kombination aus Peking-Oper und Popmusik ist sehr interessant.
@@ -51,8 +51,8 @@ E 他 [似乎] 很 累 。 | Er scheint sehr müde zu sein.
 E 天 [似乎] 要 下雨 了{le} 。 | Anscheinend fängt es gleich an zu regnen.
 E 他 高兴 得{de} 像 个 孩子 [似的] 。 | Er freut sich wie ein Kind.
 E 看 着{zhe} 这 张 照片 ， 我 [仿佛] 回到 了{le} 童年 。 | Beim Anblick dieses Fotos ist mir, als wäre ich wieder ein Kind.
-E 晚上 安静 极了 ， 整 个 城市 [仿佛] 睡 着{zháo} 了{le} [似的] 。 | Der Abend war vollkommen still, als ob die ganze Stadt eingeschlafen wäre.
-X 似乎 | 把 被 吗 得
+E 晚上 安静 极了 ， 整 个 城市 [仿佛] 睡 着{zháo} 了{le} [似的] 。 | Am Abend war es vollkommen still, als ob die ganze Stadt eingeschlafen wäre.
+X 似乎 | 把 被 比 从
 
 D Ein Dokumentarfilm
 A: 昨天 晚上 电视台 播放 的 那 部 纪录片 ， 你 看 了{le} 吗 ？ | Hast du den Dokumentarfilm gesehen, den der Sender gestern Abend gezeigt hat?
@@ -84,7 +84,7 @@ S 评 | 大家 来 评 一 评 ， 哪 幅 画 最 好 ？ | Bewertet doch mal a
 S 展示 | 这 次 展览 展示 了{le} 一百 多 幅 作品 。 | Diese Ausstellung zeigt über hundert Werke.
 S 讲述 | 这 部 电影 讲述 了{le} 一 对 母女 的 故事 。 | Dieser Film erzählt die Geschichte einer Mutter und ihrer Tochter.
 S 提起 | 一 提起 这 位 导演 ， 大家 就 会 想到 他 的 纪录片 。 | Sobald dieser Regisseur erwähnt wird, denken alle an seine Dokumentarfilme.
-S 想象 | 故事 的 结果 跟 我 想象 的 完全 不 一样 。 | Der Ausgang der Geschichte war ganz anders, als ich ihn mir vorgestellt hatte.
+S 想象 | 那个 城市 跟 我 想象 的 完全 不 一样 。 | Die Stadt ist ganz anders, als ich sie mir vorgestellt habe.
 
 # Lektion 10
 S 仿佛 | 听 着{zhe} 这 首 歌 ， 我 仿佛 回到 了{le} 童年 。 | Wenn ich dieses Lied höre, ist mir, als wäre ich wieder ein Kind.

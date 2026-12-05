@@ -10,7 +10,7 @@ S 生命力 | 这 种 植物 的 生命力 很 强 。 | Diese Pflanze hat eine 
 S 进化 | 人类 是 经过 长期 进化 而 来 的 。 | Der Mensch ist durch eine lange Evolution entstanden.
 S 液体 | 过 安检 的 时候 ， 液体 要 单独 拿 出来 。 | Bei der Sicherheitskontrolle muss man Flüssigkeiten separat herausnehmen.
 S 发光 | 有些 鱼 在 很 深 的 海 里 会 发光 。 | Manche Fische können tief im Meer leuchten.
-S 探索 | 人类 一直 在 探索 太空 。 | Die Menschheit erforscht seit jeher den Weltraum.
+S 探索 | 人类 一直 在 探索 太空 。 | Die Menschheit erforscht unablässig den Weltraum.
 S 野生 | 我们 在 山区 看 到 了 很 多 野生 动物 。 | In der Bergregion haben wir viele wild lebende Tiere gesehen.
 S 模型 | 我 儿子 喜欢 做 飞机 模型 。 | Mein Sohn baut gern Flugzeugmodelle.
 S 固体 | 冰 是 固体 ， 水 是 液体 。 | Eis ist ein Festkörper, Wasser ist eine Flüssigkeit.
@@ -25,7 +25,7 @@ S 频率 | 我 最近 锻炼 的 频率 提高 了 。 | In letzter Zeit trainie
 S 认知 | 科学 的 发展 改变 了 我们 对 世界 的 认知 。 | Die Entwicklung der Wissenschaft hat unsere Erkenntnisse über die Welt verändert.
 S 脑子 | 他 脑子 很 快 ， 一 听 就 懂 了 。 | Er hat einen schnellen Verstand und versteht alles beim ersten Hören.
 S 本能 | 小 鸭子 一 出生 就 会 游泳 ， 这 是 它们 的 本能 。 | Entenküken können von Geburt an schwimmen, das ist ihr Instinkt.
-S 原始 | 这里 还 保留 着 原始 的 森林 。 | Hier ist noch ursprünglicher Wald erhalten.
+S 原始 | 这里 还 保留 着 原始 森林 。 | Hier ist noch ursprünglicher Wald erhalten.
 S 突发 | 遇到 突发 情况 ， 请 保持 冷静 。 | Bitte bleiben Sie ruhig, wenn plötzlich etwas passiert.
 S 筛选 | 电脑 可以 帮 我们 筛选 需要 的 数据 。 | Der Computer kann uns helfen, die benötigten Daten herauszufiltern.
 S 后者 | 咖啡 和 茶 ， 我 更 喜欢 后者 。 | Kaffee und Tee: Letzteres mag ich lieber.
@@ -33,7 +33,7 @@ S 划#4167 | 老师 把 全班 划{huà} 成 了 四 个 小组 。 | Der Lehrer
 S 乘#3757 | 三 乘 四 等于 十二 。 | Drei mal vier ist zwölf.
 S 毫米 | 昨天 的 降水 量{liàng} 是 二十 毫米 。 | Gestern betrug die Niederschlagsmenge zwanzig Millimeter.
 S 平方 | 三 的 平方 是 九 。 | Drei zum Quadrat ist neun.
-S 前者 | 价格 和 质量 比 起来 ， 他 更 看重 前者 。 | Von Preis und Qualität ist ihm Ersteres wichtiger.
+S 前者 | 价格 和 质量 ， 他 更 看重 前者 。 | Preis und Qualität: Ersteres ist ihm wichtiger.
 S 划分 | 科学家 把 这些 动物 划分 为{wéi} 不同 的 类型 。 | Die Wissenschaftler teilen diese Tiere in verschiedene Typen ein.
 S 长短 | 这 两 条 裤子 长短 差不多 。 | Diese beiden Hosen sind ungefähr gleich lang.
 S 相等 | 这 两 个 房间 的 面积 相等 。 | Diese beiden Zimmer haben die gleiche Fläche.
@@ -48,9 +48,9 @@ S 透 | 这个 问题 他 看 得 很 透 。 | Er durchschaut dieses Problem v�
 S 显 | 这个 颜色 很 显 年轻 。 | Diese Farbe lässt einen sehr jung wirken.
 S 露#4463 | 听 到 这个 好 消息 ， 她 脸 上 露{lù} 出 了 笑容 。 | Als sie die gute Nachricht hörte, zeigte sich ein Lächeln auf ihrem Gesicht.
 S 折 | 请 把 这 张 纸 折 一下 。 | Bitte falte dieses Blatt Papier.
-S 扎 | 小心 ， 别 让 玻璃 扎 到 手 。 | Pass auf, dass du dich nicht am Glas in die Hand stichst.
+S 扎 | 小心 ， 别 让 玻璃 扎 到 手 。 | Pass auf, dass dich das Glas nicht in die Hand sticht.
 S 透过 | 阳光 透过 窗户 照 进来 。 | Die Sonne scheint durch das Fenster herein.
-S 叉 | 老师 在 错 的 地方 打 了 一 个 叉 。 | Der Lehrer hat an der falschen Stelle ein Kreuz gemacht.
+S 叉 | 老师 在 错 的 地方 打 了 一 个 叉 。 | Der Lehrer hat beim Fehler ein Kreuz gemacht.
 S 露#4461 | 今天 我 给 大家 露{lòu} 一手 ， 做 几 个 菜 。 | Heute zeige ich euch mal, was ich kann, und koche ein paar Gerichte.
 S 线 | 请 在 纸 上 画 一 条 直 线 。 | Bitte zeichne eine gerade Linie auf das Papier.
 S 刺 | 这 种 花 有 很 多 刺 。 | Diese Blume hat viele Dornen.
@@ -65,7 +65,7 @@ more: Oft bei 累, 糟, 坏, 烦 und 恨. Wörtlich heißt 透 „durchdringen�
 E 我 累 [透了] 。 | Ich bin total erschöpft.
 E 今天 的 天气 糟 [透了] 。 | Das Wetter heute ist absolut miserabel.
 E 雨 太 大 了 ， 我 的 鞋 都 湿 [透了] 。 | Es hat so stark geregnet, dass meine Schuhe völlig durchnässt sind.
-E 这些 水果 已经 熟 [透了] ， 快 吃 吧 。 | Dieses Obst ist schon überreif, iss es schnell.
+E 这些 水果 已经 熟 [透了] ， 快 吃 吧 。 | Dieses Obst ist schon vollreif, iss es schnell.
 E 每 天 都 要 加班 ， 我 真 是 烦 [透了] 。 | Jeden Tag Überstunden, ich habe es wirklich total satt.
 X 透了 | 过来 出来 上去 一下
 
@@ -82,8 +82,8 @@ Q Was will das Kind später tun? | den Weltraum erforschen | in einem Museum arb
 
 D Eine neue Wohnung
 A: 听说 你 找 到 新 房子 了 ？ | Ich habe gehört, du hast eine neue Wohnung gefunden?
-B: 对 ， 有 两 套 ， 我 还 在 考虑 。 | Ja, es gibt zwei, ich überlege noch.
-A: 它们 的 面积 相等 吗 ？ | Sind sie gleich groß?
+B: 对 ， 看中 了 两 套 ， 还 在 考虑 。 | Ja, zwei gefallen mir, ich überlege noch.
+A: 两 套 的 面积 一样 大 吗 ？ | Sind beide gleich groß?
 B: 差不多 ， 都 是 六十 平方米 左右 。 | Ungefähr, beide haben etwa sechzig Quadratmeter.
 A: 那 价格 呢 ？ | Und der Preis?
 B: 第 一 套 便宜 ， 第 二 套 离 公司 近 。 | Die erste ist billiger, die zweite liegt näher an der Firma.

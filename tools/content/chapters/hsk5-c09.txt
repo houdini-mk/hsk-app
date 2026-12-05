@@ -17,7 +17,7 @@ S 疑问 | 大家 还 有 什么 疑问 吗 ？ | Habt ihr noch irgendwelche Fra
 S 重复 | 老师 又 重复 了 一 遍 。 | Die Lehrerin hat es noch einmal wiederholt.
 S 翻 | 请 把 书 翻 到 第 二十 页 。 | Bitte schlagt im Buch Seite zwanzig auf.
 S 记忆 | 早上 的 记忆 效果 最 好 。 | Morgens kann man sich Dinge am besten merken.
-S 难得 | 难得 周末 天气 这么 好 ，别 在 家 学习 了 。 | So schönes Wetter am Wochenende ist selten, lern nicht zu Hause.
+S 难得 | 难得 周末 天气 这么 好 ，别 在 家 学习 了 。 | So schönes Wetter am Wochenende ist selten, bleib nicht zum Lernen zu Hause.
 S 橡皮 | 你 的 橡皮 能 借 我 用 一下 吗 ？ | Kannst du mir kurz deinen Radiergummi leihen?
 S 支#3499 | 我 买 了 两 支{zhī} 笔 。 | Ich habe zwei Stifte gekauft.
 S 册 | 这 套 书 一共 有 三 册 。 | Diese Buchreihe besteht aus drei Bänden.
@@ -34,14 +34,14 @@ E 教室 里 安静 [下来] 了 。 | Im Klassenzimmer ist es still geworden.
 E 天气 慢慢 暖和 [起来] 了 。 | Das Wetter wird langsam warm.
 E 我 终于 把 错误 的 发音 改 [过来] 了 。 | Ich habe mir endlich die falsche Aussprache abgewöhnt.
 E 只要 坚持 [下去] ，你 的 成绩 一定 会 好 [起来] 。 | Wenn du nur dranbleibst, werden deine Noten bestimmt besser.
-X 下去 | 过来 出来 上去 回去
+X 下去 | 下面 以下 下边 上面
 
 D Nach der Prüfung
 A: 这 次 测试 你 考 得{de} 怎么样 ？ | Wie ist der Test bei dir gelaufen?
 B: 刚好 及格 ，难度 太 大 了 。 | Ich habe gerade so bestanden, er war sehr schwer.
 A: 哪个 单元 你 还 没 掌握 ？ | Welche Lektion beherrschst du noch nicht?
 B: 第 五 单元 。有些 题目 我 看 不 懂 。 | Lektion fünf. Manche Aufgaben habe ich nicht verstanden.
-A: 别 担心 ，你 已经 进步 很 大 了 。学 下去 ，会 好 起来 的 。 | Keine Sorge, du hast schon große Fortschritte gemacht. Lern weiter, dann wird es besser.
+A: 别 担心 ，你 已经 进步 很 多 了 。学 下去 ，会 好 起来 的 。 | Keine Sorge, du hast schon große Fortschritte gemacht. Lern weiter, dann wird es besser.
 B: 谢谢 ！你 有 时间 帮 我 复习 一下 吗 ？ | Danke! Hast du Zeit, mit mir zu wiederholen?
 Q Wie hat B beim Test abgeschnitten? | gerade so bestanden | sehr gut | durchgefallen
 Q Worum bittet B? | um Hilfe beim Wiederholen | um einen Radiergummi | um den Prüfungsbogen
@@ -72,7 +72,7 @@ rule: Mit 把 + Ding + 一 + Verb beschreibst du eine kurze, schnelle Handlung, 
 pattern: [WER] + 把 + [DING] + 一 + [TUN] ，… ； [WER] + 把 + [DING 1] + [TUN] + [DING 2 / PERSON]
 trap: 把门一关 ist kein fertiger Satz: Danach erwartet man, was als Nächstes passiert. Übersetze 一 hier nicht als „ein“.
 more: Bei 把 steht das Ding vor dem Verb. Das Ding ist bekannt oder bestimmt, also „das Buch“ und nicht „irgendein Buch“. Bei zwei Dingen: 我把这件事告诉他 (ich erzähle ihm diese Sache).
-E 他 [把] 门 一 关 ，开始 学习 。 | Er machte kurzerhand die Tür zu und fing an zu lernen.
+E 他 [把] 门 一 关 ，就 开始 学习 了 。 | Er machte kurzerhand die Tür zu und fing an zu lernen.
 E 她 [把] 书 一 放 ，就 出去 玩 了 。 | Sie legte das Buch hin und ging gleich raus zum Spielen.
 E 请 [把] 你 的 答案 告诉 大家 。 | Bitte sag allen deine Antwort.
 E 我 [把] 这 件 事 告诉 老师 了 。 | Ich habe der Lehrerin von dieser Sache erzählt.
@@ -80,9 +80,9 @@ E 他 [把] 试卷 一 交 ，高高兴兴 地{de} 走 了 。 | Er gab seinen P
 X 把 | 比 从 向 在
 
 D Gute Lerngewohnheiten
-A: 你 的 汉语 提升 得{de} 真 快 ！有 什么 高效 的 方法 吗 ？ | Dein Chinesisch wird wirklich schnell besser! Hast du eine effiziente Methode?
+A: 你 的 汉语 水平 提升 得{de} 真 快 ！有 什么 高效 的 方法 吗 ？ | Dein Chinesisch wird wirklich schnell besser! Hast du eine effiziente Methode?
 B: 我 每天 早上 念 课文 ，那 时候 效率 最 高 。 | Ich lese jeden Morgen die Lektionstexte laut, da bin ich am effizientesten.
-A: 我 总是 难以 集中 ，手机 一 响 就 想 看 。 | Mir fällt es immer schwer, mich zu konzentrieren. Sobald das Handy klingelt, will ich draufschauen.
+A: 我 总是 难以 集中 精神 ，手机 一 响 就 想 看 。 | Mir fällt es immer schwer, mich zu konzentrieren. Sobald das Handy klingelt, will ich draufschauen.
 B: 学习 的 时候 ，把 手机 一 关 就 好 了 。 | Mach beim Lernen einfach das Handy aus.
 A: 我 还 缺乏 信心 ，不 敢 主动 提问 。 | Außerdem fehlt mir das Selbstvertrauen, ich traue mich nicht, von mir aus Fragen zu stellen.
 B: 每 个 人 都 有 短处 ，也 有 长处{chángchù} 。你 的 发音 就 很 出色 。 | Jeder hat Schwächen und auch Stärken. Deine Aussprache zum Beispiel ist hervorragend.
@@ -108,7 +108,7 @@ S 甲 | 甲 问 问题 ，别 的 同学 回答 。 | Person A stellt die Fragen
 S 乙 | 请 甲 先 说 ，然后 乙 回答 。 | Bitte spricht zuerst A, dann antwortet B.
 
 D Gespräch mit der Lehrerin
-A: 老师 ，我 的 汉语 现在 是 什么 程度 ？ | Frau Lehrerin, auf welchem Niveau ist mein Chinesisch jetzt?
+A: 老师 ，我 的 汉语 现在 是 什么 程度 ？ | Sagen Sie, auf welchem Niveau ist mein Chinesisch jetzt?
 B: 你 已经 从 初级 阶段 进入 中级 阶段 了 。 | Du bist schon von der Anfängerstufe in die Mittelstufe gekommen.
 A: 真 的 吗 ？可是 我 觉得 口语 还 有 很 多 不足 。 | Wirklich? Aber ich finde, beim Sprechen habe ich noch viele Schwächen.
 B: 别 着急 ，要 敢于 尝试 ，早晚 会 说 得{de} 很 流利 。 | Keine Eile. Trau dich, es zu versuchen, früher oder später wirst du sehr flüssig sprechen.

@@ -33,7 +33,7 @@ E 这个 菜 坏 了 ，吃 [不得{bude}] 。 | Das Gericht ist verdorben, das 
 E 这 种 药 小 孩子 可 吃 [不得{bude}] 。 | Dieses Medikament dürfen kleine Kinder auf keinen Fall nehmen.
 E 看病 的 事 马虎 [不得{bude}] 。 | Beim Arztbesuch darf man nicht nachlässig sein.
 E 治 病 这 种 事 急 [不得{bude}] ，要 有 耐心 。 | Bei einer Behandlung darf man nichts überstürzen, man braucht Geduld.
-E 他 的 腰 受伤 了 ，现在 动 [不得{bude}] 。 | Er hat sich am Kreuz verletzt und darf jetzt nicht bewegt werden.
+E 他 的 腰 受伤 了 ，现在 动 [不得{bude}] 。 | Er hat sich am Kreuz verletzt und darf sich jetzt nicht bewegen.
 X 不得 | 得不 没得 不地 别得
 
 D Bei der Anmeldung
@@ -41,16 +41,16 @@ A: 你 好 ，我 想 挂号 。 | Guten Tag, ich möchte mich anmelden.
 B: 您 哪儿 不 舒服 ？ | Welche Beschwerden haben Sie?
 A: 我 胃 疼 ，从 昨天 晚上 开始 的 。 | Ich habe Magenschmerzen, seit gestern Abend.
 B: 那 您 挂 内科 门诊 吧 。 | Dann melden Sie sich in der Ambulanz für Innere Medizin an.
-C: 你 昨天 吃 什么 了 ？ | Was haben Sie gestern gegessen?
-A: 吃 了 很 多 海鲜 。我 要 做 手术 吗 ？ | Viele Meeresfrüchte. Muss ich operiert werden?
+C: 您 昨天 吃 什么 了 ？ | Was haben Sie gestern gegessen?
+A: 吃 了 很 多 海鲜 。我 要 打针 吗 ？ | Viele Meeresfrüchte. Brauche ich eine Spritze?
 C: 不用 ，病情 不 严重 ，吃 点儿 药 就 好 了 。 | Nein, es ist nichts Ernstes, mit ein paar Tabletten wird es wieder gut.
 C: 不过 这 几 天 凉 的 东西 可 吃 不得{bude} 。 | Aber in den nächsten Tagen dürfen Sie auf keinen Fall Kaltes essen.
 A: 好 的 ，谢谢 医生 。 | In Ordnung, danke, Herr Doktor.
 Q Welche Beschwerden hat A? | Magenschmerzen | Husten | Zahnschmerzen
 Q Was soll A in den nächsten Tagen nicht tun? | Kaltes essen | Medikamente nehmen | arbeiten gehen
 
-S 药物 | 这 种 药物 必须 按时 吃 。 | Dieses Medikament muss man pünktlich nach Plan einnehmen.
-S 背#2036 | 昨天 搬 东西 太 多 ，今天 我 的 背{bèi} 很 疼 。 | Ich habe gestern zu viel geschleppt, heute tut mir der Rücken weh.
+S 药物 | 这 种 药物 必须 按时 吃 。 | Dieses Medikament muss man zu festen Zeiten einnehmen.
+S 背#2036 | 昨天 搬 了 太 多 东西 ，今天 我 的 背{bèi} 很 疼 。 | Ich habe gestern zu viel geschleppt, heute tut mir der Rücken weh.
 S 肌肉 | 跑步 以后 ，我 腿 上 的 肌肉 很 酸 。 | Nach dem Laufen habe ich Muskelkater in den Beinen.
 S 睡眠 | 睡眠 不 好 会 影响 健康 。 | Schlechter Schlaf schadet der Gesundheit.
 S 泪 | 那个 孩子 打针 的 时候 流 了 很 多 泪 。 | Das Kind hat bei der Spritze viele Tränen vergossen.
@@ -88,7 +88,7 @@ B: 我 昨天 晚上 失眠 了 ，背{bèi} 也 很 疼 。 | Ich konnte letzte
 A: 是 不 是 受伤 了 ？ | Hast du dich verletzt?
 B: 搬 家具 的 时候 伤 了 肌肉 ，现在 坐 也 不 是 ，站 也 不 是 。 | Beim Möbelschleppen habe ich mir einen Muskel gezerrt, jetzt ist weder Sitzen noch Stehen angenehm.
 A: 去 医院 看 过{guo} 吗 ？ | Warst du damit schon im Krankenhaus?
-B: 还 没有 。我 想 忍 一 忍 ，过 几 天 就 好 了 。 | Noch nicht. Ich halte es einfach aus, in ein paar Tagen ist es gut.
+B: 还 没有 。我 想 忍 一 忍 ，过{guò} 几 天 就 好 了 。 | Noch nicht. Ich halte es einfach aus, in ein paar Tagen ist es gut.
 A: 那 可 不 行{xíng} 。早 点儿 治疗 ，恢复 得 快 。 | So geht das nicht. Wenn du dich früh behandeln lässt, erholst du dich schneller.
 B: 吃 点儿 药 能 缓解 吗 ？ | Helfen vielleicht ein paar Tabletten dagegen?
 A: 药物 不 能 随便 吃 ，先 让 医生 看看 。 | Medikamente sollte man nicht einfach so nehmen, lass erst einen Arzt schauen.

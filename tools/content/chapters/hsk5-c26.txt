@@ -11,20 +11,20 @@ S 此后 | 他 十八 岁 离开 了{le} 家乡 ， 此后 很 少 回去 。 | 
 
 # Lektion 2
 S 近代 | 他 对 中国 的 近代 历史 很 有 兴趣 。 | Er interessiert sich sehr für die neuzeitliche Geschichte Chinas.
-S 早期 | 早期 的 汉字 很 像 图画 。 | Die Schriftzeichen der Frühzeit sahen fast wie Bilder aus.
+S 早期 | 早期 的 汉字 很 像 图画 。 | Die Schriftzeichen der Frühzeit sahen Bildern sehr ähnlich.
 S 此前 | 这 是 我 第 一 次 来 西安 ， 此前 我 只{zhǐ} 在 书 上 看 过{guo} 它 。 | Ich bin zum ersten Mal in Xi'an, davor hatte ich es nur in Büchern gesehen.
 S 当年 | 爷爷 说 ， 当年 这里 只有 几 家 小 商店 。 | Opa sagt, damals gab es hier nur ein paar kleine Läden.
 S 建立 | 明朝 是 1368 年 建立 的 。 | Die Ming-Dynastie wurde 1368 gegründet.
 
 # Lektion 3
 S 古 | 西安 是 一 座 很 有名 的 古 城 。 | Xi'an ist eine sehr berühmte alte Stadt.
-S 中期 | 唐朝 中期 以后 ， 国家 发生 了{le} 很 大 的 变化 。 | Nach der mittleren Phase der Tang-Dynastie veränderte sich das Land stark.
+S 中期 | 唐朝 中期 以后 ， 国家 发生 了{le} 很 大 的 变化 。 | Ab der mittleren Phase der Tang-Zeit veränderte sich das Land stark.
 S 统一 | 两千 多 年 以前 ， 秦始皇 统一 了{le} 中国 。 | Vor über zweitausend Jahren vereinigte Qin Shihuang China.
 S 敌人 | 古代 人 修 长城 是 为了 防止 敌人 进来 。 | Im Altertum baute man die Große Mauer, damit keine Feinde eindringen konnten.
 S 争 | 两 个 国家 为了 这 块 土地 争 了{le} 很 多 年 。 | Die beiden Länder stritten viele Jahre um dieses Stück Land.
 
 # Lektion 4
-S 最初 | 北京 最初 并 不 是 中国 的 首都 。 | Anfangs war Peking gar nicht die Hauptstadt Chinas.
+S 最初 | 中国 最初 的 首都 并 不 是 北京 。 | Chinas Hauptstadt war anfangs gar nicht Peking.
 S 分离 | 在 那个 困难 的 年代 ， 很 多 家庭 不得不 分离 。 | In jener schwierigen Zeit mussten sich viele Familien trennen.
 S 人物 | 孔子 是 中国 历史 上 非常 重要 的 人物 。 | Konfuzius ist eine äußerst wichtige Figur der chinesischen Geschichte.
 S 事件 | 这 本 书 介绍 了{le} 很 多 重要 的 历史 事件 。 | Dieses Buch stellt viele wichtige historische Ereignisse vor.
@@ -41,9 +41,9 @@ D Im Museum
 A: 这个 博物馆 里 的 东西 真 多 ！ | In diesem Museum gibt es wirklich viel zu sehen!
 B: 是 啊{a} ， 这些 都{dōu} 是 古代 的 东西 。 你 对 哪个 时期 最 有 兴趣 ？ | Ja, das sind alles Dinge aus dem Altertum. Welche Periode interessiert dich am meisten?
 A: 我 最 喜欢 唐朝 。 那个 时候 中国 很 强大 。 | Am liebsten mag ich die Tang-Dynastie. Damals war China sehr mächtig.
-B: 我 更 喜欢 看 秦始皇 的 故事 ， 是 他 最初 统一 了{le} 中国 。 | Ich mag lieber die Geschichten über Qin Shihuang, er hat China als Erster vereinigt.
+B: 我 更 喜欢 看 秦始皇 的 故事 ， 是 他 第 一 个 统一 了{le} 中国 。 | Ich mag lieber die Geschichten über Qin Shihuang, er hat China als Erster vereinigt.
 A: 他 是 一 个 很 重要 的 历史 人物 。 | Er ist eine sehr wichtige historische Figur.
-B: 对 ， 此后 的 两千 多 年 都{dōu} 受 到 了{le} 他 的 影响 。 | Stimmt, die über zweitausend Jahre danach wurden von ihm beeinflusst.
+B: 对 ， 此后 两千 多 年 ， 中国 一直 受 到 他 的 影响 。 | Stimmt, noch über zweitausend Jahre danach stand China unter seinem Einfluss.
 A: 那 我们 先 去 看 那个 时期 的 东西 吧 。 | Dann schauen wir uns zuerst die Sachen aus dieser Zeit an.
 Q Welche Zeit mag A am liebsten? | die Tang-Dynastie | die Ming-Dynastie | die Neuzeit
 Q Was sagt B über Qin Shihuang? | Er hat China als Erster vereinigt. | Er hat dieses Museum gegründet. | Er hat die Tang-Dynastie gegründet.
@@ -87,9 +87,9 @@ D Ein besonderer Jahrestag
 A: 王明 ， 你们 学校 怎么 这么 热闹 ？ | Wang Ming, warum ist an eurer Schule so viel los?
 B: 今年 是 学校 建立 一百 周年 ， 大家 都{dōu} 在 准备 纪念 活动 。 | Die Schule wird dieses Jahr hundert, alle bereiten die Gedenkfeier vor.
 A: 一百 年 ！ 从前 的 学校 是 什么 样子 ？ | Hundert Jahre! Wie sah die Schule früher aus?
-B: 当年 只有 几 间 小 房子 ， 那些 房子 早已 消失 了{le} 。 | Damals gab es nur ein paar kleine Räume, diese Häuser sind längst verschwunden.
-A: 现在 的 变化 真 大 。 | Seitdem hat sich wirklich viel verändert.
-B: 是 啊{a} ， 这里 先后 来 过{guo} 很 多 有名 的 老师 ， 也 取得 了{le} 很 多 成就 。 | Ja, nacheinander haben hier viele bekannte Lehrer gearbeitet, und die Schule hat viel erreicht.
+B: 当年 只有 几 间 小 房子 ， 那些 房子 早已 消失 了{le} 。 | Damals gab es nur ein paar kleine Häuschen, diese Häuser sind längst verschwunden.
+A: 变化 真 大 啊{a} ！ | Seitdem hat sich wirklich viel verändert.
+B: 是 啊{a} ， 这里 先后 来 过{guo} 很 多 有名 的 老师 ， 学校 也 取得 了{le} 很 多 成就 。 | Ja, nacheinander haben hier viele bekannte Lehrer gearbeitet, und die Schule hat viel erreicht.
 A: 到 时候 我 能 来 看 一下 吗 ？ | Darf ich dann vorbeikommen und es mir ansehen?
 B: 当然 可以 ， 那 一定 是 一 个 难忘 的 时刻 。 | Natürlich, das wird bestimmt ein unvergesslicher Moment.
 Q Warum ist an der Schule so viel los? | Ihr hundertjähriges Bestehen wird vorbereitet. | Eine Prüfung steht bevor. | Die Schule zieht um.

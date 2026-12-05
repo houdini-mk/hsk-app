@@ -50,7 +50,7 @@ more: Die Zeit kann auch ganz vorne vor der Person stehen: 昨天我…… Die A
 E 我 晚上 [跟] 朋友 聊 天 。 | Ich plaudere am Abend mit Freunden.
 E 我 昨天 在 学校 [跟] 老师 见面 了{le} 。 | Ich habe gestern in der Schule den Lehrer getroffen.
 E 他 每 天 晚上 在 公园 [跟] 邻居 一起 散步 。 | Er geht jeden Abend mit dem Nachbarn im Park spazieren.
-E 我 昨天 在 电话 里 高兴 地 [跟] 妈妈 聊 了{le} 很 久 。 | Ich habe gestern am Telefon fröhlich lange mit Mama geplaudert.
+E 我 昨天 在 电话 里 高兴 地 [跟] 妈妈 聊 了{le} 很 久 。 | Ich habe gestern am Telefon lange und fröhlich mit Mama geplaudert.
 E 记者 上午 在 法院 认真 地 [跟] 那 名 男子 谈 了{le} 半 个 小时 。 | Der Journalist sprach am Vormittag im Gericht eine halbe Stunde lang ernsthaft mit dem Mann.
 X 跟 | 把 被 比 从
 
@@ -61,7 +61,7 @@ A: 是 关于 运动 的 。 记者 采访 了{le} 很 多 人 。 | Um Sport. J
 B: 结果 怎么样 ？ | Und was ist das Ergebnis?
 A: 根据 统计 ， 年轻 人 平均 每 天 运动 不 到 半 个 小时 。 | Laut Statistik bewegen sich junge Leute im Durchschnitt keine halbe Stunde am Tag.
 B: 那 老年 人 呢 ？ | Und die älteren Leute?
-A: 老年 人 运动 的 比例 明显 更 高 ， 他们 大多 早上 去 公园 锻炼 。 | Bei ihnen ist der Anteil derer, die Sport treiben, deutlich höher. Sie gehen meist morgens zum Training in den Park.
+A: 老年 人 经常 运动 的 比例 明显 更 高 ， 他们 大多 早上 去 公园 锻炼 。 | Bei ihnen ist der Anteil derer, die regelmäßig Sport treiben, deutlich höher. Sie gehen meist morgens zum Training in den Park.
 B: 看来 我 也 应该 多 运动 了{le} 。 | Anscheinend sollte ich mich auch mehr bewegen.
 Q Wer wurde befragt? | viele Menschen, zum Thema Sport | nur Sportlehrer | nur Kinder
 Q Was sagt die Statistik über junge Leute? | Sie bewegen sich im Schnitt weniger als eine halbe Stunde täglich. | Sie gehen jeden Morgen in den Park. | Sie treiben mehr Sport als ältere Leute.
@@ -71,7 +71,7 @@ S 合法 | 这 家 公司 的 做法 完全 合法 。 | Das Vorgehen dieser Fir
 S 罚款 | 他 因为 超速 被 罚款 了{le} 。 | Er musste wegen zu schnellen Fahrens eine Geldstrafe zahlen.
 S 行为 | 乱 扔 垃圾 是 一 种 很 不 好 的 行为 。 | Müll einfach wegzuwerfen ist ein sehr schlechtes Verhalten.
 S 现实 | 梦想 和 现实 之间 总是 有 距离 的 。 | Zwischen Traum und Realität liegt immer ein Abstand.
-S 心理 | 考试 前 感到 紧张 是 很 正常 的 心理 。 | Vor einer Prüfung nervös zu sein, ist psychisch ganz normal.
+S 心理 | 考试 前 感到 紧张 是 一 种 很 正常 的 心理 。 | Vor einer Prüfung nervös zu sein, ist psychisch ganz normal.
 
 # Lektion 8
 S 情绪 | 他 今天 情绪 不 太 好 。 | Er ist heute nicht gut gestimmt.
@@ -102,10 +102,10 @@ S 要不是 | 要不是 你 提醒 我 ， 我 早 就 忘 了{le} 。 | Wenn du
 D Ein Strafzettel
 A: 你 今天 怎么 情绪 不 太 好 ？ | Warum bist du heute so schlecht gelaunt?
 B: 别 提 了{le} ， 我 开车 超速 ， 被 罚款 了{le} 。 | Frag nicht. Ich bin zu schnell gefahren und musste Strafe zahlen.
-A: 那 真 不幸 。 不过 开车 太 快 是 很 危险 的 行为 。 | So ein Pech. Aber zu schnell zu fahren ist wirklich gefährlich.
+A: 那 太 不幸 了{le} 。 不过 开车 太 快 是 很 危险 的 行为 。 | So ein Pech. Aber zu schnell zu fahren ist wirklich gefährlich.
 B: 我 知道 。 可是 当时 我 上班 快要 迟到 了{le} ， 心里 很 着急 。 | Ich weiß. Aber ich wäre fast zu spät zur Arbeit gekommen und war in Eile.
 A: 没 发生 意外 ， 你 已经 很 幸运 了{le} 。 | Du hast schon Glück gehabt, dass kein Unfall passiert ist.
 B: 你 说 得{de} 对 。 要不是 被 罚款 ， 我 以后 可能 还 会 开 那么 快 。 | Du hast recht. Ohne die Strafe würde ich vielleicht auch künftig so schnell fahren.
-A: 看 ， 你 现在 乐观 多 了{le} ！ | Siehst du, jetzt siehst du es schon viel positiver!
+A: 看 ， 你 现在 乐观 多 了{le} ！ | Na also, jetzt siehst du das Ganze schon viel positiver!
 Q Warum ist B schlecht gelaunt? | wegen einer Geldstrafe für zu schnelles Fahren | wegen eines Unfalls | weil B die Arbeit verloren hat
 Q Warum fuhr B so schnell? | B wäre fast zu spät zur Arbeit gekommen. | B wollte einen Freund abholen. | B hatte ein neues Auto.

@@ -1,15 +1,15 @@
 # HSK 6, Kapitel 1: Alltägliches erledigen
-N 王{Wáng} 李{Lǐ} 张{Zhāng} 小林{Xiǎo Lín}
+N 王{Wáng} 小林{Xiǎo Lín} 李{Lǐ} 张{Zhāng}
 
 # Lektion 1
-S 该#4013 | 该{gāi} 银行 周末 不 办理 这 项 业务 。 | Die genannte Bank erledigt diesen Vorgang nicht am Wochenende.
+S 该#4013 | 该{gāi} 银行 周末 不 办理 这 项 业务 。 | Die betreffende Bank bietet diese Dienstleistung am Wochenende nicht an.
 S 人家 | 人家 都 准备 好 了{le} ， 就 等 你 了{le} 。 | Die anderen sind alle fertig, sie warten nur noch auf dich.
 S 趁 | 趁 天气 好 ， 我们 出去 走走 吧 。 | Lass uns das schöne Wetter nutzen und ein bisschen rausgehen.
-S 肯 | 我 求 了{le} 他 半天 ， 他 才 肯 帮忙 。 | Ich habe ihn lange gebeten, erst dann war er bereit zu helfen.
+S 肯 | 我 求 了{le} 他 半天 ， 他 才 肯 帮忙 。 | Ich musste ihn lange bitten, bis er endlich bereit war zu helfen.
 S 啦 | 水 开 啦 ！ | Das Wasser kocht!
 
 # Lektion 2
-S 大伙儿 | 大伙儿 都 到 齐 了{le} ， 我们 开始 吧 。 | Alle sind vollzählig da, fangen wir an.
+S 大伙儿 | 大伙儿 都 到 齐 了{le} ， 我们 开始 吧 。 | Jetzt sind alle da, fangen wir an.
 S 顾 | 他 只{zhǐ} 顾 看 手机 ， 没 听见 我 叫 他 。 | Er war nur mit seinem Handy beschäftigt und hat nicht gehört, dass ich ihn rief.
 S 算了 | 算了 ， 我们 别 等 他 了{le} 。 | Vergiss es, warten wir nicht mehr auf ihn.
 S 干脆 | 公交车 还 没 来 ， 我们 干脆 走路 去 吧 。 | Der Bus ist noch nicht da, gehen wir doch einfach zu Fuß.
@@ -23,8 +23,8 @@ S 总算 | 排 了{le} 一 个 小时 的 队 ， 总算 到 我 了{le} 。 | N
 S 掏 | 他 从 口袋 里 掏 出 手机 付 钱 。 | Er holte das Handy aus der Tasche, um zu bezahlen.
 
 # Lektion 4
-S 明明 | 我 明明 把 钥匙 放 在 桌子 上 了{le} 。 | Ich habe den Schlüssel doch eindeutig auf den Tisch gelegt.
-S 倒是 | 这 件 衣服 不 贵 ， 颜色 倒是 挺 好看 的 。 | Das Kleidungsstück ist nicht teuer, die Farbe ist dafür richtig schön.
+S 明明 | 我 明明 把 钥匙 放 在 桌子 上 了{le} 。 | Ich habe den Schlüssel doch ganz sicher auf den Tisch gelegt!
+S 倒是 | 这 件 衣服 不 贵 ， 颜色 倒是 挺 好看 的 。 | Dieses Kleidungsstück ist nicht teuer, und die Farbe ist sogar richtig schön.
 S 在意 | 他 只是 开玩笑 ， 你 别 在意 。 | Er hat nur Spaß gemacht, nimm es dir nicht zu Herzen.
 S 落#4410 | 我 把 钱包 落{là} 在 出租车 上 了{le} 。 | Ich habe mein Portemonnaie im Taxi liegen lassen.
 S 拾 | 他 在 路 上 拾 到 一 张 银行卡 。 | Er hat auf der Straße eine Bankkarte gefunden und aufgehoben.
@@ -33,7 +33,7 @@ S 拾 | 他 在 路 上 拾 到 一 张 银行卡 。 | Er hat auf der Straße e
 S 特地 | 我 今天 特地 来 感谢 您 。 | Ich bin heute eigens gekommen, um mich bei Ihnen zu bedanken.
 S 求助 | 手机 丢 了{le} 以后 ， 他 向 警察 求助 。 | Nachdem er sein Handy verloren hatte, bat er die Polizei um Hilfe.
 S 耽误 | 对不起 ， 耽误 您 几 分钟 。 | Entschuldigung, ich halte Sie ein paar Minuten auf.
-S 塞 | 他 把 衣服 都 塞 进 了{le} 箱子 里 。 | Er hat alle Kleider in den Koffer gestopft.
+S 塞 | 他 把 衣服 都 塞 进 了{le} 箱子 里 。 | Er hat seine ganze Kleidung in den Koffer gestopft.
 S 称呼 | 请问 ， 我 应该 怎么 称呼 您 ？ | Entschuldigung, wie darf ich Sie anreden?
 
 # Lektion 6
@@ -46,14 +46,14 @@ S 偷偷 | 孩子 偷偷 吃 了{le} 一 块 蛋糕 。 | Das Kind hat heimlich 
 G 1 | Der Ton am Satzende: 啦 und 嘛
 rule: Beide stehen ganz am Satzende. 啦 verbindet 了 und 啊: Etwas hat sich geändert, und du sagst es lebhaft. 嘛 bedeutet „das ist doch klar“: Du nennst etwas, das der andere eigentlich weiß.
 pattern: [NEUE LAGE] + 啦 ！  /  [KLARE SACHE] + 嘛
-trap: Im Deutschen steht „doch“ mitten im Satz. 嘛 gehört dagegen ans Ende. Und nach 啦 setzt du nicht noch ein 了.
+trap: Im Deutschen steht „doch“ mitten im Satz. 嘛 gehört dagegen ans Ende. Und weil in 啦 schon ein 了 steckt, setzt du am Satzende kein zweites 了 dazu.
 more: 啦 klingt fröhlich, überrascht oder drängend und passt gut zu guten Nachrichten. 嘛 kann freundlich beruhigen, aber auch ungeduldig wirken, so wie „ist doch logisch“. Sei damit bei Fremden und Vorgesetzten vorsichtig. Beide gehören vor allem zur gesprochenen Sprache.
 E 下雨 [啦] ！ | Es regnet!
-E 别 客气 [嘛] 。 | Sei doch nicht so förmlich.
+E 我们 是 朋友 [嘛] 。 | Wir sind doch Freunde.
 E 我 总算 找 到 工作 [啦] ！ | Ich habe endlich eine Arbeit gefunden!
 E 他 是 新 来 的 [嘛] ， 当然 不 知道 。 | Er ist doch neu hier, natürlich weiß er das nicht.
-E 大伙儿 快 来 吃 [啦] ， 菜 都 凉 了{le} 。 | Kommt alle schnell essen, das Essen ist schon kalt.
-X 啦 | 吗 呢 的
+E 大伙儿 快 来 吃 吧 ， 菜 都 凉 [啦] ！ | Kommt alle schnell essen, das Essen wird schon kalt!
+X 啦 | 吗 过 得 地
 
 D Mitfahrgelegenheit
 A: 小林 ， 你 怎么 还 在 这儿 ？ | Xiao Lin, warum bist du noch hier?
@@ -127,7 +127,7 @@ B: 好 的 ， 请 出示 您 的 护照 和 银行卡 。 | Gern, bitte zeigen 
 A: 给 您 。 请问 ， 要 收取 手续费 吗 ？ | Bitte sehr. Wird dafür eine Bearbeitungsgebühr erhoben?
 B: 要 ， 手续费 从 您 的 账户 里 扣 。 | Ja, die Gebühr wird von Ihrem Konto abgezogen.
 A: 那 您 帮 我 查询 一下 余额 吧 。 | Dann fragen Sie bitte kurz meinen Kontostand für mich ab.
-B: 余额 够 了{le} 。 请 您 填 一下 汇款 金额 ， 再 签字 。 | Das Guthaben reicht. Bitte tragen Sie den Überweisungsbetrag ein und unterschreiben Sie dann.
+B: 余额 是 够 的 。 请 您 填 一下 汇款 金额 ， 再 签字 。 | Das Guthaben reicht. Bitte tragen Sie den Überweisungsbetrag ein und unterschreiben Sie dann.
 A: 填 好 了{le} 。 朋友 几 天 能 收到 ？ | Fertig. In wie vielen Tagen bekommt mein Freund das Geld?
 B: 一般 三 到 五 天 。 | Normalerweise in drei bis fünf Tagen.
 Q Was möchte A tun? | Geld ins Ausland überweisen | Bargeld abheben | ein Konto eröffnen
@@ -139,25 +139,25 @@ S 保管 | 请 保管 好 您 的 发票 。 | Bitte bewahren Sie Ihre Rechnung 
 S 延期 | 因为 下 大 雨 ， 比赛 延期 了{le} 。 | Wegen des starken Regens wurde das Spiel verschoben.
 S 归还 | 请 按时 归还 图书 。 | Bitte geben Sie die Bücher pünktlich zurück.
 S 转交 | 请 你 把 这 封 信 转交 给 王 经理 。 | Gib diesen Brief bitte an Manager Wang weiter.
-S 撤回 | 我 发 错 了{le} ， 赶忙 把 消息 撤回 了{le} 。 | Ich hatte mich beim Senden vertan und habe die Nachricht schnell zurückgerufen.
+S 撤回 | 我 发 错 了{le} ， 赶忙 把 消息 撤回 了{le} 。 | Ich hatte mich beim Senden vertan und habe die Nachricht schnell zurückgezogen.
 
 # Lektion 14
 S 反馈 | 谢谢 您 的 反馈 。 | Vielen Dank für Ihre Rückmeldung.
 S 布置 | 她 把 新 房间 布置 得 很 舒服 。 | Sie hat das neue Zimmer sehr gemütlich eingerichtet.
 S 清理 | 周末 我 要 清理 一下 书架 。 | Am Wochenende will ich das Bücherregal aufräumen.
 S 晾 | 我 把 洗 好 的 衣服 晾 在 阳台 上 。 | Ich hänge die gewaschene Wäsche auf dem Balkon zum Trocknen auf.
-S 洗漱 | 他 起床 以后 先 去 洗漱 。 | Nach dem Aufstehen geht er sich zuerst waschen und die Zähne putzen.
+S 洗漱 | 他 起床 以后 先 去 洗漱 。 | Nach dem Aufstehen wäscht er sich zuerst und putzt sich die Zähne.
 
 # Lektion 15
-S 摆放 | 桌子 上 摆放 着{zhe} 很 多 水果 。 | Auf dem Tisch ist viel Obst angeordnet.
+S 摆放 | 桌子 上 摆放 着{zhe} 很 多 水果 。 | Auf dem Tisch ist viel Obst angerichtet.
 S 胶带 | 你 有 胶带 吗 ？ 我 要 包 一下 这个 盒子 。 | Hast du Klebeband? Ich muss diese Schachtel verpacken.
 S 清扫 | 工人 每 天 早上 清扫 街道 。 | Die Arbeiter fegen jeden Morgen die Straßen.
 S 备用 | 我 在 朋友 那儿 放 了{le} 一 把 备用 钥匙 。 | Ich habe bei einem Freund einen Ersatzschlüssel hinterlegt.
-S 插座 | 请问 ， 这儿 有 插座 吗 ？ 我 想 充电 。 | Entschuldigung, gibt es hier eine Steckdose? Ich möchte laden.
+S 插座 | 请问 ， 这儿 有 插座 吗 ？ 我 想 充电 。 | Entschuldigung, gibt es hier eine Steckdose? Ich möchte mein Gerät aufladen.
 
 # Lektion 16
 S 摆 | 把 椅子 摆 在 窗户 旁边 吧 。 | Stell den Stuhl doch neben das Fenster.
-S 胶水 | 杯子 坏 了{le} ， 用 胶水 粘 一下 吧 。 | Die Tasse ist kaputt, kleb sie doch mit Klebstoff.
+S 胶水 | 照片 掉 下来 了{le} ， 用 胶水 粘 一下 吧 。 | Das Foto ist abgefallen, kleb es doch mit Klebstoff wieder an.
 S 开关 | 请问 ， 灯 的 开关 在 哪儿 ？ | Entschuldigung, wo ist der Lichtschalter?
 S 保修 | 这 台 电视 保修 一 年 。 | Auf diesen Fernseher gibt es ein Jahr Garantie.
 
@@ -171,10 +171,10 @@ D Der Warmwasserbereiter streikt
 A: 喂{wéi} ， 您 好 ， 我 家 浴室 的 热水器 出 故障 了{le} 。 | Hallo, guten Tag, der Warmwasserbereiter in meinem Bad hat einen Defekt.
 B: 请问 ， 还 在 保修 期 内 吗 ？ | Ist er noch innerhalb der Garantiezeit?
 A: 在 ， 我 去年 十 月 买 的 ， 发票 我 也 保管 着{zhe} 呢 。 | Ja, ich habe ihn letzten Oktober gekauft, und die Rechnung habe ich auch aufbewahrt.
-B: 您 看 过{guo} 插座 和 开关 了{le} 吗 ？ | Haben Sie Steckdose und Schalter überprüft?
-A: 看 过{guo} 了{le} ， 都 没 问题 。 | Ja, beides ist in Ordnung.
+B: 您 检查 过{guo} 插座 和 开关 了{le} 吗 ？ | Haben Sie Steckdose und Schalter überprüft?
+A: 检查 过{guo} 了{le} ， 都 没 问题 。 | Ja, beides ist in Ordnung.
 B: 那 我们 明天 上午 派 人 过去 修 。 | Dann schicken wir morgen Vormittag jemanden zur Reparatur vorbei.
-A: 明天 上午 我 要 上班 ， 能 延期 到 下午 吗 ？ | Morgen Vormittag muss ich arbeiten. Kann man das auf den Nachmittag verschieben?
+A: 明天 上午 我 要 上班 ， 能 改 到 下午 吗 ？ | Morgen Vormittag muss ich arbeiten. Kann man das auf den Nachmittag verschieben?
 B: 可以 ， 那 就 下午 三 点 吧 。 | Ja, dann um drei Uhr nachmittags.
 Q Was ist defekt? | der Warmwasserbereiter | die Steckdose | das Licht im Bad
 Q Was hat A aufbewahrt? | die Rechnung | den Ersatzschlüssel | die Verpackung

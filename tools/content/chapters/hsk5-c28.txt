@@ -19,7 +19,7 @@ S 制造 | 这 家 工厂 主要 制造 汽车 。 | Diese Fabrik stellt haupts�
 S 手工 | 这 双 鞋 是 手工 做 的 。 | Dieses Paar Schuhe ist von Hand gemacht.
 S 计算 | 请 你 计算 一下 一共 要 花 多少 钱 。 | Bitte rechne mal aus, wie viel das insgesamt kostet.
 S 尺子 | 你 有 尺子 吗 ？ 借 我 用 一下 。 | Hast du ein Lineal? Leih es mir kurz.
-S 重量 | 这个 箱子 的 重量 是 二十 公斤 。 | Der Koffer wiegt zwanzig Kilo.
+S 重量 | 这个 箱子 的 重量 是 二十 公斤 。 | Dieser Koffer wiegt zwanzig Kilo.
 S 长度 | 请 用 尺子 量{liáng} 一下 桌子 的 长度 。 | Bitte miss mit dem Lineal die Länge des Tisches.
 
 # Lektion 4
@@ -71,7 +71,7 @@ S 推动 | 这些 发明 推动 了{le} 社会 的 发展 。 | Diese Erfindunge
 # Lektion 9
 S 运输 | 古代 人 常常 用 船 运输 粮食 。 | Im Altertum transportierte man Getreide oft mit Schiffen.
 S 燃烧 | 木头 还 在 慢慢 地{de} 燃烧 。 | Das Holz brennt noch langsam weiter.
-S 结构 | 这 座 老 桥 的 结构 很 特别 。 | Die Struktur dieser alten Brücke ist sehr besonders.
+S 结构 | 这 座 老 桥 的 结构 很 特别 。 | Diese alte Brücke hat eine ganz besondere Struktur.
 S 排列 | 工人 把 这些 字 按照 顺序 排列 好 。 | Der Arbeiter ordnet diese Zeichen der Reihe nach an.
 S 隔 | 我 家 和 他 家 只{zhǐ} 隔 一 条 街 。 | Zwischen meinem und seinem Zuhause liegt nur eine Straße.
 

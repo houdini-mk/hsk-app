@@ -5,14 +5,14 @@ N 小王{Xiǎo Wáng} 小李{Xiǎo Lǐ} 小张{Xiǎo Zhāng} 老刘{Lǎo Liú}
 S 至于 | 我 打算 明年 去 中国 ， 至于 去 哪个 城市 ， 还 没 决定 。 | Ich will nächstes Jahr nach China; was die Stadt angeht, habe ich mich noch nicht entschieden.
 S 未必 | 贵 的 东西 未必 好 。 | Teure Sachen sind nicht unbedingt gut.
 S 众所周知 | 众所周知 ， 熬夜 对 身体 不 好 。 | Bekanntlich ist langes Aufbleiben schlecht für die Gesundheit.
-S 热议 | 这个 话题 最近 引起 了{le} 网友 的 热议 。 | Dieses Thema wird seit Kurzem unter Internetnutzern heiß diskutiert.
+S 热议 | 这个 话题 最近 引起 了{le} 网友 的 热议 。 | Dieses Thema hat in letzter Zeit unter Internetnutzern für heiße Diskussionen gesorgt.
 S 焦点 | 房价 一直 是 大家 关心 的 焦点 。 | Die Immobilienpreise stehen für alle schon lange im Mittelpunkt des Interesses.
 
 # Lektion 2
 S 争论 | 他们 为 这个 问题 争论 了{le} 半天 。 | Sie haben eine ganze Weile über diese Frage debattiert.
 S 质疑 | 很 多 人 质疑 这个 调查 的 结果 。 | Viele Leute stellen das Ergebnis dieser Umfrage infrage.
 S 立场 | 站在 父母 的 立场 上 ， 这样 做 可以 理解 。 | Vom Standpunkt der Eltern aus ist dieses Verhalten verständlich.
-S 热度 | 这个 话题 的 热度 一直 很 高 。 | Dieses Thema ist nach wie vor sehr gefragt.
+S 热度 | 这个 话题 的 热度 一直 很 高 。 | Das Interesse an diesem Thema ist nach wie vor groß.
 S 主张 | 他 主张 孩子 应该 少 用 手机 。 | Er vertritt die Ansicht, dass Kinder das Handy weniger benutzen sollten.
 
 # Lektion 3
@@ -20,7 +20,7 @@ S 争议 | 这个 决定 引起 了{le} 很 大 的 争议 。 | Diese Entscheid
 S 倾向 | 我 倾向 于 同意 他 的 看法 。 | Ich neige dazu, seiner Ansicht zuzustimmen.
 S 潮流 | 现在 ， 环保 已经 成为 一 种 潮流 。 | Umweltschutz ist inzwischen zu einem Trend geworden.
 S 热点 | 他 很 关心 网上 的 热点 新闻 。 | Er verfolgt aufmerksam die aktuellen Themen in den Online-Nachrichten.
-S 混 | 他 在 大 城市 混 了{le} 好 几 年 ， 最后 还是 回 老家 了{le} 。 | Er hat sich ein paar Jahre in der Großstadt durchgeschlagen und ist dann doch in die Heimat zurückgekehrt.
+S 混 | 他 在 大 城市 混 了{le} 好 几 年 ， 最后 还是 回 老家 了{le} 。 | Er hat sich etliche Jahre in der Großstadt durchgeschlagen und ist dann doch in die Heimat zurückgekehrt.
 
 # Lektion 4
 S 议论 | 别 在 背后 议论 别人 。 | Tratsch nicht hinter dem Rücken über andere.
@@ -46,34 +46,34 @@ E 便宜 的 东西 [未必] 不 好 。 | Billige Sachen sind nicht unbedingt s
 E 你 喜欢 的 ， 别人 [未必] 喜欢 。 | Was dir gefällt, gefällt anderen nicht unbedingt.
 E 网上 热议 的 事情 [未必] 都{dōu} 是 真 的 。 | Was im Netz heiß diskutiert wird, muss nicht alles wahr sein.
 E 主流 的 看法 [未必] 就 是 正确 的 。 | Die Mehrheitsmeinung ist nicht unbedingt richtig.
-X 未必 | 毕竟 何必 以免 逐步
+X 未必 | 以及 从而 以免 逐步
 
 # Lektion 6
 S 个体 | 社会 是 由 一 个 一 个 的 个体 组成 的 。 | Die Gesellschaft setzt sich aus einzelnen Individuen zusammen.
 S 赖 | 明明 是 你 弄 坏 的 ， 你 别 想 赖 。 | Du hast es ganz klar kaputt gemacht, versuch nicht, dich herauszureden.
 S 学会 | 他 去年 加入 了{le} 一 个 历史 学会 。 | Er ist letztes Jahr einem Geschichtsverein beigetreten.
-S 群众 | 警察 请 群众 提供 有关 的 信息 。 | Die Polizei bittet die Bevölkerung um sachdienliche Informationen.
+S 群众 | 警察 请 群众 提供 有关 信息 。 | Die Polizei bittet die Bevölkerung um sachdienliche Informationen.
 S 当代 | 她 对 中国 当代 文学 很 感兴趣 。 | Sie interessiert sich sehr für die chinesische Gegenwartsliteratur.
 
 D Ein Trend im Büro
 A: 近来 网上 都{dōu} 在 热议 “ 下班 以后 要 不 要 回 工作 信息 ” 。 | In letzter Zeit wird im Netz heiß diskutiert, ob man nach Feierabend auf dienstliche Nachrichten antworten soll.
-B: 我 也 看到 了{le} ， 这个 话题 的 热度 很 高 。 | Das habe ich auch gesehen, das Thema ist gerade sehr gefragt.
+B: 我 也 看到 了{le} ， 这个 话题 的 热度 很 高 。 | Das habe ich auch gesehen, das Thema schlägt gerade hohe Wellen.
 A: 我 的 立场 很 清楚 ： 下班 了{le} 就 不 应该 回 。 | Mein Standpunkt ist klar: Nach Feierabend sollte man nicht antworten.
 B: 那 也 未必 吧 。 如果 是 急事 呢 ？ | Na, nicht unbedingt. Und wenn es etwas Dringendes ist?
 A: 急事 可以 打 电话 。 至于 别的 事情 ， 第二天 再 说 。 | Bei Dringendem kann man anrufen. Alles andere hat bis zum nächsten Tag Zeit.
-B: 有 道理 。 不过 当今 很 多 公司 未必 同意 。 | Da ist was dran. Aber viele Firmen sehen das heute nicht unbedingt so.
-Q Worüber wird im Netz diskutiert? | über Antworten auf Arbeitsnachrichten nach Feierabend | über längere Mittagspausen | über Arbeiten von zu Hause
+B: 有 道理 。 不过 现在 很 多 公司 未必 同意 。 | Da ist was dran. Aber viele Firmen sehen das heutzutage nicht unbedingt so.
+Q Worüber wird im Netz diskutiert? | über Antworten auf Arbeitsnachrichten nach Feierabend | über längere Mittagspausen | über das Arbeiten von zu Hause
 Q Was schlägt A für dringende Fälle vor? | Man kann anrufen. | Man soll eine E-Mail schreiben. | Man soll bis zum nächsten Tag warten.
 
 # Lektion 7
 S 公民 | 保护 环境 是 每 个 公民 的 责任 。 | Die Umwelt zu schützen ist die Pflicht jedes Bürgers.
 S 团体 | 这个 团体 经常 组织 志愿者 活动 。 | Diese Gruppe organisiert oft Freiwilligenaktionen.
 S 人为 | 这 次 事故 是 人为 原因 造成 的 。 | Dieser Unfall wurde durch menschliches Versagen verursacht.
-S 众人 | 在 众人 的 帮助 下 ， 他 终于 找 到 了{le} 丢 的 钱包 。 | Mit der Hilfe aller fand er schließlich seinen verlorenen Geldbeutel.
+S 众人 | 在 众人 的 帮助 下 ， 他 终于 找 到 了{le} 丢失 的 钱包 。 | Mit der Hilfe aller fand er schließlich seinen verlorenen Geldbeutel.
 S 犯 | 每 个 人 都{dōu} 会 犯 错误 。 | Jeder macht einmal Fehler.
 
 # Lektion 8
-S 罪 | 法院 认为 他 没有 罪 。 | Das Gericht befand, dass er keine Schuld trägt.
+S 罪 | 法院 认定 他 没有 罪 。 | Das Gericht stellte fest, dass er unschuldig ist.
 S 法官 | 她 的 理想 是 当 一 名 法官 。 | Ihr Traum ist es, Richterin zu werden.
 S 规范 | 公司 需要 进一步 规范 管理 。 | Die Firma muss ihre Verwaltung noch stärker nach klaren Regeln gestalten.
 S 民众 | 政府 的 新 措施 受到 了{le} 民众 的 欢迎 。 | Die neue Maßnahme der Regierung wurde von der Bevölkerung begrüßt.
@@ -84,7 +84,7 @@ S 文明 | 请 做 一 个 文明 的 游客 。 | Bitte verhalte dich als Touri
 S 法定 | 春节 是 中国 的 法定 节日 。 | Das Frühlingsfest ist in China ein gesetzlicher Feiertag.
 S 规矩 | 每 个 家庭 都{dōu} 有 自己 的 规矩 。 | Jede Familie hat ihre eigenen Regeln.
 S 投票 | 大家 投票 决定 周末 去 哪儿 玩 。 | Alle stimmen darüber ab, wohin der Wochenendausflug geht.
-S 公开 | 学校 公开 了{le} 考试 成绩 的 评分 标准 。 | Die Schule hat die Bewertungsmaßstäbe für die Prüfungsnoten veröffentlicht.
+S 公开 | 学校 公开 了{le} 考试 的 评分 标准 。 | Die Schule hat die Bewertungsmaßstäbe für die Prüfung veröffentlicht.
 
 G 2 | Und was … angeht: 至于
 rule: Stelle 至于 an den Anfang eines neuen Satzteils, um zu einem verwandten Unterthema zu wechseln. Danach nennst du das Thema, setzt ein Komma und sagst etwas dazu.
@@ -120,11 +120,11 @@ S 富裕 | 这个 村子 的 农民 现在 富裕 起来 了{le} 。 | Die Bauer
 S 救助 | 这个 团体 专门 救助 受伤 的 动物 。 | Diese Gruppe hat sich darauf spezialisiert, verletzte Tiere zu retten.
 
 D Abstimmung im Wohnviertel
-A: 小区 要 不 要 让 人 养 大 狗 ， 大家 争论 得{de} 很 厉害 。 | Ob im Wohnviertel große Hunde erlaubt sein sollen, wird heftig debattiert.
+A: 小区 里 让 不 让 养 大 狗 ， 大家 争论 得{de} 很 厉害 。 | Ob im Wohnviertel große Hunde erlaubt sein sollen, wird heftig debattiert.
 B: 我 觉得 可以 养 ， 但是 主人 要 守 规矩 。 | Ich finde, man darf sie halten, aber die Besitzer müssen sich an die Regeln halten.
 A: 对 ， 不 文明 的 行为 应该 有人 监督 。 | Genau, bei rücksichtslosem Verhalten sollte jemand ein Auge darauf haben.
 B: 听说 下 个 星期 要 投票 。 | Nächste Woche soll abgestimmt werden.
-A: 这样 比较 公正 ， 每 家 都{dōu} 有 平等 的 机会 说 意见 。 | Das ist ziemlich gerecht, jeder Haushalt kann gleichberechtigt seine Meinung sagen.
+A: 这样 比较 公正 ， 每 家 都{dōu} 有 平等 的 机会 发表 意见 。 | Das ist ziemlich gerecht, jeder Haushalt kann gleichberechtigt seine Meinung sagen.
 B: 至于 结果 怎么样 ， 现在 还 很 难 说 。 | Wie es ausgeht, lässt sich allerdings noch schwer sagen.
 Q Worüber streiten die Bewohner? | ob große Hunde gehalten werden dürfen | ob neue Parkplätze gebaut werden | ob nachts Musik erlaubt ist
 Q Wie soll entschieden werden? | durch eine Abstimmung | durch ein Gericht | durch den Vermieter allein
@@ -170,10 +170,10 @@ S 忍受 | 我 实在 忍受 不 了{liǎo} 这么 大 的 噪声 。 | Diesen L
 S 强迫 | 父母 不 应该 强迫 孩子 学 他 不 喜欢 的 东西 。 | Eltern sollten ihr Kind nicht zwingen, etwas zu lernen, das es nicht mag.
 
 # Lektion 17
-S 片面 | 只{zhǐ} 听 一 个 人 的 意见 ， 容易 作出 片面 的 结论 。 | Wenn man nur eine Person anhört, kommt man leicht zu einem einseitigen Schluss.
+S 片面 | 只{zhǐ} 听 一 个 人 的 意见 ， 容易 得出 片面 的 结论 。 | Wenn man nur eine Person anhört, kommt man leicht zu einem einseitigen Schluss.
 S 被动 | 不 提前 准备 ， 到时候 就 会 很 被动 。 | Wenn du dich nicht vorher vorbereitest, kannst du dann nur noch reagieren.
 S 遭到 | 他 的 建议 遭到 了{le} 很 多 人 的 反对 。 | Sein Vorschlag stieß bei vielen auf Ablehnung.
-S 陷入 | 这 家 公司 陷入 了{le} 困难 。 | Diese Firma ist in Schwierigkeiten geraten.
+S 陷入 | 这 家 公司 陷入 了{le} 经济 困难 。 | Diese Firma ist in finanzielle Schwierigkeiten geraten.
 S 摆脱 | 他 终于 摆脱 了{le} 经济 上 的 压力 。 | Er hat sich endlich vom finanziellen Druck befreit.
 
 # Lektion 18
@@ -184,11 +184,11 @@ S 情形 | 当时 的 情形 ， 我 到 现在 还 记得 。 | An die damalige
 
 D Ein Gerücht im Netz
 A: 你 看到 了{le} 吗 ？ 网上 说 那 家 饭馆 用 过期 的 肉 ！ | Hast du gesehen? Im Netz heißt es, das Restaurant verwendet abgelaufenes Fleisch!
-B: 先 别 愤怒 ， 这个 消息 还 没有 得到 证实 。 | Reg dich noch nicht auf, die Nachricht ist nicht bestätigt.
+B: 先 别 生气 ， 这个 消息 还 没有 得到 证实 。 | Reg dich noch nicht auf, die Nachricht ist nicht bestätigt.
 A: 可是 很 多 人 都{dōu} 在 骂 那 家 店 。 | Aber ganz viele schimpfen schon auf den Laden.
-B: 只{zhǐ} 看 网上 的 话 太 片面 了{le} ， 我们 应该 理性 一点儿 。 | Sich nur auf das Netz zu verlassen ist zu einseitig, wir sollten etwas vernünftiger sein.
+B: 只{zhǐ} 听 网上 的 说法 太 片面 了{le} ， 我们 应该 理性 一点儿 。 | Nur darauf zu hören, was im Netz steht, ist zu einseitig, wir sollten etwas vernünftiger sein.
 A: 也 对 。 如果 是 假 的 ， 老板 就 太 可怜 了{le} 。 | Stimmt auch. Wenn es falsch ist, kann einem der Inhaber wirklich leidtun.
-B: 是 啊 ， 负面 消息 可能 让 一 家 小 店 陷入 困难 。 | Ja, schlechte Nachrichten können einen kleinen Laden in Schwierigkeiten bringen.
+B: 是 啊 ， 负面 消息 可能 让 一 家 小 店 陷入 经济 困难 。 | Ja, schlechte Nachrichten können einen kleinen Laden in finanzielle Schwierigkeiten bringen.
 A: 好 吧 ， 等 真相 清楚 了{le} 再 说 。 | Na gut, warten wir, bis die Wahrheit klar ist.
 Q Was wird im Netz über das Restaurant behauptet? | dass es abgelaufenes Fleisch verwendet | dass es bald schließt | dass es die Preise erhöht hat
 Q Was rät B? | erst abzuwarten, ob es stimmt | das Restaurant sofort zu meiden | selbst einen Kommentar zu schreiben

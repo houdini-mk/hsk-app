@@ -20,14 +20,14 @@ S 国情 | 每 个 国家 的 国情 都 不 一样 。 | Die Verhältnisse sind
 S 仪式 | 开幕 仪式 上午 十 点 开始 。 | Die Eröffnungszeremonie beginnt um zehn Uhr vormittags.
 S 宴会 | 晚上 主人 为{wèi} 客人 准备 了 一 场 宴会 。 | Am Abend gab der Gastgeber ein Bankett für die Gäste.
 S 主办 | 这 次 比赛 由 我们 学校 主办 。 | Dieser Wettbewerb wird von unserer Schule ausgerichtet.
-S 外来 | “ 沙发 ” 是 一 个 外来 词 。 | „沙发“ (Sofa) ist ein Fremdwort.
+S 外来 | “ 沙发 ” 是 一 个 外来 词 。 | „沙发“ (Sofa) ist ein Lehnwort aus einer Fremdsprache.
 S 国旗 | 广场 上 挂 着 很 多 国家 的 国旗 。 | Auf dem Platz hängen die Flaggen vieler Länder.
 S 国歌 | 比赛 开始 前 ， 大家 站 起来 唱 国歌 。 | Vor Beginn des Spiels stehen alle auf und singen die Nationalhymne.
 S 人山人海 | 节日 期间 ， 广场 上 人山人海 。 | Während der Feiertage ist der Platz voller Menschenmassen.
 S 承办 | 这 次 大会 由 上海 承办 。 | Diese Konferenz wird von Shanghai ausgerichtet.
-S 一道 | 欢迎 大家 和 我们 一道 参加 今天 的 活动 。 | Herzlich willkommen, nehmt alle zusammen mit uns an der heutigen Veranstaltung teil.
+S 一道 | 欢迎 大家 和 我们 一道 参加 今天 的 活动 。 | Wir laden euch herzlich ein, zusammen mit uns an der heutigen Veranstaltung teilzunehmen.
 S 典礼 | 下 个 星期 我们 学校 举行 毕业 典礼 。 | Nächste Woche findet an unserer Schule die Abschlussfeier statt.
-S 祖国 | 很 多 在 国外 的 留学生 很 想念 祖国 。 | Viele Studierende im Ausland vermissen ihre Heimat sehr.
+S 祖国 | 很 多 在 国外 的 留学生 都 很 想念 祖国 。 | Viele Studierende im Ausland vermissen ihre Heimat sehr.
 S 博览会 | 上海 每 年 都 举办 很 多 博览会 。 | In Shanghai finden jedes Jahr viele Messen statt.
 S 参展 | 今年 有 两百 多 家 公司 参展 。 | Dieses Jahr stellen mehr als zweihundert Firmen aus.
 S 论坛 | 他 在 经济 论坛 上 做 了 发言 。 | Er hat auf einem Wirtschaftsforum gesprochen.
@@ -69,11 +69,11 @@ Q Was hing am Eingang? | viele Nationalflaggen | große Fotos | rote Laternen
 
 D Ein Termin für das Forum
 A: 王明 ， 下 周 的 论坛 准备 得 怎么样 了 ？ | Wang Ming, wie weit sind die Vorbereitungen für das Forum nächste Woche?
-B: 差不多 了 ， 有 三十 家 公司 参展 。 | Fast fertig, dreißig Firmen stellen aus.
+B: 差不多 了 ， 有 三十 家 公司 参加 。 | Fast fertig, dreißig Firmen nehmen teil.
 A: 宴会 安排 在 哪 天 ？ | An welchem Tag ist das Bankett?
 B: 本来 是 星期五 ， 可是 和 闭幕式 的 时间 冲突 了 。 | Ursprünglich am Freitag, aber das überschneidet sich mit der Abschlusszeremonie.
 A: 那 你 跟 协会 的 人 协调 一下 吧 。 | Dann stimm dich bitte mit den Leuten vom Verband ab.
 B: 好 的 。 改 到 星期四 晚上 ， 大家 还 可以 一边 吃 一边 交谈 。 | Gut. Wenn wir es auf Donnerstagabend verlegen, können sich alle auch beim Essen unterhalten.
-A: 好 主意 ！ 祝愿 这 次 活动 顺利 。 | Gute Idee! Möge die Veranstaltung gut laufen.
-Q Welches Problem gibt es? | Zwei Termine überschneiden sich. | Zu wenige Firmen stellen aus. | Der Verband hat abgesagt.
+A: 好 主意 ！ 祝愿 这 次 活动 圆满 成功 。 | Gute Idee! Möge die Veranstaltung ein voller Erfolg werden.
+Q Welches Problem gibt es? | Zwei Termine überschneiden sich. | Zu wenige Firmen nehmen teil. | Der Verband hat abgesagt.
 Q Wann soll das Bankett nun stattfinden? | am Donnerstagabend | am Freitagabend | nach der Abschlusszeremonie

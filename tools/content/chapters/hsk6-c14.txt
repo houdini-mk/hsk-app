@@ -28,13 +28,13 @@ S 彩票 | 我 爸爸 有时候 买 彩票 。 | Mein Vater kauft manchmal Lotte
 S 定价 | 这个 新 产品 怎么 定价 比较 合理 ？ | Wie setzt man den Preis für dieses neue Produkt am besten fest?
 S 店铺 | 这 条 街 两边 都 是 小 店铺 。 | Auf beiden Seiten dieser Straße sind kleine Läden.
 S 百货 | 市中心 新 开 了 一 家 百货 商店 。 | Im Stadtzentrum hat ein neues Kaufhaus eröffnet.
-S 中奖 | 我 买 了 这么 多 次 彩票 ， 从来 没 中奖{zhòngjiǎng} 。 | Ich habe so oft Lose gekauft und noch nie etwas gewonnen.
+S 中奖 | 我 买 了 这么 多 次 彩票 ， 一 次 也 没 中奖{zhòngjiǎng} 。 | Ich habe so oft Lose gekauft und kein einziges Mal gewonnen.
 
 G 1 | Bis jetzt: 到……为止
 rule: Mit 到 + Zeitpunkt + 为止 sagst du, welcher Stand bis zu diesem Zeitpunkt erreicht ist. Sehr häufig ist 到目前为止, also „bis jetzt“.
 pattern: 到 + [ZEITPUNKT] + 为止 ， + [WER] + [STAND]
-trap: Im Deutschen reicht „bis“. Im Chinesischen brauchst du meist beide Teile: 到 steht vor dem Zeitpunkt, 为止 dahinter.
-more: Statt 到 hört man in förmlichen Texten auch 到……时为止. 为止 kann auch ein Ende ankündigen: 今天就到这儿为止 heißt „Für heute machen wir hier Schluss“.
+trap: Im Deutschen reicht „bis“. In dieser chinesischen Wendung umschließen zwei Teile den Zeitpunkt: 到 steht davor, 为止 dahinter.
+more: In förmlichen Texten liest man für „Stand …“ auch 截至 + Zeitpunkt, das lernst du später in diesem Kapitel. 为止 kann auch ein Ende ankündigen: 今天就到这儿为止 heißt „Für heute machen wir hier Schluss“.
 E 到 现在 [为止] ， 一切 都 很 好 。 | Bis jetzt läuft alles gut.
 E 到 目前 [为止] ， 我们 还 没有 决定 。 | Bis jetzt haben wir uns noch nicht entschieden.
 E 到 昨天 [为止] ， 已经 有 两百 人 报名 了 。 | Bis gestern hatten sich schon zweihundert Personen angemeldet.
@@ -44,9 +44,9 @@ X 为止 | 开始 以后 以来 之间
 
 D Der neue Laden
 A: 听说 你 想 自己 创办 一 家 公司 ？ | Ich habe gehört, du willst selbst eine Firma gründen?
-B: 对 ， 我 打算 开 一 个 卖 茶 的 网上 店铺 。 | Ja, ich will einen Online-Laden für Tee aufmachen.
+B: 对 ， 我 打算 开 一 家 卖 茶 的 网上 店铺 。 | Ja, ich will einen Online-Laden für Tee aufmachen.
 A: 你 的 资本 够 吗 ？ | Reicht dein Kapital?
-B: 不太 够 ， 所以 电脑 和 设备 我 想 分期 付款 。 | Nicht ganz, deshalb will ich Computer und Ausstattung in Raten bezahlen.
+B: 不 太 够 ， 所以 电脑 和 设备 我 想 分期 付款 买 。 | Nicht ganz, deshalb will ich Computer und Ausstattung auf Raten kaufen.
 A: 茶叶 由 谁 供应 ？ | Wer liefert den Tee?
 B: 我 叔叔 在 南方 经商 ， 他 可以 帮 我 采购 。 | Mein Onkel treibt im Süden Handel, er kann mir beim Einkauf helfen.
 A: 太 好 了 ！ 开业 的 时候 搞 个 抽奖 活动 吧 。 | Super! Mach doch zur Eröffnung eine Verlosung.
@@ -57,7 +57,7 @@ S 可行 | 你 这个 办法 听起来 很 可行 。 | Dein Vorschlag klingt se
 S 产出 | 投入 这么 多 ， 产出 却 很 少 。 | So viel Einsatz, aber nur wenig Output.
 S 工地 | 工地 上 很 危险 ， 进去 要 戴 安全帽 。 | Auf der Baustelle ist es gefährlich, beim Betreten muss man einen Helm tragen.
 S 拆除 | 那 座 旧 楼 上个月 被 拆除 了 。 | Das alte Gebäude wurde letzten Monat abgerissen.
-S 重建 | 地震 以后 ， 这个 小学 很快 就 重建 起来 了 。 | Nach dem Erdbeben wurde diese Grundschule schnell wiederaufgebaut.
+S 重建 | 地震 以后 ， 这 所 小学 很快 就 重建 起来 了 。 | Nach dem Erdbeben wurde diese Grundschule schnell wiederaufgebaut.
 S 改造 | 他们 打算 改造 这个 旧 工厂 。 | Sie haben vor, diese alte Fabrik umzubauen.
 S 扩展 | 公司 打算 把 业务 扩展 到 欧洲 。 | Die Firma will ihr Geschäft auf Europa ausweiten.
 S 产地 | 买 茶叶 的 时候 ， 我 常常 看 产地 。 | Beim Teekauf schaue ich oft auf den Herkunftsort.
@@ -82,14 +82,14 @@ S 次数 | 他 出差 的 次数 越来越 多 了 。 | Er ist immer häufiger 
 G 2 | Das eine ist das eine: X归X, Y归Y
 rule: Mit X归X，Y归Y trennst du zwei Dinge klar: Das eine hat mit dem anderen nichts zu tun. Vor und nach 归 steht dasselbe Wort.
 pattern: [A] + 归 + [A] ， + [B] + 归 + [B]
-trap: 归 bedeutet hier nicht „zurückgeben“. Auch ein Wort wie „ist“ passt nicht: Du wiederholst das Wort einfach rund um 归.
-more: Oft folgt noch ein Satz, der die Folge nennt, zum Beispiel 朋友归朋友，钱还是要还的. Man kann auch nur die erste Hälfte benutzen: 喜欢归喜欢，可是太贵了 („Es gefällt mir ja, aber es ist zu teuer“).
+trap: 归 bedeutet hier nicht „zurückgeben“. Auf Deutsch sagst du „Arbeit ist Arbeit“, aber hier steht nicht 是, sondern 归 zwischen den beiden gleichen Wörtern.
+more: Oft folgt noch ein Satz, der die Folge nennt, zum Beispiel 朋友归朋友，钱还是要还的 („Freund hin oder her, das Geld muss trotzdem zurückgezahlt werden“). Man kann auch nur die erste Hälfte benutzen: 喜欢归喜欢，可是太贵了 („Es gefällt mir ja, aber es ist zu teuer“).
 E 工作 [归] 工作 ， 生活 [归] 生活 。 | Arbeit ist Arbeit, und Privatleben ist Privatleben.
 E 朋友 [归] 朋友 ， 生意 [归] 生意 。 | Freundschaft ist Freundschaft, und Geschäft ist Geschäft.
 E 批评 [归] 批评 ， 奖励 [归] 奖励 ， 我们 要 分开 说 。 | Kritik ist das eine, Belohnung das andere, wir besprechen das getrennt.
 E 喜欢 [归] 喜欢 ， 可是 这个 价格 我 接受 不 了{liǎo} 。 | Es gefällt mir ja, aber diesen Preis kann ich nicht akzeptieren.
 E 理想 [归] 理想 ， 现实 [归] 现实 ， 开 公司 以前 要 想 清楚 。 | Traum ist Traum und Wirklichkeit ist Wirklichkeit, vor einer Firmengründung muss man gut nachdenken.
-X 归 | 给 跟 对 比
+X 归 | 给 跟 比 把
 
 D Schlechte Zahlen
 A: 经理 ， 上个月 的 支出 总计 八十万 元 。 | Chef, die Ausgaben im letzten Monat betrugen in der Summe achthunderttausend Yuan.
@@ -107,7 +107,7 @@ S 专题 | 这 期 杂志 有 一 个 关于 创业 的 专题 。 | Diese Ausga
 S 为止 | 今天 的 会 就 到 这里 为止 。 | Damit beenden wir die heutige Besprechung.
 S 引入 | 公司 从 国外 引入 了 先进 的 管理 方法 。 | Die Firma hat moderne Führungsmethoden aus dem Ausland eingeführt.
 S 简介 | 网站 上 有 我们 公司 的 简介 。 | Auf der Website gibt es eine Kurzbeschreibung unserer Firma.
-S 图表 | 这个 图表 显示 了 今年 的 销售 情况 。 | Dieses Diagramm zeigt die diesjährigen Verkaufszahlen.
+S 图表 | 这 张 图表 显示 了 今年 的 销售 情况 。 | Dieses Diagramm zeigt die diesjährigen Verkaufszahlen.
 S 上述 | 上述 问题 我们 会 尽快 解决 。 | Die oben genannten Probleme werden wir so bald wie möglich lösen.
 S 一一 | 经理 对 大家 的 问题 一一 做 了 回答 。 | Der Manager hat die Fragen aller einzeln beantwortet.
 S 一系列 | 公司 采取 了 一系列 措施 来 降低 成本 。 | Die Firma hat eine Reihe von Maßnahmen ergriffen, um die Kosten zu senken.
@@ -117,8 +117,8 @@ S 大致 | 情况 我 大致 了解 了 。 | Ich habe die Lage im Großen und G
 S 考察 | 经理 下 周 去 南方 考察 市场 。 | Der Manager fährt nächste Woche in den Süden, um den Markt zu untersuchen.
 S 系列 | 我们 今年 推出 了 一 个 新 的 产品 系列 。 | Wir haben dieses Jahr eine neue Produktreihe herausgebracht.
 S 率先 | 这 家 公司 在 行业 内 率先 使用 了 机器人 。 | Diese Firma hat als erste in der Branche Roboter eingesetzt.
-S 带领 | 她 带领 团队 完成 了 这个 项目 。 | Sie hat das Team angeführt und dieses Projekt abgeschlossen.
-S 指挥 | 工地 上 有 人 专门 指挥 车辆 。 | Auf der Baustelle weist eine Person eigens die Fahrzeuge ein.
+S 带领 | 她 带领 团队 完成 了 这个 项目 。 | Unter ihrer Führung hat das Team dieses Projekt abgeschlossen.
+S 指挥 | 工地 上 有 人 专门 指挥 车辆 。 | Auf der Baustelle gibt es jemanden, der eigens die Fahrzeuge einweist.
 S 成千上万 | 每 天 都 有 成千上万 的 人 在 这个 网站 上 买 东西 。 | Jeden Tag kaufen Tausende auf dieser Website ein.
 S 一帆风顺 | 做生意 不 可能 总是 一帆风顺 。 | Im Geschäftsleben kann nicht immer alles reibungslos laufen.
 S 圆满 | 这次 活动 取得 了 圆满 成功 。 | Die Veranstaltung war ein voller Erfolg.
@@ -126,7 +126,7 @@ S 率领 | 总裁 率领 代表团 访问 了 中国 。 | Der Konzernchef besuc
 
 D Eine Firmengeschichte
 A: 今天 的 专题 是 一 家 公司 的 故事 。 | Unser Sonderthema heute ist die Geschichte einer Firma.
-A: 十 年 前 ， 张丽 带领 三 个 朋友 创办 了 这 家 公司 。 | Vor zehn Jahren gründete Zhang Li an der Spitze von drei Freunden diese Firma.
+A: 十 年 前 ， 张丽 带领 三 个 朋友 创办 了 这 家 公司 。 | Vor zehn Jahren führte Zhang Li drei Freunde an und gründete mit ihnen diese Firma.
 A: 开始 的 时候 并 不 一帆风顺 ， 他们 遇到 了 诸多 困难 。 | Am Anfang lief es keineswegs glatt, sie stießen auf viele Schwierigkeiten.
 A: 后来 ， 他们 率先 引入 了 网上 下单 的 办法 。 | Später führten sie als Erste die Bestellung über das Internet ein.
 A: 现在 ， 每 天 有 成千上万 的 人 使用 他们 的 产品 。 | Heute benutzen jeden Tag Tausende ihre Produkte.

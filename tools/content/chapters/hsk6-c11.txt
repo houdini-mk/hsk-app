@@ -6,10 +6,10 @@ S 型号 | 请问 ， 您 的 手机 是 什么 型号 ？ | Entschuldigung, wel
 S 新款 | 这 是 我们 公司 今年 的 新款 。 | Das ist das neue Modell unserer Firma in diesem Jahr.
 S 性能 | 这 台 电脑 价格 不 高 ， 性能 却 很 好 。 | Dieser Computer ist nicht teuer, hat aber eine sehr gute Leistung.
 S 材质 | 这个 杯子 是 什么 材质 的 ？ | Aus welchem Material ist diese Tasse?
-S 尺寸 | 买 以前 ， 你 最好 量{liáng} 一下 桌子 的 尺寸 。 | Miss vor dem Kauf am besten die Maße des Tisches aus.
+S 尺寸 | 买 之前 ， 你 最好 量{liáng} 一下 桌子 的 尺寸 。 | Miss den Tisch am besten vor dem Kauf aus.
 
 # Lektion 2
-S 电源 | 请 先 关闭 电源 ， 再 打扫 机器 。 | Bitte schalte zuerst den Strom ab und reinige dann das Gerät.
+S 电源 | 请 先 关闭 电源 ， 再 清洁 机器 。 | Bitte schalte zuerst den Strom ab und reinige dann das Gerät.
 S 款 | 这 款 耳机 很 受 年轻 人 欢迎 。 | Dieses Kopfhörermodell ist bei jungen Leuten sehr beliebt.
 S 性价比 | 这个 牌子 的 手机 性价比 很 高 。 | Handys dieser Marke haben ein sehr gutes Preis-Leistungs-Verhältnis.
 S 开启 | 长{cháng} 按 这个 键 就 可以 开启 电视 。 | Wenn du diese Taste lange drückst, kannst du den Fernseher einschalten.
@@ -25,7 +25,7 @@ S 流量 | 这个 月 我 的 手机 流量 快 用 完 了{le} 。 | Mein Daten
 # Lektion 4
 S 联网 | 这 台 电视 可以 联网 看{kàn} 节目 。 | Diesen Fernseher kann man mit dem Internet verbinden, um Sendungen zu sehen.
 S 下线 | 时间 不 早 了{le} ， 我 先 下线 了{le} 。 | Es ist schon spät, ich gehe dann mal offline.
-S 字幕 | 这个 电影 有 中文 字幕 吗 ？ | Hat dieser Film chinesische Untertitel?
+S 字幕 | 这 部 电影 有 中文 字幕 吗 ？ | Hat dieser Film chinesische Untertitel?
 S 摄像头 | 我 电脑 上 的 摄像头 坏 了{le} 。 | Die Kamera an meinem Computer ist kaputt.
 S 录制 | 老师 把 今天 的 课 录制 下来 了{le} 。 | Die Lehrerin hat die heutige Stunde aufgezeichnet.
 
@@ -57,7 +57,7 @@ X 超 | 吗 呢 们
 
 D Im Elektronikladen
 A: 你 好 ， 我 想 买 一 台 新 电脑 ， 主要 用来 上课 。 | Hallo, ich möchte einen neuen Computer kaufen, vor allem für den Unterricht.
-B: 您 可以 看看 这 款 新款 ， 性能 好 ， 启动 也 快 。 | Schauen Sie sich dieses neue Modell an, es ist leistungsstark und startet schnell.
+B: 您 可以 看看 我们 的 新款 ， 性能 好 ， 启动 也 快 。 | Schauen Sie sich unser neues Modell an, es ist leistungsstark und startet schnell.
 A: 它 有 摄像头 和 麦克风 吗 ？ | Hat er Kamera und Mikrofon?
 B: 都{dōu} 有 ， 视频 通话 的 时候 声音 很 清楚 。 | Beides, bei Videoanrufen ist der Ton sehr klar.
 A: 价格 怎么样 ？ | Und wie sieht es mit dem Preis aus?
@@ -76,14 +76,14 @@ S 崭新 | 他 开 着{zhe} 一 辆 崭新 的 汽车 来 接 我 。 | Er kam m
 
 # Lektion 8
 S 创意 | 这个 广告 很 有 创意 。 | Diese Werbung ist sehr kreativ.
-S 过时 | 这 款 手机 虽然 买 了{le} 三 年 ， 但是 一点儿 也 不 过时 。 | Dieses Handy habe ich zwar vor drei Jahren gekauft, aber veraltet ist es überhaupt nicht.
+S 过时 | 这 部 手机 虽然 买 了{le} 三 年 了{le} ， 但是 一点儿 也 不 过时 。 | Dieses Handy habe ich zwar vor drei Jahren gekauft, aber veraltet ist es überhaupt nicht.
 S 取代 | 机器人 能 完全 取代 人类 吗 ？ | Können Roboter den Menschen vollständig ersetzen?
 S 淘汰 | 很 多 老 型号 已经 被 市场 淘汰 了{le} 。 | Viele alte Modelle sind schon vom Markt verschwunden.
 S 新颖 | 这 款 台灯 的 设计 很 新颖 。 | Das Design dieser Tischlampe ist sehr originell.
 
 # Lektion 9
 S 优化 | 工程师 正在 优化 这个 软件 。 | Die Ingenieure optimieren gerade diese Software.
-S 识别 | 这个 门 可以 自动 识别 主人 的 脸 。 | Diese Tür erkennt automatisch das Gesicht der Bewohner.
+S 识别 | 这个 门 可以 自动 识别 主人 的 脸 。 | Diese Tür erkennt automatisch das Gesicht ihres Besitzers.
 S 实时 | 你 可以 在 手机 上 实时 查看 路况 。 | Du kannst die Verkehrslage in Echtzeit auf dem Handy ansehen.
 S 跟踪 | 您 可以 在 网 上 跟踪 包裹 的 位置 。 | Sie können online verfolgen, wo sich Ihr Paket befindet.
 S 远程 | 现在 很 多 公司 都{dōu} 支持 远程 工作 。 | Viele Firmen ermöglichen heute das Arbeiten aus der Ferne.
@@ -112,7 +112,7 @@ S 漏洞 | 这个 软件 有 漏洞 ， 请 尽快 更新 。 | Diese Software h
 G 2 | Wortbausteine hinten: 化, 式, 型, 性
 rule: Diese Zeichen stehen hinter einem Wort: 化 macht daraus einen Vorgang (wie „-isierung“), 式 nennt Bauart oder Stil, 型 den Typ oder die Größe, 性 eine Eigenschaft (wie „-keit“).
 pattern: [WORT] + [化 / 式 / 型 / 性]
-trap: Wörter mit 化 sind nicht immer Hauptwörter. In 越来越现代化 bedeutet es „moderner werden“. Und nicht jede Verbindung ist üblich, also erfinde nicht zu viele eigene.
+trap: Wörter mit 化 sind nicht immer Hauptwörter: 越来越现代化 heißt zum Beispiel „immer moderner“. Und nicht jede Verbindung ist üblich, also erfinde nicht zu viele eigene.
 more: 数字化 ist die Digitalisierung. 中式 und 西式 bedeuten „im chinesischen“ und „im westlichen Stil“. 大型 und 小型 sagen, ob etwas groß oder klein ist. Mit 性 entstehen Wörter wie 安全性 (Sicherheit) und 重要性 (Wichtigkeit).
 E 我 喜欢 吃 中{zhōng} [式] 早餐 。 | Ich esse gern ein chinesisches Frühstück.
 E 我们 家 想 买 一 台 小 [型] 冰箱 。 | Wir wollen einen kleinen Kühlschrank kaufen.
@@ -127,9 +127,9 @@ B: 比 以前 好 多 了{le} ， 工程师 又 优化 了{le} 一 次 。 | Vie
 A: 它 有 什么 新 功能 ？ | Welche neuen Funktionen hat sie?
 B: 可以 实时 跟踪 包裹 ， 还{hái} 能 自动 生成 报告 。 | Man kann Pakete in Echtzeit verfolgen, und sie erstellt automatisch Berichte.
 A: 在 家 远程 工作 的 时候 也 能 用 吗 ？ | Kann man sie auch nutzen, wenn man von zu Hause arbeitet?
-B: 能 ， 手续 也 简化 了{le} ， 很 方便 。 | Ja, auch die Formalitäten wurden vereinfacht, sehr praktisch.
+B: 能 ， 登录 步骤 也 简化 了{le} ， 很 方便 。 | Ja, auch die Anmeldung wurde vereinfacht, sehr praktisch.
 A: 安全 方面 呢 ？ | Und wie sieht es mit der Sicherheit aus?
-B: 上 个 月 发现 的 漏洞 已经 解决 了{le} 。 | Die letzten Monat entdeckte Lücke ist schon geschlossen.
+B: 上 个 月 发现 的 漏洞 已经 解决 了{le} 。 | Die im letzten Monat entdeckte Sicherheitslücke ist schon geschlossen.
 Q Was kann die neue Software? | Pakete in Echtzeit verfolgen | Videos schneiden | Sprache übersetzen
 Q Kann man sie von zu Hause aus nutzen? | ja | nein | nur am Wochenende
 Q Was ist mit der Sicherheitslücke? | Sie ist schon geschlossen. | Sie wird erst nächsten Monat geschlossen. | Sie wurde noch nicht untersucht.
@@ -143,7 +143,7 @@ S 借助 | 借助 翻译 软件 ， 我们 聊 得{de} 很 开心 。 | Mithilfe
 
 # Lektion 14
 S 依赖 | 现在 很 多 人 太 依赖 手机 了{le} 。 | Viele Menschen sind heute zu abhängig vom Handy.
-S 易于 | 这 种{zhǒng} 材质 很 轻 ， 而且 易于 清洗 。 | Dieses Material ist sehr leicht und außerdem leicht zu waschen.
+S 易于 | 这 种{zhǒng} 材质 很 轻 ， 而且 易于 清洗 。 | Dieses Material ist sehr leicht und außerdem leicht zu reinigen.
 S 足以 | 这么 大 的 容量 足以 满足 一 家 人 的 需求 。 | Ein so großes Fassungsvermögen reicht für den Bedarf einer ganzen Familie.
 S 畅销 | 这 款 耳机 在 国内外 都{dōu} 很 畅销 。 | Diese Kopfhörer verkaufen sich im In- und Ausland sehr gut.
 
@@ -171,7 +171,7 @@ B: 非常 抱歉 ！ 请 告诉 我 您 的 订单 号 。 | Das tut uns sehr le
 A: 好 的 。 能 给 我 换 一 台 吗 ？ | In Ordnung. Können Sie ihn mir umtauschen?
 B: 可以 。 这个 型号 很 热门 ， 不过 我们 还{hái} 有 现货 。 | Ja. Das Modell ist sehr gefragt, aber wir haben noch welche auf Lager.
 A: 太 好 了{le} 。 什么 时候 能 送 到 ？ | Sehr gut. Wann kann er geliefert werden?
-B: 后天 上午 ， 工人 会 帮 您 装 好 。 | Übermorgen Vormittag, unser Mitarbeiter montiert ihn für Sie.
+B: 后天 上午 ， 师傅 会 帮 您 装 好 。 | Übermorgen Vormittag, unser Techniker montiert ihn für Sie.
 A: 请 别 装 歪 了{le} 。 | Bitte montieren Sie ihn nicht schief.
 B: 您 放心 ， 我们 一定 注意 。 | Keine Sorge, wir achten darauf.
 Q Was ist das Problem? | Der Bildschirm ist beschädigt. | Der Fernseher wurde nicht geliefert. | Die Farbe ist falsch.

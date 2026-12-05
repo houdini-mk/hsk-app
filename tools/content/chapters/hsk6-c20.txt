@@ -1,5 +1,5 @@
 # HSK 6, Kapitel 20: Chinesische Sprache und Schrift
-N 李明{Lǐ Míng} 安娜{Ānnà} 德语{Déyǔ} 广东{Guǎngdōng}
+N 李明{Lǐ Míng} 安娜{Ānnà} 德语{Déyǔ} 广东{Guǎngdōng} 北京{Běijīng}
 
 # Lektion 1
 S 母语 | 我 的 母语 是 德语 ， 现在 在 学 汉语 。 | Meine Muttersprache ist Deutsch, jetzt lerne ich Chinesisch.
@@ -12,7 +12,7 @@ S 音节 | 汉语 的 大部分 音节 都{dōu} 有 声调 。 | Die meisten Si
 S 成语 | 这个 成语 是 什么 意思 ？ | Was bedeutet diese Redewendung?
 S 为何 | 他 今天 为何 这么 高兴 ？ | Warum ist er heute so fröhlich?
 S 含义 | 很 多 汉字 都{dōu} 有 很 深 的 含义 。 | Viele chinesische Schriftzeichen haben eine tiefe Bedeutung.
-S 称作 | 在 北京 ， 很 多 老 的 小 街 被 称作 胡同 。 | In Peking werden viele alte kleine Gassen „Hutong“ genannt.
+S 称作 | 在 北京 ， 很 多 又 老 又 窄 的 小 街 被 称作 胡同 。 | In Peking nennt man viele alte, schmale Gassen „Hutong“.
 S 手势 | 我们 语言 不 通 ， 只好 用 手势 交流 。 | Wir hatten keine gemeinsame Sprache und mussten uns mit Gesten verständigen.
 
 # Lektion 3
@@ -45,7 +45,7 @@ S 比方 | 我 给 你 打 个 比方 吧 。 | Ich erkläre es dir mal mit eine
 S 书面 | 请假 要 提交 书面 申请 。 | Für eine Freistellung muss man einen schriftlichen Antrag einreichen.
 S 口头 | 他 只是 口头 答应 了{le} ， 还{hái} 没 签字 。 | Er hat nur mündlich zugesagt und noch nicht unterschrieben.
 S 起源 | 很 多 学者 在 研究 汉字 的 起源 。 | Viele Gelehrte erforschen den Ursprung der chinesischen Schrift.
-S 以便 | 请 留下 你 的 电话 ， 以便 我们 联系 你 。 | Bitte hinterlassen Sie Ihre Telefonnummer, damit wir Sie erreichen können.
+S 以便 | 请 留下 您 的 电话 ， 以便 我们 联系 您 。 | Bitte hinterlassen Sie Ihre Telefonnummer, damit wir Sie erreichen können.
 
 # Lektion 6
 S 文献 | 为了{wèile} 写 论文 ， 她 查 了{le} 很 多 文献 。 | Für ihre Abschlussarbeit hat sie viel Fachliteratur durchgesehen.
@@ -60,11 +60,11 @@ pattern: [WAS MAN TUT] ， 以便 + [WOZU: ZWECK]
 trap: 以便 steht nie ganz am Satzanfang. Anders als „Damit ich …, mache ich …“ kommt im Chinesischen erst die Handlung, dann der Zweck.
 more: 以便 passt gut zu Bitten, Hinweisen und schriftlichen Texten. Im lockeren Gespräch sagt man oft einfach 好, etwa „早点睡，明天好早起“. Nach 以便 steht etwas Erwünschtes. Um etwas zu vermeiden, nimmt man 以免.
 E 请 早点 来 ， [以便] 我们 准时 开始 。 | Bitte kommt etwas früher, damit wir pünktlich anfangen können.
-E 请 写 下 你 的 地址 ， [以便] 我们 给 你 寄 书 。 | Bitte schreiben Sie Ihre Adresse auf, damit wir Ihnen das Buch schicken können.
+E 请 写 下 您 的 地址 ， [以便] 我们 给 您 寄 书 。 | Bitte schreiben Sie Ihre Adresse auf, damit wir Ihnen das Buch schicken können.
 E 他 随身 带 着{zhe} 一 个 本子 ， [以便] 随时 记 下 新 词 。 | Er hat immer ein Heft dabei, damit er jederzeit neue Wörter notieren kann.
 E 老师 说 得{de} 很 慢 ， [以便] 每个 学生 都{dōu} 能 听 懂 。 | Der Lehrer spricht langsam, damit ihn jeder Schüler verstehen kann.
-E 图书馆 把 书籍 分类 摆放 ， [以便] 读者 查找 。 | Die Bibliothek stellt die Bücher nach Themen auf, damit die Leser sie leichter finden.
-X 以便 | 以免 否则 虽然 即使
+E 图书馆 把 书籍 分类 摆放 ， [以便] 读者 查找 。 | Die Bibliothek stellt die Bücher nach Kategorien geordnet auf, damit die Leser sie leicht finden.
+X 以便 | 以免 无论 不但 即使
 
 # Lektion 7
 S 修订 | 这 本 词典 去年 修订 过{guo} 一 次 。 | Dieses Wörterbuch wurde letztes Jahr einmal überarbeitet.
@@ -81,12 +81,12 @@ S 描写 | 这 篇 文章 描写 了{le} 家乡 的 春天 。 | Dieser Text bes
 S 感想 | 看 完 这 部 电影 ， 你 有 什么 感想 ？ | Was sind deine Eindrücke nach diesem Film?
 
 D Im Lesekreis
-A: 这 个 星期 你 读 了{le} 什么 书籍 ？ | Welche Bücher hast du diese Woche gelesen?
+A: 这 个 星期 你 读 了{le} 什么 书 ？ | Was für ein Buch hast du diese Woche gelesen?
 B: 一 本 散文 集 ， 作者 描写 了{le} 自己 的 家乡 。 | Einen Band mit Essays, in dem der Autor seine Heimat beschreibt.
 A: 读 完 有 什么 感想 ？ | Und was sind deine Eindrücke?
-B: 语言 很 简单 ， 但是 含义 很 深 ， 让 我 联想 到 小时候 。 | Die Sprache ist einfach, aber tiefsinnig. Sie hat mich an meine Kindheit erinnert.
+B: 语言 很 简单 ， 但是 含义 很 深 ， 让 我 联想 到 小时候 。 | Die Sprache ist einfach, aber tiefsinnig. Beim Lesen musste ich an meine Kindheit denken.
 A: 我 最近 在 给 孩子 读 童话 。 | Ich lese meinem Kind in letzter Zeit Märchen vor.
-B: 孩子 喜欢 吗 ？ | Mag das Kind sie?
+B: 孩子 喜欢 吗 ？ | Gefallen sie dem Kind?
 A: 特别 喜欢 ， 还{hái} 常常 自言自语 地{de} 讲 里面 的 故事 。 | Sehr sogar. Oft erzählt es sich selbst die Geschichten daraus.
 Q Was hat B gelesen? | einen Essayband | ein Märchenbuch | ein Wörterbuch
 Q Was macht das Kind oft? | sich selbst die Geschichten erzählen | Bilder zu den Märchen malen | Gedichte auswendig lernen
@@ -102,7 +102,7 @@ S 定义 | 每个 人 对 幸福 的 定义 都{dōu} 不 一样 。 | Jeder def
 S 清晰 | 她 发音 很 清晰 ， 大家 都{dōu} 听 得{de} 懂 。 | Sie spricht sehr deutlich aus, alle verstehen sie.
 S 抽象 | 这个 概念 太 抽象 了{le} ， 能 举 个 例子 吗 ？ | Dieser Begriff ist zu abstrakt. Kannst du ein Beispiel geben?
 S 母 | 这 只{zhī} 小 猫 是 母 的 。 | Dieses Kätzchen ist weiblich.
-S 公 | 你 家 的 狗 是 公 的 还是 母 的 ？ | Ist euer Hund ein Männchen oder ein Weibchen?
+S 公 | 你 家 的 狗 是 公 的 还是 母 的 ？ | Ist euer Hund ein Rüde oder eine Hündin?
 S 符号 | 地图 上 的 这个 符号 表示 医院 。 | Dieses Zeichen auf der Karte steht für ein Krankenhaus.
 
 # Lektion 11
@@ -124,6 +124,6 @@ A: 钢笔 字 。 我 想 每天 抄 一 首 诗 。 | Mit dem Füller. Ich will
 B: 那 这 本 很 合适 ， 格子 印 得{de} 很 清晰 。 | Dann passt dieses gut, die Kästchen sind sehr deutlich gedruckt.
 A: 封面 上 这个 符号 是 什么 意思 ？ | Was bedeutet das Zeichen auf dem Umschlag?
 B: 那 是 “ 福 ” 字 ， 很 多 人 会 联想 到 好运 。 | Das ist das Zeichen „Fu“, viele denken dabei an Glück.
-A: 原来 是 这样 ， 我 还{hái} 误解 成 商标 了{le} 。 | Ach so, ich hatte es fälschlich für ein Markenzeichen gehalten.
+A: 原来 是 这样 ， 我 还{hái} 以为 是 商标 呢 。 | Ach so, und ich dachte, es wäre ein Markenzeichen.
 Q Was will A jeden Tag tun? | ein Gedicht abschreiben | ein Märchen vorlesen | eine Zeitung kaufen
 Q Wofür hatte A das Zeichen gehalten? | für ein Markenzeichen | für eine Preisangabe | für einen Namen

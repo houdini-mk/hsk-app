@@ -1,14 +1,14 @@
 # HSK 6, Kapitel 17: Umweltprobleme
 
 # Lektion 1
-S 生态 | 我们 应该 保护 这里 的 生态 环境 。 | Wir sollten die ökologische Umwelt hier schützen.
-S 低碳 | 现在 越来越 多 的 人 选择 低碳 生活 。 | Heute entscheiden sich immer mehr Menschen für ein kohlenstoffarmes Leben.
+S 生态 | 我们 应该 保护 这里 的 生态 环境 。 | Wir sollten das Ökosystem hier schützen.
+S 低碳 | 现在 越来越 多 的 人 选择 低碳 生活 。 | Heute entscheiden sich immer mehr Menschen für einen CO2-armen Lebensstil.
 S 节能 | 这 种{zhǒng} 灯 很 节能 ， 用 的 时间 也 长{cháng} 。 | Diese Art Lampe spart Energie und hält außerdem lange.
 S 排放 | 我们 应该 减少 汽车 的 废气 排放 。 | Wir sollten den Ausstoß von Autoabgasen verringern.
 S 污水 | 污水 经过 处理 以后 才 能 流 到 河 里 。 | Abwasser darf erst nach der Aufbereitung in den Fluss fließen.
 
 # Lektion 2
-S 治理 | 经过 几 年 的 治理 ， 这 条 河 变 清 了{le} 。 | Nach mehreren Jahren Sanierung ist dieser Fluss wieder sauber.
+S 治理 | 经过 几 年 的 治理 ， 这 条 河 变 清 了{le} 。 | Nach mehreren Jahren Sanierung ist das Wasser dieses Flusses wieder klar.
 S 二氧化碳 | 树木 能 吸收 二氧化碳 。 | Bäume können Kohlendioxid aufnehmen.
 S 监测 | 科学家 每 天 监测 这里 的 空气 质量 。 | Fachleute messen hier jeden Tag die Luftqualität.
 S 消耗 | 夏天 开 空调 要 消耗 很 多 电 。 | Im Sommer verbraucht die Klimaanlage viel Strom.
@@ -16,7 +16,7 @@ S 罕见 | 这么 热 的 天气 在 这里 很 罕见 。 | So heißes Wetter i
 
 # Lektion 3
 S 太阳能 | 我们 家 的 热水器 用 的 是 太阳能 。 | Unser Warmwasserboiler läuft mit Solarenergie.
-S 再生 | 风力 是 一 种{zhǒng} 可 再生 能源 。 | Windkraft ist eine erneuerbare Energiequelle.
+S 再生 | 太阳能 是 一 种{zhǒng} 可 再生 能源 。 | Solarenergie ist eine erneuerbare Energiequelle.
 S 检测 | 工作人员 定期 检测 饮用水 的 质量 。 | Die Mitarbeiter prüfen regelmäßig die Qualität des Trinkwassers.
 S 发电 | 沿海 地区 很 适合 利用 风力 发电 。 | Küstengebiete eignen sich gut dafür, mit Windkraft Strom zu erzeugen.
 S 输送 | 火车 每 天 向 全国 各地 输送 大量 的 煤 。 | Züge befördern täglich große Mengen Kohle in alle Landesteile.
@@ -30,12 +30,12 @@ S 脚印 | 沙子 上 留 下 了{le} 一 串 脚印 。 | Im Sand ist eine Reih
 
 D Grün leben
 A: 你 怎么 骑 车 来 了{le} ？ 你 的 汽车 呢 ？ | Wieso kommst du mit dem Rad? Wo ist dein Auto?
-B: 我 现在 想 过 低碳 生活 ， 少 开车 。 | Ich will jetzt kohlenstoffarm leben und weniger Auto fahren.
+B: 我 现在 想 过 低碳 生活 ， 少 开车 。 | Ich will jetzt CO2-arm leben und weniger Auto fahren.
 A: 开车 的确 会 排放 很 多 二氧化碳 。 | Beim Autofahren wird wirklich viel Kohlendioxid ausgestoßen.
 B: 我 家里 的 灯 也 都 换 成 节能 灯 了{le} 。 | Zu Hause habe ich auch alle Lampen gegen Energiesparlampen getauscht.
 A: 我 家 上 个 月 装 了{le} 太阳能 热水器 。 | Wir haben letzten Monat einen Solar-Warmwasserboiler eingebaut.
 B: 不错 啊 ！ 以后 买 车 ， 你 也 可以 考虑 新能源 车 。 | Nicht schlecht! Beim nächsten Autokauf könntest du auch an ein Auto mit alternativem Antrieb denken.
-Q Warum kommt B mit dem Rad? | B möchte kohlenstoffarm leben | Bs Auto ist kaputt | B hat keinen Führerschein
+Q Warum kommt B mit dem Rad? | B möchte CO2-arm leben | Bs Auto ist kaputt | B hat keinen Führerschein
 Q Was hat A zu Hause einbauen lassen? | einen Solar-Warmwasserboiler | eine Klimaanlage | neue Fenster
 
 # Lektion 5
@@ -59,10 +59,10 @@ trap: Das 不 steht erst nach der Sache, direkt vor dem Tun: 放着电梯不坐.
 more: Der Ton ist vorwurfsvoll oder verwundert, ähnlich wie „Da hast du schon … und nimmst es nicht!“. Oft steht davor noch 好好儿的 („ein völlig gutes …“), zum Beispiel 放着好好儿的饭不吃. Unter Freunden und in der Familie ist das ganz alltäglich.
 E 你 [放 着{zhe}] 电梯 不 坐 ， 为什么 要 走 楼梯 ？ | Warum nimmst du die Treppe, wo es doch einen Aufzug gibt?
 E 他 [放 着{zhe}] 这么 好 的 饭 不 吃 ， 一定 要 吃 雪糕 。 | Statt das gute Essen zu essen, will er unbedingt ein Eis.
-E 你 [放 着{zhe}] 公共汽车 不 坐 ， 每 天 开车 ， 多 浪费 啊 ！ | Es gibt den Bus, und du fährst jeden Tag Auto, was für eine Verschwendung!
-E [放 着{zhe}] 这么 好 的 太阳能 不 用 ， 太 可惜 了{le} 。 | So gute Solarenergie nicht zu nutzen, ist wirklich schade.
+E 你 [放 着{zhe}] 公交车 不 坐 ， 每 天 开车 ， 多 浪费 啊 ！ | Es gibt den Bus, und du fährst jeden Tag Auto, was für eine Verschwendung!
+E 这里 阳光 这么 好 ， [放 着{zhe}] 太阳能 不 用 ， 太 可惜 了{le} 。 | Hier scheint die Sonne so schön, wirklich schade, die Solarenergie nicht zu nutzen.
 E 有些 人 [放 着{zhe}] 节能 灯 不 用 ， 还 在 用 费 电 的 旧 灯 。 | Manche Leute benutzen noch alte Stromfresser, statt Energiesparlampen zu nehmen.
-X 放着 | 对于 按照 关于 除了
+X 放着 | 对于 按照 关于 把
 
 # Lektion 7
 S 结#4281 | 今年 这 棵 树 结{jiē} 了{le} 很 多 梨 。 | Dieses Jahr trägt der Baum viele Birnen.
@@ -121,6 +121,6 @@ B: 有些 人 只顾 自己 玩 得{de} 开心 ， 毫无 环保 意识 。 | Ma
 A: 那 边 不 是 有 垃圾 桶 吗 ？ 放 着{zhe} 垃圾 桶 不 用 ， 真 让 人 生气 。 | Dort drüben stehen doch Mülleimer! Es macht mich echt wütend, dass die keiner benutzt.
 B: 不顾 别人 的 感受 ， 这样 做 无疑 是 不 对 的 。 | So rücksichtslos gegenüber anderen zu handeln, ist zweifellos falsch.
 A: 公园 门口 应该 放 一 个 警告 标志 。 | Am Parkeingang sollte ein Warnschild stehen.
-B: 工作人员 不 够 ， 我们 帮 他们 打扫 一下 吧 。 | Es gibt nicht genug Personal, helfen wir ihnen doch beim Saubermachen.
+B: 好 主意 。 不过 工作人员 不 够 ， 我们 先 帮 他们 打扫 一下 吧 。 | Gute Idee. Aber es gibt nicht genug Personal, helfen wir ihnen erst mal beim Saubermachen.
 Q Was ärgert A besonders? | dass die Mülleimer nicht benutzt werden | dass der Park geschlossen ist | dass es keine Blumen gibt
 Q Was schlägt B am Ende vor? | beim Saubermachen zu helfen | die Polizei zu rufen | nach Hause zu gehen

@@ -49,7 +49,7 @@ pattern: [WER/WAS] + 虽 + [WIE] ， 但 / 可 + [GEGENSATZ]  /  [WER/WAS] + 虽
 trap: Im Deutschen sagt man nach „obwohl“ kein „aber“. Im Chinesischen bleibt das zweite Wort trotzdem stehen. 却 und 也 kommen nach der Person, nie davor.
 more: 虽 steht meist nach der Person oder Sache, um die es geht: 天气虽冷. 但 und 可 bedeuten „aber“ und stehen am Anfang des zweiten Satzteils. 却 bedeutet „dagegen, doch“ und betont die Überraschung. 也 bedeutet hier „trotzdem“. Du findest dieses Muster vor allem in geschriebenen Texten.
 E 天气 [虽] 冷 ， 但 空气 很 好 。 | Es ist zwar kalt, aber die Luft ist sehr gut.
-E 汉字 [虽] 难 ， 可 很 有意思 。 | Die Schriftzeichen sind zwar schwer, aber sehr interessant.
+E 汉字 [虽] 难 ， 可 也 很 有意思 。 | Die Schriftzeichen sind zwar schwer, aber auch sehr interessant.
 E 他 年纪 [虽] 小 ， 却 很 用功 。 | Obwohl er noch jung ist, ist er sehr fleißig.
 E 工作 [虽] 忙 ， 我 也 要 每 天 复习 一会儿 。 | Die Arbeit hält mich zwar auf Trab, trotzdem will ich jeden Tag ein bisschen wiederholen.
 E 她 [虽] 遇到 了{le} 不少 挫折 ， 但 从来 没有 灰心 。 | Obwohl sie viele Rückschläge erlebt hat, hat sie sich nie entmutigen lassen.
@@ -59,7 +59,7 @@ D Sorgen vor der Prüfung
 A: 小林 ， 你 怎么 了{le} ？ 为什么 这么 发愁 ？ | Xiao Lin, was ist los? Warum machst du dir solche Sorgen?
 B: 下 个 月 要 考试 了{le} ， 可是 我 的 发音 还是 不 好 。 | Nächsten Monat ist Prüfung, aber meine Aussprache ist immer noch nicht gut.
 A: 别 灰心 。 发音 虽 难 ， 但 多 练习 就 会 进步 。 | Lass dich nicht entmutigen. Die Aussprache ist zwar schwer, aber mit viel Übung wirst du besser.
-B: 我 每 天 都 练习 ， 可是 别人 还是 只{zhǐ} 能 勉强 听 懂 。 | Ich übe jeden Tag, aber die anderen verstehen mich immer noch nur mit Mühe.
+B: 我 每 天 都 练习 ， 可是 别人 还是 只{zhǐ} 能 勉强 听 懂 我 说 的 话 。 | Ich übe jeden Tag, aber die anderen verstehen mich immer noch nur mit Mühe.
 A: 你 可以 请 王 老师 辅导 一下 ， 她 很 有 耐心 。 | Du kannst Lehrerin Wang um Hilfe bitten, sie ist sehr geduldig.
 B: 好 主意 。 我 还 想 用 手机 软件 辅助 练习 。 | Gute Idee. Außerdem will ich eine Handy-App zum Üben dazunehmen.
 A: 对 ， 只要 每 天 用心 听 、 用心 说 ， 一定 没 问题 。 | Genau. Wenn du jeden Tag aufmerksam hörst und sprichst, klappt das bestimmt.
@@ -69,7 +69,7 @@ Q Was rät A? | Lehrerin Wang um Hilfe zu bitten | die Prüfung zu verschieben |
 Q Was will B zusätzlich nutzen? | eine Handy-App | ein neues Lehrbuch | Filme
 
 # Lektion 7
-S 强化 | 考试 前 ， 我们 要 强化 听力 训练 。 | Vor der Prüfung müssen wir das Hörtraining verstärken.
+S 强化 | 考试 前 ， 我们 要 强化 听力 训练 。 | Vor der Prüfung müssen wir das Hörtraining intensivieren.
 S 进度 | 老师 讲课 的 进度 太 快 了{le} ， 我 有点儿 跟 不 上 。 | Der Lehrer geht den Stoff zu schnell durch, ich komme nicht ganz mit.
 S 补课 | 他 病 了{le} 一 个 星期 ， 周末 得{děi} 去 补课 。 | Er war eine Woche krank und muss am Wochenende den Unterricht nachholen.
 S 勇于 | 学 外语 要 勇于 开口 ， 别 怕 说 错 。 | Beim Sprachenlernen muss man sich trauen zu sprechen, hab keine Angst vor Fehlern.
@@ -93,7 +93,7 @@ S 搜集 | 为了 写 论文 ， 她 搜集 了{le} 很 多 资料 。 | Für ih
 S 好学 | 她 从小 就 很 好学{hàoxué} ， 什么 都 想 知道 。 | Schon als Kind war sie sehr lernbegierig und wollte alles wissen.
 S 科目 | 这 次 考试 一共 有 五 个 科目 。 | Diese Prüfung umfasst insgesamt fünf Fächer.
 S 章 | 这 本 书 一共 有 十二 章 ， 我 刚 看 完 第一 章 。 | Das Buch hat zwölf Kapitel, ich habe gerade das erste zu Ende gelesen.
-S 卷#4354 | 考试 时间 到 了{le} ， 请 大家 交 卷{juàn} 。 | Die Prüfungszeit ist um, bitte geben Sie alle Ihre Bögen ab.
+S 卷#4354 | 考试 时间 到 了{le} ， 请 大家 交 卷{juàn} 。 | Die Prüfungszeit ist um, bitte geben Sie alle Ihre Prüfungsbögen ab.
 S 稿子 | 稿子 写 好 了{le} ， 你 帮 我 看看 吧 。 | Der Entwurf ist fertig, schau ihn dir bitte für mich an.
 
 # Lektion 11
@@ -113,13 +113,13 @@ S 试图 | 他 试图 用 汉语 解释 这个 问题 。 | Er versucht, das Pro
 G 2 | 因 und 除: kurze Wörter für „wegen“ und „außer“
 rule: 因 plus Grund heißt „wegen“ und steht vor dem, was passiert. Bei 除 … 外 achte auf den zweiten Satzteil: Mit 都 ist etwas ausgenommen („außer“). Mit 还 oder 也 kommt etwas dazu („neben“).
 pattern: [WER/WAS] + 因 + [GRUND] + [FOLGE]  /  除 + [X] + 外 ， [WER] + 都 / 还 / 也 + [TUT]
-trap: Deutsches „außer“ klingt nach Ausnahme. Im Chinesischen entscheidet erst 都 oder 还 und 也, ob X ausgenommen ist oder mitzählt.
-more: 因 und 除 sind die kurzen Formen von 因为 und 除了. Du liest sie oft in Mitteilungen, auf Schildern und in Nachrichten. Im Alltagsgespräch hört man häufiger die langen Formen. Statt 外 kann auch 以外 stehen. Nach 因 reicht manchmal ein einziges Wort, zum Beispiel 因病 (wegen Krankheit).
+trap: Deutsches „außer“ klingt nach Ausnahme. Im Chinesischen entscheidet erst das Wort danach (都 oder 还/也), ob X ausgenommen ist oder mitzählt.
+more: 因 und 除 sind die kurzen Formen von 因为 und 除了. Du liest sie oft in Mitteilungen, auf Schildern und in Nachrichten. Im Alltagsgespräch hört man häufiger die langen Formen. Statt 外 kann auch 以外 stehen. Nach 因 reicht manchmal ein einziges Wort, zum Beispiel 因病 (wegen Krankheit). Vorsicht bei Verneinungen wie 谁也没 (niemand): Dort bleibt X eine Ausnahme.
 E 比赛 [因] 大雨 延期 了{le} 。 | Das Spiel wurde wegen starken Regens verschoben.
 E [除] 他 外 ， 大家 都 到 了{le} 。 | Außer ihm sind alle da.
 E [除] 汉语 外 ， 她 还 会 说 法语 。 | Neben Chinesisch spricht sie auch Französisch.
 E 他 [因] 工作 太 忙 ， 没 能 参加 补习 。 | Wegen seiner vielen Arbeit konnte er nicht an der Nachhilfe teilnehmen.
-E [除] 念书 以外 ， 他 也 喜欢 搜集 邮票 。 | Neben dem Lernen sammelt er auch gern Briefmarken.
+E [除] 念书 以外 ， 他 也 喜欢 收集 邮票 。 | Neben dem Lernen sammelt er auch gern Briefmarken.
 X 因 | 虽 肯 很
 
 D Die Abschlussarbeit
@@ -178,8 +178,8 @@ A: 后来 呢 ？ | Und dann?
 B: 老师 再三 告诉 我 不要 忽略 复习 ， 我 就 加倍 努力 。 | Die Lehrerin hat mir immer wieder gesagt, ich solle das Wiederholen nicht vernachlässigen, also habe ich mich doppelt angestrengt.
 A: 看来 这个 方法 很 有 成效 。 | Die Methode hat anscheinend viel gebracht.
 B: 对 ， 看到 进步 以后 我 信心 倍增 ， 上 个 周末 还 一口气 看 完 了{le} 一 本 中文 书 。 | Ja. Als ich die Fortschritte sah, wuchs mein Selbstvertrauen enorm, und letztes Wochenende habe ich sogar ein chinesisches Buch in einem Zug gelesen.
-A: 太 厉害 了{le} ！ 我 从未 做到 过{guo} 。 | Stark! Das habe ich noch nie geschafft.
-B: 你 也 行{xíng} ， 先 从 较为 简单 的 书 开始 吧 。 | Du kannst das auch. Fang einfach mit einem vergleichsweise leichten Buch an.
+A: 太 厉害 了{le} ！ 我 可 从未 做到 过{guo} 。 | Stark! Das habe ich noch nie geschafft.
+B: 你 也 行{xíng} 的 ， 先 从 较为 简单 的 书 开始 吧 。 | Du kannst das auch. Fang einfach mit einem vergleichsweise leichten Buch an.
 Q Was hat B geschafft? | die Chinesischprüfung bestanden | eine Arbeit abgegeben | eine Stelle gefunden
 Q Was fiel B am Anfang schwer? | viele Wörter zu unterscheiden | früh aufzustehen | Schriftzeichen zu schreiben
 Q Was rät B? | mit einem leichteren Buch anzufangen | mehr Prüfungen zu schreiben | nur Vokabeln zu lernen

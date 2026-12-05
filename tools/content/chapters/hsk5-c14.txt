@@ -1,7 +1,7 @@
 # Lektion 1
 S 天空 | 雨 停 了{le} ， 天空 很 蓝 。 | Der Regen hat aufgehört, der Himmel ist ganz blau.
 S 雾 | 今天 早上 雾 很 大 ， 开车 要 小心 。 | Heute Morgen ist dichter Nebel, sei vorsichtig beim Autofahren.
-S 暴雨 | 昨天 晚上 下 了{le} 一 场 暴雨 。 | Gestern Abend gab es einen Starkregen.
+S 暴雨 | 昨天 晚上 下 了{le} 一 场{cháng} 暴雨 。 | Gestern Abend gab es einen Starkregen.
 S 降水 | 这个 城市 夏天 降水 很 多 ， 冬天 很 少 。 | In dieser Stadt gibt es im Sommer viel Niederschlag, im Winter wenig.
 S 阵 | 刚才 下 了{le} 一 阵 大雨 。 | Gerade gab es einen kräftigen Regenschauer.
 
@@ -58,17 +58,17 @@ S 神秘 | 对 很 多 人 来说 ， 海洋 还是 一 个 很 神秘 的 地�
 S 巨大 | 公园 里 有 一 棵 巨大 的 树 。 | Im Park steht ein riesiger Baum.
 
 # Lektion 8
-S 广 | 这 条 河流 经过 的 地区 很 广 。 | Das Gebiet, durch das dieser Fluss fließt, ist sehr weit.
+S 广 | 这 条 河流 经过 的 地区 很 广 。 | Das Gebiet, durch das dieser Fluss fließt, ist sehr ausgedehnt.
 S 面积 | 这个 湖 的 面积 很 大 。 | Die Fläche dieses Sees ist sehr groß.
 S 无数 | 晚上 的 天空 中{zhōng} 有 无数 颗 星星 。 | Am Nachthimmel stehen unzählige Sterne.
-S 湿 | 刚 下 过 雨 ， 地上 还是 湿 的 。 | Es hat gerade geregnet, der Boden ist noch nass.
+S 湿 | 刚 下 过{guo} 雨 ， 地上 还是 湿 的 。 | Es hat gerade geregnet, der Boden ist noch nass.
 S 暗 | 天 快 黑 了{le} ， 树林 里 很 暗 。 | Es wird bald Nacht, im Wald ist es sehr dunkel.
 
 D Spaziergang am See
 A: 你 看 ， 这儿 的 风景 多么 优美 啊 ！ | Schau mal, wie schön die Landschaft hier ist!
 B: 是 啊 ， 湖 的 面积 也 很 大 。 | Ja, und der See ist auch sehr groß.
 A: 湖 上 还 有 一 群 鸭子 呢 。 | Auf dem See ist sogar eine Schar Enten.
-B: 小心 ， 刚 下 过 雨 ， 地上 很 湿 。 | Vorsicht, es hat gerade geregnet, der Boden ist ganz nass.
+B: 小心 ， 刚 下 过{guo} 雨 ， 地上 很 湿 。 | Vorsicht, es hat gerade geregnet, der Boden ist ganz nass.
 A: 那边 的 树林 好像 很 神秘 ， 我们 进去 看 一 看 吧 。 | Der Wald da drüben sieht geheimnisvoll aus, lass uns hineingehen.
 B: 里面 太 暗 了{le} ， 可能 还 有 蛇 。 | Da drin ist es zu dunkel, und vielleicht gibt es auch Schlangen.
 A: 有 蛇 ？ 那 我们 还是 在 湖 边 散步 吧 。 | Schlangen? Dann gehen wir doch lieber am See spazieren.
@@ -84,7 +84,7 @@ S 度 | 今天 最 高 气温 是 三十五 度 。 | Die Höchsttemperatur betr
 
 # Lektion 10
 S 光明 | 大家 都{dōu} 觉得 他 的 前途 很 光明 。 | Alle finden, dass er eine glänzende Zukunft vor sich hat.
-S 沉 | 石头 一 放 到 水 里 就 沉 下去 了{le} 。 | Kaum legt man den Stein ins Wasser, geht er unter.
+S 沉 | 石头 一 扔 到 水 里 就 沉 下去 了{le} 。 | Kaum wirft man den Stein ins Wasser, geht er unter.
 S 浅 | 这儿 的 水 很 浅 ， 孩子 也 可以 玩 。 | Das Wasser ist hier sehr flach, auch Kinder können darin spielen.
 S 圆 | 今天 晚上 的 月亮 又 圆 又 亮 。 | Der Mond ist heute Abend rund und hell.
 S 省份 | 中国 南部 的 很 多 省份 夏天 雨水 很 多 。 | In vielen Provinzen Südchinas regnet es im Sommer viel.
@@ -100,16 +100,16 @@ S 逐渐 | 春天 来 了{le} ， 天气 逐渐 暖和 起来 了{le} 。 | Der 
 S 乡 | 我们 乡 这 几 年 变化 很 大 。 | In unserer ländlichen Gemeinde hat sich in den letzten Jahren viel verändert.
 S 奇迹 | 沙漠 里 能 长{zhǎng} 出 这么 多 树 ， 真 是 一 个 奇迹 。 | Dass in der Wüste so viele Bäume wachsen können, ist wirklich ein Wunder.
 S 可怕 | 昨天 夜里 的 暴雨 太 可怕 了{le} 。 | Der Starkregen letzte Nacht war furchtbar.
-S 断 | 大风 把 公园 里 的 一 棵 树 吹 断 了{le} 。 | Der Sturm hat im Park einen Baum abgebrochen.
+S 断 | 大风 把 公园 里 的 一 棵 树 吹 断 了{le} 。 | Der Sturm hat im Park einen Baum abgeknickt.
 S 平静 | 早上 的 湖 很 平静 ， 像 一 面 镜子 。 | Am Morgen liegt der See ganz ruhig da, wie ein Spiegel.
 
 D Woher kommst du?
 A: 你 老家 在 哪个 省份 ？ | Aus welcher Provinz kommst du?
-B: 在 南部 ， 我 是 在 一 个 山区 的 乡村 长大 的 。 | Aus dem Süden. Ich bin in einem Dorf in den Bergen aufgewachsen.
+B: 在 南部 ， 我 是 在 山区 的 一 个 乡村 长大 的 。 | Aus dem Süden. Ich bin in einem Dorf in den Bergen aufgewachsen.
 A: 那儿 的 风景 一定 很 美 吧 ？ | Die Landschaft dort ist bestimmt sehr schön, oder?
 B: 是 啊 ， 村 前 有 一 条 河 ， 水 很 浅 ， 夏天 我们 常常 在 那儿 玩 。 | Ja, vor dem Dorf ist ein flacher Fluss, dort haben wir im Sommer oft gespielt.
 A: 冬天 冷 不 冷 ？ | Ist es im Winter kalt?
-B: 不 太 冷 ， 最 低 也 有 五 度 左右 ， 河 水 不 会 冻 上 。 | Nicht sehr. Selbst im kältesten Fall sind es etwa fünf Grad, der Fluss friert nicht zu.
+B: 不 太 冷 ， 最 低 也 有 五 度 左右 ， 河 水 不 会 冻 上 。 | Nicht sehr. Selbst an den kältesten Tagen sind es noch etwa fünf Grad, der Fluss friert nicht zu.
 A: 听起来 那儿 的 生活 很 平静 。 | Das klingt nach einem sehr ruhigen Leben dort.
 B: 对 ， 不过 这 几 年 路 修 好 了{le} ， 游客 也 逐渐 多 起来 了{le} 。 | Ja, aber seit ein paar Jahren ist die Straße ausgebaut, und es kommen allmählich mehr Touristen.
 Q Wo ist B aufgewachsen? | in einem Bergdorf im Süden | in einer Großstadt im Norden | in einem Ort am Rand der Wüste

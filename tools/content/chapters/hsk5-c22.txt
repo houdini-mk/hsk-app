@@ -37,7 +37,7 @@ S 轻重 | 这 两 个 箱子 轻重 差不多 。 | Diese zwei Koffer sind unge
 S 特征 | 大熊猫 的 外形 特征 很 明显 。 | Der Panda hat sehr auffällige äußere Merkmale.
 
 G 1 | Etwas aufweisen: 有着 und 动词 + 有
-rule: 有着 heißt „(in sich) haben, besitzen“, meist bei Dingen wie Geschichte, Kultur oder Beziehungen. Nach einem Tun-Wort wie 写 oder 印 zeigt 有, dass danach etwas darauf zu sehen ist.
+rule: 有着 heißt „(in sich) haben, besitzen“, meist bei Dingen wie Geschichte, Kultur oder Beziehungen. Hängst du 有 an ein Tun-Wort wie 写 oder 印, sagst du, was auf etwas geschrieben oder gedruckt ist.
 pattern: [WER/WAS] + 有着 + [WAS]  /  [ORT] + 写有/印有 + [WAS]
 trap: 有着 nimmst du nicht für kleine Alltagsdinge: „Ich habe einen Stift“ ist einfach 我有一支笔. Außerdem verneinst du 有着 normalerweise nicht.
 more: 有着 klingt gehoben und steht oft in Vorstellungen und Berichten. 写有 und 印有 liest du häufig bei Beschreibungen: 写有名字 („mit dem Namen beschriftet“), 印有花 („mit Blumen bedruckt“).
@@ -50,10 +50,10 @@ X 有着 | 很 被 把 对
 
 D Wo liegt Chengdu?
 A: 安娜{Ānnà} ， 你 想 去 中国 的 哪个 地方 ？ | Anna, wohin in China möchtest du?
-B: 我 想 去 成都 。 它 的 位置 在 哪儿 ？ | Ich möchte nach Chengdu. Wo liegt es denn?
+B: 我 想 去 成都 。 它 在 什么 位置 ？ | Ich möchte nach Chengdu. Wo liegt es denn?
 A: 成都 位于 中国 西部 ， 是 四川 省 的 省会 。 | Chengdu liegt im Westen Chinas und ist die Hauptstadt der Provinz Sichuan.
 B: 听说 当地 的 菜 很 辣 。 | Ich habe gehört, das Essen dort ist sehr scharf.
-A: 对 ， 这 是 四川 菜 的 特征 。 | Ja, das ist typisch für die Küche aus Sichuan.
+A: 对 ， 辣 是 四川 菜 的 特征 。 | Ja, die Schärfe ist ein Merkmal der Küche aus Sichuan.
 B: 我 还 想 看 大熊猫 。 市 中心 有 吗 ？ | Ich möchte auch Pandas sehen. Gibt es welche im Stadtzentrum?
 A: 市 中心 没有 ， 你 得{děi} 坐 车 去 。 | Im Zentrum nicht, du musst mit dem Auto oder Bus hinfahren.
 Q Wo liegt Chengdu? | im Westen Chinas | im Osten Chinas | im Norden Chinas
@@ -70,7 +70,7 @@ S 建设 | 新 机场 正在 建设 中 。 | Der neue Flughafen ist gerade im B
 S 数#3063 | 孩子 在 数{shǔ} 天上 的 星星 。 | Das Kind zählt die Sterne am Himmel.
 S 特有 | 大熊猫 是 中国 特有 的 动物 。 | Der Große Panda ist ein Tier, das es von Natur aus nur in China gibt.
 S 现代 | 我 对 现代 艺术 很 感 兴趣 。 | Ich interessiere mich sehr für moderne Kunst.
-S 众多 | 中国 有 众多 的 河流 和 湖 。 | China hat zahlreiche Flüsse und Seen.
+S 众多 | 中国 有 众多 的 河流 。 | China hat zahlreiche Flüsse.
 S 拥有 | 上海 拥有 两 个 大 机场 。 | Shanghai verfügt über zwei große Flughäfen.
 
 # Lektion 8
@@ -100,7 +100,7 @@ A: 你 最 喜欢 哪儿 ？ | Wo hat es dir am besten gefallen?
 B: 一 座 很 高 的 大厦 。 从 上面 能 看到 整个 城区 。 | In einem sehr hohen Hochhaus. Von oben sieht man das ganze Stadtgebiet.
 A: 人 多 吗 ？ | War es voll?
 B: 很 多 ， 大批 中外 游客 都{dōu} 在 排队 。 | Sehr, Scharen von Touristen aus China und dem Ausland standen Schlange.
-A: 你 觉得{juéde} 什么 时候 去 最佳 ？ | Wann geht man deiner Meinung nach am besten hin?
+A: 你 觉得{juéde} 最佳 的 参观 时间 是 什么 时候 ？ | Wann ist deiner Meinung nach die beste Zeit für einen Besuch?
 B: 晚上 。 那个 时候 最 能 展现 这 座 城市 的 美 。 | Abends. Dann zeigt sich die Schönheit der Stadt am besten.
 Q Was hat B in Shanghai gesehen? | alte und moderne Gebäude | nur moderne Kunst | zwei Flughäfen
 Q Wann sollte man laut B hingehen? | abends | früh am Morgen | mittags

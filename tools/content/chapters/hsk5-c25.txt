@@ -30,7 +30,7 @@ S 合作 | 我们 很 希望 能 跟 你们 公司 合作 。 | Wir würden sehr
 S 达成 | 双方 在 很 多 问题 上 达成 了 一致 。 | Beide Seiten haben in vielen Fragen eine Einigung erzielt.
 
 # Lektion 5
-S 联合 | 这 两 个 大学 联合 举办 了 这 次 活动 。 | Die beiden Universitäten haben diese Veranstaltung gemeinsam organisiert.
+S 联合 | 这 两 所 大学 联合 举办 了 这 次 活动 。 | Die beiden Universitäten haben diese Veranstaltung gemeinsam organisiert.
 S 密切 | 这 两 个 国家 的 关系 很 密切 。 | Die Beziehungen zwischen diesen beiden Ländern sind sehr eng.
 S 交往 | 两 国 之间 的 交往 越来越 多 。 | Der Austausch zwischen den beiden Ländern nimmt immer mehr zu.
 S 增进 | 文化 交流 可以 增进 相互 了解 。 | Kulturaustausch kann das gegenseitige Verständnis fördern.
@@ -47,13 +47,13 @@ G 1 | Worauf man sich stützt: 凭, 据, 依据
 rule: Setze 凭, 据 oder 依据 vor das, worauf du dich stützt, meist am Satzanfang oder vor das, was man tut. 凭: gegen Vorlage von. 据: laut einer Quelle. 依据: gemäß einer Regel (förmlich).
 pattern: 凭 / 据 / 依据 + [GRUNDLAGE] + [WAS PASSIERT]
 trap: Deutsches „laut“ oder „nach“ übersetzt man hier nicht mit 在 oder 从. Bei einer Quelle nimmst du 据, bei Eintrittskarte oder Ausweis 凭.
-more: 据 steht oft vor 报道 (Bericht): 据报道 heißt „Berichten zufolge“. 据我了解 heißt „soweit ich weiß“. 依据 liest man vor allem bei Vorschriften und Gesetzen. 依据 kann auch „Grundlage, Beleg“ bedeuten, dann steht es wie ein normales Ding im Satz.
-E 请 [凭] 票 进 门 。 | Bitte nur mit Eintrittskarte eintreten.
+more: 据 steht oft vor 报道 (Bericht): 据报道 heißt „Berichten zufolge“. 据我了解 heißt „soweit ich weiß“. 依据 liest man vor allem bei Vorschriften und Gesetzen. 依据 kann auch „Grundlage, Beleg“ bedeuten, dann ist es ein Hauptwort wie jedes andere.
+E 请 [凭] 票 入场 。 | Einlass bitte nur mit Eintrittskarte.
 E [据] 天气 预报 说 ， 明天 有 大雨 。 | Laut Wettervorhersage gibt es morgen starken Regen.
 E [凭] 这 张 票 可以 免费 喝 一 杯 咖啡 。 | Gegen Vorlage dieses Coupons bekommt man einen Kaffee gratis.
 E [据] 报道 ， 两 国 总统 下 个 月 将 在 北京 见面 。 | Berichten zufolge treffen sich die beiden Präsidenten nächsten Monat in Peking.
 E [依据] 学校 的 规定 ， 考试 的 时候 不 能 看 手机 。 | Gemäß den Schulregeln darf man während der Prüfung nicht aufs Handy schauen.
-X 据 | 把 被 比 连
+X 据 | 从 把 比
 
 D Nach der Konferenz
 A: 听说 你 昨天 出席 了 那个 大会 ？ | Ich habe gehört, du warst gestern auf der Konferenz?
@@ -71,7 +71,7 @@ Q Gibt es schon ein unterschriebenes Abkommen? | Nein, nächsten Monat wird weit
 S 地位 | 英语 在 国际 交流 中 有 很 重要 的 地位 。 | Englisch hat im internationalen Austausch eine wichtige Stellung.
 S 推荐 | 老师 给 我 推荐 了 几 本 关于 国际 关系 的 书 。 | Der Lehrer hat mir einige Bücher über internationale Beziehungen empfohlen.
 S 重大 | 这 是 一 个 对 两 国 都 有 重大 意义 的 决定 。 | Diese Entscheidung ist für beide Länder von großer Bedeutung.
-S 形象 | 这 次 活动 提高 了 公司 的 形象 。 | Diese Veranstaltung hat das Image der Firma verbessert.
+S 形象 | 这 次 活动 提升 了 公司 的 形象 。 | Diese Veranstaltung hat das Image der Firma verbessert.
 S 赞成 | 大 部分 代表 都 赞成 这个 计划 。 | Die meisten Vertreter befürworten diesen Plan.
 
 # Lektion 8

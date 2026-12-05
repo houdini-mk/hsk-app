@@ -122,11 +122,26 @@ export class Exercises {
     return steps;
   }
 
+  /**
+   * Lücke nur für das Wort, zu dem die falschen Antworten geschrieben wurden (g.focus).
+   * Zweiteilige Muster (z. B. 是…还是) brauchen auch zweiteilige falsche Antworten, sonst verrät die Form die Lösung.
+   */
   grammarGap(g, s, card) {
-    const idx = s.t.map((x, i) => (x[2] === 1 ? i : -1)).filter((i) => i >= 0);
-    if (!idx.length) return null;
-    const answer = idx.map((i) => s.t[i][0]).join('…');
-    const wrong = take(shuffle(g.dist.filter((d) => d !== answer && !idx.some((i) => s.t[i][0] === d))), 3);
+    const marked = s.t.map((x, i) => (x[2] === 1 ? i : -1)).filter((i) => i >= 0);
+    if (!marked.length) return null;
+    const hz = (i) => s.t[i][0];
+    const paired = g.dist.filter((d) => d.includes('…'));
+    let idx, pool = g.dist.filter((d) => !d.includes('…'));
+    const whole = marked.map(hz).join('…');
+    if (marked.length > 1 && whole === g.focus && paired.length >= 2) { idx = marked; pool = paired; }
+    else {
+      const parts = (g.focus || '').split('…');
+      const hit = marked.find((i) => parts.includes(hz(i)));
+      if (hit === undefined) return null;
+      idx = [hit];
+    }
+    const answer = idx.map(hz).join('…');
+    const wrong = take(shuffle(pool.filter((d) => d !== answer && !marked.some((i) => hz(i) === d))), 3);
     if (wrong.length < 2) return null;
     const o = this.options(answer, wrong);
     return { t: 'gap', sentence: s, gap: idx, card, ...o };

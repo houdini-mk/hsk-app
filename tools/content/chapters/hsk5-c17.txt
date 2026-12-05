@@ -19,7 +19,7 @@ S 伤害 | 请 不要 伤害 小 动物 。 | Bitte tu den kleinen Tieren nichts
 S 一次性 | 我们 应该 少 用 一次性 筷子 。 | Wir sollten weniger Einwegstäbchen benutzen.
 S 堆 | 路边 有 一 大 堆 垃圾 。 | Am Straßenrand liegt ein großer Haufen Müll.
 S 烧 | 烧 垃圾 会 污染 空气 。 | Müll zu verbrennen verschmutzt die Luft.
-S 增 | 参加 环保 活动 的 人 从 五十 个 增 到 了{le} 两百 个 。 | Die Zahl der Teilnehmer an der Umweltaktion ist von 50 auf 200 gestiegen.
+S 增 | 参加 环保 活动 的 人 从 五十 人 增 到 了{le} 两百 人 。 | Die Zahl der Teilnehmer an der Umweltaktion ist von 50 auf 200 gestiegen.
 
 # Lektion 4
 S 省#2998 | 用 洗 菜 的 水 浇 花 ， 能 省 不少 水 。 | Wenn man mit dem Gemüsewaschwasser die Blumen gießt, spart man eine Menge Wasser.
@@ -29,16 +29,16 @@ S 防 | 这 种{zhǒng} 袋子 可以 防 水 ， 能 用 很多 次 。 | Diese
 S 造成 | 汽车 太 多 造成 了{le} 严重 的 空气 污染 。 | Die vielen Autos haben eine starke Luftverschmutzung verursacht.
 
 G 1 | Daher, dadurch, also: 因而, 从而, 可见, 总之
-rule: Alle vier stehen am Anfang des zweiten Satzteils: 因而 nennt das Ergebnis, 从而 das, was man durch eine Handlung erreicht, 可见 deine Schlussfolgerung, 总之 dein Fazit.
+rule: Alle vier leiten den Teil mit der Folgerung ein: 因而 nennt das Ergebnis, 从而 das, was man durch eine Handlung erreicht, 可见 deine Schlussfolgerung, 总之 dein Fazit.
 pattern: [GRUND] ， 因而 + [ERGEBNIS]  /  [HANDLUNG] ， 从而 + [ERREICHTES]  /  [BEOBACHTUNG] ， 可见 + [SCHLUSS]  /  [VIELES] ， 总之 + [FAZIT]
 trap: Nach „daher“ kommt im Deutschen sofort das Verb. Im Chinesischen bleibt die Reihenfolge normal: erst 因而, dann wer oder was, dann was passiert.
-more: Alle vier klingen eher schriftlich oder nach Vortrag. Im Alltag sagt man statt 因而 meist 所以. 从而 braucht davor eine Handlung, und danach wird die Person nicht wiederholt. 可见 heißt wörtlich „man kann sehen“, oft als 由此可见. 总之 fasst mehrere Punkte zusammen, wie „kurz gesagt“.
+more: 因而, 从而 und 可见 klingen eher schriftlich, 总之 hört man auch oft im Gespräch. Im Alltag sagt man statt 因而 meist 所以. 从而 braucht davor eine Handlung, und danach wird die Person nicht wiederholt. 可见 heißt wörtlich „man kann sehen“, oft als 由此可见. 总之 fasst mehrere Punkte zusammen, wie „kurz gesagt“.
 E 今年 雨水 很 少 ， [因而] 河 里 的 水 也 少 了{le} 。 | Dieses Jahr hat es wenig geregnet, daher führt auch der Fluss weniger Wasser.
 E 连 孩子 都 知道 垃圾 要 分类 ， [可见] 宣传 很 有效 。 | Sogar Kinder wissen, dass man Müll trennt. Die Aufklärung wirkt also gut.
 E 工厂 采用 了{le} 新 技术 ， [从而] 减少 了{le} 污染 。 | Die Fabrik hat eine neue Technik eingesetzt und dadurch die Verschmutzung verringert.
 E 他 每 天 骑 自行车 上班 ， 从来 不 用 一次性 筷子 ， [可见] 他 很 重视 环保 。 | Er fährt täglich mit dem Rad zur Arbeit und benutzt nie Einwegstäbchen. Umweltschutz ist ihm also wichtig.
 E 节省 水 和 电 也 好 ， 垃圾 分类 也 好 ， [总之] ， 每 个 人 都 有 责任 。 | Ob Wasser und Strom sparen oder Müll trennen: Kurz gesagt, jeder trägt Verantwortung.
-X 因而 | 把 被 吗 比
+X 因而 | 把 被 吗 从
 
 # Lektion 5
 S 增强 | 经常 锻炼 可以 增强 体力 。 | Regelmäßiger Sport stärkt die körperliche Kraft.
@@ -60,10 +60,10 @@ B: 一些 旧 瓶子 和 纸 ， 我 准备 拿 去 回收 。 | Ein paar alte F
 A: 现在 扔 垃圾 都 要 分类 ， 你 习惯 了{le} 吗 ？ | Jetzt muss man den Müll immer trennen. Hast du dich daran gewöhnt?
 B: 刚 开始 觉得{de} 很 麻烦 ， 现在 已经 习惯 了{le} 。 | Am Anfang fand ich es sehr lästig, inzwischen bin ich es gewohnt.
 A: 我 也 是 。 这样 可以 节省 资源 ， 也 能 改善 环境 。 | Ich auch. So spart man Rohstoffe und verbessert die Umwelt.
-B: 对 ， 我 现在 买 东西 也 自己 带 袋子 ， 尽量 不 用 一次性 的 。 | Ja, ich nehme jetzt auch beim Einkaufen eine eigene Tasche mit und benutze möglichst nichts zum Wegwerfen.
+B: 对 ， 我 现在 买 东西 也 自己 带 袋子 ， 尽量 不 用 一次性 的 。 | Ja, ich nehme jetzt auch beim Einkaufen eine eigene Tasche mit und benutze möglichst keine Einwegsachen.
 A: 好 习惯 ！ 塑料 垃圾 对 大自然 的 危害 太 大 了{le} 。 | Gute Angewohnheit! Plastikmüll schadet der Natur einfach zu sehr.
 B: 是 啊 ， 能 避免 就 避免 吧 。 | Stimmt. Was man vermeiden kann, sollte man vermeiden.
-Q Was will B mit den Flaschen und dem Papier machen? | zum Recyceln bringen | verbrennen | im Laden zurückkaufen
+Q Was will B mit den Flaschen und dem Papier machen? | zum Recyceln bringen | verbrennen | im Laden zurückgeben
 Q Wie findet B die Mülltrennung inzwischen? | Er hat sich daran gewöhnt. | Er findet sie immer noch zu lästig. | Er hat damit aufgehört.
 Q Was nimmt B beim Einkaufen mit? | eine eigene Tasche | eigene Stäbchen | eine leere Flasche
 
@@ -82,15 +82,15 @@ S 有害 | 旧 电池 对 环境 有害 ， 不 能 随便 扔 。 | Alte Batter
 
 G 2 | Ohne das eine kein anderes: 没有……就没有, 不……不……
 rule: 没有A就没有B heißt „ohne A kein B“. 不A不B heißt „wenn nicht A, dann auch nicht B“. Ein Wort für „wenn“ brauchst du nicht.
-pattern: 没有 + [A] + 就 没有 + [B]  /  不 + [TUT A] + ， + [WER] + 不 + [TUT B]  /  [TUT] + 不 + [TUN] + 不 行
-trap: Die zwei Verneinungen heben sich nicht auf, und du brauchst weder 如果 noch ein anderes Wort für „wenn“. Der erste Teil ist die Bedingung, der zweite die Folge.
+pattern: 没有 + [A] + 就 没有 + [B]  /  不 + [TUT A] + ， + [WER] + 不 + [TUT B]  /  [WAS] + 不 + [TUN] + 不 行
+trap: Lies die zwei Verneinungen nicht einzeln: Der erste Teil ist die Bedingung, der zweite die Folge. Du brauchst weder 如果 noch ein anderes Wort für „wenn“.
 more: 没有 steht vor Dingen und Personen, 不 vor Tätigkeiten und Eigenschaften. Sehr häufig ist 不……不行: „nicht … geht nicht“, also „man muss unbedingt“. Auch feste Wendungen folgen dem Muster, etwa 不见不散: Wir gehen nicht, bevor wir uns getroffen haben.
-E [不] 学 [不] 会 。 | Ohne zu lernen kann man es nicht.
+E [不] 学 [不] 会 。 | Wer es nicht lernt, kann es auch nicht.
 E [没有] 水 [就] [没有] 生命 。 | Ohne Wasser kein Leben.
 E 这个 问题 [不] 解决 [不] 行{xíng} 。 | Dieses Problem muss unbedingt gelöst werden.
 E [没有] 大家 的 努力 ， [就] [没有] 干净 的 环境 。 | Ohne den Einsatz aller gibt es keine saubere Umwelt.
 E 今天 的 工作 [不] 做 完 ， 我 [不] 回 家 。 | Solange die heutige Arbeit nicht fertig ist, gehe ich nicht nach Hause.
-X 没有 | 虽然 把 被 吗
+X 没有 | 把…被 吗…呢 得…的 把…被…把 吗…呢…吧
 
 # Lektion 9
 S 强烈 | 居民 强烈 反对 在 这里 建 工厂 。 | Die Anwohner sind entschieden dagegen, hier eine Fabrik zu bauen.
@@ -99,7 +99,7 @@ S 从不 | 他 买 东西 的 时候 从不 用 塑料 袋子 。 | Beim Einkauf
 S 有益 | 多 种{zhòng} 树 对 环境 和 健康 都 有益 。 | Mehr Bäume zu pflanzen ist gut für Umwelt und Gesundheit.
 
 # Lektion 10
-S 令 | 这 条 河 的 污染 状况 令 人 担心 。 | Der Verschmutzungszustand dieses Flusses ist besorgniserregend.
+S 令 | 这 条 河 的 污染 状况 令 人 担心 。 | Wie stark dieser Fluss verschmutzt ist, macht einem Sorgen.
 S 因而 | 这里 的 环境 很 好 ， 因而 吸引 了{le} 很多 旅客 。 | Die Umwelt hier ist sehr schön und zieht daher viele Reisende an.
 S 不利 | 天天 开车 对 环保 不利 。 | Jeden Tag Auto zu fahren ist schlecht für die Umwelt.
 S 可见 | 连 高山 上 都 有 塑料 垃圾 ， 可见 污染 有 多么 严重 。 | Sogar auf hohen Bergen liegt Plastikmüll. Man sieht also, wie schlimm die Verschmutzung ist.

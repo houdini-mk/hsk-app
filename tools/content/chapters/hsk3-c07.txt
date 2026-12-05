@@ -6,7 +6,7 @@ S 房子 | 你们 的 房子 真 漂亮 ！ | Eure Wohnung ist wirklich schön!
 S 干净 | 他 的 房间 很 干净 。 | Sein Zimmer ist sehr sauber.
 S 灯 | 请 开 一下 灯 。 | Mach bitte kurz das Licht an.
 S 放 | 你 可以 把 书 放 在 这儿 。 | Du kannst die Bücher hier hinlegen.
-S 层 | 我 家 在 五 层 。 | Ich wohne im fünften Stock.
+S 层 | 我 家 在 五 层 。 | Ich wohne im fünften Stock (in China zählt das Erdgeschoss als erster Stock).
 
 # Lektion 2
 S 电梯 | 我们 坐 电梯 上去 吧 。 | Fahren wir mit dem Aufzug hoch.

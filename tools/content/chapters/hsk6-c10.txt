@@ -34,11 +34,11 @@ rule: Setze 不料 an den Anfang des zweiten Satzteils, wenn etwas passiert, wom
 pattern: [ERWARTUNG / LAGE]，不料 + [WER] + (却 / 竟然) + [ÜBERRASCHUNG]
 trap: 却 und 竟然 stehen nicht vor der Person, sondern nach ihr: 不料他却输了, nicht 不料却他输了.
 more: 不料 klingt etwas schriftlicher und passt gut zu Berichten und Erzählungen. Im ersten Satzteil steht oft, was man gedacht oder geplant hatte, zum Beispiel mit 本来 (eigentlich) oder 以为 (fälschlich glauben).
-E 我 刚 出门 ， [不料] 下雨 了 。 | Kaum war ich aus dem Haus, da regnete es plötzlich.
+E 我 刚 出门 ， [不料] 下雨 了 。 | Ich war gerade aus dem Haus, da fing es plötzlich an zu regnen.
 E 我们 以为 能 赢 ， [不料] 却 输 了 。 | Wir dachten, wir könnten gewinnen, aber unerwartet haben wir verloren.
 E 他 本来 身体 很 好 ， [不料] 比赛 前 突然 感冒 了 。 | Eigentlich war er topfit, doch vor dem Wettkampf bekam er plötzlich eine Erkältung.
 E 天气 预报 说 是 晴 天 ， [不料] 下午 竟然 下 起 了 大 雨 。 | Laut Wetterbericht sollte es sonnig sein, doch am Nachmittag goss es tatsächlich in Strömen.
-E 大家 都 认为 他 能 得{dé} 冠军 ， [不料] 他 在 最后 一 圈 摔 倒 了 。 | Alle glaubten, er werde Meister, doch unerwartet stürzte er in der letzten Runde.
+E 大家 都 认为 他 能 得{dé} 冠军 ， [不料] 他 在 最后 一 圈 摔 倒{dǎo} 了 。 | Alle glaubten, er werde Meister, doch unerwartet stürzte er in der letzten Runde.
 X 不料 | 如果 只要 即使
 D Nach dem Spiel
 A: 昨天 的 比赛 你 看 了 吗 ？ | Hast du gestern das Spiel gesehen?
@@ -48,7 +48,7 @@ B: 太 可惜 了 ！ 那 排名 呢 ？ | Wie schade! Und die Rangliste?
 A: 排名 从 第 一 掉 到 了 第 三 。 | Wir sind von Platz eins auf Platz drei gerutscht.
 B: 没关系 ， 下 次 一定 能 战胜 他们 。 | Macht nichts, nächstes Mal besiegen wir sie bestimmt.
 A: 对 ， 冠军 还 能 夺 回来 ！ | Genau, den Titel können wir uns noch zurückholen!
-Q Wie ging das Spiel für die Mannschaft von A aus? | Sie verlor, obwohl sie zuerst vorn lag. | Sie gewann knapp. | Das Spiel wurde wegen Regen abgesagt.
+Q Wie ging das Spiel für die Mannschaft von A aus? | Sie verlor, obwohl sie zuerst vorn lag. | Sie gewann knapp. | Das Spiel wurde wegen Regens abgesagt.
 Q Was hat B gestern gemacht? | B hat Billard gespielt. | B war angeln. | B hat das Spiel im Stadion gesehen.
 S 金牌 | 他 在 这 届 运动会 上 拿 到 了 两 块 金牌 。 | Er hat bei diesen Sportspielen zwei Goldmedaillen geholt.
 S 银牌 | 虽然 只{zhǐ} 得{dé} 了 银牌 ， 但 她 还是 很 开心 。 | Obwohl es nur die Silbermedaille wurde, freut sie sich sehr.
@@ -71,21 +71,21 @@ S 惊讶 | 他 进步 得 这么 快 ， 让 我 很 惊讶 。 | Dass er so sch
 S 冒险 | 我们 现在 比分 领先 ， 没有 必要 冒险 。 | Wir liegen gerade in Führung, es gibt keinen Grund, etwas zu riskieren.
 S 激发 | 这 次 胜利 激发 了 孩子 们 对 足球 的 兴趣 。 | Dieser Sieg hat bei den Kindern das Interesse am Fußball geweckt.
 S 多才多艺 | 她 真 是 多才多艺 ， 不但 会 滑冰 ， 还 会 弹 钢琴 。 | Sie ist wirklich vielseitig begabt: Sie kann nicht nur eislaufen, sondern auch Klavier spielen.
-S 动机 | 你 学 滑雪 的 动机 是 什么 ？ | Aus welchem Motiv lernst du Skifahren?
+S 动机 | 你 学 滑雪 的 动机 是 什么 ？ | Was ist dein Motiv, Skifahren zu lernen?
 S 一身 | 打 完 球 ， 我 出 了 一身 汗 。 | Nach dem Ballspielen war ich am ganzen Körper verschwitzt.
 S 冒 | 刚 跑 了 两 圈 ， 他 头{tóu} 上 就 开始 冒 汗 了 。 | Schon nach zwei Runden begann ihm der Schweiß auf der Stirn auszubrechen.
 S 手臂 | 游泳 的 时候 ， 手臂 要 伸 直 。 | Beim Schwimmen muss man die Arme gerade ausstrecken.
 S 重心 | 滑雪 的 时候 ， 身体 重心 要 放 低 。 | Beim Skifahren muss man den Körperschwerpunkt tief halten.
 S 力度 | 这个 球 的 力度 太 大 ， 直接 飞 出 了 场地 。 | Dieser Ball war viel zu kräftig geschlagen und flog direkt aus dem Spielfeld.
 S 扭 | 下 楼 的 时候 ， 我 不 小心 扭 了 脚 。 | Als ich die Treppe hinunterging, habe ich mir aus Versehen den Fuß verstaucht.
-S 中#5328 | 他 射 了 三 次 ， 三 次 都 中{zhòng} 了 。 | Er hat dreimal geschossen und alle dreimal getroffen.
+S 中#5328 | 他 射 了 三 次 ， 三 次 都 中{zhòng} 了 。 | Er hat dreimal geschossen und alle drei Male getroffen.
 S 撑 | 他 用 手 撑 着 地{dì} ， 慢慢 站 了 起来 。 | Er stützte sich mit der Hand am Boden ab und stand langsam auf.
 G 2 | Schau mal, wie …: 看把他X得
 rule: Rufe mit 看 oder 瞧 aus, in welchem Zustand jemand ist. Entweder 看把 + Person + Eigenschaft + 得, oder kürzer 看 / 瞧 + Person + Eigenschaft + 的.
 pattern: 看把 + [WEN] + [WIE] + 得！ / 看 / 瞧 + [WER] + [WIE] + 的！
 trap: Das ist keine Aufforderung, wirklich hinzuschauen. Und nach der Eigenschaft steht kein 很: 看把他累得, nicht 看把他很累得.
 more: Der Satz endet oft einfach mit 得 oder 的. Was daraus folgt, kann man sich denken. Man kann aber noch eine Folge anhängen: 看把他激动得，眼泪都出来了. Der Ton ist umgangssprachlich, liebevoll oder leicht neckend, deshalb passt er vor allem unter Freunden und in der Familie.
-E 瞧 你 急 的 ！ | Du hast es aber eilig!
+E 瞧 你 急 的 ！ | Du bist ja ganz ungeduldig!
 E 看 [把] 他 累 得 ！ | Schau nur, wie kaputt er ist!
 E 看 [把] 孩子 高兴 得 ！ | Schau mal, wie sich das Kind freut!
 E 看 [把] 你 热 得 ， 快 喝 一点儿 水 吧 。 | Dir ist ja furchtbar heiß, trink schnell etwas Wasser.
@@ -127,9 +127,9 @@ D Das Finale
 A: 嘿 ， 今天 晚上 的 决赛 你 看好 哪个 队 ？ | Hey, welcher Mannschaft traust du heute im Finale mehr zu?
 B: 我 看好 红 队 ， 他们 接连 赢 了 五 场 。 | Der roten, die hat fünfmal hintereinander gewonnen.
 A: 可是 他们 有 两 个 队员 受伤 了 ， 我 有点儿 悲观 。 | Aber zwei ihrer Spieler sind verletzt, ich bin eher pessimistisch.
-B: 别 担心 ， 比赛 还 没有 开始 呢 。 | Keine Sorge, das Spiel hat ja noch gar nicht angefangen.
+B: 别 担心 ， 比赛 才 刚 开始 呢 。 | Keine Sorge, das Spiel hat doch gerade erst angefangen.
 C: 哇 ， 快 看 ！ 红 队 进 球 了 ！ | Wow, schaut schnell! Die Roten haben ein Tor geschossen!
 A: 这么 快 ？ 真 让 人 大吃一惊 ！ | So schnell? Das ist ja eine Riesenüberraschung!
-B: 看 把 你 激动 得 ！ 刚才 是 谁 说 悲观 的 ？ | Schau nur, wie aufgeregt du bist! Wer war denn eben noch pessimistisch?
+B: 看 把 你 激动 得 ！ 刚才 是 谁 说 自己 很 悲观 的 ？ | Schau nur, wie aufgeregt du bist! Wer war denn eben noch pessimistisch?
 Q Warum ist A zunächst pessimistisch? | Zwei Spieler der roten Mannschaft sind verletzt. | Die rote Mannschaft hat zuletzt oft verloren. | Das Spiel wurde verschoben.
 Q Was passiert während des Gesprächs? | Die rote Mannschaft schießt ein Tor. | Die rote Mannschaft verliert das Finale. | Ein Spieler verletzt sich.

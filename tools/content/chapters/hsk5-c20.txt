@@ -32,7 +32,7 @@ S 交易 | 这 次 交易 很 顺利 。 | Diese Transaktion ist reibungslos gel
 # Lektion 5
 S 进口 | 超市 里 有 很 多 进口 水果 。 | Im Supermarkt gibt es viele importierte Früchte.
 S 货物 | 这些 货物 明天 就 能 到 。 | Diese Waren kommen schon morgen an.
-S 运 | 公司 用 大 车 把 货物 运 到 北京 。 | Die Firma transportiert die Waren mit großen Lastwagen nach Peking.
+S 运 | 公司 用 车 把 货物 运 到 北京 。 | Die Firma transportiert die Waren mit dem Lastwagen nach Peking.
 S 库 | 库 里 已经 没有 这 种 鞋 了{le} 。 | Im Lager sind keine Schuhe dieser Art mehr.
 S 行业 | 你 对 哪个 行业 最 感 兴趣 ？ | Welche Branche interessiert dich am meisten?
 
@@ -47,17 +47,17 @@ D Alles wird teurer
 A: 最近 物价 上涨 得{de} 真 快 。 | In letzter Zeit steigen die Preise wirklich schnell.
 B: 是 啊 ， 连 咖啡 也 涨价 了{le} 。 | Stimmt, sogar der Kaffee ist teurer geworden.
 A: 你 每 个 月 的 花费 是 不 是 也 多 了{le} ？ | Gibst du jetzt auch jeden Monat mehr aus?
-B: 多 了{le} 不少 。 我 的 存款 越 来 越 少 。 | Eine ganze Menge mehr. Meine Ersparnisse werden immer weniger.
+B: 多 了{le} 不少 。 我 的 存款 越 来 越 少 了{le} 。 | Eine ganze Menge mehr. Meine Ersparnisse werden immer weniger.
 A: 那 你 打算 怎么 办 ？ | Und was willst du jetzt machen?
 B: 我 想 减少 消费 ， 不 买 进口 的 东西 了{le} 。 | Ich will weniger ausgeben und keine importierten Sachen mehr kaufen.
 A: 好 主意 ！ 那 我 的 进口 巧克力 你 也 不 吃 了{le} 吧 ？ | Gute Idee! Dann isst du meine importierte Schokolade wohl auch nicht mehr?
-B: 那个 可以 吃 ！ | Doch, die schon!
+B: 那个 我 还是 要 吃 的{de} ！ | Doch, die esse ich trotzdem!
 Q Was ist laut B auch teurer geworden? | der Kaffee | die Miete | das Obst
 Q Was will B tun? | weniger ausgeben | eine neue Arbeit suchen | Geld investieren
 
 # Lektion 7
 S 行#2467 | 你 做 哪 一 行{háng} ？ | In welcher Branche arbeitest du?
-S 县 | 我 的 老家 在 一 个 小 县 里 。 | Meine Heimat ist ein kleiner Landkreis.
+S 县 | 我 的 老家 在 一 个 小 县 里 。 | Meine Heimat liegt in einem kleinen Landkreis.
 S 发达 | 这个 地区 的 交通 很 发达 。 | Das Verkehrsnetz in dieser Gegend ist sehr gut entwickelt.
 S 稳定 | 他 想 找 一 份 收入 稳定 的 工作 。 | Er möchte eine Arbeit mit stabilem Einkommen finden.
 S 形势 | 今年 的 经济 形势 比 去年 好 。 | Die Wirtschaftslage ist dieses Jahr besser als letztes Jahr.
@@ -94,7 +94,7 @@ D Rückblick auf das Quartal
 A: 王明{Wáng Míng} ， 这个 季度 的 生意 怎么样 ？ | Wang Ming, wie liefen die Geschäfte in diesem Quartal?
 B: 总体 来 说 很 稳定 ， 比 年初 好 多 了{le} 。 | Insgesamt sehr stabil, viel besser als am Jahresanfang.
 A: 新 来 的 那 批{pī} 货物 呢 ？ | Und die neue Warenlieferung?
-B: 卖 得{de} 很 快 ， 现在 需求 大于 我们 的 产量 。 | Sie verkauft sich sehr schnell. Im Moment ist die Nachfrage größer als unsere Produktion.
+B: 卖 得{de} 很 快 ， 现在 市场 上 的 需求 很 大 。 | Sie verkauft sich sehr schnell. Im Moment ist die Nachfrage am Markt groß.
 A: 那 库 里 的 货物 还 足够 吗 ？ | Reicht denn der Warenbestand im Lager noch?
 B: 不 太 够 ， 我们 急需 再 进口 一些 。 | Nicht ganz, wir müssen dringend noch mehr importieren.
 A: 好 。 你 预计 下 个 季度 会 怎么样 ？ | Gut. Wie wird deiner Schätzung nach das nächste Quartal?

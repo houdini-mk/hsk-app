@@ -17,7 +17,7 @@ S 吉祥 | 在 中国 文化 里 ， 红色 代表 吉祥 。 | In der chinesisc
 
 # Lektion 3
 S 婚姻 | 他们 的 婚姻 很 幸福 。 | Ihre Ehe ist sehr glücklich.
-S 宫 | 导游 说 ， 这 座 宫 是 六百 多 年 前 建造 的 。 | Der Reiseführer sagt, dieser Palast wurde vor über sechshundert Jahren erbaut.
+S 宫 | 古代 的 皇帝 住 在 宫 里 。 | In alter Zeit wohnten die Kaiser im Palast.
 S 古迹 | 西安 有 很 多 有名 的 古迹 。 | In Xi'an gibt es viele berühmte historische Stätten.
 S 名胜 | 这个 城市 的 名胜 很 多 ， 三 天 看 不 完 。 | Diese Stadt hat so viele Sehenswürdigkeiten, dass drei Tage nicht reichen.
 S 园林 | 苏州 的 园林 非常 漂亮 。 | Die Gärten von Suzhou sind wunderschön.
@@ -72,7 +72,7 @@ A: 你 看 ， 这些 瓷器 多 精美 啊 ！ | Schau, wie fein dieses Porzell
 B: 是 啊 ， 颜色 也 很 鲜艳 。 | Ja, und die Farben leuchten richtig.
 A: 这个 瓶子 上 画 的 是 什么 花 ？ | Welche Blume ist auf dieser Vase gemalt?
 B: 是 梅花 。 旁边 那个 上面 画 的 是 菊花 。 | Pflaumenblüten. Auf der daneben sind Chrysanthemen.
-A: 我 奶奶 也 喜欢 收藏 瓷器 。 | Meine Oma sammelt auch gern Porzellan.
+A: 我 奶奶 很 喜欢 收藏 瓷器 。 | Meine Oma sammelt sehr gern Porzellan.
 B: 那 下次 带 她 一起 来 观赏 吧 。 | Dann bring sie doch nächstes Mal zum Anschauen mit.
 Q Was ist auf der ersten Vase gemalt? | Pflaumenblüten | Chrysanthemen | Orchideen
 Q Was sammelt die Oma von A gern? | Porzellan | Briefmarken | Perlen
@@ -85,7 +85,7 @@ S 衣食住行 | 手机 改变 了{le} 人们 的 衣食住行 。 | Das Handy h
 S 嫁 | 她 嫁 给 了{le} 一 个 北京 人 。 | Sie hat einen Mann aus Peking geheiratet.
 
 # Lektion 10
-S 戒指 | 他 拿出 一 个 戒指 ， 向 她 求婚 。 | Er holte einen Ring hervor und machte ihr einen Antrag.
+S 戒指 | 他 拿出 一 个 戒指 ， 向 她 求婚 了{le} 。 | Er holte einen Ring hervor und machte ihr einen Antrag.
 S 耳环 | 你 的 耳环 真 好看 ， 在 哪儿 买 的 ？ | Deine Ohrringe sind wirklich hübsch, wo hast du sie gekauft?
 S 项链 | 妈妈 生日 的 时候 ， 我 送 了{le} 她 一 条 项链 。 | Zu Mamas Geburtstag habe ich ihr eine Halskette geschenkt.
 S 娶 | 我 哥哥 去年 娶 了{le} 他 的 大学 同学 。 | Mein Bruder hat letztes Jahr eine Studienkollegin geheiratet.
@@ -108,7 +108,7 @@ B: 太 好{hǎo} 了{le} ！ 她 要 嫁 给 谁 啊 ？ | Wie schön! Wen heira
 A: 她 的 大学 同学 。 他 上个月 拿 着{zhe} 戒指 向 她 求婚 了{le} 。 | Einen Studienkollegen. Letzten Monat hat er ihr mit einem Ring einen Antrag gemacht.
 B: 你 准备 送 什么 礼物 ？ | Was willst du ihr schenken?
 A: 我 想 送 一 条 项链 ， 或者 一 对 耳环 。 | Ich denke an eine Halskette oder ein Paar Ohrringe.
-B: 项链 不错 ， 既 美观 ， 又 可以 收藏 很 多 年 。 | Eine Kette ist gut: Sie sieht schön aus, und man kann sie viele Jahre aufbewahren.
+B: 项链 不错 ， 又 好看 ， 又 能 戴 很 多 年 。 | Eine Kette ist gut: Sie sieht hübsch aus, und man kann sie viele Jahre tragen.
 A: 婚礼 在 苏州 的 一 个 古典 园林 附近 办 ， 你 也 来 吧 ！ | Die Hochzeit findet in der Nähe eines klassischen Gartens in Suzhou statt. Komm doch auch!
 Q Welche freudige Nachricht gibt es? | die Schwester von A heiratet | A hat sich verlobt | der Bruder von A bekommt ein Kind
 Q Was möchte A vielleicht schenken? | eine Halskette oder Ohrringe | Porzellan | einen Ring

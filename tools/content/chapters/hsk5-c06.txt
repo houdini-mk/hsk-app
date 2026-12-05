@@ -3,7 +3,7 @@ S 业余 | 他 是 一 个 业余 歌手 。 | Er ist ein Amateursänger.
 S 闲 | 我 最近 很 闲 ，下班 以后 没什么 事 。 | Ich habe zurzeit viel Luft, nach der Arbeit habe ich nicht viel zu tun.
 S 娱乐 | 看 电影 是 我 最 喜欢 的 娱乐 活动 。 | Filme schauen ist meine liebste Unterhaltung.
 S 乐趣 | 做饭 给 我 带来 了 很 多 乐趣 。 | Kochen macht mir viel Freude.
-S 户外 | 天气 这么 好 ，我们 去 参加 户外 活动 吧 。 | Bei so schönem Wetter lass uns bei etwas im Freien mitmachen.
+S 户外 | 天气 这么 好 ，我们 去 参加 户外 活动 吧 。 | Bei so schönem Wetter lass uns bei einer Aktivität im Freien mitmachen.
 S 欣赏 | 我们 坐 在 山 上 欣赏 美丽 的 风景 。 | Wir sitzen auf dem Berg und genießen die schöne Landschaft.
 S 享受 | 周末 我 喜欢 在 家 享受 一 个 人 的 时间 。 | Am Wochenende genieße ich gern zu Hause die Zeit für mich allein.
 S 随意 | 大家 随意 吃 ，别 客气 。 | Esst, wie ihr möchtet, und greift ruhig zu.
@@ -11,7 +11,7 @@ S 摄影 | 我 的 爱好 是 摄影 ，尤其 喜欢 拍 风景 。 | Mein Hobb
 S 拍摄 | 这些 照片 都 是 我 在 老家 拍摄 的 。 | Diese Fotos habe ich alle in meiner Heimat aufgenommen.
 S 合影 | 走 之前 ，我们 一起 拍 张 合影 吧 。 | Bevor wir gehen, machen wir doch noch ein Gruppenfoto.
 S 相册 | 妈妈 把 我 小时候 的 照片 都 放 在 这 本 相册 里 。 | Mama hat alle meine Kinderfotos in dieses Fotoalbum getan.
-S 画面 | 那个 画面 太 美 了 ，我 到 现在 还 记得 。 | Dieses Bild war so schön, ich erinnere mich bis heute daran.
+S 画面 | 那个 画面 太 美 了 ，我 到 现在 还 记得 。 | Diese Szene war so schön, ich erinnere mich bis heute daran.
 S 影片 | 这 部 影片 讲 的 是 两 个 老 朋友 的 故事 。 | Dieser Film erzählt die Geschichte zweier alter Freunde.
 
 G 1 | Unheimlich sehr: ……得不得了
@@ -24,13 +24,13 @@ E 今天 热 得 [不得了] 。 | Heute ist es unglaublich heiß.
 E 他 喜欢 摄影 ，喜欢 得 [不得了] 。 | Er fotografiert gern, und zwar unheimlich gern.
 E 收到 朋友 寄 来 的 相册 ，她 感动 得 [不得了] 。 | Als sie das Fotoalbum von ihrer Freundin bekam, war sie total gerührt.
 E 不得了 了 ，我 把 钥匙 忘 在 车 里 了 ！ | Oh nein, ich habe den Schlüssel im Auto vergessen!
-X 不得了 | 不得不 对不起 用不着 不一定
+X 不得了 | 不得不 差不多 用不着 不一定
 
 D Fotos vom Wochenende
 A: 周末 你 一般 有 什么 休闲 活动 ？ | Was machst du am Wochenende normalerweise zur Erholung?
 B: 我 喜欢 户外 活动 ，也 喜欢 摄影 。 | Ich bin gern draußen und fotografiere auch gern.
 A: 你 拍 得 一定 很 好 吧 ？ | Du fotografierst bestimmt sehr gut, oder?
-B: 只是 业余 爱好 ，不过 乐趣 很 多 。 | Es ist nur ein Hobby, aber es macht viel Freude.
+B: 只是 业余 爱好 ，不过 给 我 带来 了 很 多 乐趣 。 | Es ist nur ein Hobby, aber es macht mir viel Freude.
 A: 能 让 我 看 一下 你 的 照片 吗 ？ | Darf ich deine Fotos sehen?
 B: 当然 可以 ，这 本 相册 里 都 是 我 拍 的 。 | Natürlich, die in diesem Album sind alle von mir.
 A: 这 张 太 美 了 ！是 在 哪儿 拍摄 的 ？ | Das hier ist wunderschön! Wo hast du es aufgenommen?
@@ -43,7 +43,7 @@ S 影视 | 他 在 一 家 影视 公司 工作 。 | Er arbeitet bei einer Film
 S 动画 | 我 女儿 最 喜欢 看 动画 片 。 | Meine Tochter schaut am liebsten Zeichentrickfilme.
 S 收看 | 欢迎 收看 今天 的 节目 。 | Willkommen zur heutigen Sendung. (wörtlich: Schön, dass Sie die Sendung schauen.)
 S 浏览 | 睡觉 以前 ，我 常常 在 网上 浏览 新闻 。 | Vor dem Schlafen überfliege ich oft die Nachrichten im Internet.
-S 好#2472 | 我 弟弟 从小 好{hào} 动 ，一 分钟 也 坐 不 住 。 | Mein kleiner Bruder bewegt sich seit jeher gern, er kann keine Minute still sitzen.
+S 好#2472 | 我 弟弟 从小 好{hào} 动 ，一 分钟 也 坐 不 住 。 | Mein kleiner Bruder tobt von klein auf gern herum, er kann keine Minute still sitzen.
 
 S 划#2496 | 我们 去 公园 划{huá} 船 吧 。 | Lass uns in den Park gehen und rudern.
 S 气球 | 那个 孩子 手 里 拿 着 一 个 红色 的 气球 。 | Das Kind hält einen roten Luftballon in der Hand.
@@ -59,7 +59,7 @@ S 熬夜 | 你 别 老是 熬夜 ，对 身体 不 好 。 | Bleib nicht ständi
 G 2 | Während man dabei ist: A着A着
 rule: Verdopple ein Verb mit 着 (看着看着), um zu sagen: Während man das gerade tut, passiert unbemerkt etwas Neues. Danach folgt, was sich ergibt, oft mit 就.
 pattern: [WER] + [Verb]着[Verb]着 + (就) + [Neues] + 了
-trap: Im Deutschen sagst du „beim Lesen“ oder „während“. Hier brauchst du kein 的时候, die Verdopplung reicht. Das Objekt steht nicht direkt dahinter.
+trap: Im Deutschen sagst du „beim Lesen“ oder „während“. Hier brauchst du kein 的时候, die Verdopplung reicht. Hinter die Verdopplung kommt kein Objekt.
 more: Meist nimmt man ein einsilbiges Verb: 看, 走, 说, 听, 哭, 笑. In 睡着 liest man 着 als „zháo“ (einschlafen), in 看着看着 als „zhe“.
 E 他 看 [着] 看 [着] 就 睡着{zháo} 了 。 | Beim Schauen ist er einfach eingeschlafen.
 E 孩子 哭 [着] 哭 [着] 就 笑 了 。 | Mitten im Weinen fing das Kind an zu lachen.
@@ -116,13 +116,13 @@ S 收集 | 我 从小 就 喜欢 收集 邮票 。 | Seit meiner Kindheit sammle
 S 玫瑰 | 她 生日 那 天 ，丈夫 送 了 她 很 多 红 玫瑰 。 | An ihrem Geburtstag schenkte ihr Mann ihr viele rote Rosen.
 S 朵 | 天 上 一 朵 云 也 没有 。 | Am Himmel ist keine einzige Wolke.
 S 束 | 他 手 里 拿 着 一 束 鲜花 。 | Er hält einen Strauß frischer Blumen in der Hand.
-S 摘 | 公园 里 的 花 只 能 看 ，不 能 摘 。 | Die Blumen im Park darf man nur ansehen, nicht pflücken.
+S 摘 | 公园 里 的 花 只{zhǐ} 能 看 ，不 能 摘 。 | Die Blumen im Park darf man nur ansehen, nicht pflücken.
 S 好奇 | 小 孩子 对 什么 都 很 好奇 。 | Kleine Kinder sind auf alles neugierig.
 S 时常 | 我 时常 想起 小时候 的 事情 。 | Ich denke oft an Dinge aus meiner Kindheit.
 S 迷 | 我 爸爸 是 个 足球 迷 ，一 场 比赛 也 不 想 错过 。 | Mein Vater ist Fußballfan und will kein einziges Spiel verpassen.
-S 热爱 | 她 热爱 生活 ，每 天 都 过 得 很 开心 。 | Sie liebt das Leben und verbringt jeden Tag fröhlich.
+S 热爱 | 她 热爱 生活 ，每 天 都 过{guò} 得 很 开心 。 | Sie liebt das Leben und verbringt jeden Tag fröhlich.
 S 擅长 | 我 不 擅长 唱 歌 ，但是 很 喜欢 听 。 | Ich kann nicht gut singen, höre aber sehr gern zu.
-S 善于 | 他 很 善于 跟 人 交流 。 | Er kann sehr gut mit Menschen umgehen und sich austauschen.
+S 善于 | 他 很 善于 跟 人 交流 。 | Er kann sehr gut mit Menschen kommunizieren.
 S 相当 | 这 部 影片 拍 得 相当 好 。 | Dieser Film ist ziemlich gut gedreht.
 S 老百姓 | 这 家 饭馆 价格 便宜 ，很 受 老百姓 欢迎 。 | Dieses Lokal ist günstig und bei den einfachen Leuten sehr beliebt.
 
@@ -131,10 +131,10 @@ A: 你 最近 在 忙 什么 呢 ？ | Womit bist du in letzter Zeit beschäftig
 B: 我 在 学 摄影 ，时常 去 公园 拍 花 。 | Ich lerne Fotografieren und gehe oft in den Park, um Blumen aufzunehmen.
 A: 你 上传 的 玫瑰 照片 很 美 ，我 给 你 点赞 了 。 | Die Rosenfotos, die du hochgeladen hast, sind schön, ich habe sie geliked.
 B: 谢谢 ！不过 我 还 不 擅长 拍 人 。 | Danke! Menschen fotografieren kann ich aber noch nicht gut.
-A: 我 觉得 你 拍 得 相当 好 。我 对 摄影 也 很 好奇 。 | Ich finde, du machst das ziemlich gut. Auf Fotografie bin ich auch neugierig.
-B: 那 周末 跟 我 一起 去 吧 ，闲 着 也 是 闲 着 。 | Dann komm am Wochenende mit, du sitzt ja sonst nur herum.
+A: 我 觉得 你 拍 得 相当 好 。我 对 摄影 也 很 好奇 。 | Ich finde, du machst das ziemlich gut. Fotografieren macht mich auch neugierig.
+B: 那 周末 跟 我 一起 去 吧 ，闲 着 也 是 闲 着 。 | Dann komm am Wochenende mit, du hast ja sonst eh nichts zu tun.
 A: 好 啊 ！我 先 在 网上 搜 一下 怎么 用 相机 。 | Gern! Ich suche vorher im Internet, wie man eine Kamera benutzt.
-B: 不用 搜 ，我 教 你 。 | Brauchst du nicht, ich zeige es dir.
+B: 不用 搜 ，我 教{jiāo} 你 。 | Brauchst du nicht, ich zeige es dir.
 A: 太 好 了 ，到 时候 记得 把 照片 分享 给 我 。 | Super, und vergiss dann nicht, die Fotos mit mir zu teilen.
 Q Was kann B noch nicht gut? | Menschen fotografieren | Blumen fotografieren | Fotos hochladen
 Q Was verabreden die beiden? | am Wochenende zusammen fotografieren zu gehen | zusammen ins Kino zu gehen | eine Kamera zu kaufen

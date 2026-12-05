@@ -44,7 +44,7 @@ Q Welches Problem nennt B? | die hohe Miete | zu wenige Gäste | fehlende Mitarb
 S 损失 | 这 次 大 雨 给 公司 造成 了{le} 很 大 的 损失 。 | Der starke Regen hat der Firma großen Schaden zugefügt.
 S 销售 | 他 在 一 家 公司 做 销售 工作 。 | Er arbeitet bei einer Firma im Vertrieb.
 S 推广 | 公司 正在 网上 推广 新 产品 。 | Die Firma bewirbt gerade online ihr neues Produkt.
-S 买卖 | 他 做 了{le} 二十 年 买卖 。 | Er ist seit zwanzig Jahren als Händler tätig.
+S 买卖 | 他 做 了{le} 二十 年 买卖 。 | Er war zwanzig Jahre lang als Händler tätig.
 S 品 | 这 是 我们 店 今年 的 新 品 。 | Das ist das neue Produkt unseres Ladens in diesem Jahr.
 
 # Lektion 6
@@ -118,7 +118,7 @@ S 环节 | 质量 检查 是 生产 中 很 重要 的 环节 。 | Die Qualitä
 
 D Interview mit einem Unternehmer
 A: 您 的 企业 是 什么 时候 成立 的 ？ | Wann wurde Ihr Unternehmen gegründet?
-B: 十 年 前 。 当时 只{zhǐ} 有 三 个 人 ， 规模 很 小 。 | Vor zehn Jahren. Damals waren wir nur zu dritt, alles war sehr klein.
+B: 十 年 前 。 当时 只{zhǐ} 有 三 个 人 ， 规模 很 小 。 | Vor zehn Jahren. Damals waren wir nur zu dritt, der Betrieb war sehr klein.
 A: 现在 呢 ？ | Und heute?
 B: 现在 我们 有 五百 多 名 员工 ， 总部 在 上海 。 | Heute haben wir über fünfhundert Beschäftigte, der Hauptsitz ist in Shanghai.
 A: 您 成功 的 原因 是 什么 ？ | Was ist der Grund für Ihren Erfolg?

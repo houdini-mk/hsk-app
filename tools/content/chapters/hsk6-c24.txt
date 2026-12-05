@@ -14,14 +14,14 @@ S 坚固 | 这 座 古 桥 非常 坚固 ， 到 现在 还 能 通行 。 | Die
 
 S 柔软 | 这 条 新 被子 又 柔软 又 暖和 。 | Diese neue Decke ist weich und warm.
 S 弹性 | 竹子 很 有 弹性 ， 压 弯 了 还 能 恢复 原来 的 样子 。 | Bambus ist sehr elastisch: Auch wenn man ihn krumm drückt, nimmt er wieder seine alte Form an.
-S 制品 | 这 家 店 专门 出售 手工 制作 的 皮 制品 。 | Dieser Laden verkauft ausschließlich handgefertigte Ledererzeugnisse.
+S 制品 | 这 家 店 专门 出售 手工 制作 的 皮 制品 。 | Dieser Laden ist auf handgefertigte Ledererzeugnisse spezialisiert.
 S 体积 | 这 件 文物 体积 不 大 ， 价值 却 很 高 。 | Dieses Kulturgut hat nur ein kleines Volumen, ist aber sehr wertvoll.
-S 牢 | 请 把 胶带 粘{zhān} 牢 一点 ， 别 让 盒子 在 路上 打开 了 。 | Kleb das Klebeband bitte gut fest, damit die Schachtel unterwegs nicht aufgeht.
+S 牢 | 请 把 胶带 粘{zhān} 牢 一点 ， 别 让 盒子 在 路上 打开 了 。 | Drück das Klebeband bitte gut fest, damit die Schachtel unterwegs nicht aufgeht.
 
 S 旋转 | 风 一 吹 ， 灯笼 就 开始 慢慢 旋转 。 | Sobald der Wind weht, beginnt sich die Laterne langsam zu drehen.
 S 立 | 公园 门口 立 着 一 块 很 大 的 石头 。 | Am Eingang des Parks steht ein sehr großer Stein.
 S 支撑 | 整 座 房子 的 重量 主要 靠 这些 木头 来 支撑 。 | Das Gewicht des ganzen Hauses wird hauptsächlich von diesen Holzbalken getragen.
-S 尖 | 小心 ， 这个 工具 的 头 很 尖 ， 别 伤 到 手 。 | Vorsicht, die Spitze dieses Werkzeugs ist sehr spitz, verletz dir nicht die Hand.
+S 尖 | 小心 ， 这个 工具 的 头 很 尖 ， 别 伤 到 手 。 | Vorsicht, dieses Werkzeug ist vorne sehr spitz, verletz dir nicht die Hand.
 S 坚硬 | 这 种 石头 非常 坚硬 ， 用 普通 工具 很 难 切 开 。 | Dieser Stein ist äußerst hart und lässt sich mit gewöhnlichem Werkzeug kaum schneiden.
 
 S 转动 | 河 里 的 水 推动 大 轮子 不停 地{de} 转动 。 | Das Flusswasser treibt das große Rad an, sodass es sich ununterbrochen dreht.
@@ -31,20 +31,20 @@ S 钻 | 古人 很 早 就 学会 了 在 石头 上 钻{zuān} 洞 。 | Schon 
 S 还原 | 专家 花 了 三 年 时间 ， 才 把 这 件 瓷器 还原 成 原来 的 样子 。 | Die Fachleute brauchten drei Jahre, um dieses Porzellanstück in seinen ursprünglichen Zustand zurückzuversetzen.
 
 S 金属 | 这 种 金属 又 轻 又 结实 ， 用途 很 广 。 | Dieses Metall ist leicht und stabil und vielseitig verwendbar.
-S 铜 | 古人 用 的 这 面 镜子 是 用 铜 做 的 。 | Dieser Spiegel, den die Menschen damals benutzten, besteht aus Kupfer.
+S 铜 | 古人 用 的 这 面 镜子 是 用 铜 做 的 。 | Dieser Spiegel, den die Menschen in der Antike benutzten, besteht aus Kupfer.
 S 砖 | 盖 这 座 塔 一共 用 了 几 万 块 砖 。 | Für den Bau dieses Turms wurden insgesamt mehrere zehntausend Ziegel verwendet.
 S 沟 | 农民 在 田 边 挖 了 一 条 沟 ， 好 让 雨水 流 出去 。 | Der Bauer hat am Feldrand einen Graben ausgehoben, damit das Regenwasser abfließen kann.
 S 水库 | 这个 水库 为 附近 的 农田 和 居民 提供 用水 。 | Dieser Stausee versorgt die Felder und Bewohner der Umgebung mit Wasser.
 
 S 井 | 村 里 的 这 口 老 井 到 现在 还 有 水 。 | Dieser alte Brunnen im Dorf führt bis heute Wasser.
 S 针 | 很 早 以前 ， 人们 就 会 用 骨头 做 针 了 。 | Schon vor sehr langer Zeit konnten die Menschen Nadeln aus Knochen herstellen.
-S 尺 | 在 中国 ， 现在 的 一 尺 大约 等于 三十三 厘米 。 | In China entspricht ein Chi heute etwa 33 Zentimetern.
-S 寸 | 一 尺 等于 十 寸 ， 所以 一 寸 大约 是 三 厘米 多 一点 。 | Ein Chi sind zehn Cun, also ist ein Cun etwas mehr als drei Zentimeter.
+S 尺 | 在 中国 ， 现在 的 一 尺 大约 等于 三十三 厘米 。 | In China entspricht ein Chi (chinesischer Fuß) heute etwa 33 Zentimetern.
+S 寸 | 一 尺 等于 十 寸 ， 所以 一 寸 大约 是 三 厘米 多 一点 。 | Ein Chi sind zehn Cun, also ist ein Cun (chinesischer Zoll) etwas mehr als drei Zentimeter.
 S 水流 | 这里 水流 很 急 ， 古人 想 了 很多 办法 才 建 成 这 座 桥 。 | Die Strömung ist hier sehr stark; die Menschen mussten sich damals viel einfallen lassen, um diese Brücke zu bauen.
 
 S 测量 | 修建 水库 之前 ， 必须 先 测量 地面 的 高度 。 | Bevor man einen Stausee baut, muss man zuerst die Höhe des Geländes vermessen.
 S 天文 | 中国 古代 的 天文 研究 取得 了 很多 成果 。 | Die Astronomie im alten China brachte viele Forschungsergebnisse hervor.
-S 仪器 | 这 台 仪器 是 古人 用来 观察 天空 的 。 | Mit diesem Instrument beobachteten die Menschen damals den Himmel.
+S 仪器 | 这 台 仪器 是 古人 用来 观察 天空 的 。 | Mit diesem Instrument beobachteten die Menschen in der Antike den Himmel.
 S 铺 | 工人 们 正在 院子 里 铺{pū} 砖 。 | Die Arbeiter verlegen gerade Ziegel im Hof.
 S 构造 | 要 想 修好 这 台 老 机器 ， 得{děi} 先 了解 它 的 内部 构造 。 | Um diese alte Maschine zu reparieren, muss man zuerst ihren inneren Aufbau verstehen.
 
@@ -53,7 +53,7 @@ S 栋 | 村 里 还 保存 着 几 栋 几 百 年 前 的 老 房子 。 | Im D
 S 扇#4742 | 这 扇{shàn} 木头 门 上 的 图案 非常 精美 。 | Das Muster auf dieser Holztür ist sehr fein gearbeitet.
 S 巧妙 | 这 座 桥 的 设计 非常 巧妙 ， 既 节省 材料 又 很 坚固 。 | Die Brücke ist raffiniert konstruiert: Sie spart Material und ist trotzdem sehr stabil.
 
-S 垂直 | 工人 用 一 根 线 吊 着 石头 ， 检查 墙 是否 垂直 。 | Der Arbeiter hängt einen Stein an eine Schnur, um zu prüfen, ob die Wand senkrecht ist.
+S 垂直 | 工人 用 一 根 线 吊 着 一 块 石头 ， 检查 墙 是否 垂直 。 | Der Arbeiter hängt einen Stein an eine Schnur, um zu prüfen, ob die Wand senkrecht ist.
 S 横 | 门 上面 横{héng} 着 一 根 很 粗 的 木头 。 | Über der Tür liegt quer ein sehr dicker Holzbalken.
 S 环 | 老 房子 的 大门 上 有 两 个 铜 环 。 | Am Tor des alten Hauses sind zwei Kupferringe.
 S 原材料 | 做 瓷器 的 原材料 主要 是 一 种 特殊 的 土 。 | Der Rohstoff für Porzellan ist hauptsächlich eine besondere Erde.
@@ -71,8 +71,8 @@ S 火柴 | 在 火柴 出现 以前 ， 点火 是 一 件 很 麻烦 的 事 �
 D Im Museum
 A: 王明 ， 你 看 ， 这些 文物 都 是 考古 的 时候 发现 的 。 | Wang Ming, schau, diese Kulturgüter wurden alle bei Ausgrabungen gefunden.
 B: 这个 小 盒子 是 用 什么 材料 做 的 ？ | Aus welchem Material ist diese kleine Schachtel?
-A: 是 用 竹子 制 成 的 ， 要 经过 十几 道 工序 。 | Sie ist aus Bambus hergestellt, dafür braucht man mehr als zehn Arbeitsschritte.
-B: 两 百 年 了 还 这么 坚固 ， 古人 的 技艺 真 了不起 ！ | Nach zweihundert Jahren noch so stabil, die Kunstfertigkeit der Menschen damals ist wirklich großartig!
+A: 是 用 竹子 制 成 的 ， 已经 两 百 年 了 。 做 一 个 要 经过 十几 道 工序 。 | Sie ist aus Bambus hergestellt und schon zweihundert Jahre alt. Um so eine zu machen, braucht man mehr als zehn Arbeitsschritte.
+B: 这么 多 年 了 还 这么 坚固 ， 古人 的 技艺 真 了不起 ！ | Nach so vielen Jahren noch so stabil, die Kunstfertigkeit der Menschen damals ist wirklich großartig!
 A: 是 啊 。 竹子 很 有 弹性 ， 不 容易 坏 。 | Ja. Bambus ist sehr elastisch und geht nicht so leicht kaputt.
 B: 可惜 不 能 拿 起来 看看 。 | Schade, dass man sie nicht in die Hand nehmen kann.
 Q Woraus ist die kleine Schachtel? | aus Bambus | aus Stein | aus Leder
@@ -84,14 +84,14 @@ B: 那 是 古人 发明 的 一 种 机械 ， 用来 把 河 里 的 水 送 �
 A: 没有 电 ， 它 怎么 能 转动 呢 ？ | Wie kann es sich ohne Strom drehen?
 B: 原理 很 简单 ， 水流 会 推动 轮子 。 | Das Prinzip ist ganz einfach: Die Strömung schiebt das Rad an.
 A: 那 水 是 怎么 上去 的 ？ | Und wie kommt das Wasser nach oben?
-B: 轮子 上 装 着 很 多 竹子 做 的 小 水桶 ， 转{zhuàn} 到 上面 ， 水 就 倒{dào} 进 沟 里 了 。 | Am Rad sind viele kleine Eimer aus Bambus befestigt. Wenn sie oben ankommen, fließt das Wasser in einen Graben.
+B: 轮子 上 装 着 很 多 竹子 做 的 小 水桶 ， 转{zhuàn} 到 上面 ， 水 就 流 进 沟 里 了 。 | Am Rad sind viele kleine Eimer aus Bambus befestigt. Wenn sie oben ankommen, fließt das Wasser in einen Graben.
 A: 这个 构造 真 巧 ！ | Das ist wirklich schlau gebaut!
 Q Wozu dient das große Rad? | um Flusswasser auf die Felder zu bringen | um Strom zu erzeugen | um einen Brunnen zu graben
 Q Was bewegt das Rad? | die Strömung | ein Motor | die Bauern
 
 D Wie das alte Haus entstand
 A: 师父 ， 这 栋 老 房子 是 怎么 盖 起来 的 ？ | Meister, wie wurde dieses alte Haus gebaut?
-B: 先 把 木头 柱子 竖 起来 ， 再 在 上面 放 横 的 木头 。 | Zuerst stellt man die Holzpfosten auf, dann legt man die Querbalken darauf.
+B: 先 把 木头 柱子 竖 起来 ， 再 把 横{héng} 的 木头 架 在 上面 。 | Zuerst stellt man die Holzpfosten auf, dann legt man die Querbalken darauf.
 A: 那 墙 呢 ？ | Und die Wände?
 B: 墙 是 用 砖 做 的 ， 一定 要 垂直 ， 房子 才 结实 。 | Die Wände sind aus Ziegeln. Sie müssen unbedingt senkrecht sein, nur dann steht das Haus fest.
 A: 这些 木材 是 从 哪儿 来 的 ？ | Woher stammt dieses Holz?

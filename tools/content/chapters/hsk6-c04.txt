@@ -11,14 +11,14 @@ S 楼道 | 请 不要 把 自行车 放 在 楼道 里 。 | Bitte stell dein Fa
 # Lektion 2
 S 互助 | 邻居 之间 应该 互助 。 | Nachbarn sollten sich gegenseitig helfen.
 S 老太太 | 隔壁 的 老太太 每 天 早上 都 去 公园 散步 。 | Die alte Dame von nebenan geht jeden Morgen im Park spazieren.
-S 除非 | 除非 有 急 事 ， 否则 他 不 会 半夜 给 我 打 电话 。 | Es sei denn, es ist dringend, sonst ruft er mich nicht mitten in der Nacht an.
+S 除非 | 除非 有 急 事 ， 否则 他 不 会 半夜 给 我 打 电话 。 | Er ruft mich nicht mitten in der Nacht an, es sei denn, es ist dringend.
 S 长辈 | 见 到 长辈 要 主动 打招呼 。 | Wenn man Ältere trifft, sollte man sie von sich aus grüßen.
 S 打交道 | 我 在 物业 工作 ， 每 天 都 要 跟 居民 打交道 。 | Ich arbeite bei der Hausverwaltung und habe jeden Tag mit den Bewohnern zu tun.
 
 # Lektion 3
 S 热线 | 有 问题 可以 拨打 社区 的 服务 热线 。 | Bei Problemen kannst du die Service-Hotline des Wohnviertels anrufen.
 S 公告 | 楼 下 贴 了{le} 一 张 停 水 的 公告 。 | Unten hängt eine Bekanntmachung, dass das Wasser abgestellt wird.
-S 待#3856 | 邻居 们 待{dài} 我 像 亲人 一样 。 | Die Nachbarn behandeln mich wie eine Verwandte.
+S 待#3856 | 邻居 们 待{dài} 我 像 亲人 一样 。 | Die Nachbarn behandeln mich wie ein Familienmitglied.
 S 姑姑 | 我 姑姑 就 住 在 我们 隔壁 。 | Meine Tante, die Schwester meines Vaters, wohnt direkt neben uns.
 S 舅舅 | 舅舅 每 次 来 看 我们 ， 都 会 带 很 多 水果 。 | Jedes Mal, wenn mein Onkel (Mamas Bruder) uns besucht, bringt er viel Obst mit.
 
@@ -41,8 +41,8 @@ rule: Mit 那倒是 oder 那倒也是 gibst du jemandem recht, oft nachdem du er
 pattern: 那倒是 / 那倒也是 ， [BEGRÜNDUNG]  /  [VORSCHLAG ODER LAGE] + 也好
 trap: 也好 ist keine Begeisterung. Es klingt eher wie „auch nicht schlecht“. Und 那倒是 bedeutet nicht „das ist umgekehrt“, sondern „da hast du allerdings recht“.
 more: 那倒是 kommt immer als Antwort auf etwas, das jemand gerade gesagt hat. Mit 也 wird die Zustimmung noch etwas vorsichtiger: „Na ja, stimmt auch wieder.“ Nach 也好 folgt oft ein Grund, warum die Sache doch ihr Gutes hat.
-E 早 一点儿 去 [也好] 。 | Früh hinzugehen ist auch nicht schlecht.
-E 那 [倒是] ， 你 说 得{de} 对 。 | Da hast du allerdings recht.
+E 早 一点儿 去 [也好] 。 | Etwas früher hinzugehen ist auch nicht schlecht.
+E 那 [倒是] ， 你 说 得{de} 对 。 | Das stimmt allerdings, du hast recht.
 E 让 他 自己 试 一 试 [也好] ， 可以 增加 一 点 经验 。 | Es ist auch gut, ihn selbst probieren zu lassen, so sammelt er etwas Erfahrung.
 E 那 [倒] 也 是 ， 有 个 好 邻居 确实 很 方便 。 | Stimmt auch wieder, ein guter Nachbar ist wirklich praktisch.
 E 周末 在 家 休息 [也好] ， 反正 外面 人 太 多 了{le} 。 | Das Wochenende zu Hause zu verbringen ist auch gut, draußen ist es sowieso zu voll.
@@ -50,7 +50,7 @@ X 也好 | 难道 因为 虽然 如果
 
 # Lektion 6
 S 娃娃 | 邻居 家 的 孩子 抱 着{zhe} 一 个 娃娃 在 楼 下 玩 。 | Das Nachbarskind spielt unten mit einer Puppe im Arm.
-S 少儿 | 社区 周末 开 了{le} 一 个 少儿 书法 班 。 | Das Wohnviertel hat am Wochenende einen Kalligrafiekurs für Kinder eingerichtet.
+S 少儿 | 社区 开 了{le} 一 个 周末 少儿 书法 班 。 | Das Wohnviertel hat einen Kalligrafiekurs für Kinder am Wochenende eingerichtet.
 S 岁数 | 王 爷爷 这么 大 岁数 了{le} ， 身体 还 很 好 。 | Opa Wang ist schon so alt und trotzdem noch sehr fit.
 S 听话 | 这个 孩子 很 听话 ， 从不 让 父母 担心 。 | Dieses Kind ist sehr brav und macht seinen Eltern nie Sorgen.
 S 淘气 | 我 侄子 特别 淘气 ， 总是 把 玩具 扔 得{de} 到处 都 是 。 | Mein Neffe ist besonders frech und wirft sein Spielzeug immer überall herum.
@@ -91,11 +91,11 @@ G 2 | Nur wenn: 除非……才 / 否则
 rule: 除非 nennt die einzige Bedingung. Mit 才 sagst du: Nur dann passiert es. Mit 否则 oder 不然 sagst du: Wenn die Bedingung nicht erfüllt ist, dann passiert Folgendes.
 pattern: 除非 + [BEDINGUNG] ， [WER] 才 + [TUT]  /  除非 + [BEDINGUNG] ， 否则 / 不然 + [FOLGE]
 trap: Nach 才 kommt das Ergebnis, wenn die Bedingung erfüllt ist. Nach 否则 kommt das Ergebnis, wenn sie nicht erfüllt ist. Verwechsle die beiden nicht.
-more: Im Deutschen entspricht 除非……才 meist „nur wenn“, 除非……否则 eher „es sei denn …, sonst …“. 才 steht hinter der handelnden Person, 否则 und 不然 stehen davor, am Anfang des zweiten Satzteils. 不然 klingt etwas mehr nach gesprochener Sprache.
+more: Im Deutschen entspricht 除非……才 meist „nur wenn“, 除非……否则 eher „außer wenn …“ oder „es sei denn …“. 才 steht hinter der handelnden Person. 否则 und 不然 stehen ganz am Anfang des zweiten Satzteils. 不然 klingt etwas mehr nach gesprochener Sprache.
 E [除非] 你 请 我 ， 我 才 去 。 | Ich gehe nur, wenn du mich einlädst.
-E [除非] 下雨 ， [否则] 我 每 天 都 走路 上班 。 | Es sei denn, es regnet, sonst gehe ich jeden Tag zu Fuß zur Arbeit.
+E [除非] 下雨 ， 否则 我 每 天 都 走路 上班 。 | Außer wenn es regnet, gehe ich jeden Tag zu Fuß zur Arbeit.
 E [除非] 你 亲自 去 请 他 ， 他 才 肯 来 。 | Er ist nur bereit zu kommen, wenn du ihn persönlich einlädst.
-E [除非] 邻居 同意 ， [否则] 你 不 能 把 东西 放 在 他 门口 。 | Es sei denn, der Nachbar ist einverstanden, sonst darfst du nichts vor seine Tür stellen.
+E [除非] 邻居 同意 ， 否则 你 不 能 把 东西 放 在 他 门口 。 | Du darfst nichts vor die Tür des Nachbarn stellen, es sei denn, er ist einverstanden.
 E 除非 楼 上 晚上 能 安静 一 点 ， [不然] 我 就 向 物业 投诉 。 | Wenn es oben abends nicht ruhiger wird, beschwere ich mich bei der Hausverwaltung.
 X 除非 | 虽然 即使 尽管
 
@@ -149,14 +149,14 @@ S 通风 | 每 天 早上 开 窗 通风 对 身体 好 。 | Jeden Morgen das F
 G 3 | Hin und her: A这A那 und 左A右B
 rule: Wiederhole dasselbe Tunwort mit 这 und 那, um „alles Mögliche tun“ zu sagen. Mit 左 und 右 vor zwei Tunwörtern sagst du, dass jemand etwas immer wieder tut.
 pattern: [TUN] + 这 + [TUN] + 那  /  左 + [TUN] + 右 + [TUN]
-trap: 左 und 右 meinen hier nicht wirklich links und rechts. 左思右想 heißt einfach „hin und her überlegen“. Hänge an diese Vierergruppen auch kein Ding mehr an.
+trap: 左 und 右 meinen hier nicht wirklich links und rechts. 左思右想 heißt einfach „hin und her überlegen“. Hänge hinter diese Vierergruppen auch nicht an, wen oder was es betrifft.
 more: Beide Muster bestehen aus genau vier Zeichen und brauchen einsilbige Tunwörter, zum Beispiel 问, 说, 买, 忙, 看. 问这问那 klingt nach vielen Fragen, 说这说那 nach viel Gerede, manchmal leicht genervt. Einige Formen wie 左思右想 sind feste Wendungen.
 E 孩子 总是 [问这问那] 。 | Das Kind fragt ständig alles Mögliche.
-E 他 [左看右看] ， 还是 没有 找 到 钥匙 。 | Er schaute überall hin und her und fand den Schlüssel trotzdem nicht.
+E 他 [左看右看] ， 还是 没有 找 到 钥匙 。 | Er sah sich überall um und fand den Schlüssel trotzdem nicht.
 E 奶奶 一 来 就 [忙这忙那] ， 一会儿 也 不 休息 。 | Kaum ist Oma da, werkelt sie an allem herum und ruht sich keinen Moment aus.
 E 我 [左思右想] ， 决定 去 跟 邻居 当面 谈谈 。 | Ich habe hin und her überlegt und beschlossen, persönlich mit dem Nachbarn zu reden.
 E 搬 到 新 家 以后 ， 妈妈 天 天 [买这买那] ， 房间 都 快 放 不 下 了{le} 。 | Seit dem Umzug kauft Mama täglich dies und das, bald passt nichts mehr ins Zimmer.
-X 左看右看 | 一模一样 不得了 不要紧
+X 左看右看 | 一路顺风 五颜六色 各行各业
 
 # Lektion 15
 S 暖气 | 家 里 的 暖气 坏 了{le} ， 我 给 物业 打 了{le} 电话 。 | Die Heizung zu Hause ist kaputt, ich habe die Hausverwaltung angerufen.
@@ -169,7 +169,7 @@ S 点燃 | 请 不要 在 楼道 里 点燃 任何 东西 。 | Bitte zünde im 
 S 暖 | 开 了{le} 暖气 以后 ， 房间 里 暖 多 了{le} 。 | Seit die Heizung läuft, ist es im Zimmer viel wärmer.
 S 灭 | 离开 以前 ， 请 把 火 灭 了{le} 。 | Bitte lösch das Feuer, bevor du gehst.
 S 小偷儿 | 邻居 发现 了{le} 小偷儿 ， 马上 就 报警 了{le} 。 | Der Nachbar bemerkte den Dieb und rief sofort die Polizei.
-S 上当 | 王 奶奶 差点儿 上当 。 | Oma Wang wäre beinahe darauf hereingefallen.
+S 上当 | 王 奶奶 差点儿 上当 了{le} 。 | Oma Wang wäre beinahe darauf hereingefallen.
 S 骗子 | 打 电话 的 那个 人 是 个 骗子 ， 别 相信 他 。 | Der Anrufer ist ein Betrüger, glaub ihm nicht.
 
 # Lektion 17
@@ -177,7 +177,7 @@ S 公安 | 公安 部门 提醒 老人 小心 骗子 。 | Die Polizeibehörde w
 S 扑灭 | 大 火 很 快 就 被 扑灭 了{le} 。 | Der Großbrand wurde rasch gelöscht.
 S 偷 | 他 的 自行车 昨天 晚上 被 人 偷 了{le} 。 | Sein Fahrrad wurde gestern Abend gestohlen.
 S 捐款 | 很 多 居民 为 生病 的 孩子 捐款 。 | Viele Bewohner spenden Geld für das kranke Kind.
-S 欺骗 | 做 生意 不 能 欺骗 顾客 。 | Als Geschäftsmann darf man die Kunden nicht betrügen.
+S 欺骗 | 做 生意 不 能 欺骗 顾客 。 | Wer Geschäfte macht, darf die Kunden nicht betrügen.
 
 # Lektion 18
 S 公益 | 她 经常 参加 社区 的 公益 活动 。 | Sie macht oft bei gemeinnützigen Aktionen im Wohnviertel mit.
@@ -187,12 +187,12 @@ S 捐赠 | 他 把 很 多 旧 书 捐赠 给 了{le} 山区 的 学校 。 | Er
 
 D Der Anruf
 A: 小李 ， 刚才 有 人 打 电话 ， 让 我 给 养老院 捐款 。 | Xiao Li, gerade hat jemand angerufen, ich soll Geld für ein Altenheim spenden.
-B: 王 奶奶 ， 您 把 钱 给 他 了{le} 吗 ？ | Oma Wang, haben Sie ihm das Geld geschickt?
+B: 王 奶奶 ， 您 把 钱 给 他 了{le} 吗 ？ | Oma Wang, haben Sie ihm das Geld schon gegeben?
 A: 还 没有 。 做 公益 是 好 事 嘛 ， 我 也 想 出力 。 | Noch nicht. Etwas Gemeinnütziges zu tun ist doch eine gute Sache, ich will auch meinen Beitrag leisten.
 B: 您 别 急 ， 他 可能 是 个 骗子 ， 专门 欺骗 老人 。 | Nichts überstürzen, das könnte ein Betrüger sein, der gezielt alte Leute reinlegt.
 A: 那 倒是 ， 我 左思右想 ， 也 觉得 有点儿 奇怪 。 | Da hast du recht, ich habe hin und her überlegt und finde es auch etwas seltsam.
 B: 除非 您 亲自 去 养老院 问 清楚 ， 否则 别 给 钱 。 | Geben Sie kein Geld, es sei denn, Sie fragen selbst beim Altenheim nach.
-A: 好 ， 差点儿 上当 。 谢谢 你 的 关心 ！ | Gut, fast wäre ich darauf hereingefallen. Danke, dass du dich kümmerst!
+A: 好 ， 差点儿 上当 了{le} 。 谢谢 你 的 关心 ！ | Gut, fast wäre ich darauf hereingefallen. Danke, dass du dich kümmerst!
 Q Worum bat der Anrufer? | um eine Geldspende | um alte Bücher | um Hilfe beim Umzug
 Q Was vermutet B? | Der Anrufer ist ein Betrüger. | Das Altenheim wird geschlossen. | Oma Wang hat sich verwählt.
 Q Was rät B? | erst selbst beim Altenheim nachfragen | sofort bezahlen | dem Anrufer Bücher schicken

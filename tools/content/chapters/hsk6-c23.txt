@@ -36,7 +36,7 @@ S 心目 | 在 我 心目 中 ， 妈妈 是 最 伟大 的 人 。 | In meinen 
 S 头脑 | 遇到 问题 要 保持 头脑 清醒 。 | Bei Problemen muss man einen klaren Kopf behalten.
 
 # Lektion 6
-S 眼光 | 你 真 有 眼光 ， 这 件 衣服 很 适合 你 。 | Du hast wirklich einen guten Blick, das Kleidungsstück steht dir sehr.
+S 眼光 | 你 真 有 眼光 ， 这 件 衣服 很 适合 你 。 | Du hast wirklich ein gutes Auge, das Teil steht dir sehr gut.
 S 反思 | 吵架 以后 ， 他 开始 反思 自己 的 态度 。 | Nach dem Streit begann er, über seine eigene Haltung nachzudenken.
 S 温和 | 我们 的 老师 说话 很 温和 ， 从不 发脾气 。 | Unser Lehrer spricht sehr sanft und wird nie wütend.
 S 师父 | 学 武术 要 先 找 一 位 好 师父 。 | Wer Kampfkunst lernen will, sollte sich zuerst einen guten Meister suchen.
@@ -71,7 +71,7 @@ S 演奏 | 她 会 演奏 好几 种 乐器 。 | Sie kann mehrere Instrumente s
 # Lektion 9
 S 象棋 | 公园 里 有 几 位 老人 在 下 象棋 。 | Im Park spielen ein paar ältere Leute chinesisches Schach.
 S 对称 | 很 多 中国 传统 建筑 都 是 左右 对称 的 。 | Viele traditionelle chinesische Gebäude sind links und rechts symmetrisch.
-S 坚定 | 他 的 态度 很 坚定 ， 一定 要 学 书法 。 | Er ist fest entschlossen, unbedingt Kalligraphie zu lernen.
+S 坚定 | 他 的 态度 很 坚定 ， 一定 要 学 书法 。 | Er ist fest entschlossen: Er will unbedingt Kalligraphie lernen.
 S 乐曲 | 这 首 乐曲 让 人 觉得 很 放松 。 | Dieses Musikstück wirkt sehr entspannend.
 S 顽强 | 这 种 植物 的 生命力 很 顽强 。 | Diese Pflanze ist äußerst zäh.
 
@@ -94,7 +94,7 @@ B: 不 会 ， 我 只{zhǐ} 会 下 象棋 。 | Nein, ich kann nur chinesische
 A: 我 教 你 吧 ， 拿 黑 棋子 的 人 先 下 。 | Ich bringe es dir bei. Wer die schwarzen Steine hat, beginnt.
 B: 规则 难 不 难 ？ | Sind die Regeln schwer?
 A: 规则 很 简单 ， 但是 变化 极为 丰富 。 | Die Regeln sind einfach, aber die Möglichkeiten äußerst vielfältig.
-B: 难怪 有些 人 学 了{le} 一辈子 。 | Kein Wunder, dass manche ihr Leben lang daran lernen.
+B: 难怪 有些 人 学 了{le} 一辈子 。 | Kein Wunder, dass manche es ihr Leben lang studieren.
 A: 下 围棋 对 我 启发 很 大 ： 不 能 只{zhǐ} 看 眼前 。 | Das Spiel hat mich viel gelehrt: Man darf nicht nur auf das Naheliegende schauen.
 B: 说 得{de} 好 ， 那 就 请 大师 多 指导 吧 ！ | Gut gesagt. Dann bitte ich den Meister um Anleitung!
 Q Welches Spiel kann B schon? | chinesisches Schach | Go | Karten

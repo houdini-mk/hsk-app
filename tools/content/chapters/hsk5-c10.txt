@@ -24,7 +24,7 @@ S 队伍 | 中午 食堂 门口 的 队伍 很 长{cháng} 。 | Mittags ist die
 
 # Lektion 4
 S 集体 | 住 在 宿舍 就是 过 集体 生活 。 | Im Wohnheim zu wohnen heißt, in der Gemeinschaft zu leben.
-S 齐 | 人 都 到 齐 了{le} 吗 ？ | Sind alle vollzählig da?
+S 齐 | 同学 们 站 得{de} 很 齐 。 | Die Schüler stehen schön ordentlich in einer Reihe.
 S 告别 | 毕业 以前 ， 我们 去 跟 老师 告别 。 | Vor dem Abschluss verabschieden wir uns von unseren Lehrern.
 S 微笑 | 老师 微笑 着{zhe} 对 我们 点头 。 | Die Lehrerin nickt uns lächelnd zu.
 S 表情 | 看 他 的 表情 ， 考试 一定 考 得{de} 不错 。 | Seinem Gesichtsausdruck nach ist die Prüfung sicher gut gelaufen.
@@ -33,7 +33,7 @@ G 1 | Wie sehr? 得 mit Wortgruppe oder Satz
 rule: Nach einer Eigenschaft oder einem Verb zeigt 得, wie stark etwas ist: Danach steht, was dadurch passiert. Das kann eine Verbgruppe, ein ganzer kleiner Satz oder eine feste Wendung sein.
 pattern: [EIGENSCHAFT/VERB] + 得 + [FOLGE: was dann passiert]
 trap: Im Deutschen sagst du „so müde, dass …“. Im Chinesischen brauchst du kein Wort für „so“ oder „dass“, 得 allein verbindet beides.
-more: Nach 得 kann eine neue Person stehen: 笑得肚子都疼了 (so lachen, dass der Bauch wehtut). Feste Wendungen wie 不得了 bedeuten einfach „unglaublich, extrem“: 忙得不得了. Das 得 wird hier leicht und ohne Ton als „de“ gesprochen.
+more: Nach 得 kann auch ein neues „wer oder was“ stehen: 笑得肚子都疼了 (so lachen, dass der Bauch wehtut). Feste Wendungen wie 不得了 bedeuten einfach „unglaublich, extrem“: 忙得不得了. Das 得 wird hier leicht und ohne Ton als „de“ gesprochen.
 E 我 累 [得{de}] 不 想 说话 。 | Ich bin so müde, dass ich nicht reden will.
 E 她 激动 [得{de}] 说 不 出 话 来 。 | Sie ist so aufgeregt, dass sie kein Wort herausbringt.
 E 听 了{le} 这个 笑话 ， 大家 笑 [得{de}] 肚子 都 疼 了{le} 。 | Bei dem Witz haben alle so gelacht, dass ihnen der Bauch wehtat.
@@ -53,7 +53,7 @@ S 偶然 | 一 次 偶然 的 机会 ， 我 认识 了{le} 现在 的 女朋友
 S 信任 | 好 朋友 之间 应该 互相 信任 。 | Gute Freunde sollten einander vertrauen.
 S 伙伴 | 他 是 我 最 好 的 学习 伙伴 。 | Er ist mein bester Lernpartner.
 S 团 | 他 参加 了{le} 学校 的 艺术 团 。 | Er ist der Kunst- und Kulturgruppe der Uni beigetreten.
-S 愿 | 毕业 了{le} ， 愿 你们 一切 顺利 ！ | Ihr habt euren Abschluss, ich wünsche euch, dass alles gut läuft!
+S 愿 | 毕业 了{le} ， 愿 你们 一切 顺利 ！ | Jetzt habt ihr euren Abschluss. Ich wünsche euch, dass alles gut läuft!
 
 D Die erste Zeit im Wohnheim
 A: 刚 来 的 时候 ， 你 习惯 宿舍 生活 吗 ？ | Hast du dich am Anfang an das Leben im Wohnheim gewöhnen können?
@@ -86,7 +86,7 @@ G 2 | Ohne jedes Maß: 没A没B
 rule: In festen Mustern 没A没B setzt du zweimal 没 vor zwei verwandte oder gegensätzliche Wörter. Das Ganze bedeutet, dass etwas ohne Grenze oder ohne Rücksicht passiert. Lerne jede Wendung als Ganzes.
 pattern: 没 + [A] + 没 + [B]
 trap: Übersetze nicht Wort für Wort: 没大没小 heißt nicht „weder groß noch klein“, sondern „ohne Respekt gegenüber Älteren“.
-more: Die drei häufigsten: 没完没了 (ohne Ende, 了 wird hier „liǎo“ gesprochen), 没日没夜 (Tag und Nacht ohne Pause), 没大没小 (respektlos, als gäbe es keine Älteren und Jüngeren). Meist klingt darin eine leichte Klage mit. Man kann nicht beliebig neue Wörter einsetzen.
+more: Drei häufige Wendungen: 没完没了 (ohne Ende, 了 wird hier „liǎo“ gesprochen), 没日没夜 (Tag und Nacht ohne Pause), 没大没小 (respektlos, als gäbe es keine Älteren und Jüngeren). Meist klingt darin eine leichte Klage mit. Man kann nicht beliebig neue Wörter einsetzen.
 E 他 说 起来 [没] 完 [没] 了{liǎo} 。 | Wenn er einmal anfängt zu reden, hört er nicht mehr auf.
 E 这 孩子 真 [没] 大 [没] 小 。 | Dieses Kind ist wirklich respektlos.
 E 考试 以前 ， 大家 [没] 日 [没] 夜 地{de} 复习 。 | Vor den Prüfungen wiederholen alle Tag und Nacht den Stoff.
