@@ -52,7 +52,7 @@ S 性 | 大家 都 知道 锻炼 身体 的 重要 性 。 | Alle wissen, wie wi
 
 D Eine Umfrage zum Stress
 A: 你 看 到 那个 调查 了{le} 吗 ？ | Hast du diese Umfrage gesehen?
-B: 看 了{le} 。 调查 提到 ， 多数 年轻 人 都 觉得 压力 很 大 。 | Ja. Darin heißt es, dass die meisten jungen Leute sich stark unter Druck fühlen.
+B: 看 了{le} 。 调查 里 提到 ， 多数 年轻 人 都 觉得 压力 很 大 。 | Ja. Darin heißt es, dass die meisten jungen Leute sich stark unter Druck fühlen.
 A: 你 觉得 主要 原因 是 什么 ？ | Was ist deiner Meinung nach der Hauptgrund?
 B: 工作 忙 ， 房租 高 。 此外 ， 竞争 也 很 大 。 | Viel Arbeit und hohe Mieten. Außerdem ist der Wettbewerb groß.
 A: 我 同意 。 不过 ， 我 觉得 手机 也 是 一 个 原因 。 | Stimmt. Allerdings glaube ich, dass auch das Handy ein Grund ist.

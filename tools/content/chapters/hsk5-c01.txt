@@ -11,8 +11,8 @@ S 手续 | 办 手续 要 多 长{cháng} 时间 ？ | Wie lange dauern die Form
 # Lektion 2
 S 如何 | 请问 ， 这个 手续 如何 办理 ？ | Entschuldigung, wie erledigt man diese Formalität?
 S 需 | 办理 手续 时 需 带 身份证 。 | Für die Formalitäten muss man den Personalausweis mitbringen.
-S 领取 | 请 到 三 楼 领取 您 的 证件 。 | Bitte holen Sie Ihre Papiere im zweiten Stock ab.
-S 身份 | 请问 ， 您 怎么 证明 自己 的 身份 ？ | Entschuldigung, wie können Sie sich ausweisen?
+S 领取 | 请 到 三 楼 领取 您 的 证件 。 | Bitte holen Sie Ihre Papiere im zweiten Stock ab (chinesisch gezählt: 3. Stock).
+S 身份 | 请问 ， 您 能 证明 自己 的 身份 吗 ？ | Entschuldigung, können Sie sich ausweisen?
 S 凭 | 顾客 可以 凭 身份证 领取 。 | Kunden können es gegen Vorlage des Ausweises abholen.
 
 # Lektion 3
@@ -46,7 +46,7 @@ E 我 [尽量] 早 一点儿 来 。 | Ich versuche, etwas früher zu kommen.
 E 这 件 事 你 得{děi} [亲自] 去 办 。 | Diese Sache musst du persönlich erledigen.
 E 我们 会 [尽快] 替 您 办 手续 。 | Wir erledigen die Formalitäten so schnell wie möglich für Sie.
 E 经理 很 忙 ， 可是 他 还是 [亲自] 给 我 打 了{le} 电话 。 | Der Chef ist sehr beschäftigt, trotzdem hat er mich persönlich angerufen.
-X 尽快 | 很 吗 呢 的
+X 尽快 | 很 吗 把 的
 
 D Anruf beim Postamt
 A: 喂{wéi} ， 您 好 ， 请问 是 邮局 吗 ？ | Hallo, guten Tag, bin ich beim Postamt?
@@ -54,7 +54,7 @@ B: 是 的 ， 您 有 什么 事 ？ | Ja. Was kann ich für Sie tun?
 A: 我 想 打听 一下 ， 我 的 包裹 如何 领取 ？ | Ich wollte fragen, wie ich mein Paket abholen kann.
 B: 您 带 身份证 来 邮局 ， 填 一 张 单 就 可以 了{le} 。 | Kommen Sie mit Ihrem Ausweis zur Post und füllen Sie einen Zettel aus, mehr ist nicht nötig.
 A: 我 临时 要 出差 ， 朋友 可以 替 我 领取 吗 ？ | Ich muss kurzfristig auf Dienstreise. Kann ein Freund es für mich abholen?
-B: 可以 。 他 需 带 您 和 他 自己 的 身份证 。 | Ja. Er muss Ihren und seinen eigenen Ausweis mitbringen.
+B: 可以 。 他 得{děi} 带 上 您 的 身份证 和 他 自己 的 身份证 。 | Ja. Er muss Ihren und seinen eigenen Ausweis mitbringen.
 A: 好 的 ， 我 让 他 尽快 去 。 谢谢 ！ | Gut, ich bitte ihn, möglichst bald hinzugehen. Danke!
 Q Was möchte A wissen? | wie man ein Paket abholt | wie viel ein Paket kostet | wann die Post schließt
 Q Warum kann A nicht selbst kommen? | wegen einer kurzfristigen Dienstreise | weil A krank ist | weil A den Ausweis verloren hat
@@ -105,7 +105,7 @@ E [假如] 明天 下雨 ， 我们 就 不 去 了{le} 。 | Falls es morgen re
 E [万一] 他 不 在 ， 你 就 给 他 留言 。 | Falls er nicht da sein sollte, hinterlass ihm eine Nachricht.
 E 你 最好 事先 预约 ， [不然] 要 等 很 久 。 | Mach am besten vorher einen Termin, sonst musst du lange warten.
 E [万一] 护照 过期 了{le} ， 你 就 不 能 坐 飞机 了{le} 。 | Wenn der Pass doch abgelaufen sein sollte, kannst du nicht fliegen.
-X 不然 | 所以 一直 很 吗
+X 不然 | 的 一直 很 吗
 
 D Am Postschalter
 A: 您 好 ！ 我 想 邮寄 这些 文件 。 | Guten Tag! Ich möchte diese Unterlagen verschicken.
@@ -125,7 +125,7 @@ S 没法儿 | 手机 没 电 了{le} ， 我 没法儿 给 他 打电话 。 | M
 S 万一 | 带 上 伞 吧 ， 万一 下雨 呢 ？ | Nimm einen Schirm mit. Was, wenn es doch regnet?
 S 锁 | 出门 的 时候 别 忘 了{le} 锁 门 。 | Vergiss nicht, die Tür abzuschließen, wenn du gehst.
 S 丢失 | 如果 证件 丢失 ， 请 马上 告诉 我们 。 | Falls Ausweispapiere verloren gehen, sagen Sie uns bitte sofort Bescheid.
-S 账户 | 我 想 在 这个 银行 开 一 个 账户 。 | Ich möchte bei dieser Bank ein Konto eröffnen.
+S 账户 | 我 想 在 这 家 银行 开 一 个 账户 。 | Ich möchte bei dieser Bank ein Konto eröffnen.
 
 # Lektion 12
 S 捡 | 我 在 路上 捡 到 了{le} 一 个 钱包 。 | Ich habe unterwegs ein Portemonnaie gefunden.
@@ -159,7 +159,7 @@ A: 哎呀 ， 我 的 钱包 不见 了{le} ！ 里面 有 现金 和 身份证 
 B: 别 着急 。 你 最后 一 次 看见 它 是 在 哪儿 ？ | Keine Panik. Wo hast du es zuletzt gesehen?
 A: 好像 是 在 食堂 。 唉 ， 我 总是 这么 粗心 。 | Ich glaube, in der Mensa. Ach, ich bin immer so schusselig.
 B: 我 陪 你 去 食堂 询问 一下 ， 说不定 有 人 捡 到 了{le} 。 | Ich gehe mit dir in die Mensa und wir fragen nach. Vielleicht hat es jemand gefunden.
-C: 同学 ， 你 找 钱包 吗 ？ 刚才 有 人 捡 到 了{le} 一 个 。 | Suchst du ein Portemonnaie? Gerade hat jemand eins gefunden.
+C: 同学 ， 你 在 找 钱包 吗 ？ 刚才 有 人 捡 到 了{le} 一 个 。 | Suchst du ein Portemonnaie? Gerade hat jemand eins gefunden.
 A: 是 我 的 ！ 太 感谢 了{le} ！ | Das ist meins! Vielen, vielen Dank!
 C: 不 客气 。 请 在 这儿 签字 领取 。 | Gern geschehen. Bitte unterschreib hier, dann bekommst du es.
 B: 以后 要 随手 把 钱包 放 好 ， 不然 还 会 丢 的 。 | Pack dein Portemonnaie in Zukunft immer gleich gut weg, sonst verlierst du es wieder.

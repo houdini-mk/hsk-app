@@ -30,7 +30,7 @@ S 小说 | 我 最近 在 看 一 本 小说 。 | Ich lese in letzter Zeit eine
 S 图片 | 这 张 图片 很 好看 。 | Dieses Bild sieht schön aus.
 
 G 1 | Wie oft passiert etwas? 场, 顿, 趟
-rule: Diese Zählwörter stehen nach der Zahl. 场 zählt Veranstaltungen wie Filme oder Spiele, 顿 zählt Mahlzeiten, 趟 zählt Gänge und Fahrten hin und zurück.
+rule: Diese Zählwörter stehen nach der Zahl. 场 zählt Veranstaltungen wie Filme oder Spiele, 顿 zählt Mahlzeiten, 趟 zählt Wege und Fahrten hin und zurück.
 pattern: [TUN] + [了] + [ZAHL] + 场 / 顿 / 趟 + [DING]
 trap: Im Deutschen sagst du „ein Essen“ oder „einen Film“ ohne Zählwort. Im Chinesischen steht zwischen Zahl und Ding immer eines: 一顿饭, nicht 一饭.
 more: 趟 steht auch vor dem Ziel: 去一趟银行 heißt „kurz zur Bank gehen (und zurückkommen)“. Das 场 für Veranstaltungen wird chǎng mit dem dritten Ton gesprochen. 一天三顿饭 bedeutet „drei Mahlzeiten am Tag“.
@@ -48,7 +48,7 @@ A: 我 要 回 一 趟 家 ， 然后 去 北京 度假 。 | Ich fahre erst mal
 B: 北京 很 有趣 ， 你 可以 参观 很多 地方 。 | Peking ist sehr interessant, du kannst viele Orte besichtigen.
 A: 你 知道 哪 家 旅馆 比较 好 吗 ？ | Weißt du, welches Hotel gut ist?
 B: 我 知道 一 家 ， 又 干净 又 便宜 。 | Ich kenne eines, das sauber und günstig ist.
-A: 太 好 了{le} ！ 南方 的 风景 很 漂亮 ， 你 多 拍 照片 啊{a} ！ | Super! Die Landschaft im Süden ist schön, mach viele Fotos!
+A: 太 好 了{le} ！ 南方 的 风景 很 漂亮 ， 你 多 拍 点儿 照片 啊{a} ！ | Super! Die Landschaft im Süden ist schön, mach viele Fotos!
 Q Wohin will B reisen? | in den Süden | nach Peking | nach Hause
 Q Wohin fährt A zuerst? | nach Hause | in den Süden | ins Hotel
 Q Wie ist das Hotel, das B kennt? | sauber und günstig | groß und teuer | alt und laut
@@ -64,7 +64,7 @@ S 播放 | 电视 里 正在 播放 我 喜欢 的 节目 。 | Im Fernsehen lä
 S 节假日 | 节假日 出去 旅行 的 人 特别 多 。 | An den Feiertagen verreisen besonders viele Leute.
 S 收听 | 爷爷 喜欢 收听 音乐 节目 。 | Opa hört gern Musiksendungen im Radio.
 S 广播 | 他 每天 早上 听 广播 。 | Er hört jeden Morgen Radio.
-S 好笑 | 这个 故事 太 好笑 了{le} 。 | Diese Geschichte ist zu lustig.
+S 好笑 | 这个 故事 太 好笑 了{le} ！ | Diese Geschichte ist wirklich zu komisch!
 S 夜晚 | 夏天 的 夜晚 很 凉快 。 | Die Sommernächte sind angenehm kühl.
 
 # Lektion 7

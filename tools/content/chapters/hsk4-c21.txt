@@ -10,7 +10,7 @@ S 倒#1139 | 我 给 您 倒{dào} 一点儿 茶 吧 。 | Ich schenke Ihnen etw
 
 # Lektion 2
 S 茶叶 | 这 种 茶叶 很 香 。 | Diese Teeblätter duften sehr gut.
-S 味 | 这 个 汤 是 什么 味 的 ？ | Nach was schmeckt diese Suppe?
+S 味 | 这 个 汤 是 什么 味 的 ？ | Wonach schmeckt diese Suppe?
 S 白酒 | 爷爷 过节 的 时候 喜欢 喝 一点儿 白酒 。 | An Festtagen trinkt Opa gern ein wenig Baijiu.
 S 许多 | 中国 有 许多 种 茶 。 | In China gibt es viele Teesorten.
 S 用来 | 这 个 大 盘子 是 用来 放 鱼 的 。 | Dieser große Teller ist für den Fisch da.
@@ -27,7 +27,7 @@ rule: 一A一B zählt zwei Dinge auf oder zeigt ein Hin und Her. 有A有B heißt
 pattern: 一 + [A] + 一 + [B]  /  有 + [A] + 有 + [B]  /  无 + [A] + 无 + [B]
 trap: Übersetze nicht jedes Zeichen einzeln. 有说有笑 heißt nicht „es gibt Reden“, sondern „fröhlich plaudernd und lachend“.
 more: Viele dieser Muster sind feste Wendungen, die du als Ganzes lernst, etwa 无边无际 („grenzenlos, so weit das Auge reicht“). Erfinde anfangs keine eigenen. 一问一答 beschreibt, dass einer fragt und der andere antwortet. 一山一水 meint jeden Berg und jeden Fluss, also die ganze Landschaft.
-E 他 [一] 口 菜 [一] 口 酒 ， 吃 得{de} 很 开心 。 | Mal ein Bissen, mal ein Schluck, er lässt es sich schmecken.
+E 新 来 的 同事 [一] 男 [一] 女 。 | Die neuen Kollegen sind ein Mann und eine Frau.
 E 这 顿 饭 [有] 鱼 [有] 肉 ， 很 丰富 。 | Bei diesem Essen gibt es Fisch und Fleisch, sehr reichhaltig.
 E 这个 地方 [有] 山 [有] 水 ， 很 美 。 | Diese Gegend hat Berge und Wasser, sie ist sehr schön.
 E 他们 [一] 问 [一] 答 ， 聊 得{de} 很 开心 。 | Einer fragt, der andere antwortet, und sie unterhalten sich bestens.
@@ -59,6 +59,6 @@ A: 四川 菜 的 特点 是 辣 ， 你 行 吗 ？ | Typisch für Sichuan ist 
 B: 没 问题 ！ 这 道 菜 是 什么 味 的 ？ | Kein Problem! Wonach schmeckt dieses Gericht?
 A: 又 辣 又 香 。 我 给 你 倒{dào} 一点儿 茶 。 | Scharf und aromatisch. Ich schenke dir etwas Tee ein.
 B: 谢谢 。 菜 太 丰富 了{le} ， 我们 吃 不 完 吧 ？ | Danke. Das ist so viel, das schaffen wir doch nicht, oder?
-A: 剩 的 菜 可以 带走 。 | Was übrig bleibt, können wir mitnehmen.
+A: 剩 下 的 菜 可以 带走 。 | Was übrig bleibt, können wir mitnehmen.
 Q Was möchte Anna probieren? | Spezialitäten aus Sichuan | Spezialitäten aus Peking | verschiedene Weine
 Q Was passiert mit dem Essen, das übrig bleibt? | Man kann es mitnehmen. | Es wird weggeworfen. | Die Nachbarn bekommen es.

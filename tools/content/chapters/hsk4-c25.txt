@@ -9,7 +9,7 @@ S 方面 | 在 学习 方面 ， 她 很 少 让 父母 担心 。 | Beim Lernen
 S 鼓励 | 老师 常常 鼓励 我们 多 说 汉语 。 | Der Lehrer ermutigt uns oft, viel Chinesisch zu sprechen.
 
 # Lektion 2
-S 高考 | 他 今年 六 月 参加 高考 。 | Er legt dieses Jahr im Juni die Gaokao ab.
+S 高考 | 他 今年 六 月 参加 高考 。 | Er legt dieses Jahr im Juni die Gaokao (Hochschulaufnahmeprüfung) ab.
 S 考生 | 考生 必须 带 身份证 。 | Die Prüflinge müssen ihren Ausweis mitbringen.
 S 标准 | 她 汉语 说 得{de} 很 标准 。 | Sie spricht sehr korrektes Standardchinesisch.
 S 严格 | 我 爸爸 对 我 要求 很 严格 。 | Mein Vater stellt strenge Anforderungen an mich.
@@ -19,7 +19,7 @@ G 1 | Aspekte abwägen: 方面 und 拿……来说
 rule: 在…方面 heißt „was … angeht“. 一方面…另一方面 heißt „einerseits … andererseits“ und nennt zwei Seiten einer Sache. 拿…来说 heißt „nehmen wir zum Beispiel …“ und führt ein Beispiel ein.
 pattern: 在 + [BEREICH] + 方面 ， …  /  一方面 + [SEITE 1] ， 另一方面 + [SEITE 2]  /  拿 + [BEISPIEL] + 来说 ， …
 trap: „Beim Lernen“ braucht im Chinesischen zwei Teile: 在 vorne und 方面 hinten. Und 拿 heißt hier nicht „in die Hand nehmen“.
-more: 一方面…另一方面 kann zwei Gründe aufzählen oder zwei Seiten gegeneinander abwägen. Im zweiten Teil steht oft zusätzlich 也. Mit 拿我来说 beginnst du höflich deine eigene Meinung: „Was mich betrifft …“. So begründest du etwas Schritt für Schritt.
+more: 一方面…另一方面 kann zwei Gründe aufzählen oder zwei Seiten gegeneinander abwägen. Im zweiten Teil steht oft zusätzlich 也. Mit 拿我来说 („nimm zum Beispiel mich“) nennst du dich selbst als Beispiel, oft auch im Sinn von „was mich betrifft“.
 E 在 学习 [方面] ， 他 很 认真 。 | Was das Lernen angeht, ist er sehr gewissenhaft.
 E 在 教学 [方面] ， 这个 学校 很 有名 。 | Für seinen Unterricht ist diese Schule sehr bekannt.
 E [拿] 我 [来说] ， 我 不 喜欢 考试 。 | Nehmen wir mich: Ich mag keine Prüfungen.
@@ -28,10 +28,10 @@ E 家长 一 [方面] 要 鼓励 孩子 ， 另 一 [方面] 也 要 对 他们 
 X 方面 | 把 被 吗 很
 
 # Lektion 3
-S 报考 | 他 打算 报考 北京 大学 。 | Er will sich für die Aufnahmeprüfung der Universität Peking bewerben.
+S 报考 | 他 打算 报考 北京 大学 。 | Er will sich zur Aufnahme an der Universität Peking anmelden.
 S 试题 | 今年 的 数学 试题 特别 难 。 | Die Matheaufgaben der Prüfung sind dieses Jahr besonders schwer.
 S 想法 | 你 的 想法 很 有意思 。 | Deine Idee ist sehr interessant.
-S 自学 | 他 自学 了{le} 两 年 汉语 。 | Er hat zwei Jahre lang selbst Chinesisch gelernt.
+S 自学 | 他 自学 了{le} 两 年 汉语 。 | Er hat zwei Jahre lang im Selbststudium Chinesisch gelernt.
 S 合格 | 这 次 考试 ， 我们 班 的 同学 全部 合格 。 | Bei dieser Prüfung haben alle aus unserer Klasse bestanden.
 
 # Lektion 4

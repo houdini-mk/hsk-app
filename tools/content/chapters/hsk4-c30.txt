@@ -25,7 +25,7 @@ S 勇敢 | 别 怕 ， 你 应该 勇敢 一点儿 。 | Hab keine Angst, du sol
 G 1 | Zweck ausdrücken: 好 und 为了……而……
 rule: 好 vor dem zweiten Tun heißt „damit man gut … kann“. 为了 plus Ziel plus 而 plus Tun heißt „um eines Zieles willen etwas tun“.
 pattern: [TUN] ， [WER] + 好 + [TUN]  /  [WER] + 为了 + [ZIEL] + 而 + [TUT]
-trap: 好 heißt hier nicht „gut“, sondern „damit“. Es steht nach der Person: 我好给你寄书. Im Deutschen braucht „damit“ dagegen einen Nebensatz mit Verb am Ende.
+trap: 好 heißt hier nicht „gut“, sondern „damit“. Wird eine Person genannt, steht 好 hinter ihr: 我好给你寄书. Im Deutschen braucht „damit“ dagegen einen Nebensatz mit Verb am Ende.
 more: 好 ist umgangssprachlich: Man tut zuerst etwas, damit danach etwas leichter geht. 为了……而…… klingt feierlicher und passt zu großen Zielen, Träumen und Lebensgeschichten. 而 verbindet hier nur das Ziel mit dem Tun und wird nicht übersetzt.
 E 你 早 一点儿 睡 ， 明天 [好] 早 起 。 | Geh früher ins Bett, damit du morgen früh aufstehen kannst.
 E 请 把 地址 告诉 我 ， 我 [好] 给 你 寄 书 。 | Sag mir bitte deine Adresse, damit ich dir das Buch schicken kann.
@@ -50,11 +50,11 @@ D Ein berühmter Arzt
 A: 你 在 看 什么 书 ？ | Was für ein Buch liest du?
 B: 一 本 关于 李时珍 的 书 。 他 是 十六 世纪 著名 的 医生 。 | Eines über Li Shizhen. Er war ein berühmter Arzt im 16. Jahrhundert.
 A: 他 为什么 这么 有名 ？ | Warum ist er so bekannt?
-B: 当时 很 多 关于 药 的 书 有 错误 ， 他 想 写 一 本 更 准确 的 。 | Damals enthielten viele Bücher über Arzneien Fehler, und er wollte ein genaueres schreiben.
+B: 当时 很 多 关于 药 的 书 都 有 错误 ， 他 想 写 一 本 更 准确 的 。 | Damals enthielten viele Bücher über Arzneien Fehler, und er wollte ein genaueres schreiben.
 A: 写 这 本 书 难 吗 ？ | War es schwer, dieses Buch zu schreiben?
 B: 很 难 。 他 去 了{le} 很 多 地方 ， 花 了{le} 二十 多 年 才 写 完 。 | Sehr schwer. Er reiste an viele Orte und brauchte über zwanzig Jahre, bis er fertig war.
 A: 他 真 有 耐心 ！ | Was für eine Geduld!
-B: 是 啊 ， 这 本 书 最终 成为 了{le} 中国 历史 上 很 重要 的 书 。 | Ja, und das Buch wurde schließlich zu einem der wichtigen Werke der chinesischen Geschichte.
+B: 是 啊 ， 这 本 书 最终 成为 了{le} 中国 历史 上 很 重要 的 一 本 书 。 | Ja, und das Buch wurde schließlich zu einem sehr wichtigen Buch in der chinesischen Geschichte.
 Q Was war Li Shizhen? | Arzt | Maler | Kaufmann
 Q Warum wollte er ein Buch schreiben? | Viele Bücher über Arzneien enthielten Fehler. | Er wollte viel Geld verdienen. | Er wollte von seiner Kindheit erzählen.
 Q Wie lange brauchte er dafür? | über zwanzig Jahre | etwa zwei Jahre | sechzehn Monate

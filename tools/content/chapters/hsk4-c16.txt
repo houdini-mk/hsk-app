@@ -9,7 +9,7 @@ S 项 | 我 还 有 一 项 工作 没 完成 。 | Eine Arbeit habe ich noch ni
 S 既然 | 既然 你 累 了{le} ， 就 休息 一下 吧 。 | Wenn du schon müde bist, dann ruh dich doch kurz aus.
 
 # Lektion 2
-S 办公 | 经理 在 三 楼 办公 。 | Der Chef hat sein Büro im dritten Stock.
+S 办公 | 经理 在 三 楼 办公 。 | Der Chef hat sein Büro im zweiten Stock.
 S 表现 | 他 最近 的 工作 表现 很 好 。 | Seine Arbeitsleistung war zuletzt sehr gut.
 S 批评 | 经理 今天 批评 了{le} 他 。 | Der Chef hat ihn heute kritisiert.
 S 及时 | 有 问题 请 及时 告诉 我 。 | Wenn es Probleme gibt, sag mir bitte rechtzeitig Bescheid.
@@ -48,7 +48,7 @@ A: 这个 任务 是 你 一 个 人 负责 吗 ？ | Bist du allein für die Au
 B: 对 ， 还 有 很 多 文件 没 看 呢 。 | Ja, und ich muss noch viele Dokumente lesen.
 A: 我 建议 你 先 去 吃 点儿 东西 。 | Ich schlage vor, du isst erst einmal etwas.
 B: 好 主意 。 | Gute Idee.
-A: 回来 以后 ， 我 可以 帮 你 看 文件 。 | Wenn wir zurück sind, kann ich dir mit den Dokumenten helfen.
+A: 回来 以后 ， 我 可以 帮 你 看 文件 。 | Wenn du zurück bist, kann ich dir mit den Dokumenten helfen.
 B: 太 感谢 你 了{le} ！ | Vielen, vielen Dank!
 Q Warum muss B Überstunden machen? | Eine Aufgabe muss morgen fertig sein. | B kam heute zu spät. | B geht morgen auf Dienstreise.
 Q Was schlägt A zuerst vor? | etwas essen zu gehen | nach Hause zu gehen | mit dem Chef zu reden
@@ -91,7 +91,7 @@ A: 祝贺 你 ！ 他 还 说 什么 了{le} ？ | Glückwunsch! Hat er noch etw
 B: 他 也 指出 了{le} 一 个 问题 ： 有的 数字 不 太 准确 。 | Er hat auch auf ein Problem hingewiesen: Manche Zahlen sind nicht ganz genau.
 A: 那 你 今天 要 加班 吗 ？ | Musst du dann heute Überstunden machen?
 B: 不用 ， 会议 推迟 到 下 个 星期 了{le} 。 | Nein, die Besprechung wurde auf nächste Woche verschoben.
-A: 太 好 了{le} ！ 既然 不用 加班 ， 我们 就 一起 去 吃饭 吧 。 | Super! Wenn du keine Überstunden machen musst, lass uns zusammen essen gehen.
+A: 太 好 了{le} ！ 既然 不用 加班 ， 我们 就 一起 去 吃饭 吧 。 | Super! Wenn du schon keine Überstunden machen musst, lass uns zusammen essen gehen.
 Q Warum wurde Anna gelobt? | weil sie engagiert arbeitet | weil sie pünktlich ist | weil sie gut kocht
 Q Welches Problem gibt es? | Manche Zahlen sind nicht genau. | Ein Dokument fehlt. | Anna kam zu spät.
 Q Was ist mit der Besprechung? | Sie wurde auf nächste Woche verschoben. | Sie findet heute Abend statt. | Sie fällt ganz aus.

@@ -2,10 +2,10 @@
 N 小林{Xiǎo Lín} 大伟{Dàwěi} 北京{Běijīng} 天津{Tiānjīn} 上海{Shànghǎi} 成都{Chéngdū} 柏林{Bólín}
 
 # Lektion 1
-S 交通 | 这个 城市 的 交通 很 方便 。 | Der Verkehr in dieser Stadt ist sehr praktisch organisiert.
+S 交通 | 这个 城市 的 交通 很 方便 。 | Der Verkehr in dieser Stadt ist gut ausgebaut, man kommt bequem überallhin.
 S 来得及 | 别 着急 ， 现在 出发 还 来得及 。 | Keine Sorge, wenn wir jetzt losgehen, schaffen wir es noch rechtzeitig.
 S 赶 | 我 得{děi} 赶 火车 ， 先 走 了{le} 。 | Ich muss mich beeilen, um den Zug zu kriegen, ich gehe schon mal.
-S 要是 | 要是 你 有 时间 ， 就 跟 我们 一起 去 吧 。 | Wenn du Zeit hast, komm doch mit uns mit.
+S 要是 | 要是 你 有 时间 ， 就 跟 我们 一起 去 吧 。 | Wenn du Zeit hast, komm doch mit uns.
 S 堵车 | 路上 堵车 了{le} ， 我 要 晚 一点儿 到 。 | Ich stehe im Stau und komme etwas später.
 
 # Lektion 2
@@ -31,7 +31,7 @@ E 别 急 ， 还 [来得及] 。 | Keine Eile, wir schaffen es noch.
 E 太 晚 了{le} ， [来不及] 吃 早饭 了{le} 。 | Es ist zu spät, fürs Frühstück reicht die Zeit nicht mehr.
 E 明天 我 有 事 ， 去 [不] 了{liǎo} 。 | Morgen habe ich etwas vor, ich kann nicht hingehen.
 E 这么 多 菜 ， 你 吃 [得{de}] 了{liǎo} 吗 ？ | So viele Gerichte, schaffst du die alle?
-E 路上 堵车 ， 八 点 以前 我们 到 [不] 了{liǎo} 。 | Wegen des Staus können wir nicht vor acht Uhr da sein.
+E 路上 堵车 ， 八 点 以前 我们 到 [不] 了{liǎo} 。 | Wegen des Staus schaffen wir es nicht bis acht Uhr.
 X 来得及 | 很 把 被 比
 
 # Lektion 4
@@ -43,7 +43,7 @@ S 加油 | 汽车 的 油 不 多 了{le} ， 我们 得{děi} 去 加油 。 | 
 
 # Lektion 5
 S 大巴 | 我们 坐 大巴 去 机场 吧 。 | Fahren wir doch mit dem Reisebus zum Flughafen.
-S 速度 | 这 条 路 车 很 多 ， 大家 开车 的 速度 很 慢 。 | Auf dieser Straße sind viele Autos, alle fahren mit sehr geringer Geschwindigkeit.
+S 速度 | 这 条 路 车 很 多 ， 大家 开车 的 速度 很 慢 。 | Auf dieser Straße sind viele Autos, alle fahren nur mit sehr niedriger Geschwindigkeit.
 S 危险 | 开车 的 时候 看 手机 太 危险 了{le} 。 | Beim Autofahren aufs Handy zu schauen ist viel zu gefährlich.
 S 交警 | 前面 有 交警 在 检查 。 | Da vorne kontrolliert die Verkehrspolizei.
 S 停车场 | 超市 后面 有 一 个 很 大 的 停车场 。 | Hinter dem Supermarkt gibt es einen großen Parkplatz.
@@ -77,7 +77,7 @@ E 要是 你 累 了{le} ， [就] 休息 一下 吧 。 | Wenn du müde bist, d
 E 快 一点儿 走 ， [否则] 要 迟到 了{le} 。 | Geh schneller, sonst kommen wir zu spät.
 E 我们 最好 早 一点儿 出发 ， [否则] 会 堵车 。 | Wir fahren am besten früher los, sonst geraten wir in den Stau.
 E [要是] 堵车 ， 我们 就 坐 地铁 ， 否则 会 来不及 。 | Falls Stau ist, nehmen wir die U-Bahn, sonst wird die Zeit nicht reichen.
-X 要是 | 虽然 把 被 比
+X 要是 | 很 把 被 比
 
 # Lektion 7
 S 停车 | 对不起 ， 这儿 不 能 停车 。 | Entschuldigung, hier darf man nicht parken.
@@ -89,8 +89,8 @@ S 加油站 | 前面 有 一 个 加油站 ， 我们 去 加 一点儿 油 吧 
 # Lektion 8
 S 航班 | 我 的 航班 晚点 了{le} 。 | Mein Flug hat Verspätung.
 S 登机 | 九 点 开始 登机 ， 请 别 迟到 。 | Das Boarding beginnt um neun, bitte kommen Sie nicht zu spät.
-S 安检 | 过 安检 的 时候 ， 要 把 电脑 拿 出来 。 | Bei der Sicherheitskontrolle muss man den Computer herausnehmen.
-S 售票员 | 你 可以 问 一下 售票员 还 有 没有 票 。 | Du kannst am Schalter fragen, ob es noch Karten gibt.
+S 安检 | 过{guò} 安检 的 时候 ， 要 把 电脑 拿 出来 。 | Bei der Sicherheitskontrolle muss man den Computer herausnehmen.
+S 售票员 | 你 可以 问 一下 售票员 还 有 没有 票 。 | Du kannst den Fahrkartenverkäufer fragen, ob es noch Karten gibt.
 S 旅客 | 放假 的 时候 ， 机场 里 的 旅客 特别 多 。 | In den Ferien sind am Flughafen besonders viele Reisende.
 
 # Lektion 9

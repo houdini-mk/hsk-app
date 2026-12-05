@@ -39,7 +39,7 @@ S 体检 | 公司 每 年 安排 我们 体检 一 次 。 | Die Firma organisie
 S 胳膊 | 我 的 胳膊 有点儿 痛 。 | Mein Arm tut ein bisschen weh.
 S 血 | 你 的 手 出 血{xiě} 了{le} ！ | Deine Hand blutet!
 S 醒 | 我 今天 早上 六 点 就 醒 了{le} 。 | Ich bin heute Morgen schon um sechs aufgewacht.
-S 差点儿 | 我 起 晚 了{le} ， 差点儿 迟到 。 | Ich bin zu spät aufgestanden und wäre beinahe nicht rechtzeitig gekommen.
+S 差点儿 | 我 起 晚 了{le} ， 差点儿 迟到 。 | Ich habe verschlafen und wäre beinahe zu spät gekommen.
 
 G 2 | Bloß nicht, notgedrungen, beinahe
 rule: Diese Wörter zeigen deine Haltung: 千万 = „bloß, unbedingt“ (Bitte oder Warnung), 只好 = „es bleibt nichts anderes übrig“, 差点儿 = „um ein Haar“, 正好 = „zufällig genau passend“. Sie stehen vor dem Tun.
@@ -48,10 +48,10 @@ trap: 千万 steht in Bitten und Warnungen, meist mit 别, 不要 oder 要. Übe
 more: 差点儿 sagt, dass etwas fast passiert wäre, aber nicht passiert ist: 我差点儿忘了 heißt, du hast noch daran gedacht.
 E 你 [千万] 别 迟到 。 | Komm bloß nicht zu spät.
 E 下雨 了{le} ， 我们 [只好] 在 家 。 | Es regnet, also bleibt uns nur, zu Hause zu bleiben.
-E 我 [差点儿] 忘记 吃 药 。 | Ich hätte beinahe vergessen, die Medizin zu nehmen.
+E 我 [差点儿] 忘记 吃 药 了{le} 。 | Ich hätte beinahe vergessen, die Medizin zu nehmen.
 E 大夫 [正好] 在 ， 你 进去 吧 。 | Die Ärztin ist gerade da, geh ruhig hinein.
 E 天气 很 冷 ， 你 [千万] 别 感冒 了{le} 。 | Es ist sehr kalt, erkälte dich bloß nicht.
-X 千万 | 很 吗 的 们
+X 千万 | 很 吗 太 把
 
 D Beim Arzt
 A: 大夫 ， 我 肚子 很 痛 。 | Herr Doktor, ich habe starke Bauchschmerzen.
@@ -84,13 +84,13 @@ G 3 | Nie wieder und einfach nicht
 rule: 再也不 heißt „nie wieder“ (ab jetzt), 再也没 „seitdem nie mehr“ (Rückblick). 怎么都 oder 怎么也 plus 不/没 heißt „so sehr man es versucht, es klappt einfach nicht“.
 pattern: [WER] + 再也 + 不/没 + [TUN]  /  [WER] + 怎么 + 都/也 + 不/没 + [TUN]
 trap: 怎么 ist hier keine Frage. 我怎么也睡不着 heißt „Ich kann einfach nicht einschlafen“, nicht „Wie kann ich einschlafen?“.
-more: Mit 不 sprichst du über Wille und Zukunft: 我再也不喝了. Mit 没 berichtest du, was seit damals nicht mehr passiert ist: 他再也没来过.
+more: Mit 不 sprichst du über Wille und Zukunft: 我再也不喝了. Mit 没 berichtest du, was seit damals nicht mehr passiert ist: 他再也没来过. Manchmal steht 不 mitten im Verb: 睡不着 heißt „nicht einschlafen können“.
 E 我 [再也] 不 喝 酒 了{le} 。 | Ich trinke nie wieder Alkohol.
 E 我 [怎么] 也 睡 不 着{zháo} 。 | Ich kann einfach nicht einschlafen.
 E 病 了{le} 以后 ， 他 [再也] 没 喝 过{guo} 酒 。 | Seit seiner Krankheit hat er nie wieder Alkohol getrunken.
 E 药 太 苦 了{le} ， 孩子 [怎么] 都{dōu} 不 吃 。 | Die Medizin ist zu bitter, das Kind will sie partout nicht nehmen.
 E 那 次 受伤 以后 ， 他 [再也] 没 踢 过{guo} 足球 。 | Seit der Verletzung damals hat er nie wieder Fußball gespielt.
-X 再也 | 很 吗 的 把
+X 再也 | 很 吗 太 把
 
 # Lektion 7
 S 量#1472 | 护士 给{gěi} 我 量{liáng} 了{le} 体温 。 | Die Krankenschwester hat bei mir Fieber gemessen.
@@ -101,7 +101,7 @@ S 减轻 | 这 种{zhǒng} 药 可以 减轻 头痛 。 | Dieses Medikament kann
 
 D Gesund bleiben
 A: 王明 ， 你 的 体检 怎么样 ？ | Wang Ming, wie war deine Untersuchung?
-B: 都{dōu} 很 正常 ， 可是 大夫 说 我 应该 减轻 体重 。 | Alles ganz normal, aber der Arzt sagt, ich sollte abnehmen.
+B: 其他 都{dōu} 很 正常 ， 可是 大夫 说 我 应该 减轻 体重 。 | Sonst ist alles ganz normal, aber der Arzt sagt, ich sollte abnehmen.
 A: 那 你 打算 怎么办 ？ | Und was hast du vor?
 B: 我 打算 每 个 星期 去 健身房 健身 三 次 。 | Ich will dreimal pro Woche ins Fitnessstudio gehen.
 A: 好 啊{a} ！ 可是 千万 别 太 累 ， 小心 受伤 。 | Gut! Aber übernimm dich bloß nicht, pass auf, dass du dich nicht verletzt.

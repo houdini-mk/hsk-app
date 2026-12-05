@@ -29,10 +29,10 @@ trap: Die beiden Muster beginnen gleich. Erst das zweite Wort entscheidet: 而�
 more: Mit 不是……而是…… korrigierst du eine falsche Vorstellung. Mit 不是……就是…… beschreibst du oft eine Gewohnheit: Am Wochenende macht jemand immer dasselbe, entweder dies oder das. Hier verneint 不是 also nichts.
 E 他 [不是] 歌手 ， [而是] 演员 。 | Er ist kein Sänger, sondern Schauspieler.
 E 我 想 看 的 [不是] 电影 ， [而是] 京剧 。 | Ich möchte keinen Film sehen, sondern eine Peking-Oper.
-E 周末 他 [不是] 看 书 ， [就是] 听 音乐 。 | Am Wochenende liest er entweder oder er hört Musik.
+E 周末 他 [不是] 看 书 ， [就是] 听 音乐 。 | Am Wochenende liest er entweder oder hört Musik.
 E 我 [不是] 不 想 去 ， [而是] 没有 时间 。 | Es ist nicht so, dass ich nicht hingehen will, ich habe bloß keine Zeit.
 E 这个 演员 演 的 [不是] 老师 ， [就是] 医生 。 | Dieser Schauspieler spielt immer entweder Lehrer oder Ärzte.
-X 而是 | 所以 虽然 如果 因为
+X 而是 | 所以 比如 如果 然后
 
 # Lektion 4
 S 话剧 | 周末 我们 去 看 话剧 吧 。 | Lass uns am Wochenende ins Theater gehen und ein Stück ansehen.
@@ -43,7 +43,7 @@ S 感人 | 这个 故事 很 感人 ， 我 都 哭 了{le} 。 | Die Geschichte
 D Nach dem Theaterabend
 A: 昨天 的 话剧 怎么样 ？ | Wie war das Theaterstück gestern?
 B: 非常 精彩 ！ 演员 演 得{de} 很 好 。 | Großartig! Die Schauspieler haben sehr gut gespielt.
-A: 内容 是 什么 ？ | Worum ging es?
+A: 讲 的 是 什么 ？ | Worum ging es?
 B: 是 一 个 老 歌手 的 故事 ， 很 感人 。 | Um die Geschichte eines alten Sängers, sehr rührend.
 A: 观众 多 不 多 ？ | Waren viele Zuschauer da?
 B: 很 多 ， 甚至 有 人 站 着{zhe} 看 。 | Sehr viele, manche haben sogar im Stehen zugesehen.
@@ -65,7 +65,7 @@ more: Man kann auch 没有什么好…的 sagen: 没有什么好怕的 („Da gi
 E 这 [有 什么 好] 笑 [的] ？ | Was gibt es da zu lachen?
 E 你 喜欢 的话 ， 买 [就是了] 。 | Wenn es dir gefällt, dann kauf es doch einfach.
 E 这 部 电视剧 [有 什么 好] 看 [的] ？ | Was soll an dieser Serie sehenswert sein?
-E [还{hái}] 作家 [呢] ， 这个 字 都 不 认得 ！ | Von wegen Schriftsteller, der kennt nicht mal dieses Zeichen!
+E [还{hái}] 作家 [呢] ， 连 这个 字 都 不 认得 ！ | Von wegen Schriftsteller, der kennt nicht mal dieses Zeichen!
 E 他 不 想 去 ， 我们 自己 去 [就是了] 。 | Wenn er nicht will, gehen wir eben allein.
 X 就是了 | 的话 因为 虽然 如果
 
@@ -85,7 +85,7 @@ D Karten fürs Theater
 A: 小美 ， 你 在 看 什么 ？ | Xiaomei, was liest du da?
 B: 一 篇 文章 。 这个 星期 六 剧院 举行 京剧 演出 。 | Einen Artikel. Am Samstag gibt es im Theater eine Peking-Oper.
 A: 京剧 有 什么 好 看 的 ？ | Was soll an Peking-Oper sehenswert sein?
-B: 很 精彩 啊 ！ 演员 还{hái} 会 功夫 呢 。 | Sie ist großartig! Die Darsteller können sogar Kungfu.
+B: 很 精彩 啊 ！ 演员 还{hái} 会 功夫 。 | Sie ist großartig! Die Darsteller können sogar Kungfu.
 A: 真 的{de} 吗 ？ 那 我 有点儿 感兴趣 了{le} 。 | Wirklich? Dann interessiert mich das doch ein bisschen.
 B: 观众 很 多 ， 我们 早 一点儿 买 票 吧 。 | Es kommen viele Zuschauer, lass uns die Karten früh kaufen.
 A: 好 ， 我 在 网上 订 就是了 。 | Gut, ich bestelle sie einfach online.

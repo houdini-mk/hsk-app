@@ -19,10 +19,10 @@ G 1 | Nicht nur … sondern auch: 不仅, 不光, 不但
 rule: Mit 不仅, 不光 oder 不但 nennst du das Erste („nicht nur“). Im zweiten Satzteil folgt 还, 也 oder 而且 („sondern auch“). 不光 klingt umgangssprachlich, 不仅 etwas schriftlicher.
 pattern: [WER] + 不仅 / 不光 / 不但 + [ERSTES] ， 还 / 也 / 而且 + [ZWEITES]
 trap: 还 und 也 stehen nie vor der Person: Es heißt 我也, nicht 也我. Nur 而且 darf vor einer neuen Person stehen.
-more: Bleibt die Person gleich, steht sie vor 不仅: 他不仅会唱歌，还会弹钢琴. Wechselt die Person, steht 不仅 ganz vorn: 不仅他会，我也会. Weitere Verbinder dieser Art sind 另外 („außerdem“) und 因此 („deshalb“).
+more: Bleibt die Person gleich, steht sie vor 不仅: 他不仅会唱歌，还会弹钢琴. Wechselt die Person, steht 不仅 ganz vorn: 不仅他会，我也会. Zwei andere nützliche Verbindungswörter zwischen Sätzen sind 另外 („außerdem“) und 因此 („deshalb“).
 E 他 [不但] 会 唱歌 ， [而且] 会 弹 钢琴 。 | Er kann nicht nur singen, sondern auch Klavier spielen.
 E 骑 自行车 [不光] 环保 ， [还] 对 身体 好 。 | Radfahren ist nicht nur umweltfreundlich, sondern auch gesund.
-E 塑料 垃圾 [不仅] 污染 河 ， [还] 污染 海洋 。 | Plastikmüll verschmutzt nicht nur Flüsse, sondern auch die Meere.
+E 塑料 垃圾 [不仅] 污染 河 水 ， [还] 污染 海洋 。 | Plastikmüll verschmutzt nicht nur das Wasser der Flüsse, sondern auch die Meere.
 E [不仅] 大人 要 重视 环保 ， 孩子 [也] 要 重视 。 | Nicht nur Erwachsene, auch Kinder sollten auf Umweltschutz achten.
 E 节约 用 水 [不仅] 是 为了 自己 ， [也] 是 为了 别人 。 | Wasser zu sparen tut man nicht nur für sich selbst, sondern auch für andere.
 X 不仅 | 把 被 吗 比
@@ -49,13 +49,13 @@ E 这 件 事 [没有] 人 [不] 知道 。 | Das weiß wirklich jeder.
 E 我们 [不] 能 [不] 重视 环保 。 | Wir müssen den Umweltschutz unbedingt ernst nehmen.
 E 污染 这么 严重 ， 我们 [不] 能 [不] 关心 。 | Die Verschmutzung ist so schlimm, dass sie uns einfach kümmern muss.
 E 看到 这么 多 垃圾 ， 我 [无法] [不] 生气 。 | Bei so viel Müll kann ich gar nicht anders, als mich zu ärgern.
-E 她 上班 [没有] 一 天 [不] 骑 自行车 。 | Es gibt keinen Tag, an dem sie nicht mit dem Rad zur Arbeit fährt.
+E 她 [没有] 一 天 [不] 骑 自行车 上班 。 | Es gibt keinen Tag, an dem sie nicht mit dem Rad zur Arbeit fährt.
 X 不 | 把 被 吗 比
 
 # Lektion 5
 S 不仅 | 走路 不仅 环保 ， 而且 对 身体 很 好 。 | Zu Fuß zu gehen ist nicht nur umweltfreundlich, sondern auch sehr gesund.
 S 禁止 | 公园 里 禁止 开车 。 | Im Park ist Autofahren verboten.
-S 加强 | 城市 应该 加强 垃圾 管理 。 | Die Städte sollten die Müllverwaltung verstärken.
+S 加强 | 城市 应该 加强 垃圾 管理 。 | Die Städte sollten ihr Müllmanagement stärken.
 S 破 | 这个 袋子 破 了{le} ， 不 能 用 了{le} 。 | Diese Tüte ist kaputt, man kann sie nicht mehr benutzen.
 
 # Lektion 6
@@ -70,7 +70,7 @@ B: 是 啊 ， 很 多 是 塑料 瓶子 和 袋子 。 | Stimmt, vieles davon s
 A: 这儿 缺少 垃圾 桶 吧 ？ | Hier fehlen wohl Mülleimer?
 B: 垃圾 桶 不够 是 一 个 问题 ， 可是 有 的 人 也 不 重视 环保 。 | Zu wenige Mülleimer sind ein Problem, aber manche Leute legen auch keinen Wert auf Umweltschutz.
 A: 我们 能 做 什么 呢 ？ | Was können wir tun?
-B: 不光 自己 不 乱 扔 ， 还 可以 提醒 别人 。 | Nicht nur selbst nichts wegwerfen, wir können auch andere daran erinnern.
+B: 不光 自己 不 乱 扔 ， 还 可以 提醒 别人 。 | Wir können nicht nur selbst nichts achtlos wegwerfen, sondern auch andere daran erinnern.
 A: 对 ， 平时 也 应该 减少 使用 塑料 。 | Genau, und im Alltag sollten wir weniger Plastik verwenden.
 B: 那 我们 现在 就 开始 保护 这个 公园 吧 ！ | Dann fangen wir gleich an, diesen Park zu schützen!
 Q Was liegt im Park herum? | viel Plastikmüll | alte Zeitungen | Essensreste

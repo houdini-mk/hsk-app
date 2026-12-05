@@ -49,7 +49,7 @@ S 结果#1382 | 我们 等 了{le} 他 很 久 ， 结果 他 没有 来 。 | W
 S 不得不 | 因为 工作 的 关系 ， 他 不得不 离开 北京 。 | Aus beruflichen Gründen muss er Peking verlassen.
 S 仍然 | 毕业 很 多 年 了{le} ， 我们 仍然 常常 联系 。 | Der Abschluss ist viele Jahre her, und wir haben immer noch oft Kontakt.
 S 理解 | 好 朋友 应该 互相 理解 。 | Gute Freunde sollten einander verstehen.
-S 关键 | 交 朋友 ， 关键 是 要 互相 尊重 。 | Beim Freundefinden ist gegenseitiger Respekt entscheidend.
+S 关键 | 交 朋友 ， 关键 是 要 互相 尊重 。 | Wenn man Freundschaften schließt, ist gegenseitiger Respekt entscheidend.
 
 D Eine Freundschaft zwischen zwei Ländern
 A: 小雨 ， 照片 上 的 这个 人 是 谁 ？ | Xiaoyu, wer ist die Person auf dem Foto?

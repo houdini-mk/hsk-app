@@ -18,7 +18,7 @@ S 到来 | 孩子 们 都 在 等 新年 的 到来 。 | Alle Kinder warten dar
 # Lektion 3
 S 月份 | 春节 一般 在 一 月份 或者 二 月份 。 | Das Frühlingsfest liegt normalerweise im Januar oder Februar.
 S 末 | 这个 月 末 我们 有 一 个 晚会 。 | Ende dieses Monats haben wir eine Abendfeier.
-S 算 | 今天 不 算 太 冷 。 | Heute kann man nicht sagen, dass es sehr kalt ist.
+S 算 | 今天 不 算 太 冷 。 | Sehr kalt kann man es heute nicht nennen.
 S 正式 | 参加 正式 的 晚会 要 穿 得{de} 好看 一点儿 。 | Zu einem förmlichen Abendempfang sollte man sich etwas schicker anziehen.
 S 叫作 | 春节 前 一 天 的 晚上 叫作 除夕 。 | Der Abend vor dem Frühlingsfest heißt Chuxi, also Silvesterabend.
 
@@ -29,7 +29,7 @@ trap: 之一 steht ganz hinten: „eines der wichtigsten Feste“ heißt 最重�
 more: Mit 就是说 erklärst du etwas noch einmal anders oder ziehst eine Folgerung. 等, 者 und 之 klingen schriftlich: Du liest sie in Einladungen, Nachrichten und auf Schildern. 参加者 sind die Teilnehmer, 作者 ist der Autor. Im Gespräch sagt man für 者 meist 的人.
 E 他 明天 不 来 ， [就是说] 我们 少 一 个 人 。 | Er kommt morgen nicht, das heißt, uns fehlt eine Person.
 E 她 下 个 月 结婚 ， 这 [就是说] 我们 要 准备 红包 了{le} 。 | Sie heiratet nächsten Monat, das heißt, wir müssen rote Umschläge vorbereiten.
-E 过节 的 时候 ， 我们 吃 鱼 、 鸡 [等] 。 | An Festtagen essen wir Fisch, Huhn und so weiter.
+E 过节 的 时候 ， 我们 要 准备 鱼 、 鸡 、 水果 [等] 。 | Für Festtage besorgen wir Fisch, Huhn, Obst und so weiter.
 E 参加 [者] 都 能 收到 一 个 红包 。 | Alle Teilnehmer bekommen einen roten Umschlag.
 E 春节 是 中国 最 重要 的 节日 [之] 一 。 | Das Frühlingsfest ist eines der wichtigsten Feste Chinas.
 X 之 | 得 地 了 吗
@@ -39,7 +39,7 @@ A: 王明 ， 你们 怎么 庆祝 春节 ？ | Wang Ming, wie feiert ihr das Fr
 B: 除夕 我们 一家 人 一起 吃饭 ， 接着 看 节目 。 | Am Silvesterabend essen wir mit der Familie, danach sehen wir das Programm.
 A: 孩子 们 能 收到 红包 吗 ？ | Bekommen die Kinder rote Umschläge?
 B: 能 ， 这 就是 他们 最 开心 的 时候 。 | Ja, das ist für sie der schönste Moment.
-A: 春节 是 几 月份 ？ | In welchem Monat ist das Frühlingsfest?
+A: 春节 在 几 月份 ？ | In welchem Monat ist das Frühlingsfest?
 B: 一般 在 一 月份 或者 二 月份 。 | Normalerweise im Januar oder Februar.
 Q Was macht die Familie nach dem Essen am Silvesterabend? | Sie sieht sich das Programm an. | Sie geht spazieren. | Sie backt Mondkuchen.
 Q Wer bekommt rote Umschläge? | die Kinder | der Mannschaftskapitän | die Nachbarn
@@ -71,6 +71,6 @@ A: 来 我 家 吧 ， 我们 一起 吃 月饼 。 | Komm doch zu uns, wir esse
 B: 好 主意 ！ 我 带 什么 礼物 好 ？ | Gute Idee! Was bringe ich am besten als Geschenk mit?
 A: 带 一点儿 水果 就 行 。 | Ein bisschen Obst reicht.
 B: 正好 ， 我 家 附近 的 水果 很 新鲜 。 | Das passt gut, in der Nähe meiner Wohnung gibt es sehr frisches Obst.
-A: 那 我们 晚上 干杯 ！ | Dann stoßen wir am Abend an!
+A: 那 晚上 我们 一起 干杯 ！ | Dann stoßen wir am Abend an!
 Q Wozu wird Anna eingeladen? | zum Mondkuchenessen | zu einer Hochzeit | zum Neujahrsessen
 Q Was soll sie mitbringen? | etwas Obst | Mondkuchen | Wein

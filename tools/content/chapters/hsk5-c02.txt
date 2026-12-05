@@ -10,7 +10,7 @@ S 锅 | 锅 里 还 有 米饭 。 | Im Topf ist noch Reis.
 # Lektion 2
 S 切 | 请 帮 我 把 肉 切 一下 。 | Schneide mir bitte kurz das Fleisch.
 S 煮 | 妈妈 在 厨房 煮 面条 。 | Mama kocht in der Küche Nudeln.
-S 开水 | 小心 ， 这 是 开水 ， 很 热 。 | Vorsicht, das ist kochendes Wasser, sehr heiß.
+S 开水 | 小心 ， 杯子 里 是 开水 。 | Vorsicht, in der Tasse ist kochend heißes Wasser.
 S 加热 | 菜 凉 了{le} ， 加热 一下 再 吃 吧 。 | Das Essen ist kalt geworden, wärm es vor dem Essen auf.
 S 美味 | 这 道 菜 真 是 太 美味 了{le} ！ | Dieses Gericht ist wirklich köstlich!
 
@@ -31,14 +31,14 @@ S 主食 | 很 多 南方 人 的 主食 是 米饭 。 | Für viele Menschen im
 G 1 | Etwas stark betonen: 格外, 极其 und andere
 rule: Diese Wörter stehen vor einer Eigenschaft: 相当 (ziemlich), 较 (vergleichsweise), 格外 (besonders), 极其 (äußerst), 过于 (allzu, zu sehr). 可 … 了 ist ein begeisterter Ausruf: „und wie!“.
 pattern: [WAS] + 相当 / 较 / 格外 / 极其 / 过于 + [EIGENSCHAFT]  /  [WAS] + 可 + [EIGENSCHAFT] + 了 ！
-trap: Zwischen diesen Wörtern und der Eigenschaft steht kein 是. „Das Essen ist äußerst gut“ heißt 菜极其好, nicht 菜是极其好.
+trap: Zwischen diesen Wörtern und der Eigenschaft steht kein 是. „Das Essen ist äußerst lecker“ heißt 菜极其好吃, nicht 菜是极其好吃.
 more: 格外 heißt oft „mehr als sonst“. 过于 klingt kritisch: Es ist zu viel des Guten. 较 und 过于 hört man eher in gehobener oder geschriebener Sprache. Im Alltag sagt man dafür 比较 und 太. 可 in diesem Sinn ist dagegen sehr umgangssprachlich.
 E 这个 菜 [相当] 好吃 。 | Dieses Gericht ist ziemlich lecker.
 E 今天 的 汤 [格外] 香 。 | Die Suppe duftet heute besonders gut.
 E 妈妈 做 的 饼 [可] 香 了{le} ！ | Mamas Fladen sind vielleicht lecker!
-E 这 道 菜 [过于] 咸 了{le} ， 对 身体 不 好 。 | Dieses Gericht ist allzu salzig, das ist nicht gesund.
-E 这 家 饭馆 价钱 [较] 高 ， 不过 味道 [极其] 好 。 | Dieses Restaurant ist vergleichsweise teuer, aber das Essen schmeckt äußerst gut.
-X 格外 | 吗 呢 的 吧
+E 早饭 [过于] 简单 ， 对 身体 不 好 。 | Ein allzu karges Frühstück ist nicht gesund.
+E 这 家 饭馆 价钱 [较] 高 ， 不过 菜 [极其] 好吃 。 | Dieses Restaurant ist vergleichsweise teuer, aber das Essen schmeckt äußerst gut.
+X 格外 | 吗 们 把 个
 
 D Frühstück machen
 A: 今天 早饭 你 想 吃 什么 ？ | Was möchtest du heute frühstücken?
@@ -135,7 +135,7 @@ S 碎 | 对不起 ， 我 把 盘子 打 碎 了{le} 。 | Entschuldigung, ich h
 
 D Wie war das Restaurant?
 A: 昨天 的 西餐 怎么样 ？ | Wie war das westliche Essen gestern?
-B: 很 不错 。 我们 一 进 门 ， 服务员 就 说 “ 欢迎 光临 ” 。 | Richtig gut. Kaum waren wir drin, hat uns die Bedienung herzlich begrüßt.
+B: 很 不错 。 我们 一 进 门 ， 服务员 就 说 “ 欢迎 光临 ” 。 | Richtig gut. Kaum waren wir drin, hat die Bedienung schon „Herzlich willkommen!“ gesagt.
 A: 菜 的 味道 呢 ？ | Und wie hat das Essen geschmeckt?
 B: 炸{zhá} 鸡 极其 好吃 ， 可是 面包 有点儿 硬 。 | Das frittierte Hähnchen war äußerst lecker, aber das Brot war etwas hart.
 A: 那儿 通常 人 多 吗 ？ | Ist es dort normalerweise voll?

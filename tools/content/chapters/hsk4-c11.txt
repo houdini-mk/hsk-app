@@ -32,7 +32,7 @@ E 这 个 字 [连] 老师 也 不 认得 。 | Dieses Zeichen kennt nicht einma
 E 他 [连] 星期天 都{dōu} 在 学习 。 | Er lernt sogar am Sonntag.
 E 我 忙 得{de} [连] 睡觉 的 时间 都{dōu} 没有 。 | Ich habe so viel zu tun, dass mir nicht einmal Zeit zum Schlafen bleibt.
 E 他 [连] 汉字 都{dōu} 会 写 ， 说 汉语 更 没 问题 了{le} 。 | Er kann sogar chinesische Zeichen schreiben, da ist Sprechen erst recht kein Problem.
-X 连 | 很 吗 的 把
+X 连 | 很 吗 太 被
 
 # Lektion 4
 S 口语 | 他 的 汉语 口语 很 好{hǎo} 。 | Er spricht sehr gut Chinesisch.
@@ -48,7 +48,7 @@ A: 你 上课 以前 预习 吗 ？ | Bereitest du dich vor dem Unterricht vor?
 B: 预习 。 即使 很 忙 ， 我 也 看{kàn} 一下 新 词语 。 | Ja. Selbst wenn ich viel zu tun habe, schaue ich mir die neuen Wörter an.
 A: 那 很 好{hǎo} 。 还{hái} 有 什么 困难 吗 ？ | Das ist gut. Gibt es sonst noch Schwierigkeiten?
 B: 我 的 口语 不 好{hǎo} ， 在 课堂 上 不 敢 说话 。 | Ich spreche nicht gut und traue mich im Unterricht nicht, etwas zu sagen.
-A: 别 怕 错误 ！ 以后 我们 每 个 星期 一起 练习 口语 吧 。 | Hab keine Angst vor Fehlern! Lass uns ab jetzt jede Woche zusammen sprechen üben.
+A: 别 怕 说 错 ！ 以后 我们 每 个 星期 一起 练习 口语 吧 。 | Hab keine Angst, etwas falsch zu sagen! Lass uns ab jetzt jede Woche zusammen sprechen üben.
 B: 太 好{hǎo} 了{le} ！ 那 我 一定 继续 努力 ， 不 放弃 。 | Super! Dann strenge ich mich weiter an und gebe nicht auf.
 Q Was findet B kompliziert? | die Grammatik | die Schriftzeichen | die Aussprache
 Q Was traut sich B im Unterricht nicht? | zu sprechen | Fragen aufzuschreiben | vorzulesen
@@ -65,7 +65,7 @@ S 基础 | 学 语言 要 先 打 好{hǎo} 基础 。 | Beim Sprachenlernen mus
 S 作文 | 今天 的 作业 是 写 一 篇 作文 。 | Die Hausaufgabe heute ist, einen Aufsatz zu schreiben.
 S 翻译 | 你 能 帮 我 翻译 一下 这 个 句子 吗 ？ | Kannst du mir diesen Satz übersetzen?
 S 例子 | 请 你 给{gěi} 我们 一 个 例子 。 | Gib uns bitte ein Beispiel.
-S 小组 | 我们 小组 一共 有 五 个 人 。 | Unsere Gruppe hat insgesamt fünf Leute.
+S 小组 | 我们 小组 一共 有 五 个 人 。 | Unsere Gruppe besteht aus insgesamt fünf Leuten.
 S 积累 | 学 外语 要 每 天 积累 词语 。 | Beim Fremdsprachenlernen muss man jeden Tag Wörter sammeln.
 
 G 2 | Selbst wenn: 即使 / 就是 … 也
@@ -78,7 +78,7 @@ E [即使] 很 难 ， 我 也 不 放弃 。 | Selbst wenn es schwer ist, gebe 
 E [就是] 工作 很 忙 ， 他 也 每 天 阅读 。 | Selbst wenn er viel Arbeit hat, liest er jeden Tag.
 E [即使] 你 不 同意 ， 我 也 要 这样 做 。 | Auch wenn du nicht einverstanden bist, werde ich es so machen.
 E [就是] 老师 不 检查 ， 我们 也 应该 认真 预习 。 | Selbst wenn die Lehrerin nicht kontrolliert, sollten wir uns sorgfältig vorbereiten.
-X 即使 | 所以 但是 很 吗
+X 即使 | 很 吗 把 的
 
 # Lektion 7
 S 文字 | 汉字 是 一 种{zhǒng} 很 有意思 的 文字 。 | Die chinesischen Zeichen sind eine sehr interessante Schrift.

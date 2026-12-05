@@ -25,12 +25,12 @@ E 我们 首先 吃饭 ， [然后] 去 看 电影 。 | Wir essen zuerst und ge
 E 你 首先 填写 表格 ， [然后] 去 那边 排队 。 | Füllen Sie zuerst das Formular aus und stellen Sie sich dann dort drüben an.
 E 学 汉语 ， 首先 要 多 听 ， [其次] 要 多 说 。 | Beim Chinesischlernen muss man erstens viel hören und zweitens viel sprechen.
 E [首先] ， 这儿 的 房子 很 贵 ； 其次 ， 交通 也 不 方便 。 | Erstens sind die Wohnungen hier teuer, zweitens ist auch die Verkehrsanbindung schlecht.
-X 首先 | 虽然 把 比 被
+X 首先 | 很 把 比 被
 
 # Lektion 3
 S 签证 | 我 的 签证 已经 办 好 了{le} 。 | Mein Visum ist schon fertig.
 S 提前 | 要是 不 能 来 ， 请 提前 告诉 我 。 | Falls du nicht kommen kannst, sag mir bitte vorher Bescheid.
-S 按 | 电梯 来 了{le} ， 你 按 几 层 ？ | Der Aufzug ist da. Welches Stockwerk soll ich drücken?
+S 按 | 请 帮 我 按 一下 五 层 ， 谢谢 。 | Drück bitte für mich auf die Fünf, danke.
 S 寄 | 我 想 把 这些 书 寄 回 德国 。 | Ich möchte diese Bücher per Post nach Deutschland zurückschicken.
 S 其次 | 首先 ， 时间 不 够 ； 其次 ， 钱 也 不 够 。 | Erstens reicht die Zeit nicht, zweitens reicht auch das Geld nicht.
 
@@ -83,7 +83,7 @@ S 存 | 我 想 在 银行 存 一些 钱 。 | Ich möchte etwas Geld bei der B
 G 3 | Zeitwörter: schon, schnell, plötzlich
 rule: Diese Wörter stehen vor dem Tun, nach der Person: 按时 (pünktlich), 赶紧 / 赶快 (schnell), 从来 (jemals, meist mit 不 / 没), 本来 (eigentlich, ursprünglich), 忽然 (plötzlich), 已 (bereits), 将 / 将要 (wird gleich).
 pattern: [WER] + 按时 / 赶紧 / 从来 / 本来 / 忽然 + [TUT]
-trap: 从来 braucht fast immer eine Verneinung: 我从来没去过 („ich war noch nie dort“). Für „ich war schon immer“ passt es nicht einfach so.
+trap: 从来 braucht fast immer eine Verneinung: 我从来没去过 („ich war noch nie dort“). Für „schon einmal“ ohne Verneinung passt es nicht.
 more: 已, 将 und 将要 klingen schriftlich; man liest sie in Nachrichten und auf Schildern: 会议将要开始. Gesprochen sagt man eher 已经 und 要……了. 从 steht auch in 从不 („niemals“): 他从不迟到.
 E 他 每 天 都 [按时] 起床 。 | Er steht jeden Tag pünktlich auf.
 E 要 迟到 了{le} ， 我们 [赶紧] 走 吧 ！ | Wir kommen zu spät, nichts wie los!

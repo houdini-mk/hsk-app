@@ -34,7 +34,7 @@ S 家务 | 我们 家 的 家务 大家 一起 做 。 | Bei uns zu Hause machen
 S 卧室 | 我 的 卧室 不 大 ， 但是 很 舒服 。 | Mein Schlafzimmer ist nicht groß, aber sehr gemütlich.
 S 书房 | 爸爸 正在 书房 里 看 书 。 | Papa liest gerade im Arbeitszimmer.
 S 阳台 | 妈妈 在 阳台 上 种{zhòng} 了{le} 很 多 花 。 | Mama hat auf dem Balkon viele Blumen gepflanzt.
-S 窗台 | 窗台 上 放 着{zhe} 一 盆 花 。 | Auf der Fensterbank steht ein Blumentopf.
+S 窗台 | 窗台 上 放 着{zhe} 一 盆 花 。 | Auf der Fensterbank steht ein Topf mit Blumen.
 
 G 1 | Seit damals: 自从……以来
 rule: Setze 自从 vor das Ereignis und schließe die Zeitangabe mit 以后 oder 以来 ab. Danach kommt, was seitdem so ist. 以来 betont: von damals bis heute ununterbrochen.
@@ -49,20 +49,20 @@ E 三 年 [以来] ， 我们 两 家 一直 相处 得{de} 很 好 。 | Seit d
 X 自从 | 对于 按照 关于 为了
 
 D Die neue Wohnung
-A: 王 太太 ， 好久 不 见 ！ 听说 你们 搬家 了{le} ？ | Frau Wang, lange nicht gesehen! Ich habe gehört, Sie sind umgezogen?
+A: 王 太太 ， 好久 不 见 ！ 听说 你们 搬家 了{le} ？ | Frau Wang, wir haben uns lange nicht gesehen! Ich habe gehört, Sie sind umgezogen?
 B: 是 啊 ， 自从 搬家 以后 ， 我们 住 得{de} 舒服 多 了{le} 。 | Ja, seit dem Umzug wohnen wir viel angenehmer.
 A: 新 房子 怎么样 ？ | Wie ist die neue Wohnung?
 B: 有 两 个 卧室 、 一 个 书房 ， 还{hái} 有 一 个 大 阳台 。 | Sie hat zwei Schlafzimmer, ein Arbeitszimmer und noch einen großen Balkon.
 A: 房子 大 了{le} ， 家务 也 多 了{le} 吧 ？ | Mit der größeren Wohnung gibt es sicher auch mehr Hausarbeit, oder?
 B: 没关系 ， 我 和 我 老公 一起 做 。 | Das macht nichts, mein Mann und ich erledigen sie zusammen.
-A: 你们 俩 相处 得{de} 真 好 ！ | Ihr zwei versteht euch wirklich gut!
-B: 周末 有 时间 的话 ， 来 我们 家 玩 吧 。 | Wenn du am Wochenende Zeit hast, komm uns doch besuchen.
+A: 你们 俩 相处 得{de} 真 好 ！ | Sie beide verstehen sich wirklich gut!
+B: 周末 有 时间 的话 ， 来 我们 家 玩 吧 。 | Wenn Sie am Wochenende Zeit haben, besuchen Sie uns doch.
 Q Wie wohnt B seit dem Umzug? | viel angenehmer als vorher | enger als vorher | weit weg vom Ehemann
 Q Was hat die neue Wohnung? | zwei Schlafzimmer, ein Arbeitszimmer und einen großen Balkon | ein Schlafzimmer und einen Garten | drei Arbeitszimmer und keinen Balkon
 Q Wer macht bei B die Hausarbeit? | B und ihr Mann zusammen | nur B | nur der Ehemann
 
 # Lektion 6
-S 被子 | 天气 冷 了{le} ， 我 换 了{le} 一 条 厚 被子 。 | Es ist kalt geworden, ich habe zu einer dicken Bettdecke gewechselt.
+S 被子 | 天气 冷 了{le} ， 我 换 了{le} 一 条 厚 被子 。 | Es ist kalt geworden, ich habe auf eine dicke Bettdecke gewechselt.
 S 床单 | 这 条 床单 脏 了{le} ， 该 洗 了{le} 。 | Dieses Bettlaken ist schmutzig und muss gewaschen werden.
 S 柜子 | 冬天 的 衣服 都 放 在 柜子 里 。 | Die Wintersachen sind alle im Schrank.
 S 书架 | 书架 上 放 满 了{le} 书 。 | Das Bücherregal ist voller Bücher.
@@ -92,7 +92,7 @@ S 分手 | 他 和 女朋友 去年 分手 了{le} 。 | Er und seine Freundin h
 # Lektion 10
 S 离婚 | 他 父母 离婚 以后 ， 他 一直 跟 妈妈 住 。 | Seit der Scheidung seiner Eltern wohnt er bei seiner Mutter.
 S 失恋 | 她 最近 失恋 了{le} ， 心情 不 好 。 | Sie hat gerade Liebeskummer und ist schlecht gelaunt.
-S 想念 | 我 在 外国 的 时候 非常 想念 家人 。 | Als ich im Ausland war, habe ich meine Familie sehr vermisst.
+S 想念 | 刚 出国 的 时候 ， 我 非常 想念 家人 。 | Als ich gerade ins Ausland gegangen war, habe ich meine Familie sehr vermisst.
 S 曾经 | 我 曾经 在 北京 住 过{guo} 两 年 。 | Ich habe früher einmal zwei Jahre in Peking gewohnt.
 S 看望 | 周末 我们 打算 去 看望 姥姥 和 姥爷 。 | Am Wochenende wollen wir Oma und Opa besuchen.
 
@@ -101,7 +101,7 @@ rule: Wink ab, indem du ein Wort aufgreifst: 什么 + Wort + 不 + Wort + 的 (�
 pattern: 什么 + [X] + 不 + [X] + 的  /  [X] + 什么 + [X]  /  真有你的
 trap: Das 什么 fragt hier nicht „was“. Es weist etwas zurück. 笑什么笑 bedeutet also nicht „Worüber lachst du?“, sondern eher „Hör auf zu lachen!“.
 more: X ist meist das Wort, das dein Gegenüber gerade benutzt hat. 什么X不X的 klingt freundlich, wenn man Dank oder Höflichkeit abwehrt. X什么X klingt dagegen schnell ungeduldig, benutze es nur bei Menschen, die dir nahe sind. 真有你的 kann Lob oder Spott sein, je nach Ton. Über andere sagt man 真有他的.
-E [什么] 客气 [不] 客气 的 ， 都 是 熟人 。 | Ach was, nichts zu danken, wir kennen uns doch.
+E [什么] 客气 [不] 客气 的 ， 都 是 熟人 。 | Ach was, jetzt sei doch nicht so förmlich, wir kennen uns schließlich.
 E 笑 [什么] 笑 ？ | Was gibt es da zu lachen?
 E 哭 [什么] 哭 ， 玩具 不 是 找 到 了{le} 吗 ？ | Was weinst du denn, das Spielzeug ist doch wieder da!
 E [什么] 钱 [不] 钱 的 ， 你 先 拿 去 用 。 | Ach, vergiss das Geld, nimm es erst einmal.
@@ -112,10 +112,10 @@ D Eine Hochzeit mit Vorgeschichte
 A: 下 个 星期 六 是 小李 的 婚礼 ， 你 去 吗 ？ | Nächsten Samstag ist Xiao Lis Hochzeit, gehst du hin?
 B: 当然 去 ！ 新娘 是 谁 啊 ？ | Natürlich! Wer ist denn die Braut?
 A: 是 他 的 大学 同学 ， 他们 谈 了{le} 五 年 恋爱 。 | Eine Kommilitonin von ihm, sie waren fünf Jahre zusammen.
-B: 我 记得 他们 曾经 分手 过{guo} 。 | Ich erinnere mich, dass sie sich einmal getrennt hatten.
+B: 我 记得 他们 曾经 分 过{guo} 手 。 | Ich erinnere mich, dass sie sich einmal getrennt hatten.
 A: 是 啊 ， 那 时候 小李 失恋 了{le} ， 天 天 给 她 写 信 。 | Ja, damals hatte Xiao Li Liebeskummer und schrieb ihr jeden Tag.
 B: 他 写 了{le} 多少 封 信 ？ | Wie viele Briefe hat er geschrieben?
-A: 一百 封 ！ 最后 她 就 回来 了{le} 。 | Hundert! Am Ende ist sie zurückgekommen.
+A: 一百 封 ！ 最后 她 终于 回来 了{le} 。 | Hundert! Am Ende ist sie endlich zurückgekommen.
 B: 这个 小李 ， 真 有 他 的 ！ | Dieser Xiao Li, das muss man ihm lassen!
 Q Wer ist die Braut? | eine Studienkollegin von Xiao Li | eine Kollegin von B | eine Nachbarin von A
 Q Was tat Xiao Li nach der Trennung? | Er schrieb ihr jeden Tag. | Er suchte sich eine neue Partnerin. | Er zog ins Ausland.
@@ -152,11 +152,11 @@ B: 对 ， 是 一 只 小 狗 。 自从 它 来 了{le} 以后 ， 家 里 热
 A: 它 调皮 吗 ？ | Ist er frech?
 B: 特别 调皮 ， 昨天 把 爸爸 的 拖鞋 藏 起来 了{le} 。 | Und wie, gestern hat er Papas Hausschuhe versteckt.
 A: 你 爸爸 没有 生气 吗 ？ | War dein Vater nicht sauer?
-B: 没有 ， 他 可 舍不得 怪 它 。 | Nein, er bringt es gar nicht übers Herz, ihm die Schuld zu geben.
+B: 没有 ， 他 可 舍不得 怪 它 。 | Nein, er bringt es gar nicht übers Herz, mit ihm zu schimpfen.
 A: 你们 上班 的 时候 ， 谁 陪伴 它 ？ | Wer leistet ihm Gesellschaft, wenn ihr bei der Arbeit seid?
 B: 我 姥姥 。 她 每 天 喂{wèi} 它 ， 还{hái} 带 它 去 散步 。 | Meine Oma. Sie füttert ihn jeden Tag und geht auch mit ihm spazieren.
 A: 看来 你们 都 很 在乎 它 。 | Anscheinend liegt er euch allen sehr am Herzen.
-B: 是 啊 ， 它 毕竟 也 是 我们 的 亲人 了{le} 。 | Ja, schließlich gehört er jetzt auch zur Familie.
+B: 是 啊 ， 毕竟 它 现在 也 是 我们 的 亲人 了{le} 。 | Ja, schließlich gehört er jetzt auch zur Familie.
 Q Was hat der Welpe gestern gemacht? | die Hausschuhe des Vaters versteckt | das Bettlaken zerrissen | das Kaninchen gejagt
 Q Wer kümmert sich tagsüber um den Hund? | Bs Oma | Bs Vater | die Nachbarin
 Q Wie hat Bs Vater reagiert? | Er war nicht böse. | Er hat den Hund ausgeschimpft. | Er hat den Hund weggegeben.

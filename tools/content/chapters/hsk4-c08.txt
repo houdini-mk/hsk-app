@@ -31,20 +31,20 @@ S 装 | 房东 给 我 的 房间 装 了{le} 一 个 新 空调 。 | Der Vermi
 
 G 1 | 把-Satz mit 一下, 一天, 一遍 und Wörtern vor dem Tun
 rule: Mit 把 nennst du zuerst die Sache, dann, was mit ihr geschieht. Nach dem Tun kann stehen, wie oft oder wie lange: 一下, 两遍, 一天. Wörter, die das Wie beschreiben, stehen direkt vor dem Tun.
-pattern: [WER] + 把 + [SACHE] + [TUT] + 一下 / 两遍 / 一天  /  [WER] + 把 + [SACHE] + [WIE / WOHIN] + [TUT]
+pattern: [WER] + 把 + [SACHE] + [TUT] + 一下 / 两遍 / 一天  /  [WER] + 把 + [SACHE] + [WIE] + [TUT]
 trap: 一下, 两遍 oder 一天 gehören hinter das Tun, nicht davor. Und die Sache nach 把 muss bestimmt sein: ein bestimmtes Buch, nicht irgendeines.
-more: Normalerweise darf das Tun nach 把 nicht allein am Ende stehen, es braucht eine Ergänzung. 一下 macht eine Bitte weicher („mal kurz“). Verneinungen und Wörter wie 别 oder 又 stehen vor 把 oder, wenn sie nur das Wie beschreiben, vor dem Tun: 别把东西到处放.
+more: Normalerweise darf das Tun nach 把 nicht allein am Ende stehen, es braucht noch etwas davor oder dahinter. 一下 macht eine Bitte weicher („mal kurz“). Wörter wie 别, 不, 没 oder 又 stehen vor 把, Wörter für das Wie (z. B. 到处) direkt vor dem Tun: 别把东西到处放.
 E 请 [把] 门 开 一下 。 | Mach bitte kurz die Tür auf.
 E 你 [把] 房间 打扫 一下 吧 。 | Räum doch mal dein Zimmer auf.
 E 我 [把] 这 本 书 看 了{le} 两 遍 。 | Ich habe dieses Buch zweimal gelesen.
 E 别 [把] 东西 到处 放 。 | Leg die Sachen nicht überall herum.
-E 邻居 [把] 我 的 自行车 借 了{le} 一 天 。 | Der Nachbar hat sich mein Fahrrad für einen Tag ausgeliehen.
+E 邻居 [把] 我 的 自行车 借 去 用 了{le} 一 天 。 | Der Nachbar hat sich mein Fahrrad ausgeliehen und einen Tag lang benutzt.
 X 把 | 被 比 很 吗
 
 D Eine Wohnung ansehen
 A: 你 好 ， 请问 这个 房子 出租 吗 ？ | Hallo, wird diese Wohnung vermietet?
 B: 出租 。 请 进 ， 这 是 客厅 。 | Ja. Komm rein, das ist das Wohnzimmer.
-A: 客厅 很 大 ， 家具 也 很 新 。 | Das Wohnzimmer ist groß, und die Möbel sind ziemlich neu.
+A: 客厅 很 大 ， 家具 也 很 新 。 | Das Wohnzimmer ist groß, und die Möbel sind auch ganz neu.
 B: 卫生间 里 还 有 洗衣机 。 | Im Bad gibt es auch eine Waschmaschine.
 A: 房租 一 个 月 多少 钱 ？ | Wie viel kostet die Miete im Monat?
 B: 两千 块 。 周围 很 方便 ， 超市 和 地铁 都 很 近 。 | Zweitausend Yuan. Die Umgebung ist sehr praktisch, Supermarkt und U-Bahn sind ganz nah.
@@ -70,7 +70,7 @@ S 上门 | 要是 空调 坏 了{le} ， 师傅 可以 上门 检查 。 | Wenn 
 # Lektion 7
 S 直接 | 下 了{le} 班 我 直接 回家 。 | Nach der Arbeit gehe ich direkt nach Hause.
 S 不便 | 住 在 郊区 ， 买 东西 有点儿 不便 。 | Wenn man am Stadtrand wohnt, ist das Einkaufen etwas umständlich.
-S 窗 | 我 喜欢 坐 在 窗 前 看书 。 | Ich sitze gern lesend am Fenster.
+S 窗 | 我 喜欢 坐 在 窗 前 看书 。 | Ich sitze gern am Fenster und lese.
 S 修理 | 师傅 明天 上门 修理 洗衣机 。 | Der Handwerker kommt morgen ins Haus und repariert die Waschmaschine.
 
 # Lektion 8
@@ -80,7 +80,7 @@ S 便于 | 房子 在 车站 旁边 ， 便于 出行 。 | Die Wohnung liegt ne
 S 散步 | 吃 了{le} 晚饭 ， 我们 去 公园 散步 吧 。 | Lass uns nach dem Abendessen im Park spazieren gehen.
 
 D Anruf beim Vermieter
-A: 喂 ， 张 先生 ， 我 房间 的 窗户 关 不 上 了{le} 。 | Hallo, Herr Zhang, das Fenster in meinem Zimmer geht nicht mehr zu.
+A: 喂{wéi} ， 张 先生 ， 我 房间 的 窗户 关 不 上 了{le} 。 | Hallo, Herr Zhang, das Fenster in meinem Zimmer geht nicht mehr zu.
 B: 别 着急 ， 我 找 师傅 去 修理 。 | Keine Sorge, ich schicke einen Handwerker zum Reparieren.
 A: 师傅 什么 时候 能 上门 ？ | Wann kann er vorbeikommen?
 B: 明天 上午 ， 你 在 家 吗 ？ | Morgen Vormittag. Bist du da?

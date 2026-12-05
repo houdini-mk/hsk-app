@@ -63,8 +63,8 @@ Q Wo treffen sie sich? | an der Sporthalle | auf dem Sportplatz | in der Bibliot
 
 # Lektion 6
 S 目标 | 我们 今年 的 目标 是 赢得 大赛 。 | Unser Ziel in diesem Jahr ist es, den großen Wettbewerb zu gewinnen.
-S 抬 | 请 帮 我 抬 一下 这 张 桌子 。 | Bitte hilf mir kurz, diesen Tisch zu tragen.
-S 力气 | 他 的 力气 很 大 。 | Er ist sehr stark.
+S 抬 | 请 帮 我 抬 一下 这 张 桌子 。 | Bitte hilf mir kurz, diesen Tisch hochzuheben.
+S 力气 | 他 的 力气 很 大 。 | Er hat sehr viel Kraft.
 S 赢得 | 他们 最后 赢得 了{le} 比赛 。 | Am Ende haben sie den Wettkampf gewonnen.
 S 信心 | 教练 的 话 让 我们 很 有 信心 。 | Die Worte des Trainers geben uns viel Zuversicht.
 
@@ -104,9 +104,9 @@ B: 太 好看 了{le} ！ 我们 学院 的 球队 赢 了{le} 。 | Total spann
 A: 真 的 ？ 对方 不 是 很 强 吗 ？ | Wirklich? Waren die Gegner nicht sehr stark?
 B: 是 啊{a} 。 尽管 对方 很 强 ， 但是 我们 的 队员 很 有 信心 。 | Doch. Obwohl die Gegner stark waren, waren unsere Spieler sehr zuversichtlich.
 A: 球迷 一定 很 开心 吧 ？ | Die Fans waren sicher glücklich, oder?
-B: 对 ， 大家 又 叫 又 跳 。 队长 还 把 奖 举 了{le} 起来 。 | Ja, alle haben gejubelt und sind gehüpft. Der Kapitän hat sogar den Preis hochgehoben.
+B: 对 ， 大家 又 叫 又 跳 。 队长 还 把 奖杯 举 了{le} 起来 。 | Ja, alle haben gejubelt und sind gehüpft. Der Kapitän hat sogar den Pokal hochgehoben.
 A: 他们 有 奖金 吗 ？ | Gibt es auch eine Prämie?
-B: 有 ！ 他们 下 个 目标 是 赢得 全国 大赛 。 | Ja! Ihr nächstes Ziel ist es, den landesweiten Wettbewerb zu gewinnen.
+B: 有 ！ 他们 的 下 一 个 目标 是 赢得 全国 大赛 。 | Ja! Ihr nächstes Ziel ist es, den landesweiten Wettbewerb zu gewinnen.
 Q Wer hat das Spiel gewonnen? | die Mannschaft der Fakultät | die Gegner | niemand, es wurde abgebrochen
 Q Wie reagierten die Fans? | Sie jubelten und hüpften. | Sie waren traurig. | Sie gingen früh nach Hause.
 Q Was ist das nächste Ziel der Mannschaft? | den landesweiten Wettbewerb zu gewinnen | einen neuen Trainer zu finden | mehr Fans zu bekommen

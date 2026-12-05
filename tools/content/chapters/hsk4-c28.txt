@@ -26,7 +26,7 @@ S 西部 | 中国 西部 有 很 多 高 山 。 | Im Westen Chinas gibt es viel
 S 江 | 我 家 前面 有 一 条 江 。 | Vor unserem Haus fließt ein Fluss.
 S 各地 | 每 年 都 有 来自 世界 各地 的 游客 。 | Jedes Jahr kommen Touristen aus aller Welt.
 S 之 | 云南 是 我 最 喜欢 的 地方 之 一 。 | Yunnan ist einer meiner Lieblingsorte.
-S 国籍 | 请 在 表 上 填写 你 的 国籍 。 | Bitte tragen Sie Ihre Staatsangehörigkeit in das Formular ein.
+S 国籍 | 请 在 表 上 填写 你 的 国籍 。 | Bitte trag deine Staatsangehörigkeit in das Formular ein.
 S 亚洲 | 中国 在 亚洲 的 东部 。 | China liegt im Osten Asiens.
 
 # Lektion 5
@@ -39,11 +39,11 @@ D Woher kommst du?
 A: 你 的 老家 在 哪儿 ？ | Wo ist deine Heimat?
 B: 在 云南 ， 中国 的 西南 部 。 | In Yunnan, im Südwesten Chinas.
 A: 那儿 的 气候 怎么样 ？ | Wie ist das Klima dort?
-B: 很 多样 。 我 住 在 昆明 ， 那儿 四季 都 像 春天 。 | Sehr vielfältig. Ich wohne in Kunming, dort ist das ganze Jahr wie Frühling.
+B: 各地 不 太 一样 。 我 住 在 昆明 ， 那儿 四季 都 像 春天 。 | Das ist je nach Gegend verschieden. Ich wohne in Kunming, dort ist es das ganze Jahr wie im Frühling.
 A: 听说 云南 有 很 多 民族 ， 是 吗 ？ | Ich habe gehört, in Yunnan gibt es viele Volksgruppen, stimmt das?
 B: 是 啊 ， 有 二十 多 个 ， 节日 也 特别 热闹 。 | Ja, mehr als zwanzig, und die Feste sind besonders lebhaft.
 A: 昆明 离 北京 远 吗 ？ | Ist Kunming weit von Peking entfernt?
 B: 很 远 ， 距离 有 两千 多 公里 。 | Sehr weit, die Entfernung beträgt über zweitausend Kilometer.
 Q Wo liegt Yunnan? | im Südwesten Chinas | im Nordosten Chinas | im Osten Chinas
-Q Wie ist das Wetter in Kunming laut B? | das ganze Jahr wie Frühling | das ganze Jahr sehr heiß | im Winter sehr kalt
+Q Wie ist das Wetter in Kunming laut B? | das ganze Jahr wie im Frühling | das ganze Jahr sehr heiß | im Winter sehr kalt
 Q Wie weit ist Kunming von Peking entfernt? | über 2000 Kilometer | etwa 200 Kilometer | über 20000 Kilometer

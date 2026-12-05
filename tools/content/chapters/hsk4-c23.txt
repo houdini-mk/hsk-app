@@ -18,7 +18,7 @@ S 并且 | 这个 网站 很 有用 ， 并且 是 免费 的 。 | Diese Websit
 # Lektion 3
 S 技术 | 这 种 新 技术 很 有用 。 | Diese neue Technik ist sehr nützlich.
 S 短信 | 到 了{le} 以后 给 我 发 个 短信 吧 。 | Schick mir eine SMS, wenn du angekommen bist.
-S 线下 | 除了 线上 课 ， 我们 还 有 线下 活动 。 | Neben dem Online-Unterricht haben wir auch Treffen vor Ort.
+S 线下 | 除了 线上 课 ， 我们 还 有 线下 活动 。 | Neben dem Online-Unterricht haben wir auch Veranstaltungen vor Ort.
 S 发送 | 邮件 已经 发送 成功 了{le} 。 | Die E-Mail wurde erfolgreich gesendet.
 S 效果 | 我 觉得{de} 线下 上课 的 效果 更 好 。 | Ich finde, Präsenzunterricht bringt mehr.
 
@@ -40,8 +40,8 @@ B: 一 个 学习 汉语 的 网页 ， 可以 在 线上 上课 。 | Eine Seit
 A: 使用 起来 难 不 难 ？ | Ist sie schwer zu benutzen?
 B: 并 不 难 ， 并且 很 多 课 是 免费 的 。 | Gar nicht, und außerdem sind viele Kurse kostenlos.
 A: 效果 怎么样 ？ | Und bringt es etwas?
-B: 挺 好 的 。 可是 我 觉得{de} 线下 上课 也 很 重要 。 | Ziemlich viel. Aber ich finde, Unterricht vor Ort ist auch wichtig.
-A: 那 你 把 网页 发送 给 我 吧 。 | Dann schick mir doch die Seite.
+B: 挺 好 的 。 可是 我 觉得{de} 线下 上课 也 很 重要 。 | Ja, durchaus. Aber ich finde, Unterricht vor Ort ist auch wichtig.
+A: 那 你 把 网页 发 给 我 吧 。 | Dann schick mir doch die Seite.
 B: 好 ， 我 用 短信 发 给 你 。 | Gut, ich schicke sie dir per SMS.
 Q Was schaut sich B an? | eine Seite zum Chinesischlernen | eine Seite zum Einkaufen | eine E-Mail vom Chef
 Q Wie findet B die Seite? | nicht schwer zu benutzen und oft kostenlos | schwer zu benutzen | teuer, aber gut
@@ -64,14 +64,14 @@ S 通 | 我 给 他 打 了{le} 三 次 电话 ， 都 没 打 通 。 | Ich hab
 # Lektion 6
 S 信号 | 山 上 的 手机 信号 不 太 好 。 | Auf dem Berg ist der Handyempfang nicht besonders gut.
 S 电动车 | 很 多 人 每 天 骑 电动车 上班 。 | Viele Leute fahren täglich mit dem E-Roller zur Arbeit.
-S 而 | 这 种 车 不 用 油 ， 而 用 电 。 | Dieses Fahrzeug braucht kein Benzin, sondern Strom.
+S 而 | 这 种 车 不 用 油 ， 而 是 用 电 。 | Dieses Fahrzeug braucht kein Benzin, sondern Strom.
 S 产生 | 看 了{le} 这个 视频 ， 我 对 科学 产生 了{le} 兴趣 。 | Durch dieses Video ist mein Interesse an Wissenschaft erwacht.
 
-D Eine App für E-Roller
+D Ein E-Roller zum Ausleihen
 A: 小林 ， 你 的 电动车 是 新 买 的 吗 ？ | Xiao Lin, hast du den E-Roller neu gekauft?
 B: 不 是 ， 是 用 手机 借 的 。 有 一 家 公司 推出 了{le} 这个 服务 。 | Nein, den habe ich mit dem Handy ausgeliehen. Eine Firma hat diesen Dienst eingeführt.
 A: 怎么 使用 ？ 你 能 说明 一下 吗 ？ | Wie benutzt man das? Kannst du es kurz erklären?
-B: 很 简单 ， 先 打开 他们 的 网页 ， 然后 写 你 的 信息 。 | Ganz einfach: Erst öffnest du ihre Webseite, dann gibst du deine Daten ein.
+B: 很 简单 ， 先 打开 他们 的 网页 ， 然后 填写 你 的 信息 。 | Ganz einfach: Erst öffnest du ihre Webseite, dann gibst du deine Daten ein.
 A: 网址 是 什么 ？ | Wie lautet die Webadresse?
 B: 我 现在 转发 给 你 。 | Ich leite sie dir gleich weiter.
 A: 我 这儿 信号 不 好 ， 网页 打 不 开 。 | Hier habe ich schlechten Empfang, die Seite lädt nicht.

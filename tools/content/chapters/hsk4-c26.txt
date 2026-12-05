@@ -18,7 +18,7 @@ G 1 | Kommazahlen, Brüche, Prozent und Vielfache
 rule: Komma: 点, danach jede Ziffer einzeln. Bruch: erst die Gesamtzahl der Teile, dann 分之, dann die Anzahl. Prozent: 百分之 plus Zahl. Vielfaches: Zahl plus 倍.
 pattern: [ZAHL] + 点 + [ZIFFERN]  /  [UNTEN] + 分之 + [OBEN]  /  百分之 + [ZAHL]  /  [ZAHL] + 倍
 trap: Bei Brüchen und Prozent ist die Reihenfolge umgekehrt: 三分之一 ist ein Drittel, und bei 百分之十 („von hundert Teilen zehn“) steht „Prozent“ vor der Zahl.
-more: 是……的三倍 heißt „dreimal so viel wie“. Bei Zuwächsen zählt 倍 nur das, was dazukommt: 增加了两倍 bedeutet, dass zum alten Wert noch zweimal so viel dazugekommen ist, also jetzt das Dreifache. Nach 点 liest man 3,14 als 三点一四.
+more: 是……的三倍 heißt „dreimal so viel wie“. Bei Zuwächsen zählt 倍 nur das, was dazukommt: 增加了两倍 bedeutet, dass zum alten Wert noch zweimal so viel dazugekommen ist, also jetzt das Dreifache. Nach 点 liest man jede Ziffer einzeln: 3,14 ist 三点一四.
 E 这个 西瓜 三 [点] 五 公斤 。 | Diese Wassermelone wiegt 3,5 Kilo.
 E [百分之] 五十 就是 一半 。 | 50 Prozent sind die Hälfte.
 E 我们 班 三 [分之] 一 的 人 是 留学生 。 | Ein Drittel unserer Klasse sind ausländische Studierende.
@@ -49,7 +49,7 @@ E 天气 一 天 [比] 一 天 热 。 | Es wird von Tag zu Tag heißer.
 E 她 的 汉语 一 天 [比] 一 天 好 。 | Ihr Chinesisch wird jeden Tag besser.
 E 市场 的 竞争 一 年 [比] 一 年 大 。 | Der Wettbewerb auf dem Markt wird von Jahr zu Jahr härter.
 E 现在 生意 不 好 ， 卖 一 个 [是] 一 个 。 | Das Geschäft läuft gerade schlecht, jedes verkaufte Stück zählt.
-E 别 着急 ， 能 赚 一 点 [是] 一 点 。 | Keine Eile, jedes bisschen Verdienst ist schon etwas wert.
+E 别 着急 ， 能 赚 一 点 [是] 一 点 。 | Immer mit der Ruhe, jedes bisschen Verdienst ist schon etwas wert.
 X 比 | 把 被 很 吗
 
 # Lektion 5

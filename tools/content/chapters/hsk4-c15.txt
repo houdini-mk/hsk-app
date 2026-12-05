@@ -50,10 +50,10 @@ S 高温 | 高温 天气 要 多 喝 水 。 | Bei Hitze sollte man viel Wasser 
 
 D Wochenende in der Natur
 A: 王明 ， 这个 周末 我们 去 爬 山 ， 怎么样 ？ | Wang Ming, wie wäre es, wenn wir am Wochenende wandern gehen?
-B: 好 啊{a} ！ 不过 最近 气温 下降 得{de} 很 快 ， 山 上 会 不会 很 冷 ？ | Gern! Aber die Temperatur ist zuletzt schnell gesunken. Ist es oben auf dem Berg nicht sehr kalt?
+B: 好 啊{a} ！ 不过 最近 气温 下降 得{de} 很 快 ， 山 上 会 不会 很 冷 ？ | Gern! Aber die Temperatur ist zuletzt schnell gesunken. Wird es oben auf dem Berg nicht sehr kalt sein?
 A: 我 查 了{le} 一下 ， 星期六 有 十五 摄氏度 。 | Ich habe nachgesehen, am Samstag sind es 15 Grad.
 B: 那 很 舒服 。 山 上 的 自然 风景 怎么样 ？ | Das ist ja angenehm. Wie ist die Landschaft dort oben?
-A: 非常 漂亮 。 现在 很 多 叶子 变成 了{le} 黄色 和 红色 。 | Wunderschön. Jetzt sind viele Blätter gelb und rot geworden.
+A: 非常 漂亮 。 现在 很 多 叶子 都 变成 了{le} 黄色 和 红色 。 | Wunderschön. Jetzt sind viele Blätter gelb und rot geworden.
 B: 太 好 了{le} ！ 山 上 的 空气 也 一定 很 新鲜 。 | Toll! Die Luft dort ist bestimmt auch sehr frisch.
 A: 对 ， 在 家 里 看 电视 不如 出去 走走 。 | Genau, rausgehen ist besser, als zu Hause fernzusehen.
 Q Was wollen die beiden am Wochenende machen? | auf einen Berg steigen | ans Meer fahren | zu Hause fernsehen
@@ -65,7 +65,7 @@ S 鲜花 | 春天 的 公园 里 到处 都 是 鲜花 。 | Im Frühling ist de
 S 地球 | 我们 只有 一 个 地球 。 | Wir haben nur eine Erde.
 S 高于 | 今年 夏天 的 气温 高于 去年 。 | Die Temperaturen sind diesen Sommer höher als letztes Jahr.
 S 低温 | 这 种{zhǒng} 植物 很 怕 低温 。 | Diese Pflanzenart verträgt Kälte sehr schlecht.
-S 树林 | 爷爷 每天 早上 在 树林 里 散步 。 | Opa geht jeden Morgen in dem Wäldchen spazieren.
+S 树林 | 爷爷 每天 早上 在 树林 里 散步 。 | Opa geht jeden Morgen im Wäldchen spazieren.
 
 G 2 | Wann und von wo: 随着、当、自、由、等
 rule: Diese Wörter leiten Zeit oder Ort ein. 当……的时候: als/wenn. 等……: sobald, erst wenn. 随着: im Zuge von. 自 und 由: von … an, von … aus. Der Teil steht vor der Haupthandlung.
@@ -101,9 +101,9 @@ D Besuch im Zoo
 A: 安娜 ， 明天 要 降温 了{le} ， 我们 还 去 动物园 吗 ？ | Anna, morgen kühlt es ab. Gehen wir trotzdem in den Zoo?
 B: 去 啊{a} ！ 气温 低 一点儿 ， 老虎 和 熊 更 喜欢 出来 活动 。 | Klar! Wenn es etwas kühler ist, sind Tiger und Bären lieber draußen unterwegs.
 A: 真的 吗 ？ 我 还 没 见 过{guo} 熊 呢 。 | Wirklich? Ich habe noch nie einen Bären gesehen.
-B: 那 你 一定 要 去 看看 。 | Dann musst du sie dir unbedingt ansehen.
+B: 那 你 一定 要 去 看看 。 | Dann musst du dir unbedingt welche ansehen.
 A: 可是 明天 风 很 大 ， 吹 在 脸 上 会 很 冷 。 | Aber morgen ist es sehr windig, das wird im Gesicht ganz schön kalt.
-B: 看 ， 天气 网站 说 下午 太阳 会 出现 。 | Schau, laut der Wetterseite kommt am Nachmittag die Sonne heraus.
+B: 看 ， 天气 网站 上 说 下午 太阳 会 出来 。 | Schau, laut der Wetterseite kommt am Nachmittag die Sonne heraus.
 A: 好 ， 那 我们 下午 去 吧 。 | Gut, dann gehen wir am Nachmittag.
 Q Wohin wollen die beiden? | in den Zoo | in den Wald | ans Meer
 Q Was hat A noch nie gesehen? | einen Bären | einen Tiger | den Ozean

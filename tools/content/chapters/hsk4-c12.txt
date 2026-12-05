@@ -49,7 +49,7 @@ B: 你 的 专业 是 什么 ？ | Was ist dein Studienfach?
 A: 我 的 专业 是 汉语 。 我 想 与 中国 同学 交流 。 | Mein Fach ist Chinesisch. Ich möchte mich mit chinesischen Studierenden austauschen.
 B: 太 好 了{le} ！ 我们 星期六 下午 在 操场 见面 。 | Super! Wir treffen uns am Samstagnachmittag auf dem Sportplatz.
 A: 参加 活动 要 钱 吗 ？ | Kostet die Teilnahme etwas?
-B: 不用 ， 会员 都 是 免费 的 。 | Nein, für Mitglieder ist alles kostenlos.
+B: 不 要 钱 ， 会员 参加 都 是 免费 的 。 | Nein, für Mitglieder ist die Teilnahme kostenlos.
 Q Was möchte A? | sich für eine Veranstaltung anmelden | eine Prüfung ablegen | ein Buch ausleihen
 Q Was ist das Studienfach von A? | Chinesisch | Mathematik | Geschichte
 Q Wo trifft man sich am Samstag? | auf dem Sportplatz | in der Bibliothek | in der Mensa

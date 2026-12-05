@@ -32,7 +32,7 @@ S 牌 | 路边 的 牌 上 写 着{zhe} 景点 的 名字 。 | Auf dem Schild a
 G 1 | Schriftsprache: 由 und 将
 rule: 由 nennt, wer für etwas zuständig ist: Sache + 由 + Person + Tun. 将 ist das förmliche 把: Es holt die Sache vor das Verb. Beides liest man oft auf Schildern und in Ansagen.
 pattern: [SACHE] + 由 + [WER] + [TUT]  /  [WER] + 将 + [SACHE] + [TUN + ERGEBNIS]
-trap: 由 ist kein „von“ wie im deutschen Passiv mit Schaden. Es sagt nur, wessen Aufgabe etwas ist.
+trap: 由 ist nicht das „von“ aus Sätzen wie „Er wurde vom Hund gebissen“ (dafür steht 被). Es sagt nur, wessen Aufgabe etwas ist.
 more: Im Alltag sagt man 请把手机关机, auf einem Schild steht eher 请将手机关机. Dasselbe 将 kann auch „werden“ in der Zukunft bedeuten: 活动将在公园进行. Ob 将 „werden“ heißt oder wie 把 wirkt, erkennst du daran, ob direkt danach eine Sache steht.
 E 今天 [由] 我 请客 。 | Heute lade ich ein.
 E 这个 问题 [由] 他 回答 。 | Diese Frage beantwortet er.
@@ -60,7 +60,7 @@ S 分为 | 故宫 分为 前后 两 部分 。 | Der Kaiserpalast ist in einen v
 S 眼前 | 眼前 的 景色 太 美 了{le} ！ | Die Aussicht vor uns ist einfach zu schön!
 
 # Lektion 6
-S 以内 | 一 个 小时 以内 可以 走 完 。 | Man schafft den Weg zu Fuß in weniger als einer Stunde.
+S 以内 | 一 个 小时 以内 可以 走 完 。 | Man schafft den Weg zu Fuß innerhalb einer Stunde.
 S 底 | 河 水 很 干净 ， 可以 看到 底 。 | Das Flusswasser ist so sauber, dass man bis auf den Grund sehen kann.
 S 之中 | 那 座 房子 在 树林 之中 。 | Das Haus dort liegt mitten im Wald.
 S 整个 | 在 山 上 可以 看到 整个 城市 。 | Vom Berg aus kann man die ganze Stadt sehen.
@@ -73,8 +73,8 @@ S 列 | 请 大家 站 成 两 列 。 | Bitte stellt euch alle in zwei Reihen a
 
 D Besuch im Kaiserpalast
 A: 王明 ， 故宫 从 哪儿 进入 ？ | Wang Ming, wo geht man in den Kaiserpalast hinein?
-B: 要 从 南 门 午门 进入 ， 从 北 门 神武门 出去 也 行 。 | Man geht durch das Südtor, das Mittagstor, hinein und kann durch das Nordtor, das Shenwu-Tor, hinaus.
-A: 整个 故宫 很 大 吧 ？ | Der ganze Palast ist sicher sehr groß, oder?
+B: 要 从 南 门 午门 进入 ， 可以 从 北 门 神武门 出去 。 | Man geht durch das Südtor, das Mittagstor, hinein und kann durch das Nordtor, das Shenwu-Tor, hinaus.
+A: 故宫 很 大 吧 ？ | Der Kaiserpalast ist sicher sehr groß, oder?
 B: 对 ， 分为 前后 两 部分 ， 一 整 天 也 看 不 完 。 | Ja, er hat einen vorderen und einen hinteren Teil. Selbst ein ganzer Tag reicht nicht, um alles zu sehen.
 A: 参观 之后 我们 去 哪儿 ？ | Wohin gehen wir nach der Besichtigung?
 B: 去 北边 的 公园 ， 在 山 上 可以 看到 整个 故宫 。 | In den Park im Norden. Vom Hügel dort sieht man den ganzen Palast.
