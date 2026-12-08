@@ -7,7 +7,7 @@ import { ctx } from './ctx.js';
 import { h } from './util.js';
 import { toRemote, fromRemote, mergeDocs, emptyDoc } from './merge.js';
 import { pathStore, toDocs, fromDoc, mergeStates, SHARDS } from './core/state.js';
-import { bridge, isApp, onAppEvent } from './platform.js';
+import { ask, bridge, isApp, onAppEvent } from './platform.js';
 
 const V = '10.12.2';
 const CDN = `https://www.gstatic.com/firebasejs/${V}/`;
@@ -17,6 +17,9 @@ export const sync = { status: 'nocfg', user: null, error: '', signIn: null, sign
 let backend = null, rerender = () => {};
 const timers = new Map();
 let pending = 0;
+/** Dokumente, deren Hochladen gescheitert ist (z. B. ohne Netz) */
+const failed = new Set();
+const RETRY_MS = 30000;
 
 const setStatus = (s, err = '') => { sync.status = s; sync.error = err; window.dispatchEvent(new Event('hsk-sync')); };
 
@@ -45,13 +48,22 @@ function schedule(name, ms) {
   timers.set(name, setTimeout(async () => {
     timers.delete(name);
     pending++;
-    try { await backend.write(name); pending--; if (!pending && !timers.size) setStatus('idle'); }
-    catch (e) { pending--; setStatus('error', e.code || String(e.message || e)); }
+    try { await backend.write(name); failed.delete(name); pending--; settle(); }
+    catch (e) { failed.add(name); pending--; setStatus('error', e.code || String(e.message || e)); }
   }, ms));
+}
+
+/** „Abgeglichen“ erst melden, wenn nichts mehr läuft oder aussteht */
+function settle() { if (!pending && !timers.size && !failed.size) setStatus('idle'); }
+
+function retryFailed() {
+  if (!sync.user || document.hidden) return;
+  for (const name of failed) if (!timers.has(name)) schedule(name, 500);
 }
 
 function onUser(user) {
   sync.user = user;
+  failed.clear(); // nach der Anmeldung wird ohnehin alles verglichen
   setStatus(user ? 'busy' : 'off');
 }
 
@@ -62,6 +74,9 @@ function watchLocal() {
     for (const name of pathStore.dirty) schedule(name, 4000);
     pathStore.dirty.clear();
   });
+  window.addEventListener('online', retryFailed);
+  document.addEventListener('visibilitychange', retryFailed);
+  setInterval(retryFailed, RETRY_MS);
 }
 
 // ---------------------------------------------------------------- Browser
@@ -81,7 +96,7 @@ async function webBackend(cfg) {
     stops.push(fs.onSnapshot(ref('progress'), (snap) => {
       if (snap.metadata.hasPendingWrites) return;
       receive('progress', snap.exists() ? snap.data() : null);
-      if (!timers.size) setStatus('idle');
+      settle();
     }, fail));
     let first = true;
     stops.push(fs.onSnapshot(fs.collection(db, 'users', user.uid, 'v2'), (snap) => {
@@ -91,7 +106,7 @@ async function webBackend(cfg) {
         const remote = new Map(snap.docs.map((d) => [d.id, d.data()]));
         V2.forEach((name) => receive(name, remote.get(name) || null));
       } else snap.docChanges().forEach((c) => { if (V2.includes(c.doc.id) && c.type !== 'removed') receive(c.doc.id, c.doc.data()); });
-      if (!timers.size) setStatus('idle');
+      settle();
     }, fail));
   });
 
@@ -124,7 +139,7 @@ function appBackend() {
   onAppEvent('doc', (payload) => {
     const o = JSON.parse(payload);
     receive(o.name, o.data);
-    if (!timers.size) setStatus('idle');
+    settle();
   });
   onAppEvent('syncError', (message) => setStatus('error', message));
   sync.signIn = () => bridge.signIn();
@@ -133,7 +148,7 @@ function appBackend() {
     // Die App hat zuvor den entfernten Stand geliefert (receive hat gemischt), daher genügt Schreiben
     async write(name) {
       const data = name === 'progress' ? toRemote(store.doc ?? emptyDoc()) : toDocs(pathStore.state)[name];
-      bridge.writeDoc(name, JSON.stringify(data));
+      await ask('writeDoc', name, JSON.stringify(data));
     },
   };
 }

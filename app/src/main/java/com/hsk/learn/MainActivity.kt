@@ -218,7 +218,7 @@ class MainActivity : ComponentActivity() {
         fun signOut() = runOnUiThread { sync.signOut() }
 
         @JavascriptInterface
-        fun writeDoc(name: String, json: String) = runOnUiThread { sync.write(name, json) }
+        fun writeDoc(id: String, name: String, json: String) = runOnUiThread { sync.write(name, json) { error -> callback(id, error == null, error.orEmpty()) } }
 
         @JavascriptInterface
         fun setReminder(json: String) = Reminders.update(applicationContext, json)
