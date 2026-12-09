@@ -10,6 +10,7 @@ import { record, contour, compare, micAvailable } from '../core/pitch.js';
 import { meaning } from '../data.js';
 import { scaffold, btn, progress } from './common.js';
 import { toneShape } from './tap.js';
+import { topicRows, SOUND_TOPICS } from './reference.js';
 
 const pct = (v) => (v === null ? '–' : Math.round(v * 100) + ' %');
 
@@ -21,6 +22,8 @@ export function tonelab() {
   const start = (title, steps) => ctx.nav.push({ id: 'runner', title, kind: 'tones', steps: [...steps, { t: 'lessonEnd', lesson: { type: 'tones' } }] });
   return scaffold({ title: 'Töne & Aussprache', hardChip: false },
     h('div', { class: 'stack' },
+      h('div', { class: 'sheet-label' }, 'Nachlesen und anhören'),
+      topicRows(SOUND_TOPICS),
       h('div', { class: 'card col' },
         h('b', { class: 'card-title' }, 'Wie gut hörst du die Töne?'),
         last ? h('div', null, `Zuletzt ${last.ok} von ${last.n} richtig`, first !== last ? ` (am Anfang ${first.ok} von ${first.n})` : '') : h('div', { class: 'muted' }, 'Noch nicht gemessen. 32 kurze Fragen, etwa 3 Minuten.'),
@@ -42,7 +45,7 @@ export function tonelab() {
 /** Auswahl der Sprechbeispiele: erst Einzelsilben aller Töne, dann gelernte Wörter */
 function speakItems() {
   const L = ctx.path.learned(pathStore.state);
-  const basics = ['ma', 'da', 'bu', 'yi', 'wu', 'he'];
+  const basics = ['tang', 'shi', 'bao', 'yi', 'wu', 'da', 'ma'].filter((b) => ctx.tones.usable(b, [1, 2, 3, 4]));
   const base = rnd.pick(basics);
   const singles = [1, 2, 3, 4].map((t) => ({ key: base + t, tones: [t], label: markKey(base + t) }));
   const words = [...L.words].map((id) => ctx.repo.wordById.get(id)).filter((w) => w && [...w.hz].length <= 2);

@@ -3,10 +3,11 @@ import { Speaker } from '../tts.js';
 
 let index = null, loading = null;
 const BASE = 'data/audio/';
+const MAX_WAIT = 6000;
 
 export function loadAudioIndex() {
   if (index) return Promise.resolve(index);
-  loading ||= fetch(BASE + 'index.json').then((r) => r.json()).then((j) => (index = j)).catch(() => (index = { s: {}, w: {} }));
+  loading ||= fetch(BASE + 'index.json').then((r) => r.json()).then((j) => (index = j)).catch(() => (index = { s: {}, w: {}, f: [], g: {}, x: [] }));
   return loading;
 }
 
@@ -18,7 +19,20 @@ function playFile(url, rate = 1) {
   const a = new Audio(url);
   a.playbackRate = rate;
   current = a;
-  return a.play().catch(() => {});
+  return a.play().catch(() => { if (current === a) current = null; });
+}
+const playing = () => (!!current && !current.paused && !current.ended) || Speaker.busy();
+
+/** Nach mindestens ms weitermachen, aber nichts abschneiden, was noch klingt. Abbrechen mit clearTimeout. */
+export function afterSound(fn, ms) {
+  const start = Date.now();
+  const id = setInterval(() => {
+    const waited = Date.now() - start;
+    if (waited < ms || (playing() && waited < ms + MAX_WAIT)) return;
+    clearInterval(id);
+    fn();
+  }, 80);
+  return id;
 }
 export function stop() {
   if (current) { current.pause(); current = null; }

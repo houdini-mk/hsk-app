@@ -13,6 +13,7 @@ steht in [docs/KONZEPT.md](docs/KONZEPT.md).
   Kapiteltest. Das nächste Kapitel öffnet sich nach bestandenem Test (oder per Test überspringen), dazu
   Probetests je HSK-Stufe.
 - **Karteikasten und Wiederholung:** Planung mit FSRS-6.
+- **Nachschlagen:** alle Erklärungen des Kurses nach Themen, dazu Gelerntes samt Dialogen und Beispielsätzen, mit Suche.
 - **Töne & Aussprache:** Einstufung, Hörtraining je Tonpaar, Tonkurve beim Nachsprechen.
 - **Sammlung, Fortschritt, Schreiben:** alles Gelernte antippbar (Wort → Silbe → Zeichen → Bausteine).
 - **Freie Trainer:** die bisherigen Stufenlisten, Marathon und Fehlerlisten mit dem bisherigen Fortschritt.

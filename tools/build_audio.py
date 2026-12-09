@@ -1,11 +1,14 @@
 """Übernimmt die Aufnahmen aus audio-cmn (CC BY-SA) und berechnet Tonhöhenverläufe.
 
-Aufruf (venv mit miniaudio + numpy): python tools/build_audio.py <Pfad zu audio-cmn>
+Aufruf (venv mit miniaudio + numpy): python tools/build_audio.py <Pfad zu audio-cmn, mit 64k/ und 24k-abr/hsk/>
 
 Ausgabe:
-  app/src/main/assets/audio/s/<silbe><ton>.mp3   Einzelsilben (Sprecher Chen Wang), ü = v, neutral = 5
+  app/src/main/assets/audio/s/<silbe><ton>.mp3   Einzelsilben, ü = v, neutral = 5 (je Silbe die sauberere Stimme)
   app/src/main/assets/audio/w/<hex-codepoints>.mp3  Wörter und Zeichen (Sprecherin Yue Tan)
-  app/src/main/assets/audio/index.json           was vorhanden ist + Verläufe (Halbtöne, je 20 Punkte)
+  app/src/main/assets/audio/index.json           s, w: was vorhanden ist + Verläufe (Halbtöne, je 20 Punkte)
+                                                 f: Silben mit der Sprecherin statt des Sprechers
+                                                 g: Silbe -> Zeichen mit sauberer Aufnahme der Sprecherin
+                                                 x: zu kurz oder abgehackt, nicht für Tonübungen
   tools/report/audio_report.txt                  Abdeckung und Auffälligkeiten
 """
 import json
@@ -96,6 +99,7 @@ def yin(x, rate=RATE, fmin=70.0, fmax=500.0, frame=640, hop=160, threshold=0.15,
 def contour(x, points=20):
     """Stimmhafter Teil als Halbtöne relativ zum Median, auf feste Punktzahl gebracht."""
     f0 = yin(x)
+    f0[f0 < 0] = 0  # Interpolation am Rand kann unter null rutschen
     idx = np.nonzero(f0)[0]
     if len(idx) < 5:
         return None, None
@@ -132,39 +136,129 @@ def classify(c):
     return 3 if mid < start and mid < end else 0
 
 
+# Mindestdauer des hörbaren Teils (ms) und größte Abweichung vom typischen Verlauf (Halbtöne) je Ton
+MIN_MS = {1: 300, 2: 330, 3: 480, 4: 250}
+MAX_DEV = {1: 1.5, 2: 2.5, 3: 3.0, 4: 4.0}
+# So viel Zeit (ms) braucht ein natürliches Ausklingen mindestens
+MIN_RELEASE = 25
+
+
+def shape(x):
+    """Dauer des hörbaren Teils und des Ausklingens in ms."""
+    n = RATE // 200
+    k = len(x) // n
+    db = 10 * np.log10((x[:k * n].reshape(k, n) ** 2).mean(1) + 1e-12)
+    db = np.convolve(np.pad(db, 1, mode="edge"), [1 / 3] * 3, "valid")
+    db -= db.max()
+    loud, audible = np.nonzero(db > -12)[0], np.nonzero(db > -30)[0]
+    return (audible[-1] - audible[0]) * 5, (audible[-1] - loud[-1]) * 5
+
+
+def load(f):
+    x = decode(f)
+    return None if x is None else {"file": f, "curve": contour(x)[0], "shape": shape(x)}
+
+
+def rate_takes(takes):
+    """takes: [(Ton, Aufnahme)]; markiert saubere Aufnahmen mit ok."""
+    for tone in range(1, 5):
+        group = [r for t, r in takes if t == tone]
+        curves = [r["curve"] for r in group if r["curve"]]
+        typical = np.median(curves, axis=0)
+        for r in group:
+            dev = np.sqrt(np.mean((np.array(r["curve"]) - typical) ** 2)) if r["curve"] else 99
+            r["ok"] = bool(r["shape"][0] >= MIN_MS[tone] and r["shape"][1] >= MIN_RELEASE and dev <= MAX_DEV[tone])
+
+
+def choose(male, female):
+    """Je Grundsilbe möglichst eine Stimme für alle vier Töne, sonst je Silbe die saubere Aufnahme."""
+    out = {}
+    for base in {k[:-1] for k in male}:
+        keys = [base + t for t in "1234" if base + t in male]
+        if all(male[k]["ok"] for k in keys):
+            voice = dict.fromkeys(keys, "m")
+        elif all(k in female for k in keys):
+            voice = dict.fromkeys(keys, "f")
+        else:
+            voice = {k: "m" if male[k]["ok"] or k not in female else "f" for k in keys}
+        out.update(voice)
+    return out
+
+
 def main(src):
     src = Path(src)
     words = json.loads((ASSETS / "words.json").read_text(encoding="utf-8"))
     chars = json.loads((ASSETS / "chars.json").read_text(encoding="utf-8"))
-    syl_dir, hsk_dir = src / "24k-abr" / "syllabs", src / "24k-abr" / "hsk"
+    syl_dir, hsk_dir, small_dir = src / "64k" / "syllabs", src / "64k" / "hsk", src / "24k-abr" / "hsk"
     shutil.rmtree(OUT, ignore_errors=True)
     (OUT / "s").mkdir(parents=True)
     (OUT / "w").mkdir(parents=True)
 
-    syllables = {}
     broken = []
+    male, neutral = {}, {}
     for f in sorted(syl_dir.glob("cmn-*.mp3")):
         key = f.stem[4:]
         if not key.isascii() or not key[-1].isdigit():
+            continue
+        take = load(f)
+        if take is None:
+            broken.append(f.name)
+        else:
+            (male if key[-1] in "1234" else neutral)[key] = take
+    rate_takes([(int(k[-1]), r) for k, r in male.items()])
+
+    # Sprecherin: Einzelzeichen mit eindeutiger Lesung
+    candidates = []
+    for c in chars:
+        f = hsk_dir / f"cmn-{c['c']}.mp3"
+        if len(c.get("py") or []) != 1 or not f.exists():
+            continue
+        key = syllable_key(c["py"][0])
+        take = load(f) if key[-1] in "1234" else None
+        if take:
+            candidates.append((key, c["c"], take))
+    rate_takes([(int(k[-1]), r) for k, _, r in candidates])
+    female = {}
+    for key, hz, take in candidates:
+        if take["ok"] and (key not in female or take["shape"][0] > female[key][1]["shape"][0]):
+            female[key] = (hz, take)
+
+    syllables, by_female, unfit = {}, [], []
+    voices = choose(male, female)
+    for key in sorted(male):
+        use_female = voices[key] == "f"
+        take = female[key][1] if use_female else male[key]
+        shutil.copy2(take["file"], OUT / "s" / f"{key}.mp3")
+        syllables[key] = take["curve"]
+        if use_female:
+            by_female.append(key)
+        if not take["ok"]:
+            unfit.append(key)
+    for key, take in neutral.items():
+        shutil.copy2(take["file"], OUT / "s" / f"{key}.mp3")
+        syllables[key] = take["curve"]
+
+    # Einzelzeichen und Wörter bis HSK 4 (Tonübungen) in besserer Qualität, der Rest klein
+    level = {}
+    for w in words:
+        level[w["hz"]] = min(w["hsk"], level.get(w["hz"], 9))
+    wanted = set(level) | {c["c"] for c in chars}
+    word_idx = {}
+    for hz in sorted(wanted):
+        name = f"cmn-{hz}.mp3"
+        good = len(hz) == 1 or level[hz] <= 4
+        f = next((d / name for d in ((hsk_dir, small_dir) if good else (small_dir, hsk_dir)) if (d / name).exists()), None)
+        if not f:
             continue
         x = decode(f)
         if x is None:
             broken.append(f.name)
             continue
-        shutil.copy2(f, OUT / "s" / f"{key}.mp3")
-        syllables[key] = contour(x)[0]
-
-    wanted = {w["hz"] for w in words} | {c["c"] for c in chars}
-    word_idx = {}
-    for hz in sorted(wanted):
-        f = hsk_dir / f"cmn-{hz}.mp3"
-        if f.exists():
-            x = decode(f)
-            if x is None:
-                broken.append(f.name)
-                continue
-            shutil.copy2(f, OUT / "w" / f"{word_file(hz)}.mp3")
-            word_idx[hz] = contour(x, points=max(20, 20 * len(hz)))[0]
+        shutil.copy2(f, OUT / "w" / f"{word_file(hz)}.mp3")
+        word_idx[hz] = contour(x, points=max(20, 20 * len(hz)))[0]
+        if len(hz) == 2 and level[hz] <= 4 and shape(x)[1] < MIN_RELEASE:
+            unfit.append(hz)
+    second = {k: hz for k, (hz, _) in female.items() if hz in word_idx}
 
     needed = {}
     for w in words:
@@ -182,10 +276,11 @@ def main(src):
         if got != tone:
             mismatches.setdefault(tone, []).append((key, got))
 
-    (OUT / "index.json").write_text(json.dumps({"s": syllables, "w": word_idx}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (OUT / "index.json").write_text(json.dumps({"s": syllables, "w": word_idx, "f": by_female, "g": second, "x": unfit}, ensure_ascii=False, allow_nan=False, separators=(",", ":")), encoding="utf-8")
     REPORT.parent.mkdir(exist_ok=True)
     lines = [f"Silbendateien: {len(syllables)}", f"Wort-/Zeichendateien: {len(word_idx)} von {len(wanted)}",
              f"Benötigte Silben ohne Datei: {len(missing_syl)}: {' '.join(missing_syl)}",
+             f"Sprecherin statt Sprecher: {len(by_female)} Silben; nicht für Tonübungen: {len(unfit)}: {' '.join(unfit)}",
              f"Nicht lesbare Quelldateien: {' '.join(broken) or 'keine'}", "",
              "Grobe automatische Tonprüfung der Silben (Klassifikator ist nur ein Anhaltspunkt):"]
     for t in sorted(totals):

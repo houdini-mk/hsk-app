@@ -65,6 +65,7 @@ export function home() {
       pathCard(),
       h('div', { class: 'section-label' }, 'Üben und nachschlagen'),
       h('div', { class: 'grid2' },
+        tile('典', 'Nachschlagen', 'Alles aus dem Kurs, mit Suche', () => ctx.nav.push({ id: 'reference' }), 'collect'),
         tile('卡', 'Karteikasten', due ? `${due} Karten fällig` : 'Gelerntes abfragen', () => ctx.nav.push({ id: 'cards' }), 'lang'),
         tile('声', 'Töne & Aussprache', 'Hören, sprechen, vergleichen', () => ctx.nav.push({ id: 'tonelab' }), 'lang'),
         tile('集', 'Sammlung', `${learned.words.size} Wörter · ${learned.chars.size} Zeichen · ${learned.grammar.size} Grammatik`, () => ctx.nav.push({ id: 'library' }), 'collect'),

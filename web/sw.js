@@ -1,5 +1,5 @@
 // Service Worker: App-Dateien und Daten zwischenspeichern (offline nutzbar).
-const VERSION = 'hsk-web-4';
+const VERSION = 'hsk-web-5';
 const SHELL = ['./', 'index.html', 'style.css', 'manifest.webmanifest', 'icon.svg', 'firebase-config.js'];
 
 self.addEventListener('install', (e) => {

@@ -17,6 +17,7 @@ import { home, pathScreen, currentPlan } from './ui/home.js';
 import { runnerScreen, summaryScreen } from './ui/runner.js';
 import { cardsScreen, flipScreen } from './ui/cards.js';
 import { library, grammarScreen } from './ui/library.js';
+import { reference, topicScreen, dialogList, dialogScreen, sentenceList } from './ui/reference.js';
 import { progressScreen } from './ui/progressscreen.js';
 import { tonelab, speakLab } from './ui/tonelab.js';
 import { modal } from './ui/common.js';
@@ -27,6 +28,7 @@ import { initReminders } from './reminders.js';
 // ---------------------------------------------------------------- Navigation
 const registry = {
   home, path: pathScreen, runner: runnerScreen, summary: summaryScreen, cards: cardsScreen, flip: flipScreen,
+  reference, topic: topicScreen, dialogs: dialogList, dialogread: dialogScreen, sentences: sentenceList,
   library, grammar: grammarScreen, progress: progressScreen, tonelab, speaklab: speakLab,
   // Freie Trainer
   trainers: menus.trainers, stages: menus.stages, levels: menus.levels, preview: menus.preview, chardetail: menus.charDetail,
@@ -103,7 +105,7 @@ async function openRun(title, kind, build) {
     if (!steps.some((s) => s.t !== 'lessonEnd')) { modal({ title: 'Heute ist alles erledigt', body: h('p', null, 'Es ist nichts fällig und das Tagespensum ist erreicht. Du kannst im Lernweg weiterlernen oder im Karteikasten frei üben.') }); return; }
     const screen = { id: 'runner', title, kind, steps };
     const top = ctx.nav.top();
-    if (['summary', 'grammar'].includes(top.id)) ctx.nav.replace(screen); else ctx.nav.push(screen);
+    if (['summary', 'grammar', 'dialogread'].includes(top.id)) ctx.nav.replace(screen); else ctx.nav.push(screen);
   } catch (e) {
     modal({ title: 'Das hat nicht geklappt', body: h('p', null, 'Die Inhalte konnten nicht geladen werden: ' + e.message) });
   } finally { running.clear(); }

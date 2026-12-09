@@ -253,3 +253,4 @@ h2 { font-size: 1.5rem; } h3 { font-size: 1.15rem; margin-top: 6px; }
 .flip-card .syl-card { background: var(--surface); }
 .pattern .slot { display: inline-block; background: var(--surface); color: var(--ink); border-radius: 8px; padding: 0 8px; margin: 0 2px; }
 .step-bottom .row-gap .btn, .bottom .row-gap .btn { padding: 0 8px; }
+.tone-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; } .tone-grid .chip { justify-content: center; text-align: center; padding-inline: 4px; }

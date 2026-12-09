@@ -3,6 +3,8 @@ import { bridge, isApp, ask } from './platform.js';
 
 let voice = null;
 let rate = parseFloat(localStorage.getItem('hsk.rate') || '0.85');
+/** App: geschätztes Ende der Ansage (die Gerätestimme meldet es nicht) */
+let speakUntil = 0;
 const synth = () => 'speechSynthesis' in window;
 
 function pickVoice() {
@@ -35,12 +37,17 @@ export const Speaker = {
   speak(text) { if (text) this.speakAll([text]); },
   /** Mehrere Sätze nacheinander; bricht Laufendes ab */
   speakAll(texts) {
-    if (isApp) return bridge.speak?.(JSON.stringify(texts), rate);
+    if (isApp) {
+      speakUntil = this.hasVoice() ? Date.now() + texts.reduce((ms, t) => ms + 450 + ([...t].length * 230) / rate, 0) : 0;
+      return bridge.speak?.(JSON.stringify(texts), rate);
+    }
     if (!synth()) return;
     speechSynthesis.cancel();
     texts.forEach((t) => speechSynthesis.speak(utterance(t)));
   },
+  busy() { return isApp ? Date.now() < speakUntil : synth() && (speechSynthesis.speaking || speechSynthesis.pending); },
   stop() {
+    speakUntil = 0;
     if (isApp) return bridge.stopSpeaking?.();
     if (synth()) speechSynthesis.cancel();
   },

@@ -3,7 +3,7 @@ import { h, shuffle } from '../util.js';
 import { ctx } from '../ctx.js';
 import { store } from '../store.js';
 import { meaning, posText, pinyinOf, loadStrokes } from '../data.js';
-import { Sound, stop as stopSound } from '../core/audio.js';
+import { Sound, afterSound, stop as stopSound } from '../core/audio.js';
 import { sylKey, sandhiHint } from '../core/syllable.js';
 import { markKey } from '../core/tones.js';
 import { pathStore } from '../core/state.js';
@@ -37,6 +37,8 @@ export function runnerScreen(screen) {
 
   const api = {
     later: (fn, ms) => timers.push(setTimeout(fn, ms)),
+    /** Von selbst weiter, sobald die Aufnahme zu Ende ist */
+    autoNext: (ms) => timers.push(afterSound(() => api.next(), ms)),
     /** Vorgestellte Bausteine merken, damit sie als Karte in die Wiederholung kommen */
     radical: (key) => run.seg.radicals.add(key),
     /** Antwort verbuchen; hinted = mit Hilfe/zweiter Versuch */
@@ -114,7 +116,7 @@ const playRow = (onPlay, onSlow) => h('div', { class: 'row-gap center play-row' 
 function feedback(api, step, ok, detail, autoNext = true) {
   const praise = ENCOURAGE[Math.floor(Math.random() * ENCOURAGE.length)];
   if (ok && autoNext) {
-    api.later(() => api.next(), 1100);
+    api.autoNext(1100);
     return h('div', { class: 'col' }, h('div', { class: 'feedback good' }, h('b', null, praise), detail ? h('div', null, detail) : null), nextBtn(api));
   }
   return h('div', { class: 'col' },
@@ -147,6 +149,39 @@ function choice(step, api, { head, render, detail, big, onAnswer, autoNext = tru
 
 const wordLine = (w) => `${w.hz} · ${w.py} · ${meaning(w, ctx.lang)}`;
 
+/** Erklärkarte der Grundlagen (Lektion und Nachschlagen) */
+export function infoParts(c) {
+  return [title(c.h),
+    c.tone ? h('div', { class: 'tone-big' }, toneShape(c.tone), h('span', null, toneName(c.tone))) : null,
+    h('p', { class: 'gtext' }, c.text),
+    c.play ? h('div', { class: 'chips' }, c.play.map(([key, label]) => h('button', { class: 'chip big', onclick: () => Sound.syllable(key) }, '🔊 ' + label))) : null,
+    c.words ? h('div', { class: 'list' }, c.words.map((hz) => ctx.repo.wordByHz.get(hz)).filter(Boolean).map((w) =>
+      h('button', { class: 'row-item', onclick: () => openWord(w) }, h('span', { class: 'hz-cell' }, w.hz),
+        h('span', { class: 'grow left' }, h('div', null, w.py), h('div', { class: 'small muted' }, meaning(w, ctx.lang) + ' ' + sandhiHint(w.syl, [...w.hz])))))) : null];
+}
+
+/** Dialog zum Lesen und Hören (Lektion und Nachschlagen) */
+export function dialogView(d) {
+  let showDe = false;
+  const body = h('div', { class: 'stack' });
+  const speakers = [...new Set(d.lines.map((l) => l.s))];
+  const textOf = (l) => l.t.map((x) => x[0]).join('');
+  const draw = () => body.replaceChildren(title('Dialog: ' + d.title),
+    h('div', { class: 'row-gap' }, btn('🔊 Alles abspielen', () => Sound.all(d.lines.map(textOf))),
+      h('button', { class: 'chip' + (showDe ? ' on' : ''), onclick: () => { showDe = !showDe; draw(); } }, 'Übersetzung')),
+    h('p', { class: 'muted small' }, 'Tippe auf ein Wort, um es zu verstehen.'),
+    ...d.lines.map((line) => {
+      const left = speakers.indexOf(line.s) % 2 === 0;
+      const name = d.names[line.s];
+      return h('div', { class: 'bubble-row ' + (left ? 'l' : 'r') }, h('div', { class: 'bubble ' + (left ? 'l' : 'r') },
+        h('div', { class: 'grow' }, name ? h('div', { class: 'speaker-name' }, `${name[0]}  ${name[1]}`) : null,
+          sentence(line.t, { size: 22 }), showDe ? h('div', { class: 'muted small' }, line.de) : null),
+        h('button', { class: 'icon-btn', 'aria-label': 'Anhören', onclick: () => Sound.text(textOf(line)) }, '🔊')));
+    }));
+  draw();
+  return body;
+}
+
 // ---------------------------------------------------------------- Schritte
 const STEPS = {
   section: (s, api) => frame(h('div', { class: 'stack center-text section-card' }, h('div', { class: 'emoji' }, '→'), h('h2', null, s.title), h('p', { class: 'muted' }, s.text || '')), nextBtn(api, 'Los')),
@@ -155,17 +190,8 @@ const STEPS = {
 
   info(step, api) {
     const c = step.card;
-    const parts = [title(c.h)];
-    if (c.tone) parts.push(h('div', { class: 'tone-big' }, toneShape(c.tone), h('span', null, toneName(c.tone))));
-    parts.push(h('p', { class: 'gtext' }, c.text));
-    if (c.play) {
-      parts.push(h('div', { class: 'chips' }, c.play.map(([key, label]) => h('button', { class: 'chip big', onclick: () => Sound.syllable(key) }, '🔊 ' + label))));
-      api.later(() => Sound.syllable(c.play[0][0]), 300);
-    }
-    if (c.words) parts.push(h('div', { class: 'list' }, c.words.map((hz) => ctx.repo.wordByHz.get(hz)).filter(Boolean).map((w) =>
-      h('button', { class: 'row-item', onclick: () => openWord(w) }, h('span', { class: 'hz-cell' }, w.hz),
-        h('span', { class: 'grow left' }, h('div', null, w.py), h('div', { class: 'small muted' }, meaning(w, ctx.lang) + ' ' + sandhiHint(w.syl, [...w.hz])))))));
-    return frame(parts, nextBtn(api));
+    if (c.play) api.later(() => Sound.syllable(c.play[0][0]), 300);
+    return frame(infoParts(c), nextBtn(api));
   },
 
   teach(step, api) {
@@ -384,27 +410,7 @@ const STEPS = {
     return frame(ruleCard(step.grammar), nextBtn(api, 'Verstanden – üben'));
   },
 
-  dialog(step, api, screen) {
-    const d = step.dialog;
-    let showDe = false;
-    const body = h('div', { class: 'stack' });
-    const speakers = [...new Set(d.lines.map((l) => l.s))];
-    const textOf = (l) => l.t.map((x) => x[0]).join('');
-    const draw = () => body.replaceChildren(title('Dialog: ' + d.title),
-      h('div', { class: 'row-gap' }, btn('🔊 Alles abspielen', () => Sound.all(d.lines.map(textOf))),
-        h('button', { class: 'chip' + (showDe ? ' on' : ''), onclick: () => { showDe = !showDe; draw(); } }, 'Übersetzung')),
-      h('p', { class: 'muted small' }, 'Tippe auf ein Wort, um es zu verstehen.'),
-      ...d.lines.map((line) => {
-        const left = speakers.indexOf(line.s) % 2 === 0;
-        const name = d.names[line.s];
-        return h('div', { class: 'bubble-row ' + (left ? 'l' : 'r') }, h('div', { class: 'bubble ' + (left ? 'l' : 'r') },
-          h('div', { class: 'grow' }, name ? h('div', { class: 'speaker-name' }, `${name[0]}  ${name[1]}`) : null,
-            sentence(line.t, { size: 22 }), showDe ? h('div', { class: 'muted small' }, line.de) : null),
-          h('button', { class: 'icon-btn', 'aria-label': 'Anhören', onclick: () => Sound.text(textOf(line)) }, '🔊')));
-      }));
-    draw();
-    return frame(body, nextBtn(api, 'Weiter zu den Fragen'));
-  },
+  dialog: (step, api) => frame(dialogView(step.dialog), nextBtn(api, 'Weiter zu den Fragen')),
 
   question(step, api) {
     return choice(step, api, { head: () => h('div', { class: 'stack' }, title('Verständnisfrage'), h('div', { class: 'big-meaning' }, step.q)), render: (i) => step.options[i], autoNext: false });
@@ -486,10 +492,10 @@ function choiceTone(task, step, api, play) {
           sel = i;
           const ok = i === task.correct;
           api.answer(step, ok);
-          if (step.baseline) return api.later(() => api.next(), 250);
+          if (step.baseline) return api.autoNext(250);
           draw();
           const compare = h('div', { class: 'chips center' }, task.options.map((o) => h('button', { class: 'chip big', onclick: () => Sound.syllable(step.base + o) }, `🔊 ${markKey(step.base + o)}`)));
-          if (ok) api.later(() => api.next(), 900);
+          if (ok) api.autoNext(900);
           bottom.replaceChildren(h('div', { class: 'col' }, h('div', { class: 'feedback ' + (ok ? 'good' : 'bad') }, h('b', null, ok ? 'Richtig!' : `Es war der ${step.tone}. Ton: ${markKey(step.key)}`),
             ok ? null : h('div', { class: 'small' }, 'Vergleiche beide:'), ok ? null : compare), btn('Weiter', () => api.next(), { cls: 'wide' })));
           if (!ok) api.later(() => play(1), 300);

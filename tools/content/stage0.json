@@ -6,7 +6,7 @@
       "id": "0-01", "title": "Wie Chinesisch funktioniert",
       "cards": [
         {"t": "info", "h": "Silben statt Buchstaben", "text": "Chinesisch (Mandarin) besteht aus Silben. Jede Silbe wird mit einem Schriftzeichen geschrieben, zum Beispiel 好 = „gut“. Die Lautschrift mit lateinischen Buchstaben heißt Pinyin: 好 = hǎo."},
-        {"t": "info", "h": "Der Ton gehört zum Wort", "text": "Die Tonhöhe ändert die Bedeutung. Höre die vier Beispiele – nur die Melodie ist verschieden.", "play": [["ma1", "mā 妈 Mama"], ["ma2", "má 麻 Hanf"], ["ma3", "mǎ 马 Pferd"], ["ma4", "mà 骂 schimpfen"]]},
+        {"t": "info", "h": "Der Ton gehört zum Wort", "text": "Die Tonhöhe ändert die Bedeutung. Höre die vier Beispiele – nur die Melodie ist verschieden.", "play": [["tang1", "tāng 汤 Suppe"], ["tang2", "táng 糖 Zucker"], ["tang3", "tǎng 躺 liegen"], ["tang4", "tàng 烫 heiß"]]},
         {"t": "info", "h": "Du musst nichts auswendig wissen", "text": "Alles wird erst gezeigt und vorgesprochen, bevor es abgefragt wird. Töne übst du ab heute jeden Tag ein paar Minuten – das Gehör lernt sie mit der Zeit."}
       ]
     },
@@ -15,14 +15,14 @@
       "cards": [
         {"t": "info", "h": "4. Ton: fallend", "text": "Ganz oben starten und kurz und entschieden nach unten – wie ein deutliches „Nein!“.", "tone": 4, "play": [["ma4", "mà"], ["da4", "dà"], ["bu4", "bù"]]},
         {"t": "info", "h": "3. Ton: tief", "text": "Der 3. Ton ist vor allem TIEF. Bleib unten, etwas knarrend. Nur allein oder am Satzende geht er danach leicht nach oben.", "tone": 3, "play": [["ma3", "mǎ"], ["wo3", "wǒ"], ["ni3", "nǐ"]]},
-        {"t": "tones", "contrast": [3, 4], "syl": ["ma", "da", "bao", "hao", "mai", "shi"], "n": 10}
+        {"t": "tones", "contrast": [3, 4], "syl": ["ma", "da", "bao", "hao", "tang", "shi"], "n": 10}
       ]
     },
     {
       "id": "0-03", "title": "1. und 4. Ton",
       "cards": [
         {"t": "info", "h": "1. Ton: hoch und gleich", "text": "Hoch anfangen und die Höhe halten, wie ein gesungener Ton. Deutschsprachige starten oft zu tief.", "tone": 1, "play": [["ma1", "mā"], ["ta1", "tā"], ["gao1", "gāo"]]},
-        {"t": "tones", "contrast": [1, 4], "syl": ["ma", "ta", "bao", "tang", "fei", "shu"], "n": 10},
+        {"t": "tones", "contrast": [1, 4], "syl": ["ma", "ta", "gao", "tang", "shan", "shu"], "n": 10},
         {"t": "tones", "contrast": [1, 3], "syl": ["ma", "wo", "hao", "mai", "gao", "shi"], "n": 8}
       ]
     },
@@ -30,16 +30,16 @@
       "id": "0-04", "title": "Der 2. Ton",
       "cards": [
         {"t": "info", "h": "2. Ton: steigend", "text": "Sofort nach oben steigen, wie eine erstaunte Frage „Was?“. Nicht erst nach unten gehen.", "tone": 2, "play": [["ma2", "má"], ["ni2", "ní"], ["shi2", "shí"]]},
-        {"t": "tones", "contrast": [2, 4], "syl": ["ma", "da", "shi", "ren", "bai", "tang"], "n": 8},
-        {"t": "tones", "contrast": [1, 2], "syl": ["ma", "shi", "tang", "wan", "yu", "he"], "n": 8},
+        {"t": "tones", "contrast": [2, 4], "syl": ["ni", "da", "shi", "ren", "bai", "tang"], "n": 8},
+        {"t": "tones", "contrast": [1, 2], "syl": ["da", "shi", "tang", "wan", "yi", "he"], "n": 8},
         {"t": "info", "h": "Der schwierigste Kontrast", "text": "2. und 3. Ton klingen am ähnlichsten. Achte darauf: Der 2. steigt gleich, der 3. bleibt erst tief. Das übst du immer wieder."},
-        {"t": "tones", "contrast": [2, 3], "syl": ["ma", "ni", "wu", "hao", "mei", "shi"], "n": 8}
+        {"t": "tones", "contrast": [2, 3], "syl": ["da", "ni", "wu", "tang", "mei", "shi"], "n": 8}
       ]
     },
     {
       "id": "0-05", "title": "Alle Töne und der neutrale Ton",
       "cards": [
-        {"t": "tones", "contrast": [1, 2, 3, 4], "syl": ["ma", "ba", "da", "shi", "yi", "wu"], "n": 12},
+        {"t": "tones", "contrast": [1, 2, 3, 4], "syl": ["tang", "ba", "da", "shi", "yi", "wu"], "n": 12},
         {"t": "info", "h": "Neutraler Ton", "text": "Manche Silben sind kurz und unbetont, ohne eigenen Ton, z. B. das zweite ba in bàba (Papa) oder 吗 ma am Ende einer Frage.", "words": ["爸爸", "妈妈"]}
       ]
     },
@@ -56,7 +56,7 @@
       "cards": [
         {"t": "info", "h": "Falle für Deutschsprachige", "text": "z = wie „ds“ ohne Hauch (nicht wie deutsches z). c = wie deutsches „z“ mit starkem Hauch (Zahn). s ist immer stimmlos wie in „Haus“.", "play": [["zi4", "zì"], ["ci4", "cì"], ["si4", "sì"]]},
         {"t": "info", "h": "Das i nach z c s", "text": "In zi, ci, si hört man kein „i“. Die Zunge bleibt beim Konsonanten, es summt nur kurz.", "play": [["si4", "sì (vier)"], ["zi4", "zì (Schriftzeichen)"]]},
-        {"t": "sounds", "pairs": [["zi4", "ci4"], ["ci4", "si4"], ["za2", "ca1"], ["zao3", "cao3"], ["san1", "zan1"]], "n": 8}
+        {"t": "sounds", "pairs": [["zi4", "ci4"], ["ci4", "si4"], ["za2", "ca1"], ["zao3", "cao3"], ["su1", "cu1"]], "n": 8}
       ]
     },
     {
@@ -78,7 +78,7 @@
       "id": "0-10", "title": "Pinyin: Vokale",
       "cards": [
         {"t": "info", "h": "e, ei, ie", "text": "e allein ≈ ein dunkles „ö“ ohne Lippenrundung (hē). ei ≈ „äi“ wie englisch „day“ (nicht deutsches „ei“). ie ≈ „iä“ (nicht langes i).", "play": [["he1", "hē"], ["mei2", "méi"], ["xie4", "xiè"]]},
-        {"t": "info", "h": "ian, iu, ui, un", "text": "ian ≈ „jän“. iu ist eigentlich i-ou, ui ist u-ei, un ist u-en – beim Schreiben fällt ein Vokal weg.", "play": [["tian1", "tiān"], ["liu4", "liù (sechs)"], ["dui4", "duì"], ["chun1", "chūn"]]},
+        {"t": "info", "h": "ian, iu, ui, un", "text": "ian ≈ „jän“. iu ist eigentlich i-ou, ui ist u-ei, un ist u-en – beim Schreiben fällt ein Vokal weg.", "play": [["tian1", "tiān"], ["liu4", "liù (sechs)"], ["dui4", "duì"], ["shun4", "shùn"]]},
         {"t": "sounds", "pairs": [["mei3", "mai3"], ["he2", "hei1"], ["xie3", "xi3"], ["lu4", "lv4"], ["tian1", "tan1"]], "n": 8}
       ]
     },

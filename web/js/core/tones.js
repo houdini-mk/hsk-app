@@ -36,36 +36,35 @@ function weighted(items, weight) {
 export class ToneDrill {
   constructor(repo, index) {
     this.repo = repo;
-    this.index = index; // Aufnahmen: {s:{ma1:…}, w:{字:…}}
-    // zweiter Sprecher: Einzelzeichen mit eindeutiger Lesung
-    this.second = new Map();
-    for (const c of repo.chars) {
-      if (c.py?.length !== 1 || !(c.c in index.w)) continue;
-      const k = sylKey(c.py[0]);
-      if (!this.second.has(k)) this.second.set(k, c.c);
-    }
-    // Silben, die in allen vier Tönen aufgenommen sind
+    this.index = index; // Aufnahmen, siehe tools/build_audio.py
+    this.female = new Set(index.f);
+    this.unfit = new Set(index.x);
+    // zweite Stimme, wo die Silbe sonst vom Sprecher kommt
+    this.second = new Map(Object.entries(index.g).filter(([k]) => !this.female.has(k)));
     const bases = new Map();
     for (const k of Object.keys(index.s)) {
       const base = k.slice(0, -1), tone = Number(k.slice(-1));
-      if (tone >= 1 && tone <= 4) bases.set(base, (bases.get(base) || 0) | (1 << tone));
+      if (tone >= 1 && tone <= 4 && !this.unfit.has(k)) bases.set(base, (bases.get(base) || 0) | (1 << tone));
     }
     // nur Silben, die im Wortschatz vorkommen
     const used = new Set();
     for (const w of repo.words) if (w.hsk <= 3) (w.syl || []).forEach((s) => used.add(sylKey(s).slice(0, -1)));
     this.bases = [...bases.keys()].filter((b) => used.has(b) && !b.startsWith('_'));
     this.mask = bases;
-    this.pairWords = repo.words.filter((w) => w.syl?.length === 2 && w.hz in index.w && w.hsk <= 4);
+    this.pairWords = repo.words.filter((w) => w.syl?.length === 2 && w.hz in index.w && !this.unfit.has(w.hz) && w.hsk <= 4);
   }
 
   static async create(repo) { return new ToneDrill(repo, await loadAudioIndex()); }
 
-  has(base, tone) { return (this.mask.get(base) || 0) & (1 << tone); }
+  /** Saubere Aufnahmen aller Töne von derselben Stimme: sonst verwechselt man Stimmlage und Ton */
+  usable(base, tones) {
+    return tones.every((t) => (this.mask.get(base) || 0) & (1 << t)) && new Set(tones.map((t) => this.female.has(base + t))).size === 1;
+  }
 
   /** Eine Silbenfrage: Silbe hören, Ton wählen */
   syllableItem(contrast, bases = null, voiceB = false) {
-    const pool = (bases || this.bases).filter((b) => contrast.every((t) => this.has(b, t)));
-    const base = rnd.pick(pool.length ? pool : this.bases.filter((b) => contrast.every((t) => this.has(b, t))));
+    const pool = (bases || this.bases).filter((b) => this.usable(b, contrast));
+    const base = rnd.pick(pool.length ? pool : this.bases.filter((b) => this.usable(b, contrast)));
     const tone = rnd.pick(contrast);
     const key = base + tone;
     const second = voiceB && this.second.get(key);
@@ -117,7 +116,7 @@ export class ToneDrill {
     const out = [];
     for (let i = 0; i < n; i++) {
       const tone = (i % 4) + 1;
-      const pool = this.bases.filter((b) => [1, 2, 3, 4].every((t) => this.has(b, t)));
+      const pool = this.bases.filter((b) => this.usable(b, [1, 2, 3, 4]));
       const base = rnd.pick(pool);
       out.push({ t: 'tone', base, tone, key: base + tone, options: [1, 2, 3, 4], word: i % 2 ? this.second.get(base + tone) || null : null, contrast: null, baseline: true });
     }

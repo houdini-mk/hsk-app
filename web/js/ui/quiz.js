@@ -2,6 +2,7 @@
 import { h } from '../util.js';
 import { ctx } from '../ctx.js';
 import { store } from '../store.js';
+import { afterSound } from '../core/audio.js';
 import { QT, audioOnly, autoSpeak, hanziOptions, pinyinOptions, LearningSession, Marathon, typesFor } from '../questions.js';
 import { meaning, pinyinOf, posText } from '../data.js';
 import { Speaker } from '../tts.js';
@@ -106,7 +107,7 @@ export function learnQuiz(screen) {
       const ok = ss.answer(i);
       if (!ok) store.addError(screen.slot, ss.current.item.id);
       ctl.redraw(); updateLives();
-      if (ok) timers.push(setTimeout(() => ctl.next(), audioOnly(ss.current.type) ? 1300 : 800));
+      if (ok) timers.push(afterSound(() => ctl.next(), audioOnly(ss.current.type) ? 1300 : 800));
     },
     next() {
       timers.forEach(clearTimeout); timers.length = 0;
@@ -156,7 +157,7 @@ export function marathonQuiz(screen) {
       screen.after = Marathon.answer(screen.m, ok);
       store.saveMarathon(slot, screen.after, Marathon.finished(screen.after));
       ctl.redraw();
-      if (ok) timers.push(setTimeout(() => ctl.next(), audioOnly(screen.q.type) ? 1300 : 800));
+      if (ok) timers.push(afterSound(() => ctl.next(), audioOnly(screen.q.type) ? 1300 : 800));
     },
     next() {
       timers.forEach(clearTimeout); timers.length = 0;
@@ -198,7 +199,7 @@ export function errorsQuiz(screen) {
       const ok = i === screen.q.correct;
       if (ok) { screen.removed++; store.removeError(slot, screen.q.item.id); }
       ctl.redraw();
-      if (ok) timers.push(setTimeout(() => ctl.next(), audioOnly(screen.q.type) ? 1300 : 800));
+      if (ok) timers.push(afterSound(() => ctl.next(), audioOnly(screen.q.type) ? 1300 : 800));
     },
     next() {
       timers.forEach(clearTimeout); timers.length = 0;
@@ -238,7 +239,7 @@ export function practiceQuiz(screen) {
       const ok = ss.answer(i);
       if (!ok) store.addError(screen.slot, ss.current.item.id);
       ctl.redraw();
-      if (ok) timers.push(setTimeout(() => ctl.next(), audioOnly(ss.current.type) ? 1300 : 800));
+      if (ok) timers.push(afterSound(() => ctl.next(), audioOnly(ss.current.type) ? 1300 : 800));
     },
     next() {
       timers.forEach(clearTimeout); timers.length = 0;
