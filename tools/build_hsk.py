@@ -61,6 +61,23 @@ def strip_tones(s: str):
     return "".join(base), tone
 
 
+def fix_syl(hz: str, py: str, sy: list):
+    """CEDICT nennt bei Mehrfachlesungen (只 zhī/zhǐ) oft die andere Lesung: der Ton der Wortliste gilt.
+    Ausnahmen: 一/不 (Tonänderung wird eigens erklärt) und tonlose Silben (neutraler Ton)."""
+    seg = segment(py, len(sy)) if sy else None
+    if not seg or len(seg) != len(sy):
+        return sy
+    out = []
+    for ch, a, b in zip([c for c in hz if is_cjk(c)], sy, seg):
+        ta, tb = strip_tones(a.lower())[1], strip_tones(b.lower())[1]
+        same_base = strip_tones(a.lower())[0] == strip_tones(b.lower())[0]
+        if same_base and ch not in "一不" and ta != 5 and tb != 5 and (ta != tb or a.lower() != b.lower()):
+            out.append(b)
+        else:
+            out.append(a)
+    return out
+
+
 def segment(py: str, n: int):
     """Zerlegt Pinyin ohne Leerzeichen (z. B. 'bàba') in n Silben."""
     py = py.replace("'", " ").replace("’", " ").replace("-", " ").replace("·", " ")
@@ -209,6 +226,8 @@ def build_words(syl, ced, de_words):
             sy = c["pinyin"].split()
         if sy is None:
             sy = segment(py, n_cjk)
+        if sy:
+            sy = fix_syl(hz, py, sy)
         if sy is None:
             # Erhua (…r) oder Sonderfälle: als eine Einheit behandeln
             bad_seg.append(f"{r['id']}\t{hz}\t{py}")

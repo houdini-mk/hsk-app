@@ -27,7 +27,7 @@ function todayCard() {
     progress(done / goal, 'light'),
     h('ul', { class: 'plan-list' }, parts.map((p) => h('li', null, p))),
     plan.backlog ? h('div', { class: 'small' }, 'Es hat sich etwas angesammelt – heute nur Wiederholung, nichts Neues.') : null,
-    h('button', { class: 'btn invert wide', onclick: () => ctx.startDaily() }, finished ? '▶ Noch weiterlernen' : '▶ Heute lernen'));
+    h('button', { class: 'btn invert wide', onclick: () => ctx.startDaily() }, ctx.pausedRun('daily') ? '▶ Weitermachen' : finished ? '▶ Noch weiterlernen' : '▶ Heute lernen'));
 }
 
 function pathCard() {

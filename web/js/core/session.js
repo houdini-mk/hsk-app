@@ -29,7 +29,8 @@ export function planDay(st, path, opts) {
   const newAllowed = backlog ? 0 : Math.max(0, newWordsPerDay(minutes) - (today.words || 0));
 
   // Zeitbudget: Töne und Wiederholungen zuerst, der Rest für Lektionen
-  const toneTrials = TONE_TRIALS[minutes] ?? 16;
+  // schon heute beantwortete Tonfragen (z. B. vor einer Unterbrechung) nicht noch einmal
+  const toneTrials = Math.max(0, (TONE_TRIALS[minutes] ?? 16) - (today.tones || 0));
   const used = (today.seconds || 0) / 60 + reviews.length / REVIEWS_PER_MINUTE / 1.2 + toneTrials * 6 / 60;
   let left = minutes - used;
   const lessons = [];

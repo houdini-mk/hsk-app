@@ -6,12 +6,13 @@ import { meaning, posText, pinyinOf, loadStrokes } from '../data.js';
 import { Sound, afterSound, stop as stopSound } from '../core/audio.js';
 import { sylKey, sandhiHint } from '../core/syllable.js';
 import { markKey } from '../core/tones.js';
-import { pathStore } from '../core/state.js';
+import { pathStore, dayKey } from '../core/state.js';
 import { OrderCheck, SpeechMatch } from '../lesson.js';
 import { Recognizer } from '../tts.js';
 import { WriteSession } from '../strokes.js';
 import { StrokeCanvas } from './strokecanvas.js';
 import { scaffold, progress, btn, confirmDialog, pinyinText } from './common.js';
+import { annotate, pinyinOfText, readingsFrom } from './hanzi.js';
 import { sentence, syllableRow, openWord, openChar, toneShape, toneName, coloredSyl } from './tap.js';
 
 const NOT_SCORED = new Set(['teach', 'radical', 'char', 'section', 'note', 'info', 'examples', 'rule', 'dialog', 'speak', 'lessonEnd']);
@@ -28,11 +29,17 @@ export function runnerScreen(screen) {
     queue: screen.steps.slice(), index: 0, seg: newSegment(), repeated: new Set(), results: [], reviews: 0, newWords: 0,
     started: Date.now(), stepStart: Date.now(),
   });
+  // nach einer Unterbrechung: eine schon beantwortete Aufgabe nicht noch einmal zeigen
+  if (run.queue[run.index]?._answered) run.index++;
   const host = h('div', { class: 'step-host' });
   const bar = h('div');
   const timers = [];
   screen.dispose = () => { timers.forEach(clearTimeout); stopSound(); screen.cleanup?.(); };
-  const leave = () => confirmDialog('Training verlassen?', 'Abgeschlossene Teile bleiben gespeichert.', 'Verlassen', () => ctx.nav.back(), 'Bleiben');
+  const pause = () => {
+    if (screen.pauseKey && run.index < run.queue.length) ctx.paused = { key: screen.pauseKey, screen, day: dayKey(), lessons: Object.keys(pathStore.state.lessons).length };
+  };
+  const leave = () => confirmDialog('Training verlassen?', screen.pauseKey ? 'Du kannst später an dieser Stelle weitermachen, solange die App geöffnet bleibt.' : 'Abgeschlossene Teile bleiben gespeichert.',
+    'Verlassen', () => { pause(); ctx.nav.back(); }, 'Bleiben');
   screen.guard = leave;
 
   const api = {
@@ -52,6 +59,7 @@ export function runnerScreen(screen) {
         if (step.card) run.seg.cards.set(step.card, (run.seg.cards.get(step.card) ?? true) && ok && !hinted);
         if (step.review && step.card) { ctx.flow.rateReview(step.card, ok, hinted); run.reviews++; }
         if (step.contrast) pathStore.toneResult(step.contrast, ok);
+        if (step.dailyTone) pathStore.addActivity({ tones: 1 });
         if (step.baseline) { run.baselineN = (run.baselineN || 0) + 1; run.baselineOk = (run.baselineOk || 0) + (ok ? 1 : 0); }
       }
       // Falsches kommt am Ende des Abschnitts noch einmal (nicht in Tests)
@@ -94,6 +102,7 @@ export function runnerScreen(screen) {
 
   function finish() {
     if (run.baselineN) pathStore.addBaseline(run.baselineOk, run.baselineN);
+    if (ctx.paused?.screen === screen) ctx.paused = null;
     const top = ctx.nav.top();
     if (top === screen) ctx.nav.replace({ id: 'summary', run, kind: screen.kind, title: screen.title });
   }
@@ -121,7 +130,7 @@ function feedback(api, step, ok, detail, autoNext = true) {
   }
   return h('div', { class: 'col' },
     h('div', { class: 'feedback ' + (ok ? 'good' : 'bad') }, h('b', null, ok ? praise : 'Nicht ganz'), detail ? h('div', { style: { whiteSpace: 'pre-line' } }, detail) : null,
-      !ok && step.rule ? h('div', { class: 'small' }, 'Regel: ' + step.rule) : null),
+      !ok && step.rule ? h('div', { class: 'small' }, 'Regel: ', annotate(step.rule, { readings: readingsFrom(step.examples) })) : null),
     nextBtn(api));
 }
 
@@ -147,13 +156,20 @@ function choice(step, api, { head, render, detail, big, onAnswer, autoNext = tru
   return frame(body, bottom);
 }
 
+/** Richtige Lösung mit Pinyin über den Zeichen */
+const solution = (s, de = false) => h('div', { class: 'col' }, sentence(s.t, { size: 20, pinyin: true }), de ? h('div', { class: 'small' }, s.de) : null);
+const withPinyin = (hz) => h('span', { class: 'opt-pair' }, h('span', { class: 'opt-hz' }, hz), h('span', { class: 'opt-sub' }, pinyinOfText(hz)));
+/** Bezug zum neuen Wort, damit Zeichen und Bausteine nicht ohne Zusammenhang kommen */
+const fromWord = (w, c) => w ? h('button', { class: 'tip-box row-gap center from-word', onclick: () => openWord(w) },
+  h('span', { class: 'hz-cell' }, w.hz), h('span', { class: 'grow left' }, h('div', { class: 'small' }, c && c.c !== w.hz ? `Aus dem Zeichen ${c.c} im neuen Wort` : 'Aus dem neuen Wort'),
+    h('div', null, h('b', null, w.py), ' – ', meaning(w, ctx.lang)))) : null;
 const wordLine = (w) => `${w.hz} · ${w.py} · ${meaning(w, ctx.lang)}`;
 
 /** Erklärkarte der Grundlagen (Lektion und Nachschlagen) */
 export function infoParts(c) {
   return [title(c.h),
     c.tone ? h('div', { class: 'tone-big' }, toneShape(c.tone), h('span', null, toneName(c.tone))) : null,
-    h('p', { class: 'gtext' }, c.text),
+    h('p', { class: 'gtext' }, annotate(c.text, { gloss: true })),
     c.play ? h('div', { class: 'chips' }, c.play.map(([key, label]) => h('button', { class: 'chip big', onclick: () => Sound.syllable(key) }, '🔊 ' + label))) : null,
     c.words ? h('div', { class: 'list' }, c.words.map((hz) => ctx.repo.wordByHz.get(hz)).filter(Boolean).map((w) =>
       h('button', { class: 'row-item', onclick: () => openWord(w) }, h('span', { class: 'hz-cell' }, w.hz),
@@ -220,8 +236,8 @@ const STEPS = {
     api.radical(`r:${r.id}:u`);
     const ex = (r.chars || []).slice(0, 8).map((id) => ctx.repo.charById.get(id)?.c).filter(Boolean);
     api.later(() => Sound.word(r.r), 200);
-    return frame([title('Baustein'), h('div', { class: 'prompt-card' }, h('div', { class: 'prompt-hz big' }, r.r), h('div', { class: 'prompt-meaning' }, meaning(r, ctx.lang)), r.name ? h('div', { class: 'small dim' }, r.name) : null),
-      h('p', { class: 'gtext' }, `Dieser Baustein steckt in vielen Zeichen und gibt oft einen Hinweis auf die Bedeutung.`),
+    return frame([title('Baustein'), fromWord(step.inWord, step.inChar), h('div', { class: 'prompt-card' }, h('div', { class: 'prompt-hz big' }, r.r), h('div', { class: 'prompt-meaning' }, meaning(r, ctx.lang)), r.name ? h('div', { class: 'small dim' }, r.name) : null),
+      h('p', { class: 'gtext' }, step.inChar ? `Er steckt in ${step.inChar.c} und in vielen anderen Zeichen und gibt oft einen Hinweis auf die Bedeutung.` : `Dieser Baustein steckt in vielen Zeichen und gibt oft einen Hinweis auf die Bedeutung.`),
       ex.length ? h('div', { class: 'chips' }, ex.map((c) => h('button', { class: 'comp', onclick: () => openChar(c) }, h('span', { class: 'comp-hz' }, c)))) : null], nextBtn(api));
   },
 
@@ -232,7 +248,7 @@ const STEPS = {
     loadStrokes(c.c).then((st) => { if (st) { canvas = new StrokeCanvas(st, { showOutline: true }); box.appendChild(canvas.el); canvas.fit(); canvas.animate(); } });
     const comps = ctx.path.radicalsOf(c);
     api.later(() => Sound.word(c.c), 200);
-    return frame([title('Neues Schriftzeichen'),
+    return frame([title('Neues Schriftzeichen'), fromWord(step.inWord),
       h('div', { class: 'row-gap center' }, h('div', { class: 'sheet-hz' }, c.c),
         h('div', { class: 'grow' }, h('div', { class: 'big-py' }, pinyinText(pinyinOf(c))), h('div', { class: 'big-meaning' }, meaning(c, ctx.lang)), h('div', { class: 'muted small' }, `${c.n} Striche`))),
       box,
@@ -332,12 +348,12 @@ const STEPS = {
       body.replaceChildren(title('Welches Wort passt?'),
         h('div', { class: 'card tint col' }, sentence(s.t, { size: 26, blank: step.gap, blankText: done ? step.options[sel] : null, blankClass: !done ? '' : sel === step.correct ? 'ok' : 'bad' }),
           h('div', { class: 'muted small' }, s.de)),
-        h('div', { class: 'options' }, step.options.map((o, i) => optionButton(o, done && i === step.correct ? 'correct' : done && i === sel ? 'wrong' : dead.has(i) ? 'wrong' : '', !done && !dead.has(i), () => {
+        h('div', { class: 'options' }, step.options.map((o, i) => optionButton(withPinyin(o), done && i === step.correct ? 'correct' : done && i === sel ? 'wrong' : dead.has(i) ? 'wrong' : '', !done && !dead.has(i), () => {
           const ok = i === step.correct;
           if (!ok && step.pattern && tries === 0) {
             // ein Hinweis und ein zweiter Versuch
             tries++; dead.add(i);
-            bottom.replaceChildren(h('div', { class: 'feedback neutral' }, h('b', null, 'Noch einmal'), h('div', null, 'Tipp – Satzbauplan: ' + step.pattern)));
+            bottom.replaceChildren(h('div', { class: 'feedback neutral' }, h('b', null, 'Noch einmal'), h('div', null, 'Tipp – Satzbauplan: ', annotate(step.pattern, { readings: readingsFrom(step.examples) }))));
             api.answer(step, false);
             step._hinted = true;
             return draw();
@@ -346,7 +362,7 @@ const STEPS = {
           if (!step._hinted) api.answer(step, ok);
           Sound.text(text);
           draw();
-          bottom.replaceChildren(feedback(api, step, ok, ok ? null : text + '\n' + s.de, ok));
+          bottom.replaceChildren(feedback(api, step, ok, ok ? null : solution(s, true), ok));
         }, true))));
     };
     draw();
@@ -373,13 +389,13 @@ const STEPS = {
             tries++; step._hinted = true; api.answer(step, false);
             chosen.length = 0;
             draw();
-            return bottom.replaceChildren(h('div', { class: 'feedback neutral' }, h('b', null, 'Noch einmal'), h('div', null, 'Tipp – Satzbauplan: ' + step.pattern)));
+            return bottom.replaceChildren(h('div', { class: 'feedback neutral' }, h('b', null, 'Noch einmal'), h('div', null, 'Tipp – Satzbauplan: ', annotate(step.pattern, { readings: readingsFrom(step.examples) }))));
           }
           checked = ok;
           if (!step._hinted) api.answer(step, ok);
           Sound.text(text);
           draw();
-          bottom.replaceChildren(feedback(api, step, ok, ok ? null : text, false));
+          bottom.replaceChildren(feedback(api, step, ok, ok ? null : solution(s), false));
         }, { cls: 'wide' }));
       } else if (checked === null && !bottom.querySelector('.feedback')) bottom.replaceChildren();
     };
@@ -507,13 +523,16 @@ function choiceTone(task, step, api, play) {
 }
 
 export function ruleCard(g) {
+  const readings = readingsFrom(g.examples);
   const pattern = h('div', { class: 'pattern' }, g.pattern.split(/(\[[^\]]*\])/).filter(Boolean).map((p) =>
-    p.startsWith('[') ? h('span', { class: 'slot' }, p.slice(1, -1)) : h('span', null, p)));
-  return h('div', { class: 'stack' }, h('div', { class: 'step-title' }, 'So geht es'), h('h2', null, g.title),
-    h('p', { class: 'gtext' }, g.rule),
+    p.startsWith('[') ? h('span', { class: 'slot' }, annotate(p.slice(1, -1), { readings })) : h('span', null, annotate(p, { readings }))));
+  // Bedeutung nur beim ersten Auftreten eines neuen Wortes in der ganzen Erklärung
+  const seen = new Set(), gloss = (text) => annotate(text, { gloss: true, seen, readings });
+  return h('div', { class: 'stack' }, h('div', { class: 'step-title' }, 'So geht es'), h('h2', null, annotate(g.title, { readings })),
+    h('p', { class: 'gtext' }, gloss(g.rule)),
     h('div', { class: 'pattern-box' }, h('div', { class: 'tiny' }, 'Satzbauplan'), pattern),
-    g.trap ? h('div', { class: 'tip-box' }, h('b', null, 'Falle für Deutschsprachige: '), g.trap) : null,
-    g.more ? h('details', null, h('summary', null, 'Mehr erklärt'), h('p', { class: 'gtext' }, g.more)) : null);
+    g.trap ? h('div', { class: 'tip-box' }, h('b', null, 'Falle für Deutschsprachige: '), gloss(g.trap)) : null,
+    g.more ? h('details', null, h('summary', null, 'Mehr erklärt'), h('p', { class: 'gtext' }, gloss(g.more))) : null);
 }
 
 // ---------------------------------------------------------------- Abschluss

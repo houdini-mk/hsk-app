@@ -8,7 +8,7 @@ import { Speaker } from './tts.js';
 import { Path } from './core/path.js';
 import { Flow } from './core/flow.js';
 import { ToneDrill } from './core/tones.js';
-import { pathStore } from './core/state.js';
+import { pathStore, dayKey } from './core/state.js';
 import { learnedItems } from './learned.js';
 import * as menus from './ui/menus.js';
 import * as quiz from './ui/quiz.js';
@@ -97,13 +97,22 @@ window.hskBack = () => {
 // ---------------------------------------------------------------- Lernweg-Aktionen
 const running = new Set();
 /** Schritte vorbereiten (lädt ggf. Inhalte) und den Ablauf öffnen */
-async function openRun(title, kind, build) {
+/** Unterbrochener Ablauf, der noch passt (gleicher Tag, seither nichts anderes abgeschlossen) */
+ctx.pausedRun = (key) => {
+  const p = ctx.paused;
+  if (!p || p.key !== key) return null;
+  if (p.day !== dayKey() || p.lessons !== Object.keys(pathStore.state.lessons).length) { ctx.paused = null; return null; }
+  return p.screen;
+};
+async function openRun(title, kind, build, pauseKey) {
   if (running.size) return;
+  const paused = pauseKey && ctx.pausedRun(pauseKey);
+  if (paused) { ctx.paused = null; ctx.nav.push(paused); return; }
   running.add(1);
   try {
     const steps = await build();
     if (!steps.some((s) => s.t !== 'lessonEnd')) { modal({ title: 'Heute ist alles erledigt', body: h('p', null, 'Es ist nichts fällig und das Tagespensum ist erreicht. Du kannst im Lernweg weiterlernen oder im Karteikasten frei üben.') }); return; }
-    const screen = { id: 'runner', title, kind, steps };
+    const screen = { id: 'runner', title, kind, steps, pauseKey };
     const top = ctx.nav.top();
     if (['summary', 'grammar', 'dialogread'].includes(top.id)) ctx.nav.replace(screen); else ctx.nav.push(screen);
   } catch (e) {
@@ -111,8 +120,8 @@ async function openRun(title, kind, build) {
   } finally { running.clear(); }
 }
 
-ctx.startDaily = () => openRun('Heute', 'daily', () => ctx.flow.dailySteps(currentPlan()));
-ctx.startLesson = (id) => openRun(ctx.flow.lessonTitle(ctx.path.lessonById.get(id)), 'lesson', () => ctx.flow.lessonSteps(id));
+ctx.startDaily = () => openRun('Heute', 'daily', () => ctx.flow.dailySteps(currentPlan()), 'daily');
+ctx.startLesson = (id) => openRun(ctx.flow.lessonTitle(ctx.path.lessonById.get(id)), 'lesson', () => ctx.flow.lessonSteps(id), 'lesson:' + id);
 ctx.startTestOut = (chapterId) => openRun('Kapitel überspringen', 'test', () => ctx.flow.testOutSteps(chapterId));
 ctx.startMockExam = (level) => openRun(`Probetest HSK ${level}`, 'test', () => ctx.flow.mockSteps(level));
 /** Nach dem Abschluss: nächste Lektion auf dem Weg */

@@ -27,7 +27,7 @@ export class Flow {
       steps = ex.wordsLesson(info, content, { learnedChars: learned.chars, knownRadicals: learned.radicals, writeAll: this.settings.writeAll });
     } else if (info.type === 'grammar') {
       const g = content.grammar[info.id];
-      steps = ex.grammarLesson(info, g).map((s) => ({ ...s, rule: g.rule, pattern: g.pattern }));
+      steps = ex.grammarLesson(info, g).map((s) => ({ ...s, rule: g.rule, pattern: g.pattern, examples: g.examples }));
     } else if (info.type === 'dialog') {
       steps = ex.dialogLesson(info, content.dialogs[info.id]);
     } else if (info.type === 'test') {
@@ -117,7 +117,7 @@ export class Flow {
     const steps = [];
     if (plan.tones > 0 && this.tones) {
       steps.push({ t: 'section', title: 'Töne', text: `${plan.tones} Hörfragen` });
-      steps.push(...this.tones.drill(pathStore.state, plan.tones));
+      steps.push(...this.tones.drill(pathStore.state, plan.tones).map((s) => ({ ...s, dailyTone: true })));
     }
     if (plan.reviews.length) {
       steps.push({ t: 'section', title: 'Wiederholung', text: `${plan.reviews.length} Karten` });

@@ -44,7 +44,7 @@ export function mergeStates(a, b) {
   }
   for (const k of keysOf(a.days, b.days)) {
     const x = a.days?.[k] || {}, y = b.days?.[k] || {};
-    out.days[k] = { reviews: Math.max(x.reviews || 0, y.reviews || 0), words: Math.max(x.words || 0, y.words || 0), seconds: Math.max(x.seconds || 0, y.seconds || 0) };
+    out.days[k] = { reviews: Math.max(x.reviews || 0, y.reviews || 0), words: Math.max(x.words || 0, y.words || 0), seconds: Math.max(x.seconds || 0, y.seconds || 0), tones: Math.max(x.tones || 0, y.tones || 0) };
   }
   for (const k of keysOf(a.tones, b.tones)) out.tones[k] = maxBy(a.tones?.[k], b.tones?.[k], (t) => t.n, (t) => `${t.ok}|${(t.recent || []).join('')}`);
   const seen = new Map();
@@ -136,10 +136,10 @@ class PathStore {
   }
 
   // ---- Lerntage
-  addActivity({ reviews = 0, words = 0, seconds = 0 }, now = Date.now()) {
+  addActivity({ reviews = 0, words = 0, seconds = 0, tones = 0 }, now = Date.now()) {
     const k = dayKey(now);
     const d = this.state.days[k] || { reviews: 0, words: 0, seconds: 0 };
-    this.state.days[k] = { reviews: d.reviews + reviews, words: d.words + words, seconds: d.seconds + Math.round(seconds) };
+    this.state.days[k] = { reviews: d.reviews + reviews, words: d.words + words, seconds: d.seconds + Math.round(seconds), tones: (d.tones || 0) + tones };
     this.save(['meta']);
   }
   today(now = Date.now()) { return this.state.days[dayKey(now)] || { reviews: 0, words: 0, seconds: 0 }; }

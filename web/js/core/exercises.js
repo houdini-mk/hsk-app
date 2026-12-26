@@ -7,6 +7,10 @@ import { stage } from './fsrs.js';
 const glossSet = (s) => new Set((s || '').toLowerCase().replace(/\([^)]*\)/g, ' ').split(/[,;/]/).map((x) => x.trim()).filter((x) => x.length > 1));
 const overlap = (a, b) => [...glossSet(a)].some((g) => glossSet(b).has(g));
 
+/** Zahl der Wörter eines Satzes ohne Satzzeichen */
+const tokens = (s) => s.t.filter((x) => x[1]).length;
+const shortest = (list) => list.filter((s) => tokens(s) >= 3 && tokens(s) <= 10).sort((a, b) => tokens(a) - tokens(b))[0];
+
 export class Exercises {
   /** @param learned {words:Set} @param lang 'de' | 'en' */
   constructor(repo, path, learned, lang = 'de') {
@@ -91,8 +95,13 @@ export class Exercises {
     const chars = this.path.newChars(ids, opts.learnedChars);
     const comps = [];
     for (const c of chars) for (const r of this.path.radicalsOf(c)) if (this.path.basicComponents.has(r.r) && !opts.knownRadicals.has(r.id) && !comps.some((x) => x.id === r.id)) comps.push(r);
-    take(comps, 2).forEach((r) => steps.push({ t: 'radical', radical: r }));
-    take(chars, 4).forEach((c) => steps.push({ t: 'char', char: c }));
+    // Zeichen immer mit dem neuen Wort, aus dem sie stammen
+    const wordOf = (c) => words.find((w) => w.hz.includes(c.c) && w.hz !== c.c);
+    take(comps, 2).forEach((r) => {
+      const c = chars.find((x) => this.path.radicalsOf(x).some((y) => y.id === r.id));
+      steps.push({ t: 'radical', radical: r, inChar: c, inWord: c && words.find((w) => w.hz.includes(c.c)) });
+    });
+    take(chars, 4).forEach((c) => steps.push({ t: 'char', char: c, inWord: wordOf(c) }));
     const writing = take(chars.filter((c) => this.path.isWritingChar(c.c, opts.writeAll) && c.n > 0).sort((a, b) => a.n - b.n), 2);
     writing.forEach((c) => steps.push({ t: 'write', char: c, card: `c:${c.id}:w` }));
     // 3. Gemischtes Üben: Hören, Tonwahl, Deutsch → Chinesisch, Lücke
@@ -105,6 +114,9 @@ export class Exercises {
       if (third) practice.push(third);
     }
     steps.push(...spread(practice));
+    // zum Schluss ein kurzer Satz mit einem der neuen Wörter zum Nachsprechen
+    const speak = shortest(words.map(sentence).filter(Boolean));
+    if (speak) steps.push({ t: 'speak', sentence: speak });
     return steps;
   }
 
@@ -119,6 +131,8 @@ export class Exercises {
     steps.push(...take(builds, 2));
     const last = gaps[2] || builds[2];
     if (last) steps.push(last);
+    // zwei Beispielsätze laut nachsprechen
+    take(shuffle(g.examples.filter((s) => tokens(s) <= 10)), 2).forEach((s) => steps.push({ t: 'speak', sentence: s }));
     return steps;
   }
 
@@ -156,8 +170,7 @@ export class Exercises {
     const lines = d.lines.filter((l) => l.t.filter((x) => x[1]).length >= 2);
     const comp = lines.length >= 3 ? take(shuffle(lines), 2).map((l) => this.comprehendTask(l, d.lines, null)).filter(Boolean) : [];
     steps.push(...comp);
-    const speak = shuffle(lines.filter((l) => l.t.filter((x) => x[1]).length <= 8))[0];
-    if (speak) steps.push({ t: 'speak', sentence: speak });
+    take(shuffle(lines.filter((l) => tokens(l) <= 8)), 2).forEach((l) => steps.push({ t: 'speak', sentence: l }));
     return steps;
   }
 
